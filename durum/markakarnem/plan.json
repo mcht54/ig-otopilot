@@ -1,110 +1,4 @@
 {
- "2026-11-28": {
-  "id": "2026-11-28-markakarnem",
-  "gun": "2026-11-28",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Mobilya ve dekorasyon mağazaları internette nasıl görünüyor?",
-  "anahtar": "sektor:mobilya-dekorasyon",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:mobilya-dekorasyon",
-   "konu": "Mobilya ve dekorasyon mağazaları internette nasıl görünüyor?",
-   "anahtar_kelime": "mobilya ve dekorasyon mağazaları internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Mobilya ve dekorasyon mağazaları internette nasıl görünüyor?",
-    "Özet: Mobilya mağazası ve dekorasyon işletmenizin web sitesi, Google profili ve Instagram görünürlüğünü analiz edin; showroom ve iletişim eksiklerini görün.",
-    "Müşteri sizi nasıl buluyor?: Mobilya & Dekorasyon için tipik dijital karar süreci. Mobilya ve dekorasyon alışverişi genellikle uzun bir araştırmayla başlar: müşteri önce internette stil ve ürünlere bakar, ardından showroom'u ziyaret etmek ister. Ürün görselleri, showroom adresi, çalışma saatleri ve ölçü ya da sipariş sürecine d",
-    "Üç kanal, tek görünüm: Mobilya ve dekorasyon mağazaları için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Google profili showroom'un konumunu, saatlerini ve telefonunu gösterir; mağaza içi fotoğraflar ve yorumlar ziyaret kararını destekler. Showroom: her gün 10:00–20:00",
-    "Instagram Sosyal vitrin: Instagram; yeni koleksiyonları, uygulama örneklerini ve showroom'u göstermek için uygundur. Profil ile web sitesi arasında bağlantı kurulması, ürünü beğenen kişinin detaylara ulaşmasını kolaylaştırır.",
-    "Web sitesi Dijital merkez: Web sitesi ürün kategorilerini, showroom bilgilerini ve iletişim ya da sipariş yolunu anlatır. Ürün sayfalarında açıklayıcı başlıklar, yeterli içerik ve görsellerin alternatif metinleri önemlidir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontroller ",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Mobilya ve dekorasyon mağazaları için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sektörünüze özel",
-     "baslik": "Mobilya ve dekorasyon mağazaları internette nasıl görünüyor?",
-     "alt": "Cevabı 15 saniyede"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
-     "maddeler": [
-      "Müşteri sizi nasıl buluyor?",
-      "Üç kanal, tek görünüm",
-      "Google görünürlüğü Google İşletme Profili",
-      "Instagram Sosyal vitrin"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/mobilya-dekorasyon",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Sektörünüze özel",
-    "baslik": "Mobilya ve dekorasyon mağazaları internette nasıl görünüyor?",
-    "alt": "Cevap profildeki videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-11-28",
-   "denenen_formatlar": [
-    "ornek_rapor",
-    "sektor_ipucu",
-    "soru_cevap",
-    "arac_demo",
-    "yerel_karne"
-   ],
-   "metin_kaynagi": "kural"
-  },
-  "aciklama": "Mobilya ve dekorasyon mağazaları internette nasıl görünüyor?\nCevabı 15 saniyede\n\nBilmeniz gerekenler\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #googleharitalar #esnaf #küçükişletme",
-  "anlatim": [
-   "Müşteriler mağazanızı ziyaret etmeden önce internette ne görüyor?",
-   "Google haritanız, Instagram vitrininiz ve web siteniz showroom'unuza gerçekten müşteri çekiyor mu?",
-   "Mobilya mağazanıza özel elli iki farklı noktayı inceliyor, eksiklerinizi ortaya çıkarıyoruz.",
-   "Sizin durumunuz ne? Ücretsiz karnenizi profildeki linkten hemen çıkarın!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-28-markakarnem.jpg?v=e60651b0",
-  "olusturma": "2026-11-23T17:18:35+03:00",
-  "ses": "ebf38b66e2",
-  "ses_kaynagi": "gemini"
- },
  "2026-11-29": {
   "id": "2026-11-29-markakarnem",
   "gun": "2026-11-29",
@@ -927,6 +821,112 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-markakarnem.jpg?v=3f4caa79",
   "olusturma": "2026-11-28T03:10:48+03:00",
   "ses": "b3a5c5943c",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-06": {
+  "id": "2026-12-06-markakarnem",
+  "gun": "2026-12-06",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler, Neler Etkilemez?",
+  "anahtar": "soru:google-haritalarda-ust-siralara-cikmak",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:google-haritalarda-ust-siralara-cikmak",
+   "konu": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler, Neler Etkilemez?",
+   "anahtar_kelime": "google haritalar'da üst sıralara çıkmak",
+   "olgular": [
+    "Sayfa: Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler, Neler Etkilemez?",
+    "Özet: Google Haritalar sıralaması alaka, mesafe ve öne çıkma durumuna göre belirlenir. Etkileyebileceğiniz sinyaller, efsaneler ve gerçekçi beklentiler.",
+    "Kısa cevap: Google Haritalar'daki sıralama alaka, mesafe ve öne çıkma durumuna göre belirlenir. Mesafeyi değiştiremezsiniz; ama alaka düzeyini eksiksiz bir profille, öne çıkma durumunu ise gerçek müşteri yorumları, yorumlara yanıt, güçlü bir web sitesi ve işletmenizden başka sitelerde tutarlı şekilde bahsedilme",
+    "Kısa cevap: Google Haritalar'daki sıralama üç temel etkene göre belirlenir: alaka, mesafe ve öne çıkma durumu. Mesafeyi değiştiremezsiniz. Alaka düzeyini eksiksiz bir profille, öne çıkma durumunu ise gerçek müşteri yorumları, yorumlara verdiğiniz yanıtlar, güçlü bir web sitesi ve işletmenizden başka sitelerde t",
+    "Üç etkeni sade bir dille anlayalım: Alaka: Profiliniz, aranan şeyle ne kadar örtüşüyor? Kategoriniz, hizmetleriniz ve açıklamanız ne kadar net? Mesafe: Arayan kişi sizden ne kadar uzakta? Konum belirtmeden arama yapılsa bile Google, kişinin bulunduğu yeri dikkate alabilir. Öne çıkma: İşletmeniz ne kadar tanınıyor ve güvenilir görünüyo",
+    "Neden herkes farklı sıralama görür?: Harita sonuçları arama yapan kişinin konumuna göre değişir. Dükkânınızın önünde yapılan bir arama ile şehrin diğer ucunda yapılan arama farklı sonuç verir. Bu yüzden \"Haritalar'da kaçıncıyım?\" sorusunun tek bir cevabı yoktur. Belirli konumlardan ve belirli aramalarla ölçmek gerekir.",
+    "Etkileyebildiğiniz sinyaller: ",
+    "Profilin eksiksizliği: Ana kategoriyi işletmenizin gerçekte yaptığı işe en yakın seçenekle belirleyin. Geniş ve belirsiz bir kategori yerine, işinizi en iyi anlatanı seçin. Sunduğunuz hizmetleri tek tek ekleyin. Sunmadığınız bir hizmeti sırf aramalarda çıkmak için yazmayın. Çalışma saatlerini doğru girin. Bayram veya tati",
+    "Yorumlar: Hizmeti aldıktan sonra memnun kalan müşterinize yorum bırakmayı nazikçe önerin. Bunu yüz yüze söylemek ya da profilinizin bağlantısını mesajla göndermek yeterlidir. Her yoruma yanıt verin. Olumlu yorumda teşekkür etmeniz, olumsuz yorumda sakin ve çözüm odaklı yazmanız yeterlidir. Yanıtlarınızı sizi "
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Soru-cevap",
+     "baslik": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler…",
+     "alt": "Google Haritalar'daki sıralama alaka, mesafe ve öne çıkma durumuna göre belirlenir"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kısaca",
+     "baslik": "Bilmeniz gerekenler",
+     "maddeler": [
+      "Üç etkeni sade bir dille anlayalım",
+      "Neden herkes farklı sıralama görür?",
+      "Etkileyebildiğiniz sinyaller",
+      "Profilin eksiksizliği"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/google-haritalarda-ust-siralara-cikmak",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Tamamı sitede, ücretsiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sizin durumunuz ne?",
+     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Soru-cevap",
+    "baslik": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler…",
+    "alt": "Cevap profildeki videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Üç etkeni sade bir dille anlayalım",
+    "Neden herkes farklı sıralama görür?",
+    "Etkileyebildiğiniz sinyaller",
+    "Profilin eksiksizliği"
+   ],
+   "tohum": "markakarnem:2026-12-06",
+   "denenen_formatlar": [
+    "arac_demo",
+    "yerel_karne",
+    "soru_cevap",
+    "sektor_ipucu",
+    "ornek_rapor"
+   ],
+   "metin_kaynagi": "kural"
+  },
+  "aciklama": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler…\nGoogle Haritalar'daki sıralama alaka, mesafe ve öne çıkma durumuna göre belirlenir\n\nBilmeniz gerekenler\n✔️ Üç etkeni sade bir dille anlayalım\n✔️ Neden herkes farklı sıralama görür?\n✔️ Etkileyebildiğiniz sinyaller\n✔️ Profilin eksiksizliği\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #esnaf #markaskoru #dijitalpazarlama",
+  "anlatim": [
+   "Google Haritalar'da sıralamanızı belirleyen yalnızca üç temel sinyal var.",
+   "Mesafeyi değiştiremezsiniz; fakat eksiksiz profil ve gerçek müşteri yorumlarıyla alaka düzeyinizi artırabilirsiniz.",
+   "Kategorinizi net belirleyip gelen her yoruma çözüm odaklı yanıt vererek fark yaratın.",
+   "Ücretsiz karnenizi profildeki linkten hemen çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-markakarnem.jpg?v=0dbb4716",
+  "olusturma": "2026-11-29T01:44:44+03:00",
+  "ses": "902b1815bf",
   "ses_kaynagi": "gemini"
  }
 }

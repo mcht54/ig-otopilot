@@ -1,208 +1,4 @@
 {
- "2026-11-28": {
-  "id": "2026-11-28-sitemucidi",
-  "gun": "2026-11-28",
-  "kod": "sitemucidi",
-  "format": "sektor_demo",
-  "konu": "Ev temizliği için Işıl teması ile 3 dakikada site",
-  "anahtar": "tema:temizlik-prestij",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "tema:temizlik-prestij",
-   "konu": "Ev temizliği için Işıl teması ile 3 dakikada site",
-   "anahtar_kelime": "ev temizliği web sitesi",
-   "olgular": [
-    "Tema: Işıl — Ev temizliği için premium ve hareketli tasarım",
-    "Uygun sektörler: Ev temizliği, Ofis temizliği, Halı yıkama",
-    "Tema açıklaması: Temizlik sektörüne özel. Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
-    "Öne çıkanlar: Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.; Tam ekran aydınlık fotoğraf; Hizmet kartları; Teklif çağrısı",
-    "Videoda örnek işletme adı: Işıl Ev temizliği (gerçek işletme değil)",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-temizlik-prestij.png",
-     "etiket": "Ev temizliği",
-     "baslik": "Ev temizliği için 3 dakikada web sitesi",
-     "alt": "Kod yok, ajans yok, bekleme yok."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/olustur?tema=temizlik-prestij",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "bekle": 0.8,
-     "ust_yazi": "1. Tasarımınızı seçin",
-     "sure": 6.09,
-     "eylemler": [
-      {
-       "t": 1.1,
-       "tikla": "Bilgiler"
-      },
-      {
-       "t": 1.2,
-       "ust_yazi": "2. İşletme adınızı yazın"
-      },
-      {
-       "t": 1.6,
-       "odak": "İşletme adı"
-      },
-      {
-       "t": 1.62,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.7000000000000002,
-       "tus": "I"
-      },
-      {
-       "t": 1.7700000000000002,
-       "tus": "ş"
-      },
-      {
-       "t": 1.8400000000000003,
-       "tus": "ı"
-      },
-      {
-       "t": 1.9100000000000001,
-       "tus": "l"
-      },
-      {
-       "t": 1.9800000000000002,
-       "tus": " "
-      },
-      {
-       "t": 2.0500000000000003,
-       "tus": "E"
-      },
-      {
-       "t": 2.12,
-       "tus": "v"
-      },
-      {
-       "t": 2.1900000000000004,
-       "tus": " "
-      },
-      {
-       "t": 2.2600000000000002,
-       "tus": "t"
-      },
-      {
-       "t": 2.33,
-       "tus": "e"
-      },
-      {
-       "t": 2.4000000000000004,
-       "tus": "m"
-      },
-      {
-       "t": 2.47,
-       "tus": "i"
-      },
-      {
-       "t": 2.54,
-       "tus": "z"
-      },
-      {
-       "t": 2.6100000000000003,
-       "tus": "l"
-      },
-      {
-       "t": 2.68,
-       "tus": "i"
-      },
-      {
-       "t": 2.75,
-       "tus": "ğ"
-      },
-      {
-       "t": 2.8200000000000003,
-       "tus": "i"
-      },
-      {
-       "t": 3.3900000000000006,
-       "tikla": "Önizleme"
-      },
-      {
-       "t": 3.4900000000000007,
-       "ust_yazi": "3. Siteniz hazır"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "html_yol": "{{KLASOR}}/onizleme-temizlik-prestij.html",
-     "kaydir": true,
-     "sure": 7.5,
-     "kaydir_px": 3200,
-     "ust_yazi": "Işıl teması — gerçek önizleme"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-temizlik-prestij.png",
-     "etiket": "Hazır gelir",
-     "baslik": "Bu temada neler var?",
-     "maddeler": [
-      "Tam ekran fotoğraflı, hareketli premium düzen…",
-      "Tam ekran aydınlık fotoğraf",
-      "Hizmet kartları"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sitenizi şimdi ücretsiz oluşturun",
-     "alt": "Kaydedin, 7 gün deneyin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-temizlik-prestij.png",
-    "etiket": "Yeni video",
-    "baslik": "Ev temizliği sitesi 3 dakikada nasıl kurulur?",
-    "alt": "Adım adım izleyin"
-   },
-   "format": "sektor_demo",
-   "tam_maddeler": [
-    "Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
-    "Tam ekran aydınlık fotoğraf",
-    "Hizmet kartları"
-   ],
-   "tohum": "sitemucidi:2026-11-28",
-   "denenen_formatlar": [
-    "sektor_demo",
-    "ozellik",
-    "yz_arama",
-    "tema_paket"
-   ],
-   "metin_kaynagi": "kural"
-  },
-  "aciklama": "Ev temizliği için 3 dakikada web sitesi\nKod yok, ajans yok, bekleme yok.\n\nBu temada neler var?\n✔️ Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.\n✔️ Tam ekran aydınlık fotoğraf\n✔️ Hizmet kartları\n\nEv temizliği web sitesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #sakarya #googledaçıkmak #girişimcilik",
-  "anlatim": [
-   "Temizlik firmanız için ajanslarla uğraşmadan şık bir site ister misiniz?",
-   "Sadece temanızı seçip işletme adınızı yazıyorsunuz, siteniz anında kuruluyor.",
-   "Işıl teması ev temizliğine özel premium animasyonlarıyla ışıl ışıl görünüyor.",
-   "Tam ekran fotoğraflar, hizmet kartları ve müşteri yorumları içinde hazır geliyor.",
-   "Sitenizi hemen oluşturup yedi gün denemek için profildeki linkten ücretsiz dene!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-28-sitemucidi.jpg?v=bcc3de77",
-  "olusturma": "2026-11-23T17:19:08+03:00",
-  "ses": "ecec388364",
-  "ses_kaynagi": "gemini"
- },
  "2026-11-29": {
   "id": "2026-11-29-sitemucidi",
   "gun": "2026-11-29",
@@ -1113,6 +909,118 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-sitemucidi.jpg?v=048c6416",
   "olusturma": "2026-11-28T03:23:20+03:00",
   "ses": "bd5ae810f6",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-06": {
+  "id": "2026-12-06-sitemucidi",
+  "gun": "2026-12-06",
+  "kod": "sitemucidi",
+  "format": "yz_arama",
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "anahtar": "yz:3",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "yz:3",
+   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+   "anahtar_kelime": "yapay zekâda görünmek",
+   "olgular": [
+    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
+    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
+    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
+    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
+    "Örnek soru: Yakınımda iyi bir kuaför hangisi?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-restoran-kafe-prestij.png",
+     "etiket": "Yapay Zekâ Araması",
+     "baslik": "ChatGPT'ye işletmenizi sorsalar ne cevap verir?",
+     "alt": "“Yakınımda güvenilir bir kuaför var mı?”"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.2,
+     "gorsel": "file://{{KLASOR}}/kapak-restoran-kafe-prestij.png",
+     "etiket": "Yapay Zekâ Kaynakları",
+     "baslik": "Cevabı nereden topluyor?",
+     "maddeler": [
+      "Net bilgili web sitesi",
+      "Google İşletme profili ve yorumlar",
+      "Adres, telefon ve SSS içeriği"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/restoran-kafe-prestij/onizleme",
+     "kaydir": true,
+     "sure": 6.5,
+     "kaydir_px": 3000,
+     "ust_yazi": "Adres ve SSS net olmalı"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Web siteniz yoksa önerilmezsiniz",
+     "alt": "3 dakikada oluşturun, 7 gün ücretsiz deneyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-restoran-kafe-prestij.png",
+    "etiket": "Esnafa Önemli Uyarı",
+    "baslik": "Müşteriler artık yapay zekâya soruyor",
+    "alt": "Web siteniz yoksa cevabın dışında kalırsınız"
+   },
+   "format": "yz_arama",
+   "tam_maddeler": [
+    "İşletmenin web sitesi",
+    "Google İşletme profili ve yorumlar",
+    "Net yazılmış hizmet, adres ve telefon"
+   ],
+   "tohum": "sitemucidi:2026-12-06",
+   "denenen_formatlar": [
+    "yz_arama",
+    "tema_paket",
+    "ozellik",
+    "sektor_demo"
+   ],
+   "editor": {
+    "puan": 7.6,
+    "uygulandi": true,
+    "puanlar": {
+     "kanca": 8,
+     "kitle": 8,
+     "tek_mesaj": 9,
+     "deger": 8,
+     "cta": 8,
+     "hata": 6,
+     "ozgunluk": 6
+    },
+    "notlar": "Açılış kancası merak uyandırıcı ancak OLGULAR metninde yer almayan 'Sakarya' şehir ismi eklenmiş ve konu son paylaşılan içeriklerle benzerlik taşıyor. OLGULAR dışına çıkmamak için şehir ifadesi slot ve açıklamadan kaldırıldı."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yapay zekâda görünmek için işletmenizin net bir web sitesi olmalı. 🧠\n\nİnsanlar artık işletme önerilerini ChatGPT ve Gemini'ye soruyor.\nBu sistemler cevabı web sitenizdeki hizmet, adres ve SSS'lerden toplar.\nGelişmiş SEO paketiyle yerel verilerinizi yapay zekânın okuyacağı şekilde sunun.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzekadagörünmek #kuaför #websitesi #esnaf #googledaçıkmak",
+  "anlatim": [
+   "Müşterileriniz yapay zekâya 'Yakınımda iyi bir kuaför var mı?' diye sorsa siz çıkar mısınız?",
+   "ChatGPT cevabı web sitenizden, Google İşletme profilinizden ve SSS içeriğinizden derler.",
+   "Gelişmiş SEO paketimiz adres ve SSS bilgilerinizi yapay zekânın okuyacağı yapıya kavuşturur.",
+   "Siteniz yoksa önerilmezsiniz; profildeki linkten üç dakikada oluşturup yedi gün ücretsiz deneyin!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-sitemucidi.jpg?v=be2c77d6",
+  "olusturma": "2026-11-29T02:01:21+03:00",
+  "ses": "10c8b7abae",
   "ses_kaynagi": "gemini"
  }
 }

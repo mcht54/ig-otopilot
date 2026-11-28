@@ -1,128 +1,4 @@
 {
- "2026-11-28": {
-  "id": "2026-11-28-davetiyeler",
-  "gun": "2026-11-28",
-  "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Lüks nikah davetiyesi modelleri",
-  "anahtar": "kategori:luks-nikah-davetiyesi:2026-11-28",
-  "ek_anahtarlar": [
-   "urun:19312",
-   "urun:19839",
-   "urun:20007",
-   "urun:19984"
-  ],
-  "senaryo": {
-   "anahtar": "kategori:luks-nikah-davetiyesi:2026-11-28",
-   "ek_anahtarlar": [
-    "urun:19312",
-    "urun:19839",
-    "urun:20007",
-    "urun:19984"
-   ],
-   "konu": "Lüks nikah davetiyesi modelleri",
-   "anahtar_kelime": "lüks nikah davetiyesi modelleri",
-   "olgular": [
-    "Kategori: Lüks Nikah Davetiyesi (556 model)",
-    "Model 1: Kare Düğün Davetiyesi – Özel Seri 1380 — Kare Düğün Davetiyesi – Özel Seri 1380. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 2: Lüks Kare Düğün Davetiyesi – Model 5020 — Lüks Kare Düğün Davetiyesi – Model 5020. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 3: Lüks Kare Düğün Davetiyesi – Model 5035 — Lüks Kare Düğün Davetiyesi – Model 5035. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 4: Lüks Kare Düğün Davetiyesi – Model 5033 — Lüks Kare Düğün Davetiyesi – Model 5033. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/kare-dugun-davetiyesi-model-1380-t-900.webp",
-     "etiket": "Lüks Nikah Davetiyeleri",
-     "baslik": "Şık bir nikah için 4 özel kare model",
-     "alt": "Sizin çizginize hangisi daha yakın?"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.6,
-     "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/luks-kare-dugun-davetiyesi-model-5020-900.webp",
-     "etiket": "Model 5020",
-     "baslik": "Lüks Kare Düğün – Model 5020"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.6,
-     "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/luks-kare-dugun-davetiyesi-model-5035-900.webp",
-     "etiket": "Model 5035",
-     "baslik": "Lüks Kare Düğün – Model 5035"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/luks-kare-dugun-davetiyesi-model-5033-900.webp",
-     "gorseller": [
-      "https://www.davetiyeler.tr/wp-content/uploads/2026/11/kare-dugun-davetiyesi-model-1380-t-900.webp",
-      "https://www.davetiyeler.tr/wp-content/uploads/2026/11/luks-kare-dugun-davetiyesi-model-5020-900.webp",
-      "https://www.davetiyeler.tr/wp-content/uploads/2026/11/luks-kare-dugun-davetiyesi-model-5035-900.webp",
-      "https://www.davetiyeler.tr/wp-content/uploads/2026/11/luks-kare-dugun-davetiyesi-model-5033-900.webp"
-     ],
-     "yazilar": [
-      "Kare Düğün – Özel Seri 1380",
-      "Lüks Kare Düğün – Model 5020",
-      "Lüks Kare Düğün – Model 5035",
-      "Lüks Kare Düğün – Model 5033"
-     ],
-     "baslik": "Bu tasarımlardan hangisi sizin tarzınız?",
-     "alt": "Favori modelinizi yorumlarda paylaşabilirsiniz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sitede 556 lüks nikah davetiyesi modeli",
-     "alt": "Basılı davetiye alana dijital davetiye hediye"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/kare-dugun-davetiyesi-model-1380-t-900.webp",
-    "etiket": "Zarif Davetiye Arayanlara",
-    "baslik": "Nikahınız için zarif bir dokunuş",
-    "alt": "4 özel lüks davetiye modelini inceleyin"
-   },
-   "format": "model_vitrin",
-   "tohum": "davetiyeler:2026-11-28",
-   "denenen_formatlar": [
-    "model_vitrin",
-    "dijital_davetiye",
-    "kampanya",
-    "siparis_nasil"
-   ],
-   "editor": {
-    "puan": null,
-    "uygulandi": false
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Zarif detaylar: Lüks nikah davetiyesi modelleri ve 4 farklı öneri 💫\n\nSitede 556 farklı lüks nikah davetiyesi modeli sizi bekliyor.\nBaskı öncesinde tasarım taslağı WhatsApp üzerinden onayınıza sunulur.\nÜstelik basılı davetiye alımlarınızda dijital davetiye hediyemizdir ✨\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#nikahdavetiyesi #davetiyemodelleri #düğünhazırlığı #gelinadayı #davetiye",
-  "anlatim": [
-   "Şık bir nikah için dört özel kare model! Sizin çizginize hangisi daha yakın?",
-   "Lüks Kare Düğün – Model beş bin yirmi.",
-   "Lüks Kare Düğün – Model beş bin otuz beş.",
-   "Bu tasarımlardan hangisi sizin tarzınız? Favori modelinizi yorumlarda paylaşabilirsiniz.",
-   "Sitede beş yüz elli altı lüks nikah davetiyesi modeli. Tüm modeller profildeki linkte!"
-  ],
-  "anlatim_kaynagi": "kural",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-28-davetiyeler.jpg?v=f2e837ca",
-  "olusturma": "2026-11-23T17:18:25+03:00",
-  "ses": "2dea9aa81c",
-  "ses_kaynagi": "gemini"
- },
  "2026-11-29": {
   "id": "2026-11-29-davetiyeler",
   "gun": "2026-11-29",
@@ -886,6 +762,105 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-davetiyeler.jpg?v=9c30b4d3",
   "olusturma": "2026-11-28T03:04:57+03:00",
   "ses": "2a1cb5682a",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-06": {
+  "id": "2026-12-06-davetiyeler",
+  "gun": "2026-12-06",
+  "kod": "davetiyeler",
+  "format": "yedek",
+  "konu": "Davetiyeler.TR ne işe yarar?",
+  "anahtar": "yedek:2026-12-06",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "yedek",
+   "anahtar": "yedek:2026-12-06",
+   "konu": "Davetiyeler.TR ne işe yarar?",
+   "anahtar_kelime": "düğün davetiyesi",
+   "olgular": [
+    "1.700+ düğün, nişan, nikah, kına ve sünnet modeli",
+    "Basılı davetiyede sipariş öncesi taslak onayı",
+    "Dijital davetiyede animasyon, LCV, harita ve link",
+    "Sakarya'dan Türkiye'nin her yerine kargo gönderimi"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "etiket": "Davetiyeler.TR",
+     "baslik": "1.700+ model ve onaylı baskı süreci burada",
+     "alt": "Tüm modeller profildeki linkte"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.6,
+     "etiket": "Öne Çıkanlar",
+     "baslik": "Davetiyeler.TR size ne sunuyor?",
+     "maddeler": [
+      "1.700+ düğün, nişan, nikah, kına ve sünnet modeli",
+      "Basılı davetiyede sipariş öncesi taslak onayı",
+      "Dijital davetiyede animasyon, LCV, harita ve link",
+      "Sakarya'dan Türkiye'nin her yerine kargo gönderimi"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Tüm modeller profildeki linkte: davetiyeler.tr"
+    }
+   ],
+   "hikaye": {
+    "etiket": "Hazırlık Rehberi",
+    "baslik": "Davetiye sürecinde kafanız nasıl rahat eder?",
+    "alt": "Modelleri ve özellikleri incelemek için profildeki linke tıklayın."
+   },
+   "tam_maddeler": [
+    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
+    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
+    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
+    "Sakarya'dan Türkiye'nin her yerine gönderim"
+   ],
+   "tohum": "davetiyeler:2026-12-06",
+   "denenen_formatlar": [
+    "kampanya",
+    "model_vitrin",
+    "dijital_davetiye",
+    "siparis_nasil",
+    "yedek"
+   ],
+   "editor": {
+    "puan": 5.9,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 4,
+     "kitle": 5,
+     "tek_mesaj": 6,
+     "deger": 5,
+     "cta": 7,
+     "hata": 10,
+     "ozgunluk": 4
+    },
+    "notlar": "Mevcut başlıklar ve kanca 'Davetiyeler.TR size ne sunuyor?' şeklinde genel ve tanıtım odaklı kaldığı için izleyiciyi durdurma gücü zayıftı. Kitlenin en büyük stresi olan 'yazım hatası ve kargo/teslimat kaygısı' öne çıkarılarak kanca güçlendirildi ve metinler güncellendi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Hayalinizdeki düğün davetiyesi için ihtiyacınız olan her şey burada! ✨\n\n1.700+ model seçeneği arasından tarzınızı seçin.\nBasılı davetiyenizde baskı öncesi onay taslağı alın.\nDijital davetiye ile LCV ve konumu tek linkle paylaşın. ✉️\nSakarya'dan Türkiye'nin her yerine gönderim yapıyoruz.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#düğünhazırlığı #düğündavetiyesi #dijitaldavetiye #davetiyemodelleri #gelinadayı",
+  "anlatim": [
+   "Davetiyeniz basılmadan önce taslağını görüp onaylayabileceğinizi biliyor muydunuz?",
+   "Bin yedi yüzden fazla seçenek, animasyonlu dijital çözümler ve Türkiye'nin her yerine kargo fırsatı sizi bekliyor.",
+   "Tarzınıza en uygun davetiyeyi keşfetmek için tüm modeller profildeki linkte!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-davetiyeler.jpg?v=5dea1906",
+  "olusturma": "2026-11-29T01:39:10+03:00",
+  "ses": "047ede26e1",
   "ses_kaynagi": "gemini"
  }
 }
