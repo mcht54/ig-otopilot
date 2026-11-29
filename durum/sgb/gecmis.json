@@ -53,8 +53,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2029
   },
-  "olcum_zamani": "2026-11-28T18:35:57.410562+03:00",
-  "skor": 1.023
+  "olcum_zamani": "2026-11-29T18:36:10.112673+03:00",
+  "skor": 1.046
  },
  {
   "tarih": "2026-11-24",
@@ -99,8 +99,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3371
   },
-  "olcum_zamani": "2026-11-28T18:35:58.089384+03:00",
-  "skor": 2.089
+  "olcum_zamani": "2026-11-29T18:36:10.637199+03:00",
+  "skor": 2.142
  },
  {
   "tarih": "2026-11-25",
@@ -149,8 +149,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3701
   },
-  "olcum_zamani": "2026-11-28T18:35:59.894319+03:00",
-  "skor": 0.454
+  "olcum_zamani": "2026-11-29T18:36:11.194222+03:00",
+  "skor": 0.462
  },
  {
   "tarih": "2026-11-26",
@@ -196,8 +196,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 9121
   },
-  "olcum_zamani": "2026-11-28T18:36:01.226361+03:00",
-  "skor": 1.024
+  "olcum_zamani": "2026-11-29T18:36:11.848209+03:00",
+  "skor": 1.047
  },
  {
   "tarih": "2026-11-27",
@@ -231,7 +231,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgQBtEATtYV/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 68,
+   "views": 74,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3508
+  },
+  "olcum_zamani": "2026-11-29T18:36:12.422577+03:00",
+  "skor": 0.321
  },
  {
   "tarih": "2026-11-28",
@@ -265,6 +277,40 @@
    "youtube": "https://youtube.com/shorts/_s6tbk78uRk",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgSoQObASgB/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-11-29",
+  "tur": "reels",
+  "format": "basvuru_adimlari",
+  "anahtar": "basvuru:48",
+  "ek_anahtarlar": [],
+  "konu": "Tesis başvurusu adım adım",
+  "baslik": "Belgeli tesisinizi listelemek 4 adım",
+  "metin_kaynagi": "kural",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-11-29/sgb",
+  "anlatim": [
+   "Belgeli tesisinizi listelemek dört adım! Kimler başvurabilir? Videonun sonunda!",
+   "Başvuru nasıl işler?: Başvuru formunu doldurun: tesis bilgileri, belge, Ekibimiz belgeyi Kültür ve Turizm Bakanlığı kaydıyla.",
+   "Bakanlık belgesi olan tesisler: Turizm İşletmesi Belgesi, Basit Konaklama belgesi.",
+   "Tesisinizi ücretsiz ekleyin. Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Belgeli tesisinizi listelemek 4 adım.\nKimler başvurabilir? Videonun sonunda.\n\nBaşvuru nasıl işler?\n✔️ Telefon doğrulaması tamamlanınca ilanınız yayına girer.\n\nBungalov işletme başvurusu arıyorsanız bu videoyu kaydedin, lâzım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: Başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalovtatili #haftasonu #balayı",
+  "video_yedek": "2026-11-29-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-29-sgb.jpg?v=y",
+  "medya_id": "17959181451272595",
+  "link": "https://www.instagram.com/reel/DgVLNrvIfL7/",
+  "yayin_zamani": "2026-11-29T18:41:51.580942+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1890835795600746",
+   "facebook_hikaye": "http-fb-hikaye:2333053140878082",
+   "youtube": "https://youtube.com/shorts/ais1aphWGBE",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgVLNrvIfL7/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
