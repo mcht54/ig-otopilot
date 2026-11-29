@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5605
   },
-  "olcum_zamani": "2026-11-28T12:06:18.816312+03:00",
-  "skor": 0.836
+  "olcum_zamani": "2026-11-29T12:06:18.626849+03:00",
+  "skor": 0.828
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 2676
   },
-  "olcum_zamani": "2026-11-28T12:06:19.090153+03:00",
-  "skor": 5.085
+  "olcum_zamani": "2026-11-29T12:06:18.875948+03:00",
+  "skor": 4.563
  },
  {
   "tarih": "2026-11-25",
@@ -142,10 +142,10 @@
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 3966
+   "ig_reels_avg_watch_time": 3619
   },
-  "olcum_zamani": "2026-11-28T12:06:19.513640+03:00",
-  "skor": 1.36
+  "olcum_zamani": "2026-11-29T12:06:19.217138+03:00",
+  "skor": 1.378
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 13651
   },
-  "olcum_zamani": "2026-11-28T12:06:19.857733+03:00",
-  "skor": 1.164
+  "olcum_zamani": "2026-11-29T12:06:19.450460+03:00",
+  "skor": 1.111
  },
  {
   "tarih": "2026-11-27",
@@ -227,7 +227,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgPVEwyINHK/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 9,
+   "views": 12,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 47852
+  },
+  "olcum_zamani": "2026-11-29T12:06:19.776820+03:00",
+  "skor": 0.806
  },
  {
   "tarih": "2026-11-28",
@@ -261,6 +273,40 @@
    "youtube": "https://youtube.com/shorts/9TumIn9TOOA",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgR6Q1Iuk05/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-11-29",
+  "tur": "reels",
+  "format": "tema_paket",
+  "anahtar": "paket:lojistik",
+  "ek_anahtarlar": [],
+  "konu": "Lojistik teması üç pakette",
+  "baslik": "Hangisi sizin işletmenize uyar?",
+  "metin_kaynagi": "kural",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-11-29/sitemucidi",
+  "anlatim": [
+   "Aynı temanın üç farklı paketle nasıl değiştiğini hiç gördünüz mü?",
+   "Yalın paketle sade bir görünüm yakalarsınız.",
+   "Paket yükseldikçe hareket ve ek bölümler anında artar.",
+   "Profildeki linkten ücretsiz oluşturun ve yedi gün deneyin!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Hangisi sizin işletmenize uyar?\nLojistik teması\n\nHazır web sitesi arıyorsanız bu videoyu kaydedin, lâzım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #googledaçıkmak #yapayzeka #dijitalpazarlama",
+  "video_yedek": "2026-11-29-sitemucidi-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-29-sitemucidi.jpg?v=y",
+  "medya_id": "17929681884435300",
+  "link": "https://www.instagram.com/reel/DgUekICudwV/",
+  "yayin_zamani": "2026-11-29T12:11:42.355382+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1152234817173495",
+   "facebook_hikaye": "http-fb-hikaye:2200560527218139",
+   "youtube": "https://youtube.com/shorts/PqxLFZacpVQ",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgUekICudwV/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
