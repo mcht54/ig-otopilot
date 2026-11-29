@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8737
   },
-  "olcum_zamani": "2026-11-28T13:06:43.637977+03:00",
-  "skor": 1.181
+  "olcum_zamani": "2026-11-29T13:05:56.603850+03:00",
+  "skor": 1.056
  },
  {
   "tarih": "2026-11-24",
@@ -90,16 +90,16 @@
   },
   "olcum": {
    "reach": 105,
-   "views": 119,
+   "views": 120,
    "likes": 2,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 2227
+   "ig_reels_avg_watch_time": 2314
   },
-  "olcum_zamani": "2026-11-28T13:06:44.593005+03:00",
-  "skor": 5.89
+  "olcum_zamani": "2026-11-29T13:05:56.961312+03:00",
+  "skor": 6.119
  },
  {
   "tarih": "2026-11-25",
@@ -136,16 +136,16 @@
   },
   "olcum": {
    "reach": 10,
-   "views": 18,
+   "views": 19,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 2623
+   "ig_reels_avg_watch_time": 3411
   },
-  "olcum_zamani": "2026-11-28T13:06:45.224148+03:00",
-  "skor": 1.163
+  "olcum_zamani": "2026-11-29T13:05:57.344844+03:00",
+  "skor": 1.056
  },
  {
   "tarih": "2026-11-26",
@@ -183,16 +183,16 @@
   },
   "olcum": {
    "reach": 7,
-   "views": 10,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 5949
+   "ig_reels_avg_watch_time": 6397
   },
-  "olcum_zamani": "2026-11-28T13:06:45.875908+03:00",
-  "skor": 0.368
+  "olcum_zamani": "2026-11-29T13:05:57.652582+03:00",
+  "skor": 0.389
  },
  {
   "tarih": "2026-11-27",
@@ -226,7 +226,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgPb4FaJ7LQ/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 9,
+   "views": 16,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 51416
+  },
+  "olcum_zamani": "2026-11-29T13:05:57.928053+03:00",
+  "skor": 1.056
  },
  {
   "tarih": "2026-11-28",
@@ -259,6 +271,40 @@
    "youtube": "https://youtube.com/shorts/UtIjFjHUBjc",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgSAn4jSnie/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-11-29",
+  "tur": "reels",
+  "format": "sektor_ipucu",
+  "anahtar": "sektor:temizlik-hizmetleri",
+  "ek_anahtarlar": [],
+  "konu": "Temizlik şirketleri internette nasıl görünüyor?",
+  "baslik": "Temizlik şirketleri internette nasıl görünüyor?",
+  "metin_kaynagi": "kural",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-11-29/markakarnem",
+  "anlatim": [
+   "Temizlik şirketleri internette nasıl görünüyor? Cevabı on beş saniyede!",
+   "Bilmeniz gerekenler: Müşteri sizi nasıl buluyor?, Üç kanal, tek görünüm.",
+   "Şimdi gerçek ekranda bakalım: Tamamı sitede, ücretsiz.",
+   "Sizin durumunuz ne? Ücretsiz karnenizi profildeki linkten çıkarın!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Temizlik şirketleri internette nasıl görünüyor?\nCevabı 15 saniyede.\n\nBilmeniz gerekenler:\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü: Google İşletme Profili\n✔️ Instagram: sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #instagramipuçları #dijitalpazarlama #googleharitalar",
+  "video_yedek": "2026-11-29-markakarnem-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-29-markakarnem.jpg?v=y",
+  "medya_id": "18108407018634664",
+  "link": "https://www.instagram.com/reel/DgUlQTOsU7E/",
+  "yayin_zamani": "2026-11-29T13:10:10.776073+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2189567915778573",
+   "facebook_hikaye": "http-fb-hikaye:1157692173415229",
+   "youtube": "https://youtube.com/shorts/TZW6nrgv3YY",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgUlQTOsU7E/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
