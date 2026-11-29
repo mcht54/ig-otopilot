@@ -1,110 +1,4 @@
 {
- "2026-11-29": {
-  "id": "2026-11-29-markakarnem",
-  "gun": "2026-11-29",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Temizlik şirketleri internette nasıl görünüyor?",
-  "anahtar": "sektor:temizlik-hizmetleri",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:temizlik-hizmetleri",
-   "konu": "Temizlik şirketleri internette nasıl görünüyor?",
-   "anahtar_kelime": "temizlik şirketleri internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Temizlik şirketleri internette nasıl görünüyor?",
-    "Özet: Temizlik şirketinizin web sitesi, Google profili ve iletişim yollarının nasıl göründüğünü analiz edin; teklif ve güven unsurlarındaki eksikleri görün.",
-    "Müşteri sizi nasıl buluyor?: Temizlik Hizmetleri için tipik dijital karar süreci. Temizlik hizmeti alan kişi, evine ya da iş yerine birini kabul edeceği için güveni ön planda tutar. Hizmet kapsamı, hizmet bölgesi, ekip hakkında bilgi ve teklif alma kolaylığı karar sürecinde öne çıkar. Çoğu zaman birden fazla firmadan fiyat iste",
-    "Üç kanal, tek görünüm: Temizlik şirketleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori, telefon, hizmet bölgesine uygun bilgiler ve güncel yorumlar güven oluşturmada rol oynar. Ücretsiz keşif için WhatsApp",
-    "Instagram Sosyal vitrin: Instagram; önce/sonra uygulamaları ve ekibi göstermek için kullanılabilir. Profilde teklif ve iletişim yönlendirmesi bulunması önemlidir.",
-    "Web sitesi Dijital merkez: Web sitesi hizmet türlerini, hizmet bölgelerini, firma bilgilerini ve hızlı teklif yolunu anlatır. Harekete geçirici çağrı ve WhatsApp bağlantısı, teklif sürecini kısaltır. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontroller skoru düşürmez; raporda ",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Temizlik şirketleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sektörünüze özel",
-     "baslik": "Temizlik şirketleri internette nasıl görünüyor?",
-     "alt": "Cevabı 15 saniyede"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
-     "maddeler": [
-      "Müşteri sizi nasıl buluyor?",
-      "Üç kanal, tek görünüm",
-      "Google görünürlüğü Google İşletme Profili",
-      "Instagram Sosyal vitrin"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/temizlik-hizmetleri",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Sektörünüze özel",
-    "baslik": "Temizlik şirketleri internette nasıl görünüyor?",
-    "alt": "Cevap profildeki videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-11-29",
-   "denenen_formatlar": [
-    "sektor_ipucu",
-    "ornek_rapor",
-    "yerel_karne",
-    "arac_demo",
-    "soru_cevap"
-   ],
-   "metin_kaynagi": "kural"
-  },
-  "aciklama": "Temizlik şirketleri internette nasıl görünüyor?\nCevabı 15 saniyede\n\nBilmeniz gerekenler\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #instagramipuçları #dijitalpazarlama #googleharitalar",
-  "anlatim": [
-   "Temizlik şirketleri internette nasıl görünüyor? Cevabı on beş saniyede!",
-   "Bilmeniz gerekenler: Müşteri sizi nasıl buluyor?, Üç kanal, tek görünüm.",
-   "Şimdi gerçek ekranda bakalım: Tamamı sitede, ücretsiz.",
-   "Sizin durumunuz ne? Ücretsiz karnenizi profildeki linkten çıkarın!"
-  ],
-  "anlatim_kaynagi": "kural",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-29-markakarnem.jpg?v=45893295",
-  "olusturma": "2026-11-23T17:19:31+03:00",
-  "ses": "1429fa9d84",
-  "ses_kaynagi": "gemini"
- },
  "2026-11-30": {
   "id": "2026-11-30-markakarnem",
   "gun": "2026-11-30",
@@ -927,6 +821,118 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-markakarnem.jpg?v=0dbb4716",
   "olusturma": "2026-11-29T01:44:44+03:00",
   "ses": "902b1815bf",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-07": {
+  "id": "2026-12-07-markakarnem",
+  "gun": "2026-12-07",
+  "kod": "markakarnem",
+  "format": "ornek_rapor",
+  "konu": "MarkaKarnem raporunda neler var",
+  "anahtar": "ornek:2026-12",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "ornek:2026-12",
+   "konu": "MarkaKarnem raporunda neler var",
+   "anahtar_kelime": "ücretsiz seo analizi",
+   "olgular": [
+    "Tam MarkaKarnenin neler içerdiğini gösteren örnek rapor. İşletme ve değerler örnektir; gerçek bir işletmeye ait değildir.",
+    "Web sitesi, Google İşletme Profili ve Instagram 52 kontrolle analiz edilir.",
+    "Rapor bölümleri: Marka Skoru, Analiz kapsamı, Toplam tespit, Öncelikli alan, Öncelikli bulgular, Kanal skorları, Kontrol sonuçları, Tespit akışı"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Örnek rapor",
+     "baslik": "Dijitaldeki gizli eksiklerinizi gösteren rapor tam olarak bu",
+     "alt": "Marka Skoru, kanal analizleri ve öncelikli adımlar tek raporda toplanır."
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/ornek-rapor",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "sure": 8.0,
+     "kaydir": true,
+     "kaydir_px": 3200,
+     "kaydir_oran": 0.8,
+     "ust_yazi": "Skor, kanal sonuçları ve öncelikli adımlar"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.0,
+     "etiket": "52 kontrol",
+     "baslik": "Tek raporda üç farklı kanal incelenir",
+     "maddeler": [
+      "Web sitesi teknik durumu",
+      "Google İşletme Profili performansı",
+      "Instagram hesabı görünürlüğü"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kendi işletmenizin karnesini görün",
+     "alt": "Öncelikli eksiklerinizi belirleyin ve adımları atın."
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Örnek rapor",
+    "baslik": "İşletmenizin dijital karnesini inceleyin",
+    "alt": "Detaylı örnek raporu görmek için profildeki linke tıklayın."
+   },
+   "format": "ornek_rapor",
+   "tam_maddeler": [
+    "Web sitesi",
+    "Google İşletme Profili",
+    "Instagram"
+   ],
+   "tohum": "markakarnem:2026-12-07",
+   "denenen_formatlar": [
+    "yerel_karne",
+    "ornek_rapor",
+    "soru_cevap",
+    "arac_demo",
+    "sektor_ipucu"
+   ],
+   "editor": {
+    "puan": 8.9,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 8,
+     "cta": 9,
+     "hata": 10,
+     "ozgunluk": 9
+    },
+    "notlar": "Açılış, öğrenme kuralına uygun olarak soru yerine doğrudan iddia ve rakam içeren düz bilgiye çevrildi. Mesaj netleştirildi, CTA güçlendirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "İşletmeniz için ücretsiz seo analizi ve dijital karne raporu. 📊\n\nWeb sitesi, Google İşletme Profili ve Instagram 52 farklı kontrolle analiz edilir.\nMarka Skoru ve öncelikli tespitler tek bir raporda sunulur.\nDijitaldeki eksiklerinizi somut adımlarla net biçimde görürsünüz.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr 🔗\n\n#seo #googleişletmeprofili #markaskoru #yerelseo",
+  "anlatim": [
+   "İşletmenizin dijitalde neden geride kaldığını gösteren rapor tam olarak böyle görünüyor.",
+   "Marka skorunuzu ve öncelikle atmanız gereken adımları tek ekranda netçe görüyorsunuz.",
+   "Web siteniz, Google İşletme Profili ve Instagram hesabınız tam elli iki farklı kontrolle inceleniyor.",
+   "Ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: ornek_rapor formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-markakarnem.jpg?v=0c0de423",
+  "olusturma": "2026-11-30T01:52:15+03:00",
+  "ses": "5f79461129",
   "ses_kaynagi": "gemini"
  }
 }
