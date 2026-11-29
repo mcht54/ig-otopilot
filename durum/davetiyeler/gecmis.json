@@ -53,7 +53,7 @@
   },
   "olcum": {
    "reach": 120,
-   "views": 139,
+   "views": 140,
    "likes": 1,
    "comments": 0,
    "saved": 1,
@@ -61,8 +61,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2960
   },
-  "olcum_zamani": "2026-11-28T19:36:56.196306+03:00",
-  "skor": 1.319
+  "olcum_zamani": "2026-11-29T19:39:00.054603+03:00",
+  "skor": 1.467
  },
  {
   "tarih": "2026-11-24",
@@ -104,7 +104,7 @@
   },
   "olcum": {
    "reach": 116,
-   "views": 133,
+   "views": 134,
    "likes": 2,
    "comments": 0,
    "saved": 0,
@@ -112,8 +112,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2572
   },
-  "olcum_zamani": "2026-11-28T19:36:57.176104+03:00",
-  "skor": 0.904
+  "olcum_zamani": "2026-11-29T19:39:00.372632+03:00",
+  "skor": 0.983
  },
  {
   "tarih": "2026-11-25",
@@ -158,8 +158,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1503
   },
-  "olcum_zamani": "2026-11-28T19:36:57.650290+03:00",
-  "skor": 1.462
+  "olcum_zamani": "2026-11-29T19:39:00.715653+03:00",
+  "skor": 1.571
  },
  {
   "tarih": "2026-11-26",
@@ -210,8 +210,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2096
   },
-  "olcum_zamani": "2026-11-28T19:36:58.791533+03:00",
-  "skor": 0.909
+  "olcum_zamani": "2026-11-29T19:39:01.110341+03:00",
+  "skor": 0.984
  },
  {
   "tarih": "2026-11-27",
@@ -246,7 +246,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgQI2g2orTs/",
    "instagram_hikaye": "http-ig-hikaye:18111033908195119"
-  }
+  },
+  "olcum": {
+   "reach": 111,
+   "views": 131,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2776
+  },
+  "olcum_zamani": "2026-11-29T19:39:01.498525+03:00",
+  "skor": 0.463
  },
  {
   "tarih": "2026-11-28",
@@ -279,6 +291,39 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgSuacsAUsj/",
    "instagram_hikaye": "http-ig-hikaye:18141581638654166"
+  }
+ },
+ {
+  "tarih": "2026-11-29",
+  "tur": "reels",
+  "format": "yedek",
+  "anahtar": "yedek:2026-11-29",
+  "ek_anahtarlar": [],
+  "konu": "Davetiye modelleri için bilmeniz gerekenler",
+  "baslik": "Davetiye modelleri için bilmeniz gerekenler",
+  "metin_kaynagi": "kural",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-11-29/davetiyeler",
+  "anlatim": [
+   "Davetiye siparişi vermeden önce baskı öncesi son halini görmek ister misiniz?",
+   "Düğün, nişan ve tüm organizasyonlarınız için bin yedi yüzden fazla seçeneği sunuyor, dijitalde animasyonlu açılış ve LCV kolaylığıyla Sakarya'dan her yere ulaştırıyoruz.",
+   "Tüm modeller profildeki linkte!"
+  ],
+  "ses_kaynagi": "gemini",
+  "aciklama": "Davetiye modelleri için bilmeniz gerekenler:\nTüm modeller profildeki linkte.\n\nDavetiyeler.TR ile\n✔️ Düğün, nişan, nikâh, kına, sünnet için 1.700+ davetiye modeli.\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir.\n✔️ Dijital davetiye; animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır.\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim.\n\nDavetiye modelleri arıyorsanız bu videoyu kaydedin, lâzım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #davetiyemodelleri #düğünhazırlığı #nikahdavetiyesi",
+  "video_yedek": "2026-11-29-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-29-davetiyeler.jpg?v=y",
+  "medya_id": "18200172058394354",
+  "link": "https://www.instagram.com/reel/DgVTAsZR7tu/",
+  "yayin_zamani": "2026-11-29T19:49:58.352036+03:00",
+  "hikaye_id": "18045899564683510",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1134762109164687",
+   "facebook_hikaye": "http-fb-hikaye:1822923148989425",
+   "youtube": "https://youtube.com/shorts/uysLkEcTmn8",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgVTAsZR7tu/",
+   "instagram_hikaye": "http-ig-hikaye:18045899564683510"
   }
  }
 ]
