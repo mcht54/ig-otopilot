@@ -51,17 +51,8 @@
    "instagram": "https://www.instagram.com/reel/DgFFd9KCBih/",
    "instagram_hikaye": "http-ig-hikaye:18003175131009948"
   },
-  "olcum": {
-   "reach": 120,
-   "views": 140,
-   "likes": 1,
-   "comments": 0,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 2960
-  },
-  "olcum_zamani": "2026-11-29T19:39:00.054603+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T19:36:10.093019+03:00",
   "skor": 1.467
  },
  {
@@ -102,17 +93,8 @@
    "instagram_hikaye": "http-ig-hikaye:18026901239927872",
    "facebook_hikaye": "http-fb-hikaye:1469523085269527"
   },
-  "olcum": {
-   "reach": 116,
-   "views": 134,
-   "likes": 2,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 2572
-  },
-  "olcum_zamani": "2026-11-29T19:39:00.372632+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T19:36:12.590015+03:00",
   "skor": 0.983
  },
  {
@@ -148,17 +130,8 @@
    "instagram": "https://www.instagram.com/reel/DgK-prGuAWw/",
    "instagram_hikaye": "http-ig-hikaye:18143102047628327"
   },
-  "olcum": {
-   "reach": 216,
-   "views": 229,
-   "likes": 1,
-   "comments": 0,
-   "saved": 0,
-   "shares": 1,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 1503
-  },
-  "olcum_zamani": "2026-11-29T19:39:00.715653+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T19:36:14.934767+03:00",
   "skor": 1.571
  },
  {
@@ -200,17 +173,8 @@
    "instagram": "https://www.instagram.com/reel/DgNjeOphsWu/",
    "instagram_hikaye": "http-ig-hikaye:18444720511183999"
   },
-  "olcum": {
-   "reach": 123,
-   "views": 137,
-   "likes": 2,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 2096
-  },
-  "olcum_zamani": "2026-11-29T19:39:01.110341+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T19:36:17.176792+03:00",
   "skor": 0.984
  },
  {
@@ -247,17 +211,8 @@
    "instagram": "https://www.instagram.com/reel/DgQI2g2orTs/",
    "instagram_hikaye": "http-ig-hikaye:18111033908195119"
   },
-  "olcum": {
-   "reach": 111,
-   "views": 131,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2776
-  },
-  "olcum_zamani": "2026-11-29T19:39:01.498525+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T19:36:19.346507+03:00",
   "skor": 0.463
  },
  {
@@ -291,7 +246,9 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgSuacsAUsj/",
    "instagram_hikaye": "http-ig-hikaye:18141581638654166"
-  }
+  },
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T19:36:21.502702+03:00"
  },
  {
   "tarih": "2026-11-29",
@@ -325,5 +282,37 @@
    "instagram": "https://www.instagram.com/reel/DgVTAsZR7tu/",
    "instagram_hikaye": "http-ig-hikaye:18045899564683510"
   }
+ },
+ {
+  "tarih": "2026-11-30",
+  "tur": "reels",
+  "format": "dijital_davetiye",
+  "anahtar": "dijital:ornek-sunnet-cini",
+  "ek_anahtarlar": [],
+  "konu": "Dijital davetiye modeli: Sunnet Cini",
+  "baslik": "Dijital sünnet davetiyesi nasıl hazırlanır?",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-11-30/davetiyeler",
+  "anlatim": [
+   "Şimdi gerçek ekranda bakalım: Sünnet davetiyeniz WhatsApp'ta böyle açılsın!",
+   "Harita, geri sayım ve LCV tek linkte.",
+   "Dijital sünnet davetiyesi nasıl hazırlanır?: Modelinizi seçin, Tarih, saat ve salon bilgisini yazın.",
+   "Kargo beklemeden tek linkle anında paylaşın. Tüm modeller profildeki linkte!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Sünnet için aradığınız dijital davetiye WhatsApp'ta hazır.\n\nSunnet Cini modeli animasyonlu açılışı, müziği, haritası ve geri sayımıyla misafirlerinizi karşılar.\nDavetliler LCV özelliğiyle katılım durumunu anında bildirir, liste takibi kolaylaşır.\n4 kolay adımda hazırlayıp sevdiklerinize hemen ulaştırabilirsiniz. ₺650.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#dijitaldavetiye #sünnetdavetiyesi #davetiye #davetiyemodelleri",
+  "video_yedek": "2026-11-30-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-30-davetiyeler.jpg?v=y",
+  "hata": "17841475283861613/media: (#10) Requires instagram_content_publish permission to manage the object",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2016557482651402",
+   "facebook_hikaye": "http-fb-hikaye:2187227898541619",
+   "youtube": "https://youtube.com/shorts/BANSKHONC1Q",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "HATA: 17841475283861613/media: (#10) Requires instagram_content_publish permission to manage the object",
+   "instagram_hikaye": "atlandı"
+  },
+  "ig_tekrar": 1
  }
 ]
