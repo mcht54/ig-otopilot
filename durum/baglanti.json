@@ -3,51 +3,68 @@
   "instagram": {
    "durum": "tamam",
    "mesaj": "Hesap okunabiliyor",
-   "zaman": "2026-11-26T18:19:53+03:00"
+   "zaman": "2026-11-30T20:20:45+03:00"
   },
   "facebook": {
    "durum": "tamam",
    "mesaj": "Sayfa anahtarı geçerli",
-   "zaman": "2026-11-26T18:19:53+03:00"
+   "zaman": "2026-11-30T20:20:45+03:00"
   },
   "youtube": {
    "durum": "tamam",
    "mesaj": "YouTube yetkisi geçerli",
-   "zaman": "2026-11-26T18:19:53+03:00"
+   "zaman": "2026-11-30T20:20:45+03:00"
   }
  },
  "sitemucidi": {
   "instagram": {
    "durum": "tamam",
    "mesaj": "Hesap okunabiliyor",
-   "zaman": "2026-11-27T19:20:26+03:00"
+   "zaman": "2026-11-30T20:20:49+03:00"
   },
   "facebook": {
    "durum": "tamam",
    "mesaj": "Sayfa anahtarı geçerli",
-   "zaman": "2026-11-27T19:20:26+03:00"
+   "zaman": "2026-11-30T20:20:49+03:00"
   },
   "youtube": {
    "durum": "tamam",
    "mesaj": "YouTube yetkisi geçerli",
-   "zaman": "2026-11-27T19:20:26+03:00"
+   "zaman": "2026-11-30T20:20:49+03:00"
   }
  },
  "markakarnem": {
   "instagram": {
    "durum": "tamam",
    "mesaj": "Hesap okunabiliyor",
-   "zaman": "2026-11-27T19:20:22+03:00"
+   "zaman": "2026-11-30T20:20:46+03:00"
   },
   "facebook": {
    "durum": "tamam",
    "mesaj": "Sayfa anahtarı geçerli",
-   "zaman": "2026-11-27T19:20:22+03:00"
+   "zaman": "2026-11-30T20:20:46+03:00"
   },
   "youtube": {
    "durum": "tamam",
    "mesaj": "YouTube yetkisi geçerli",
-   "zaman": "2026-11-27T19:20:22+03:00"
+   "zaman": "2026-11-30T20:20:46+03:00"
+  }
+ },
+ "sgb": {
+  "instagram": {
+   "durum": "tamam",
+   "mesaj": "Hesap okunabiliyor",
+   "zaman": "2026-11-30T20:20:48+03:00"
+  },
+  "facebook": {
+   "durum": "tamam",
+   "mesaj": "Sayfa anahtarı geçerli",
+   "zaman": "2026-11-30T20:20:48+03:00"
+  },
+  "youtube": {
+   "durum": "hata",
+   "mesaj": "Bağlantı denemesi başarısız",
+   "zaman": "2026-11-30T20:20:48+03:00"
   }
  }
 }
