@@ -159,6 +159,22 @@ def uret(kod: str, tarayici, klasor: Path, hazir: dict | None = None) -> dict:
             log(f"{kod}: bugünün planı kullanılıyor ({hazir['format']}: {hazir['konu']})")
             s["anlatim_kaynagi"] = hazir.get("anlatim_kaynagi") or "plan"
             from . import plan
+            # 2026-11-30: üretim anında günlük tazeleme — plan 7 gün önce (çoğu kez kota dolu, kalıp metinle) kuruluyordu.
+            # Tazelenen metin denetimden geçerse o günün verisiyle yeniden yazılmış metin + yeni ses; sesi üretilemezse
+            # planın hazır (denetlenmiş) sesli sürümüne dönülür → yayın güvenilirliği bozulmaz. Kapatmak: TAZELE=kapali
+            if os.environ.get("TAZELE", "acik") != "kapali":
+                taze = None
+                try:
+                    from . import tazele
+                    taze = tazele.tazele(kod, m, {**hazir, "senaryo": s})
+                except Exception as e:  # noqa: BLE001
+                    log(f"{kod}: tazeleme çalışmadı ({type(e).__name__}: {e}); planın metni kullanılacak")
+                if taze:
+                    try:
+                        return _uret_bir(kod, m, tarayici, klasor, taze["senaryo"], taze["aciklama"], taze["kaynak"], taze["anlatim"],
+                                         hazir_parcalar=None)
+                    except SesYok:
+                        log(f"{kod}: tazelenmiş metnin sesi üretilemedi → planın hazır sesli sürümüne dönülüyor")
             parcalar = plan.hazir_ses(hazir, klasor)
             log(f"{kod}: {'önceden hazırlanmış ve denetlenmiş ses kullanılıyor' if parcalar else 'hazır ses yok; ses şimdi üretilecek'}")
             return _uret_bir(kod, m, tarayici, klasor, s, hazir["aciklama"], s.get("metin_kaynagi", "plan"), hazir.get("anlatim"),
