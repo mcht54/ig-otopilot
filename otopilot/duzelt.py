@@ -55,7 +55,14 @@ def baglanti(kod: str) -> dict:
     else:
         try:
             ig.hesap()
-            out["instagram"] = {"durum": "tamam", "mesaj": "Hesap okunabiliyor", "zaman": z}
+            try:
+                ig.yayin_izni()
+                out["instagram"] = {"durum": "tamam", "mesaj": "Hesap okunabiliyor, yayın izni var", "zaman": z}
+            except Exception as e:  # noqa: BLE001
+                out["instagram"] = {"durum": "hata", "zaman": z, "mesaj": (
+                    "Yayın izni yok: Instagram hesabı IG-Otopilot sistem kullanıcısına 'Tam kontrol' ile atanmalı "
+                    "(Meta İşletme ayarları → Sistem kullanıcıları → Varlık ata → Instagram hesapları)")
+                    if "(#10)" in str(e) or "permission" in str(e).lower() else _sinif(str(e))}
         except InstagramHatasi as e:
             out["instagram"] = {"durum": "hata", "mesaj": _sinif(str(e)), "zaman": z}
         except Exception as e:  # noqa: BLE001

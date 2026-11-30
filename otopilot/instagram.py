@@ -63,6 +63,11 @@ class Instagram:
     def hesap(self) -> dict:
         return self._istek("GET", self.kimlik, fields="id,username,followers_count,media_count")
 
+    def yayin_izni(self) -> dict:
+        """Salt okuma ama YAYIN izni ister (2026-11-30): hesap okunabildiği hâlde instagram_content_publish yetkisi düşmüşse
+        (#10) verir. hesap() bunu yakalamıyordu → bağlantı 'tamam' görünürken Reels paylaşılamıyordu (SGB, Davetiyeler 30.11)."""
+        return self._istek("GET", f"{self.kimlik}/content_publishing_limit", fields="quota_usage,config")
+
     def _yukle(self, video: Path, **alanlar) -> str:
         """Resumable upload: kapsayıcı oluştur → baytları rupload'a gönder → işlenmesini bekle."""
         kap = self._istek("POST", f"{self.kimlik}/media", upload_type="resumable", **alanlar)
