@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5605
   },
-  "olcum_zamani": "2026-11-29T12:06:18.626849+03:00",
-  "skor": 0.828
+  "olcum_zamani": "2026-11-30T12:06:10.312587+03:00",
+  "skor": 0.928
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 2676
   },
-  "olcum_zamani": "2026-11-29T12:06:18.875948+03:00",
-  "skor": 4.563
+  "olcum_zamani": "2026-11-30T12:06:10.654955+03:00",
+  "skor": 5.133
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3619
   },
-  "olcum_zamani": "2026-11-29T12:06:19.217138+03:00",
-  "skor": 1.378
+  "olcum_zamani": "2026-11-30T12:06:11.094623+03:00",
+  "skor": 1.544
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 13651
   },
-  "olcum_zamani": "2026-11-29T12:06:19.450460+03:00",
-  "skor": 1.111
+  "olcum_zamani": "2026-11-30T12:06:11.596208+03:00",
+  "skor": 1.248
  },
  {
   "tarih": "2026-11-27",
@@ -238,8 +238,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 47852
   },
-  "olcum_zamani": "2026-11-29T12:06:19.776820+03:00",
-  "skor": 0.806
+  "olcum_zamani": "2026-11-30T12:06:12.061865+03:00",
+  "skor": 0.905
  },
  {
   "tarih": "2026-11-28",
@@ -274,7 +274,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgR6Q1Iuk05/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 7,
+   "views": 11,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 8053
+  },
+  "olcum_zamani": "2026-11-30T12:06:12.396224+03:00",
+  "skor": 0.877
  },
  {
   "tarih": "2026-11-29",
@@ -307,6 +319,40 @@
    "youtube": "https://youtube.com/shorts/PqxLFZacpVQ",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgUekICudwV/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-11-30",
+  "tur": "reels",
+  "format": "ozellik",
+  "anahtar": "ozellik:map",
+  "ek_anahtarlar": [],
+  "konu": "Site Mucidi özelliği: Harita",
+  "baslik": "Müşteri dükkânınızı ararken kaybolmasın",
+  "metin_kaynagi": "kural",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-11-30/sitemucidi",
+  "anlatim": [
+   "Müşteri dükkânınızı ararken kaybolmasın! Sitenize Harita ekleyin!",
+   "Şimdi gerçek ekranda bakalım: Harita: tek tıkla açılır.",
+   "Harita üç adımda: Temanızı seçin, Özellikler sekmesinden açın.",
+   "Siz de deneyin. Profildeki linkten ücretsiz dene!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Müşteri dükkânınızı ararken kaybolmasın.\nSitenize harita ekleyin.\n\nHarita 3 adımda:\n✔️ Temanızı seçin\n✔️ Özellikler sekmesinden açın\n✔️ Ön izlemede hemen görün\n\nWeb sitesi özellikleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #esnaf #googledaçıkmak #dijitalpazarlama",
+  "video_yedek": "2026-11-30-sitemucidi-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-30-sitemucidi.jpg?v=y",
+  "medya_id": "17954564376321259",
+  "link": "https://www.instagram.com/reel/DgXDUpCTklw/",
+  "yayin_zamani": "2026-11-30T12:11:21.550171+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2664026524011314",
+   "facebook_hikaye": "http-fb-hikaye:1876618227097193",
+   "youtube": "https://youtube.com/shorts/-aevuOFL8OU",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgXDUpCTklw/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
