@@ -43,17 +43,8 @@
    "instagram": "https://www.instagram.com/reel/DgFJOPAheyQ/",
    "instagram_hikaye": "http-ig-hikaye:18034155644683260"
   },
-  "olcum": {
-   "reach": 110,
-   "views": 116,
-   "likes": 1,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 2029
-  },
-  "olcum_zamani": "2026-11-29T18:36:10.112673+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T18:38:45.429367+03:00",
   "skor": 1.046
  },
  {
@@ -89,17 +80,8 @@
    "instagram_hikaye": "http-ig-hikaye:18435374833147302",
    "facebook_hikaye": "http-fb-hikaye:1669049468018998"
   },
-  "olcum": {
-   "reach": 106,
-   "views": 125,
-   "likes": 0,
-   "comments": 0,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3371
-  },
-  "olcum_zamani": "2026-11-29T18:36:10.637199+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T18:38:47.527233+03:00",
   "skor": 2.142
  },
  {
@@ -139,17 +121,8 @@
   "hikaye_tekrar": 1,
   "hikaye_id": "18094167131299912",
   "hikaye_hata": null,
-  "olcum": {
-   "reach": 98,
-   "views": 106,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3701
-  },
-  "olcum_zamani": "2026-11-29T18:36:11.194222+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T18:38:49.422971+03:00",
   "skor": 0.462
  },
  {
@@ -186,17 +159,8 @@
    "instagram": "https://www.instagram.com/reel/DgNcvQcs46T/",
    "instagram_hikaye": "http-ig-hikaye:18002390160013105"
   },
-  "olcum": {
-   "reach": 116,
-   "views": 123,
-   "likes": 1,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 9121
-  },
-  "olcum_zamani": "2026-11-29T18:36:11.848209+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T18:38:51.479327+03:00",
   "skor": 1.047
  },
  {
@@ -232,17 +196,8 @@
    "instagram": "https://www.instagram.com/reel/DgQBtEATtYV/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
-  "olcum": {
-   "reach": 68,
-   "views": 74,
-   "likes": 0,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3508
-  },
-  "olcum_zamani": "2026-11-29T18:36:12.422577+03:00",
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T18:38:53.462616+03:00",
   "skor": 0.321
  },
  {
@@ -278,7 +233,9 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgSoQObASgB/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {},
+  "olcum_zamani": "2026-11-30T18:38:55.581490+03:00"
  },
  {
   "tarih": "2026-11-29",
@@ -313,5 +270,37 @@
    "instagram": "https://www.instagram.com/reel/DgVLNrvIfL7/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
+ },
+ {
+  "tarih": "2026-11-30",
+  "tur": "reels",
+  "format": "belgeli_ayirt",
+  "anahtar": "ayirt:49",
+  "ek_anahtarlar": [],
+  "konu": "Belgeli tesisin misafire güven vermesi",
+  "baslik": "Sapanca'daki belgeli tesis sayısı",
+  "metin_kaynagi": "kural",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-11-30/sgb",
+  "anlatim": [
+   "üç yüz yetmiş dört! Kasım iki bin yirmi altı verisi!",
+   "Misafir sizi sahte ilanlardan nasıl ayırt etsin? Belgeniz görünür olsun.",
+   "Misafirin güvendiği şeyler: Bakanlık belgesi doğrulanmış, Telefon numarası doğrulanmış.",
+   "Tesisinizi ücretsiz ekleyin. Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Misafir sizi sahte ilanlardan nasıl ayırt etsin?\nBelgeniz görünür olsun.\n\nMisafirin güvendiği şeyler:\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: Başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalov #haftasonu #balayı",
+  "video_yedek": "2026-11-30-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-30-sgb.jpg?v=y",
+  "hata": "17841442087566298/media: (#10) Requires instagram_content_publish permission to manage the object",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2288426978401282",
+   "facebook_hikaye": "http-fb-hikaye:1675240000722812",
+   "youtube": "https://youtube.com/shorts/YdLYwuI4FWI",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "HATA: 17841442087566298/media: (#10) Requires instagram_content_publish permission to manage the object",
+   "instagram_hikaye": "atlandı"
+  },
+  "ig_tekrar": 1
  }
 ]
