@@ -169,12 +169,15 @@ def uret(kod: str, tarayici, klasor: Path, hazir: dict | None = None) -> dict:
                     taze = tazele.tazele(kod, m, {**hazir, "senaryo": s})
                 except Exception as e:  # noqa: BLE001
                     log(f"{kod}: tazeleme çalışmadı ({type(e).__name__}: {e}); planın metni kullanılacak")
-                if taze:
+                if taze and taze.get("secim") == "yeni":
                     try:
                         return _uret_bir(kod, m, tarayici, klasor, taze["senaryo"], taze["aciklama"], taze["kaynak"], taze["anlatim"],
                                          hazir_parcalar=None)
                     except SesYok:
                         log(f"{kod}: tazelenmiş metnin sesi üretilemedi → planın hazır sesli sürümüne dönülüyor")
+                        s["tazeleme"] = {**taze["rapor"], "durum": "ses_yok_plana_donuldu"}
+                elif taze:   # hakem eski metni seçti ya da yeni metin yazılamadı: plan metni, gerekçe kayda
+                    s["tazeleme"] = taze["rapor"]
             parcalar = plan.hazir_ses(hazir, klasor)
             log(f"{kod}: {'önceden hazırlanmış ve denetlenmiş ses kullanılıyor' if parcalar else 'hazır ses yok; ses şimdi üretilecek'}")
             return _uret_bir(kod, m, tarayici, klasor, s, hazir["aciklama"], s.get("metin_kaynagi", "plan"), hazir.get("anlatim"),

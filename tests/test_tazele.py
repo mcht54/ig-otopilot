@@ -1,7 +1,10 @@
-"""Günlük tazeleme (2026-11-30): sağlayıcı zinciri, tekrar engeli, veri yoksa uydurmama, hepsi düşerse plan metni."""
+"""Günlük tazeleme (2026-12-01 ikinci aşama): sağlayıcı geçişi, hakem, akıcılık, arama kullanımı, tekrar, veri yok."""
 import json
 import pytest
 from otopilot import tazele, beyin
+
+VERI = {"tarih": "2026-12-01", "durum": "basarili", "gundem": ["maç"], "hatalar": [],
+        "aramalar": {"güvenilir bungalov": ["güvenilir bungalov nasıl anlaşılır", "güvenilir bungalov siteleri"]}}
 
 
 @pytest.fixture
@@ -9,47 +12,94 @@ def ortam(monkeypatch):
     m = beyin.guncel_marka("sgb")
     from otopilot import plan
     oge = next(iter(plan.oku("sgb").values()))
-    monkeypatch.setattr(tazele, "gunluk_veri", lambda kod, m: {"tarih": "2026-12-01", "durum": "yapilamadi", "gundem": [], "aramalar": {},
-                                                                 "hatalar": ["test: ağ yok"]})
-    monkeypatch.setattr(tazele, "son_acilislar", lambda kod, n=20: ["Sapanca'da bungalov tutmadan önce belgeyi sorun"])
+    monkeypatch.setattr(tazele, "gunluk_veri", lambda kod, m: dict(VERI))
+    monkeypatch.setattr(tazele, "son_acilislar", lambda kod, n=20: ["Belgeli tesisinizi listelemek dört adım"])
+    monkeypatch.setattr(tazele, "_test", lambda kod: {})
+    monkeypatch.setattr(tazele, "_kaydet", lambda kod, v: None)
     return m, oge
 
 
-def _yanit(oge, ilk="Kaporayı göndermeden önce şu tek soruyu sorun", aciklama=None, m=None):
+def _yanit(oge, m, ilk="Güvenilir bungalov nasıl anlaşılır, biliyor musunuz?", arama="güvenilir bungalov nasıl anlaşılır", aciklama=None):
     d = beyin.slotlar(oge["senaryo"])
-    sl = dict(d)
-    sl[next(iter(d))] = d[next(iter(d))]
     n = len(oge["senaryo"]["sahneler"])
-    return json.dumps({"slotlar": sl, "anlatim": [ilk] + ["Belgeyi sorun"] * (n - 2) + ["Belgeli bungalovlar profildeki linkte"],
-                       "aciklama": aciklama or (f"Kaporayı göndermeden önce\nBelge sorun.\nBelgeli bungalovlar profildeki linkte: "
-                                                f"{m['site_kisa']}\n#sapanca #bungalov #sapancabungalov"),
-                       "kanca_adaylari": ["a", "b", "c", "d", "e"], "veri_kullanimi": "yok"}, ensure_ascii=False)
+    orta = ["Belgeli tesisler bakanlık kaydıyla doğrulanır, bunu sorun."] + ["Misafir sizi telefonla doğrudan arar, aracı yok."] * (n - 3)
+    return json.dumps({"slotlar": dict(d), "anlatim": [ilk] + orta + ["Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."],
+                       "aciklama": aciklama or f"Güvenilir bungalov nasıl anlaşılır?\nBelge sorun.\n{m['cta']}: {m['site_kisa']}\n#sapanca #bungalov",
+                       "kanca_adaylari": list("abcde"), "kullanilan_arama": arama, "arama_nasil_kullanildi": "açılış sorusu"}, ensure_ascii=False)
+
+
+def _hakem(eski, yeni):
+    return lambda kod, m, e, y, v, o: {"eski": {"toplam": eski}, "yeni": {"toplam": yeni}, "secilen": "yeni" if yeni > eski else "eski",
+                                       "yontem": "test"}
 
 
 def test_gemini_denetimden_gecmezse_groqa_gecer(ortam, monkeypatch):
     m, oge = ortam
-    monkeypatch.setattr(tazele.llm, "_gemini", lambda s, i: _yanit(oge, aciklama="site yok, yasak: garanti", m=m))
-    monkeypatch.setattr(tazele.llm, "_groq", lambda s, i: _yanit(oge, m=m))
+    cevap = {"gemini": _yanit(oge, m, aciklama="site yok garanti"), "groq": _yanit(oge, m)}
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (cevap[ad], [ad], 1.0))
+    monkeypatch.setattr(tazele, "hakem", _hakem(50, 70))
     r = tazele.tazele("sgb", m, oge)
-    assert r and r["kaynak"] == "groq"
-    assert [d["saglayici"] for d in r["rapor"]["denemeler"]] == ["gemini", "gemini"]
-    assert r["rapor"]["gunluk_veri"] == "yapilamadi" and r["rapor"]["veri_hatalari"]
+    assert r["secim"] == "yeni" and r["kaynak"] == "groq"
+    assert [d["saglayici"] for d in r["rapor"]["denemeler"]] == ["gemini", "gemini", "groq"]
 
 
-def test_son_20_acilisa_benzeyen_reddedilir(ortam, monkeypatch):
+def test_ilk_ekran_yazisi_ilk_ses_cumlesi(ortam, monkeypatch):
     m, oge = ortam
-    monkeypatch.setattr(tazele.llm, "_gemini", lambda s, i: _yanit(oge, ilk="Sapanca'da bungalov tutmadan önce belgeyi sorun", m=m))
-    monkeypatch.setattr(tazele.llm, "_groq", lambda s, i: None)
-    assert tazele.tazele("sgb", m, oge) is None
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m), [ad], 1.0))
+    monkeypatch.setattr(tazele, "hakem", _hakem(50, 70))
+    r = tazele.tazele("sgb", m, oge)
+    ilk_slot = "s0.baslik" if "s0.baslik" in beyin.slotlar(oge["senaryo"]) else next(iter(beyin.slotlar(oge["senaryo"])))
+    assert beyin.slotlar(r["senaryo"])[ilk_slot] == r["anlatim"][0]
 
 
-def test_hicbiri_yoksa_none_plan_metni_kullanilir(ortam, monkeypatch):
+def test_hakem_eskiyi_secerse_ve_esitlikte_eski(ortam, monkeypatch):
     m, oge = ortam
-    monkeypatch.setattr(tazele.llm, "_gemini", lambda s, i: None)
-    monkeypatch.setattr(tazele.llm, "_groq", lambda s, i: None)
-    assert tazele.tazele("sgb", m, oge) is None
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m), [ad], 1.0))
+    for e, y in ((80, 60), (70, 70)):
+        monkeypatch.setattr(tazele, "hakem", _hakem(e, y))
+        assert tazele.tazele("sgb", m, oge)["secim"] == "eski"
+
+
+def test_gizli_onceki_tekrar_reddi(ortam, monkeypatch):
+    m, oge = ortam
+    monkeypatch.setattr(tazele, "_test", lambda kod: {"gizli_onceki": ["Güvenilir bungalov nasıl anlaşılır biliyor musunuz"]})
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m), [ad], 1.0))
+    r = tazele.tazele("sgb", m, oge)
+    assert r["secim"] == "eski" and any(d.get("tekrar_reddi") for d in r["rapor"]["denemeler"])
+
+
+def test_veri_yokken_arama_iddiasi_reddedilir(ortam, monkeypatch):
+    m, oge = ortam
+    monkeypatch.setattr(tazele, "gunluk_veri", lambda kod, m: {**VERI, "durum": "yapilamadi", "aramalar": {}, "gundem": []})
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m), [ad], 1.0))
+    r = tazele.tazele("sgb", m, oge)
+    assert r["secim"] == "eski" and any("veri alınamadığı" in " ".join(d.get("hatalar", [])) for d in r["rapor"]["denemeler"])
+
+
+def test_uydurma_arama_reddedilir(ortam, monkeypatch):
+    m, oge = ortam
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m, arama="sapanca en ucuz bungalov 2027"), [ad], 1.0))
+    r = tazele.tazele("sgb", m, oge)
+    assert r["secim"] == "eski" and any("listede yok" in " ".join(d.get("hatalar", [])) for d in r["rapor"]["denemeler"])
+
+
+def test_akicilik():
+    h = tazele.akicilik_denetle(["Yeni sezon modellerine göz atın", "Beyaz zarf.", "Siyah zarf.",
+                                 "Misafir telefonla doğrudan ulaşır kurucu tesisler ücretsiz listelenir panelde istatistik görürsünüz",
+                                 "Tesisinizi ekleyin"], "sgb")
+    assert any("klişe" in x for x in h) and any("kopuk" in x for x in h) and any("tek nefes" in x for x in h)
+    assert tazele.akicilik_denetle(["Kaporayı göndermeden önce belgeyi sordunuz mu?", "Belgeli tesis, bakanlık kaydıyla doğrulanır.",
+                                    "Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."], "sgb") == []
 
 
 def test_tekrar_mi():
     assert tazele.tekrar_mi("Sapanca'da bungalov tutmadan önce belgeyi sorun!", ["sapanca da bungalov tutmadan önce belgeyi sorun"])
     assert tazele.tekrar_mi("Kaporayı göndermeden önce şu soruyu sorun", ["Belgeli tesisinizi listelemek dört adım"]) is None
+
+
+def test_kural_hakem_tarafsiz():
+    eski = {"anlatim": ["Şimdi gerçek ekranda bakalım: başvuru dört adım.", "Tesisinizi ekleyin."]}
+    yeni = {"anlatim": ["Güvenilir bungalov nasıl anlaşılır, biliyor musunuz?", "Belgeli tesis, bakanlık kaydıyla doğrulanır.",
+                        "Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."]}
+    a = ["güvenilir bungalov nasıl anlaşılır"]
+    assert tazele._kural_puan(yeni, "sgb", [], a)["toplam"] > tazele._kural_puan(eski, "sgb", [], a)["toplam"]
