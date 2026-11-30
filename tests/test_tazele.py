@@ -16,6 +16,7 @@ def ortam(monkeypatch):
     monkeypatch.setattr(tazele, "son_acilislar", lambda kod, n=20: ["Belgeli tesisinizi listelemek dört adım"])
     monkeypatch.setattr(tazele, "_test", lambda kod: {})
     monkeypatch.setattr(tazele, "_kaydet", lambda kod, v: None)
+    monkeypatch.setattr(tazele, "kota_yokla", lambda sag: {a: {"durum": "var"} for a in sag})
     return m, oge
 
 
@@ -103,3 +104,34 @@ def test_kural_hakem_tarafsiz():
                         "Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."]}
     a = ["güvenilir bungalov nasıl anlaşılır"]
     assert tazele._kural_puan(yeni, "sgb", [], a)["toplam"] > tazele._kural_puan(eski, "sgb", [], a)["toplam"]
+
+
+def test_kota_yoksa_hic_denenmez_hakem_puan_uretmez(ortam, monkeypatch):
+    m, oge = ortam
+    monkeypatch.setattr(tazele, "kota_yokla", lambda sag: {a: {"durum": "yok", "neden": "günlük kota dolu"} for a in sag})
+    cagri = []
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: cagri.append(ad) or (None, [], 0))
+    monkeypatch.setattr(tazele, "hakem", lambda *a: pytest.fail("yeni metin yokken hakem çalışmamalı"))
+    r = tazele.tazele("sgb", m, oge)
+    assert r["secim"] == "eski" and cagri == []
+    assert r["rapor"]["durum"] == "saglayici_kotasi_yok"
+    assert "test edilemedi" in r["rapor"]["test_sonucu"] and "hakem" not in r["rapor"]
+
+
+def test_yalniz_kotasi_olan_saglayici_denenir(ortam, monkeypatch):
+    m, oge = ortam
+    monkeypatch.setattr(tazele, "kota_yokla", lambda sag: {"gemini": {"durum": "yok"}, "groq": {"durum": "var"}})
+    cagri = []
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: cagri.append(ad) or (_yanit(oge, m), [ad], 1.0))
+    monkeypatch.setattr(tazele, "hakem", _hakem(50, 70))
+    r = tazele.tazele("sgb", m, oge)
+    assert cagri == ["groq"] and r["secim"] == "yeni"
+
+
+def test_denetimden_gecmeyen_metin_basarili_sayilmaz(ortam, monkeypatch):
+    m, oge = ortam
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m, aciklama="site yok garanti"), [ad], 1.0))
+    monkeypatch.setattr(tazele, "hakem", lambda *a: pytest.fail("denetimden geçmeyen metin hakeme gitmemeli"))
+    r = tazele.tazele("sgb", m, oge)
+    assert r["secim"] == "eski" and r["rapor"]["durum"] == "denetimden_gecmedi"
+    assert "BAŞARISIZ" in r["rapor"]["test_sonucu"]

@@ -191,6 +191,60 @@ def _saglayicilar(kod: str) -> tuple[str, ...]:
     return (zorla,) if zorla in ("gemini", "groq") else ("gemini", "groq")
 
 
+def kota_yokla(saglayicilar: tuple[str, ...]) -> dict:
+    """2026-12-01: tazelemeden ÖNCE her sağlayıcının ücretsiz kotası var mı — tek kelimelik (1 token) yoklama isteğiyle.
+    Kotası olmayan sağlayıcıya asıl istem hiç gönderilmez (gereksiz deneme ve süre yok). Ücretli katmana geçilmez.
+    durum: 'var' | 'yok' (günlük ücretsiz kota dolu / anahtar yok) | 'belirsiz' (geçici hata; asıl denemede süre bütçesiyle denenir)"""
+    import requests
+    s: dict = {}
+    if "gemini" in saglayicilar:
+        if not llm.gemini_anahtarlari():
+            s["gemini"] = {"durum": "yok", "neden": "anahtar yok"}
+        else:
+            govde = {"contents": [{"role": "user", "parts": [{"text": "1"}]}], "generationConfig": {"maxOutputTokens": 1}}
+            modeller, notlar = llm._gemini_modelleri(), []
+            s["gemini"] = {"durum": "belirsiz"}
+            for model in modeller:
+                if f"gemini:{model}" in llm._kota_doldu:
+                    notlar.append(f"{model}: günlük kota dolu"); continue
+                try:
+                    j = llm.gemini_cagir(model, govde, "gemini", zaman=12, deneme=1)
+                except llm.TavanDoldu:
+                    notlar.append("istek tavanı"); break
+                if j is not None:
+                    s["gemini"] = {"durum": "var", "model": model}
+                    break
+                notlar.append(f"{model}: {'günlük kota dolu' if f'gemini:{model}' in llm._kota_doldu else 'geçici hata'}")
+            if s["gemini"]["durum"] != "var" and all(f"gemini:{x}" in llm._kota_doldu for x in modeller):
+                s["gemini"] = {"durum": "yok", "neden": "tüm anahtar ve modellerde günlük ücretsiz kota dolu"}
+            s["gemini"]["notlar"] = notlar
+    if "groq" in saglayicilar:
+        anahtar = os.environ.get("GROQ_API_KEY")
+        if not anahtar:
+            s["groq"] = {"durum": "yok", "neden": "anahtar yok"}
+        elif "groq" in llm._kota_doldu or not llm.izin("groq"):
+            s["groq"] = {"durum": "yok", "neden": "bu çalıştırmada günlük kota dolu"}
+        else:
+            try:
+                r = requests.post("https://api.groq.com/openai/v1/chat/completions", headers={"Authorization": f"Bearer {anahtar}"},
+                                  json={"model": llm.GROQ_MODELLER[0], "max_tokens": 1, "messages": [{"role": "user", "content": "1"}]},
+                                  timeout=20)
+                kalan = {k: r.headers.get(f"x-ratelimit-remaining-{k}") for k in ("requests", "tokens")}
+                if r.ok:
+                    s["groq"] = {"durum": "var", "kalan": kalan}
+                elif r.status_code == 429:
+                    gunluk = any(x in r.text.lower() for x in ("per day", "tpd", "rpd"))
+                    if gunluk:
+                        llm.kota_doldu("groq", r.text)
+                    s["groq"] = {"durum": "yok" if gunluk else "var", "neden": "günlük ücretsiz kota dolu" if gunluk else "dakikalık sınır",
+                                 "kalan": kalan}
+                else:
+                    s["groq"] = {"durum": "belirsiz", "neden": f"HTTP {r.status_code}"}
+            except Exception as e:  # noqa: BLE001
+                s["groq"] = {"durum": "belirsiz", "neden": type(e).__name__}
+    return s
+
+
 # ---------------- hakem ----------------
 
 OLCUTLER = {"ilk_3_saniye": 25, "tutma": 20, "paylasim_yorum": 15, "marka_uyumu": 15, "ozgunluk": 10, "arama_verisi": 10, "akicilik": 5}
@@ -300,7 +354,17 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
     sistem = beyin._sistem(m) + "\n" + strateji.baglam(kod, m)
     tum_aramalar = [o for v in aramalar.values() for o in v]
     denemeler, yeni = [], None
-    for ad in _saglayicilar(kod):
+    kota = kota_yokla(_saglayicilar(kod))
+    aktif = [a for a in _saglayicilar(kod) if kota.get(a, {}).get("durum") != "yok"]
+    log(f"{kod} kota ön kontrolü: " + "; ".join(f"{a}={v.get('durum')}" + (f" ({v.get('neden') or v.get('model') or ''})") for a, v in kota.items())
+        + (f" → denenecek: {', '.join(aktif)}" if aktif else " → hiçbir sağlayıcıda kota yok, yeni metin denenmeyecek"))
+    if not aktif:
+        rapor = {"zaman": simdi().isoformat(timespec="seconds"), "gunluk_veri": veri["durum"], "kota_on_kontrol": kota, "denemeler": [],
+                 "durum": "saglayici_kotasi_yok", "test_sonucu": "sağlayıcı kotası nedeniyle test edilemedi (hakem çalıştırılmadı)",
+                 "plan_metin_kaynagi": senaryo.get("metin_kaynagi"), "test": t or None, "sure_sn": round(time.time() - bas, 1)}
+        _kaydet(kod, {"rapor": rapor})
+        return {"secim": "eski", "rapor": rapor}
+    for ad in aktif:
         geri = ""
         for tur in range(2):
             istem = json.dumps(istem_tabani, ensure_ascii=False) + (f"\n\nÖNCEKİ YANIT REDDEDİLDİ, şunları düzelt: {geri}" if geri else "")
@@ -358,9 +422,13 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
             break
     rapor = {"zaman": simdi().isoformat(timespec="seconds"), "gunluk_veri": veri["durum"], "veri_hatalari": veri["hatalar"],
              "denemeler": denemeler, "plan_metin_kaynagi": senaryo.get("metin_kaynagi"),
-             "plan_anlatim_kaynagi": hazir.get("anlatim_kaynagi"), "test": t or None}
+             "plan_anlatim_kaynagi": hazir.get("anlatim_kaynagi"), "test": t or None, "kota_on_kontrol": kota}
     if not yeni:
-        rapor.update(durum="yazilamadi", sure_sn=round(time.time() - bas, 1))
+        uretildi = any(x["sonuc"] in ("denetim", "biçim hatası") for x in denemeler)
+        rapor.update(durum="denetimden_gecmedi" if uretildi else "saglayici_yanit_vermedi",
+                     test_sonucu=("yeni metin üretildi ama denetimden geçmedi — içerik testi BAŞARISIZ (hakem çalıştırılmadı)" if uretildi
+                                  else "sağlayıcı kotası/yanıtı nedeniyle test edilemedi (hakem çalıştırılmadı)"),
+                     sure_sn=round(time.time() - bas, 1))
         log(f"{kod} tazeleme yazılamadı (denetimden geçen metin yok) → planın metni ({senaryo.get('metin_kaynagi')}) kullanılacak")
         _kaydet(kod, {"rapor": rapor})
         return {"secim": "eski", "rapor": rapor}
@@ -375,6 +443,7 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
                  secilen_kanca_neden=str(y.get("secilen_kanca_neden", ""))[:200],
                  yeni_anlatim=yeni["anlatim"], yeni_aciklama=yeni["aciklama"], eski_anlatim=eski_metin["anlatim"],
                  sure_sn=round(time.time() - bas, 1))
+    rapor["test_sonucu"] = f"iki gerçek metin karşılaştırıldı ({hk.get('yontem')}): eski {hk['eski']['toplam']} / yeni {hk['yeni']['toplam']}"
     if hk["secilen"] != "yeni":
         rapor["durum"] = "eski_secildi"
         log(f"{kod}: hakem eski metni seçti ({hk['eski']['toplam']} ≥ {hk['yeni']['toplam']}) → planın metni korunuyor")

@@ -5,6 +5,7 @@ from __future__ import annotations
 import re
 
 from ..film import yazma_eylemleri
+from ..kanca import tam_kisalt
 from . import makale, sitemap
 
 SITE = "https://markakarnem.com.tr"
@@ -57,14 +58,14 @@ def _makale_senaryosu(ctx, url: str, etiket: str, on_ek: str) -> dict | None:
         "olgular": [f"Sayfa: {m['baslik']}", f"Özet: {m['aciklama']}",
                     *[f"{b['baslik']}: {' '.join(b['metin'])[:300]}" for b in m["bolumler"][:7]]],
         "sahneler": [
-            {"tur": "kart", "tip": "kapak", "sure": 2.8, "gorsel": None, "etiket": etiket, "baslik": _kisalt(m["baslik"], 62),
+            {"tur": "kart", "tip": "kapak", "sure": 2.8, "gorsel": None, "etiket": etiket, "baslik": tam_kisalt(m["baslik"], 62) or _kisalt(m["baslik"], 62),
              "alt": _kisalt(_ilk_cumle(kisa["metin"][0]), 84) if kisa and kisa["metin"] else "Cevabı 15 saniyede"},
             {"tur": "kart", "tip": "liste", "sure": 5.4, "etiket": "Kısaca", "baslik": "Bilmeniz gerekenler", "maddeler": maddeler},
             {"tur": "sayfa", "url": url, "sure": 5.5, "once_tikla": ["Reddet"], "kaydir": True, "kaydir_px": 1800, "kaydir_bas": 0.5,
              "ust_yazi": "Tamamı sitede, ücretsiz"},
             {"tur": "kart", "tip": "cta", "sure": 3.2, "baslik": "Sizin durumunuz ne?", "alt": "52 kontrollü ücretsiz karnenizi çıkarın"},
         ],
-        "hikaye": {"gorsel": None, "etiket": etiket, "baslik": _kisalt(m["baslik"], 60), "alt": "Cevap profildeki videoda"},
+        "hikaye": {"gorsel": None, "etiket": etiket, "baslik": tam_kisalt(m["baslik"], 60) or _kisalt(m["baslik"], 60), "alt": "Cevap profildeki videoda"},
     }
 
 

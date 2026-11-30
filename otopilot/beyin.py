@@ -55,7 +55,10 @@ def format_sirasi(kod: str, marka: dict, rnd: random.Random, gun: dt.date | None
 
 
 def _kisalt(v: str, n: int) -> str:
-    return v if len(v) <= n else v[: n - 1].rsplit(" ", 1)[0].rstrip(",;:—-") + "…"
+    if len(v) <= n:
+        return v
+    from .kanca import tam_kisalt  # 2026-12-01: önce güvenli tam cümle; olmazsa "…" (açılışta kanca.acilis_onar yakalar)
+    return tam_kisalt(v, n) or v[: n - 1].rsplit(" ", 1)[0].rstrip(",;:—-") + "…"
 
 
 def guncel_marka(kod: str) -> dict:

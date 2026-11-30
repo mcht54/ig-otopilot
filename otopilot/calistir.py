@@ -31,7 +31,7 @@ from .ortak import (CIKTI, TR, BelirsizYayin, bugun, gizle, gecmis, gecmis_gunce
 
 # Bugünün kaydı bu durumlardaysa marka yeniden üretilmez. 'belirsiz' (paylaşım gitmiş olabilir) hiçbir zaman kendiliğinden
 # yeniden paylaşılmaz; 'ertelendi' (geçerli anlatım sesi yok) aynı gün sonraki çalıştırmada yeniden denenir.
-TAMAM_DURUMLAR = ("yayinlandi", "onizleme", "belirsiz")
+TAMAM_DURUMLAR = ("yayinlandi", "onizleme", "belirsiz", "inceleme")  # inceleme: kesik açılış, insan bakmadan yeniden üretilmez
 # Sürmekte olan kayıtlar (marka → {"kayit", "yayin_basladi"}): main() hata yakalayıcısı yayımlanmış Reels'i boş 'hata' ile ezmesin
 _SUREN: dict[str, dict] = {}
 
@@ -115,7 +115,17 @@ def aciklama_denetle(aciklama: str, kod: str = "") -> str:
 
 def _uret_bir(kod: str, m: dict, tarayici, klasor: Path, senaryo: dict, aciklama: str, kaynak: str, anlatim: list[str] | None = None,
               hazir_parcalar: list | None = None) -> dict:
-    from . import ses
+    from . import kanca, ses
+    # 2026-12-01: açılış (ilk ekran yazısı + ilk ses cümlesi) asla kesik yayınlanmaz — eski plan metnine dönüşte de.
+    anlatim = list(anlatim) if anlatim else anlatim
+    try:
+        degisti, not_ = kanca.acilis_onar(senaryo, anlatim, beyin.slot_sinir("s0.baslik"))
+    except kanca.IncelemeGerekli as e:
+        raise SesYok(f"İNCELEME: {e}") from e
+    if degisti:
+        log(f"{kod}: {not_}; ilk cümle değiştiği için hazır ses kullanılmaz, ses yeniden üretilecek")
+        senaryo["acilis_onarim"] = not_
+        hazir_parcalar = None
     if hazir_parcalar and anlatim and len(anlatim) == len(hazir_parcalar) == len(senaryo["sahneler"]):
         anlatim_kaynagi = senaryo.get("anlatim_kaynagi") or "plan"  # ses günler önce üretildi ve denetlendi: metne dokunulmaz
     elif anlatim and len(anlatim) == len(senaryo["sahneler"]):
@@ -288,8 +298,10 @@ def gunluk(kod: str, zorla: bool = False) -> dict:
             finally:
                 tarayici.close()
     except SesYok as e:
-        kayit = {"tarih": tarih, "tur": "reels", "durum": "ertelendi", "hata": str(e)[:300], "format": "?", "anahtar": "",
-                 "not_": "geçerli anlatım sesi yok; bu çalıştırmada hiçbir platforma paylaşılmadı, sonraki çalıştırmada yeniden denenir"}
+        inceleme = str(e).startswith("İNCELEME")
+        kayit = {"tarih": tarih, "tur": "reels", "durum": "inceleme" if inceleme else "ertelendi", "hata": str(e)[:300], "format": "?",
+                 "anahtar": "", "not_": ("açılış kesik ve güvenli tam cümle kurulamadı; hiçbir platforma paylaşılmadı, insan incelemesi bekliyor"
+                                         if inceleme else "geçerli anlatım sesi yok; bu çalıştırmada hiçbir platforma paylaşılmadı, sonraki çalıştırmada yeniden denenir")}
         gecmis_guncelle(kod, kayit)
         log(f"{kod}: ertelendi — {e}")
         return kayit
