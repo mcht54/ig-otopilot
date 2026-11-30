@@ -40,9 +40,18 @@ def kart_klip(tarayici, sahne: dict, marka: dict, cikti: Path) -> Path:
     gecici.write_text(html, encoding="utf-8")
     sayfa = yeni_sayfa(tarayici)
     try:
-        sayfa.goto(gecici.as_uri(), wait_until="load")
-        sayfa.evaluate("document.fonts.ready")
-        sayfa.wait_for_function("[...document.images].every(i => i.complete)", timeout=30000)
+        # "load" uzak bir görsel takılınca 30 sn'de patlıyordu (davetiyeler 2026-12-01): önce DOM, sonra görselleri
+        # ayrıca bekle; bir kez yeniden dene, yine olmazsa hata yukarı (eski yedek yol devreye girer)
+        for deneme in range(2):
+            try:
+                sayfa.goto(gecici.as_uri(), wait_until="domcontentloaded")
+                sayfa.evaluate("document.fonts.ready")
+                sayfa.wait_for_function("[...document.images].every(i => i.complete)", timeout=45000)
+                break
+            except Exception as e:  # noqa: BLE001
+                if deneme:
+                    raise
+                log(f"kart sahnesi yüklenemedi ({type(e).__name__}); bir kez daha deneniyor")
         return kaydet(sayfa, cikti, sahne.get("sure", 3), sifirdan=True)
     finally:
         sayfa.context.close()

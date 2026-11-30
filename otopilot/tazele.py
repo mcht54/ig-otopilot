@@ -325,7 +325,8 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
             aciklama = str(y.get("aciklama", "")).strip()
             hatalar = beyin.metin_denetle(aday, aciklama, m, referans=senaryo) + ses.anlatim_denetle(anlatim, aday, m)
             if anlatim and _norm(yeni_sl[ilk_slot]) != _norm(anlatim[0]):
-                hatalar.append(f"ilk ekran yazısı ({yeni_sl[ilk_slot]}) ile ilk ses cümlesi aynı değil")
+                hatalar.append(f"anlatim[0] ekrana birebir yazılacak ama {len(anlatim[0])} karakter; en çok "
+                               f"{beyin.slot_sinir(ilk_slot)} karakterlik tek cümle yaz ve slotlar['{ilk_slot}'] ile aynı olsun")
             for i, (s, sh) in enumerate(zip(anlatim, sahneler)):
                 if len(s.split()) > sh["en_cok_kelime"] + 3:
                     hatalar.append(f"anlatım {i}: {len(s.split())} kelime (sınır {sh['en_cok_kelime']})")
