@@ -155,7 +155,16 @@ def muzik_sec(tohum: str) -> Path | None:
     return random.Random(tohum).choice(parcalar)
 
 
-def birlestir(klipler: list[Path], cikti: Path, muzik: Path | None = None, hazir_ses: Path | None = None) -> Path:
+@functools.cache
+def _altyazi_filtresi_var() -> bool:
+    try:
+        return " subtitles " in subprocess.run(["ffmpeg", "-hide_banner", "-filters"], capture_output=True, text=True, timeout=30).stdout
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def birlestir(klipler: list[Path], cikti: Path, muzik: Path | None = None, hazir_ses: Path | None = None,
+              altyazi: Path | None = None) -> Path:
     sureler = [_sure(k) for k in klipler]
     girdiler = []
     for k in klipler:
@@ -170,6 +179,12 @@ def birlestir(klipler: list[Path], cikti: Path, muzik: Path | None = None, hazir
     if not filtre:
         filtre.append("[0:v]null[v0]")
         onceki = "[v0]"
+    if altyazi and altyazi.exists() and not _altyazi_filtresi_var():
+        log("ffmpeg'de 'subtitles' (libass) filtresi yok → altyazısız devam")
+        altyazi = None
+    if altyazi and altyazi.exists():   # 2026-12-01: konuşmayla eş zamanlı, kelime kelime vurgulu altyazı (libass)
+        filtre.append(f"{onceki}subtitles=filename={altyazi}:fontsdir={FONT}[vs]")
+        onceki = "[vs]"
     si = len(klipler)
     if hazir_ses:  # seslendirme + müzik miksi hazır (ses.miks): seviyesine dokunulmaz
         ses_girdi = ["-i", str(hazir_ses)]
@@ -217,6 +232,8 @@ def film_yap(tarayici, sahneler: list[dict], marka: dict, klasor: Path, ad: str,
             son = i == len(sahneler) - 1
             gerek = SES_ONCE + len(p) / ses.SR + SES_SONRA + (SON_PAY if son else GECIS)  # son sahnede sönüş payı: konuşma kesilmez
             sh["sure"] = round(min(max(sh.get("sure", 3.0), gerek), EN_UZUN_SAHNE + (SON_PAY if son else 0)), 2)
+    if anlatim and sahneler and sahneler[0].get("tur") == "kart":
+        sahneler[0]["ilk"] = True   # kanca 0. karede görünür
     klipler = []
     for i, sahne in enumerate(sahneler):
         klipler.append(klip_uret(tarayici, sahne, marka, klasor / f"{ad}-s{i:02d}.mp4"))
@@ -228,10 +245,49 @@ def film_yap(tarayici, sahneler: list[dict], marka: dict, klasor: Path, ad: str,
             konusmalar.append((an + (0.12 if i == 0 else SES_ONCE), parcalar[i]))
         an += d - GECIS
     miks = ses.miks(toplam, konusmalar, marka, tohum, klasor / f"{ad}-ses.wav")
-    son = birlestir(klipler, klasor / f"{ad}.mp4", hazir_ses=miks)
-    for k in [*klipler, miks]:
+    ass = _altyazi_ass(anlatim, konusmalar, marka, klasor / f"{ad}-altyazi.ass") if (anlatim and parcalar) else None
+    son = birlestir(klipler, klasor / f"{ad}.mp4", hazir_ses=miks, altyazi=ass)
+    for k in [*klipler, miks, *( [ass] if ass else [] )]:
         k.unlink(missing_ok=True)
     return son, kaynak
+
+
+def _ass_renk(hex_: str) -> str:
+    h = hex_.lstrip("#")
+    return f"&H00{h[4:6]}{h[2:4]}{h[0:2]}".upper()
+
+
+def _altyazi_ass(anlatim: list[str], konusmalar: list, marka: dict, yol: Path) -> Path | None:
+    """Her satır kendi konuşma aralığında; kelimeler konuşmayla birlikte vurgulanır (karaoke \\kf, kelime uzunluğuna orantılı süre).
+    İlk satır atlanır: ilk sahnede aynı cümle zaten başlık olarak ekranda (çift yazı olmasın)."""
+    from . import ses
+    try:
+        vurgu = _ass_renk((marka.get("renk") or {}).get("vurgu", "#FFD54A"))
+        satirlar = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 0", "",
+                    "[V4+ Styles]",
+                    "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, "
+                    "StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+                    f"Style: A,Montserrat,58,{vurgu},&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,90,90,430,1", "",
+                    "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+        def zm(t: float) -> str:
+            t = max(0.0, t)
+            return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+        for i, ((bas, parca), metin) in enumerate(zip(konusmalar, anlatim)):
+            if i == 0 or not str(metin).strip():
+                continue
+            sure = len(parca) / ses.SR
+            kelimeler = str(metin).split()
+            agirlik = [len(k) + 1 for k in kelimeler]
+            top = sum(agirlik)
+            parcalar = "".join(f"{{\\kf{max(1, round(sure * 100 * a / top))}}}{k} " for k, a in zip(kelimeler, agirlik)).strip()
+            satirlar.append(f"Dialogue: 0,{zm(bas)},{zm(bas + sure + 0.15)},A,,0,0,0,,{parcalar}")
+        if len(satirlar) <= 12:
+            return None
+        yol.write_text("\n".join(satirlar) + "\n", encoding="utf-8")
+        return yol
+    except Exception as e:  # noqa: BLE001
+        log(f"altyazı oluşturulamadı ({e}); videoya altyazısız devam")
+        return None
 
 
 def kapak_kare(video: Path, cikti: Path, saniye: float = 1.2) -> Path:

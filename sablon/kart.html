@@ -30,6 +30,11 @@ p.alt { font-weight: 500; font-size: 16px; line-height: 1.4; opacity: .92; text-
 @keyframes buyu { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
 @keyframes kb { from { transform: scale(1); } to { transform: scale(1.09); } }
 @keyframes cikis { to { opacity: 0; } }
+/* 2026-12-01: ilk sahnede kanca 0. karede tam görünür (giriş animasyonu yok); kapanışta yavaş yakınlaşma (durağan kalmasın) */
+.ilk .gir, .ilk .sol, .ilk .buyu { animation: none !important; opacity: 1 !important; transform: none !important; }
+.hareketli { animation: kb var(--sure) linear both; }
+@keyframes nabiz { 0%,100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+.url.nabiz { animation: buyu .6s cubic-bezier(.2,.9,.25,1.15) both, nabiz 1.6s ease-in-out 1.6s infinite; }
 .madde { display: flex; gap: 12px; align-items: flex-start; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(6px); border-radius: 16px; padding: 13px 14px; font-weight: 600; font-size: 16px; line-height: 1.3; }
 .madde b { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--vurgu); color: var(--koyu); font-weight: 900; font-size: 14px; }
 .izgara { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -69,6 +74,7 @@ const gecik = (el, s) => { el.style.animationDelay = s + "s"; return el; };
 const yap = (html) => { const d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstChild; };
 const kok = document.getElementById("kok");
 const sahne = yap('<div class="sahne"></div>'); kok.appendChild(sahne);
+if (S.ilk) sahne.classList.add("ilk");
 const zemin = (url, bulanik) => url ? sahne.appendChild(yap(`<div class="zemin ${bulanik ? "bulanik" : ""}" style="background-image:url('${url}')"></div>`)) : sahne.appendChild(yap('<div class="renkli"></div>'));
 const g = () => sahne.appendChild(yap('<div class="guvenli"></div>'));
 
@@ -94,7 +100,7 @@ const T = {
     const k = g(); k.style.justifyContent = "center"; k.style.gap = "12px";
     if (S.etiket) k.appendChild(gecik(yap(`<div class="etiket vurgu sol">${esc(S.etiket)}</div>`), .1));
     k.appendChild(gecik(yap(`<h2 class="gir" style="margin-bottom:6px">${esc(S.baslik)}</h2>`), .2));
-    const n = S.maddeler.length, ara = Math.min(1.1, (sure - 1.6) / n);
+    const n = S.maddeler.length, ara = Math.max(.45, (sure - 1.4) / n);  // maddeler konuşma süresine yayılır (eskiden ≤1,1 sn → 4–7 sn durağan)
     S.maddeler.forEach((m, i) => k.appendChild(gecik(yap(`<div class="madde sol"><b>${i + 1}</b><span>${esc(m)}</span></div>`), .6 + i * ara)));
   },
   izgara() {
@@ -129,11 +135,12 @@ const T = {
   cta() {
     sahne.appendChild(yap('<div class="renkli"></div>'));
     const k = g(); k.style.justifyContent = "center"; k.style.gap = "18px"; k.style.textAlign = "center";
+    k.classList.add("hareketli");
     if (M.maskot_yol) k.appendChild(gecik(yap(`<img class="maskot buyu" src="${M.maskot_yol}">`), .1));
     else k.appendChild(gecik(yap(`<div class="logokutu buyu"><img class="logo" src="${M.logo_yol}"></div>`), .1));
     k.appendChild(gecik(yap(`<h2 class="gir">${esc(S.baslik)}</h2>`), .4));
     if (S.alt) k.appendChild(gecik(yap(`<p class="alt gir">${esc(S.alt)}</p>`), .7));
-    k.appendChild(gecik(yap(`<div class="url buyu">${esc(M.site_kisa)}</div>`), 1.0));
+    k.appendChild(gecik(yap(`<div class="url nabiz">${esc(M.site_kisa)}</div>`), 1.0));
     k.appendChild(gecik(yap(`<div class="ok gir">↑ ${esc(M.cta)}</div>`), 1.3));
   },
   hikaye() {
