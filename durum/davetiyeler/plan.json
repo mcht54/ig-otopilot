@@ -37,9 +37,9 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-lacivert-zarf-gumus-yaldizli-model-160-900.webp",
-     "etiket": "Yeni sezon davetiye",
-     "baslik": "Yeni sezon davetiye seçemeyenlere 4 model",
-     "alt": "Sonuna kadar izleyin, favorinizi yazın"
+     "etiket": "Yeni sezon",
+     "baslik": "Misafirleriniz düğününüzü önce zarfta görür.",
+     "alt": "34 yeni model, isim ve tarih baskılı"
     },
     {
      "tur": "kart",
@@ -47,7 +47,7 @@
      "sure": 2.6,
      "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-beyaz-zarf-gold-yaldizli-model-15-900.webp",
      "etiket": "Model 2",
-     "baslik": "Yatay Dikdörtgen Beyaz Zarf Gold…"
+     "baslik": "Beyaz zarf, gold yaldız"
     },
     {
      "tur": "kart",
@@ -55,7 +55,7 @@
      "sure": 2.6,
      "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-siyah-zarf-gold-yaldizli-model-75-900.webp",
      "etiket": "Model 3",
-     "baslik": "Yatay Dikdörtgen Siyah Zarf Gold…"
+     "baslik": "Siyah zarf, gold yaldız"
     },
     {
      "tur": "kart",
@@ -99,17 +99,18 @@
     "kampanya",
     "dijital_davetiye"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "panel",
+   "anlatim_kaynagi": "panel"
   },
-  "aciklama": "Yeni sezon davetiye seçemeyenlere 4 model\nSonuna kadar izleyin, favorinizi yazın\n\nYeni sezon davetiye modelleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #kınadavetiyesi #nişandavetiyesi #gelinadayı",
+  "aciklama": "Misafirleriniz düğününüzü önce zarfta görür.\n\nYeni sezonda 34 model var: lacivert zarfa gümüş yaldız, beyaz ya da siyah zarfa gold yaldız. Hepsine isim ve tarih basılıyor.\n\nBasılı davetiyede fiyat adede göre (100 ile 1000 arası) teklifle belirleniyor. Basılı davetiye alana 650 TL + KDV değerindeki dijital davetiye hediye.\n\nSizin favoriniz hangisi? Numarasını yorumlara yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nişandavetiyesi #davetiyemodelleri #gelinadayı",
   "anlatim": [
-   "Yeni sezonda davetiyenizi henüz seçmediyseniz bu dört modele mutlaka göz atın!",
-   "Beyaz ve lacivert zarflı yaldızlı tasarımlar zarafeti sevenlerin favorisi.",
-   "Siyah zarf ve gold yaldız uyumu ise etkinliğinize asalet katacak.",
-   "Üstelik basılı davetiye alana dijital davetiye de hediye!",
-   "Tüm modeller profildeki linkte."
+   "Misafirleriniz düğününüzü önce zarfta görür.",
+   "Beyaz zarf, gold yaldız: sade ve zarif.",
+   "Siyah zarfta gold yaldız daha iddialı durur.",
+   "Lacivert mi, beyaz mı, siyah mı? Numarasını yorumlara yazın.",
+   "Basılı davetiyeye dijital davetiye hediye, modeller profilde."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "panel",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
@@ -117,7 +118,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-davetiyeler.jpg?v=98ebb176",
   "olusturma": "2026-11-24T04:15:52+03:00",
   "ses": "fe2cc067a1",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "elle_duzenleme": "2026-12-01 Claude: kalıp metin yerine elle yazıldı (kullanıcı onayı, A seçeneği)"
  },
  "2026-12-02": {
   "id": "2026-12-02-davetiyeler",

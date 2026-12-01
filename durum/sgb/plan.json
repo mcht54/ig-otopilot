@@ -26,8 +26,8 @@
      "sure": 2.8,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/somineli-bungalov-salon.jpg",
      "etiket": "Tesis sahiplerine",
-     "baslik": "Belgeli bungalovunuzu komisyonsuz listeleyin",
-     "alt": "Misafir sizi doğrudan arasın"
+     "baslik": "Misafir sizi doğrudan ararsa komisyon kime gider?",
+     "alt": "Bakanlık belgeli Sapanca tesisleri için"
     },
     {
      "tur": "kart",
@@ -35,11 +35,11 @@
      "sure": 5.2,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/gol-manzarali-jakuzili-bungalov.jpg",
      "etiket": "Nasıl çalışır?",
-     "baslik": "Aracı yok, komisyon yok",
+     "baslik": "Cevap: kimseye",
      "maddeler": [
       "Misafir sizi telefon veya WhatsApp ile arar",
       "Kurucu tesisler ücretsiz listelenir",
-      "Görüntülenme ve tıklamaları panelde görürsünüz"
+      "Belgeniz Bakanlık kaydıyla doğrulanır"
      ]
     },
     {
@@ -48,14 +48,14 @@
      "sure": 5.5,
      "kaydir": true,
      "kaydir_px": 1800,
-     "ust_yazi": "Başvuru 4 adım"
+     "ust_yazi": "Başvuru yaklaşık 5 dakika"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Kapora göndermeden önce kontrol edin",
-     "alt": "Rehberin tamamı profildeki linkte"
+     "baslik": "Kurucu tesisler ücretsiz listelenir",
+     "alt": "Başvuru profildeki linkte"
     }
    ],
    "hikaye": {
@@ -80,16 +80,17 @@
     "belgeli_ayirt",
     "sahte_ilan_isletme"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "panel",
+   "anlatim_kaynagi": "panel"
   },
-  "aciklama": "Belgeli bungalovunuzu komisyonsuz listeleyin\nMisafir sizi doğrudan arasın\n\nAracı yok, komisyon yok\n✔️ Misafir sizi telefon veya WhatsApp ile arar\n✔️ Kurucu tesisler ücretsiz listelenir\n✔️ Görüntülenme ve tıklamaları panelde görürsünüz\n\nSapanca bungalov işletmesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalovtatili #bungalov #sapancagölü",
+  "aciklama": "Misafir sizi doğrudan ararsa komisyon kime gider? Kimseye.\n\nSapanca Güvenilir Bungalov'da rezervasyon aracılığı yok. Misafir sizi telefon ya da WhatsApp ile arar, anlaşma sizinle misafir arasında kalır.\n\nKültür ve Turizm Bakanlığı'ndan alınmış bir belgeniz varsa başvurabilirsiniz. Belgenizi Bakanlık kaydıyla eşleştiriyoruz; bu kontrol sizin adınıza açılabilecek sahte ilanlara karşı da koruma sağlıyor.\n\nKurucu tesisler ücretsiz listelenir, başvuru yaklaşık 5 dakika sürer.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalov #turizm #sakarya",
   "anlatim": [
-   "Belgeli bungalovunuzu komisyonsuz listeleyin! Misafir sizi doğrudan arasın!",
-   "Aracı yok, komisyon yok: Misafir sizi telefon veya WhatsApp ile arar, Kurucu tesisler ücretsiz listelenir.",
-   "Şimdi gerçek ekranda bakalım: Başvuru dört adım.",
-   "Kapora göndermeden önce kontrol edin. Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte!"
+   "Misafir sizi doğrudan ararsa komisyon kime gider?",
+   "Kimseye. Anlaşma telefonda ya da WhatsApp'ta, sizinle misafir arasında kalır.",
+   "Belgenizi Bakanlık kaydıyla eşleştiriyoruz, başvuru yaklaşık beş dakika sürüyor.",
+   "Kurucu tesisler ücretsiz, başvuru profildeki linkte."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "panel",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: isletme_davet formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
@@ -97,7 +98,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-sgb.jpg?v=04921432",
   "olusturma": "2026-11-24T04:16:10+03:00",
   "ses": "ca8c5f425b",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "elle_duzenleme": "2026-12-01 Claude: kalıp metin yerine elle yazıldı (kullanıcı onayı, A seçeneği)"
  },
  "2026-12-02": {
   "id": "2026-12-02-sgb",

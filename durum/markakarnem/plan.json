@@ -28,21 +28,21 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Sektörünüze özel",
-     "baslik": "Sağlık kuruluşları ve muayenehaneler internette nasıl…",
-     "alt": "Cevabı 15 saniyede"
+     "etiket": "Sağlık sektörü",
+     "baslik": "Haritadaki telefonunuz sitenizle aynı mı?",
+     "alt": "Muayenehane ve klinikler için kısa kontrol"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
+     "etiket": "Hasta önce neye bakar?",
+     "baslik": "İlk bakılan dört bilgi",
      "maddeler": [
-      "Müşteri sizi nasıl buluyor?",
-      "Üç kanal, tek görünüm",
-      "Google görünürlüğü Google İşletme Profili",
-      "Instagram Sosyal vitrin"
+      "Doğru kategori ve uzmanlık",
+      "Adres ve haritadaki konum",
+      "Telefon ve tıkla-ara",
+      "Çalışma saatleri"
      ]
     },
     {
@@ -68,7 +68,7 @@
    "hikaye": {
     "gorsel": null,
     "etiket": "Sektörünüze özel",
-    "baslik": "Sağlık kuruluşları ve muayenehaneler internette nasıl…",
+    "baslik": "Haritadaki telefonunuz sitenizle aynı mı?",
     "alt": "Cevap profildeki videoda"
    },
    "format": "sektor_ipucu",
@@ -86,16 +86,17 @@
     "arac_demo",
     "yerel_karne"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "panel",
+   "anlatim_kaynagi": "panel"
   },
-  "aciklama": "Sağlık kuruluşları ve muayenehaneler internette nasıl…\nCevabı 15 saniyede\n\nBilmeniz gerekenler\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #esnaf #dijitalpazarlama #küçükişletme",
+  "aciklama": "Haritadaki telefonunuz sitenizle aynı mı?\n\nMuayenehane ya da klinik arayan hasta önce Google'daki kategoriye, adrese, telefona ve çalışma saatine bakar. Web sitesindeki numara profildekiyle tutmazsa yanlış numara aranabilir.\n\nMarkaKarnem web sitenizi, SEO'nuzu, Google İşletme Profilinizi ve Instagram'ınızı 52 kontrolle ücretsiz inceler.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#muayenehane #klinik #googleişletmeprofili #seo #sakarya",
   "anlatim": [
-   "Sağlık kuruluşları ve muayenehaneler internette nasıl! Cevabı on beş saniyede!",
-   "Bilmeniz gerekenler: Müşteri sizi nasıl buluyor?, Üç kanal, tek görünüm.",
-   "Şimdi gerçek ekranda bakalım: Tamamı sitede, ücretsiz.",
-   "Sizin durumunuz ne? Ücretsiz karnenizi profildeki linkten çıkarın!"
+   "Haritadaki telefonunuz sitenizle aynı mı?",
+   "Hasta önce kategoriye, adrese, telefona ve çalışma saatine bakar.",
+   "Bilgiler birbirini tutmazsa hasta yanlış numarayı arayabilir.",
+   "Elli iki kontrollü ücretsiz karnenizi çıkarın."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "panel",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
@@ -103,7 +104,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-markakarnem.jpg?v=994b43ec",
   "olusturma": "2026-11-24T04:16:00+03:00",
   "ses": "75513347c2",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "elle_duzenleme": "2026-12-01 Claude: kalıp metin yerine elle yazıldı (kullanıcı onayı, A seçeneği)"
  },
  "2026-12-02": {
   "id": "2026-12-02-markakarnem",
