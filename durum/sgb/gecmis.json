@@ -44,7 +44,7 @@
    "instagram_hikaye": "http-ig-hikaye:18034155644683260"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T18:38:45.429367+03:00",
+  "olcum_zamani": "2026-12-01T18:54:32.446808+03:00",
   "skor": 1.046
  },
  {
@@ -81,7 +81,7 @@
    "facebook_hikaye": "http-fb-hikaye:1669049468018998"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T18:38:47.527233+03:00",
+  "olcum_zamani": "2026-12-01T18:54:34.088016+03:00",
   "skor": 2.142
  },
  {
@@ -122,7 +122,7 @@
   "hikaye_id": "18094167131299912",
   "hikaye_hata": null,
   "olcum": {},
-  "olcum_zamani": "2026-11-30T18:38:49.422971+03:00",
+  "olcum_zamani": "2026-12-01T18:54:35.726094+03:00",
   "skor": 0.462
  },
  {
@@ -160,7 +160,7 @@
    "instagram_hikaye": "http-ig-hikaye:18002390160013105"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T18:38:51.479327+03:00",
+  "olcum_zamani": "2026-12-01T18:54:37.514865+03:00",
   "skor": 1.047
  },
  {
@@ -197,7 +197,7 @@
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T18:38:53.462616+03:00",
+  "olcum_zamani": "2026-12-01T18:54:39.804325+03:00",
   "skor": 0.321
  },
  {
@@ -235,7 +235,7 @@
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T18:38:55.581490+03:00"
+  "olcum_zamani": "2026-12-01T18:54:41.342320+03:00"
  },
  {
   "tarih": "2026-11-29",
@@ -269,7 +269,9 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgVLNrvIfL7/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {},
+  "olcum_zamani": "2026-12-01T18:54:43.236880+03:00"
  },
  {
   "tarih": "2026-11-30",
@@ -302,5 +304,37 @@
    "instagram_hikaye": "atlandı"
   },
   "ig_tekrar": 3
+ },
+ {
+  "tarih": "2026-12-01",
+  "tur": "reels",
+  "format": "isletme_davet",
+  "anahtar": "isletme:49",
+  "ek_anahtarlar": [],
+  "konu": "Belgeli tesisler için komisyonsuz listeleme",
+  "baslik": "Misafir sizi doğrudan ararsa komisyon kime gider?",
+  "metin_kaynagi": "panel",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-01/sgb",
+  "anlatim": [
+   "Misafir sizi doğrudan ararsa komisyon kime gider?",
+   "Kimseye. Anlaşma telefonda ya da WhatsApp'ta, sizinle misafir arasında kalır.",
+   "Belgenizi Bakanlık kaydıyla eşleştiriyoruz, başvuru yaklaşık beş dakika sürüyor.",
+   "Kurucu tesisler ücretsiz, başvuru profildeki linkte."
+  ],
+  "ses_kaynagi": "gemini",
+  "aciklama": "Misafir sizi doğrudan ararsa komisyon kime gider? Kimseye.\n\nSapanca Güvenilir Bungalov'da rezervasyon aracılığı yok. Misafir sizi telefon ya da WhatsApp ile arar, anlaşma sizinle misafir arasında kalır.\n\nKültür ve Turizm Bakanlığı'ndan alınmış bir belgeniz varsa başvurabilirsiniz. Belgenizi Bakanlık kaydıyla eşleştiriyoruz; bu kontrol sizin adınıza açılabilecek sahte ilanlara karşı da koruma sağlıyor.\n\nKurucu tesisler ücretsiz listelenir, başvuru yaklaşık 5 dakika sürer.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalov #turizm #sakarya",
+  "video_yedek": "2026-12-01-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-sgb.jpg?v=y",
+  "hata": "17841442087566298/media: (#10) Requires instagram_content_publish permission to manage the object",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/983555331193649",
+   "facebook_hikaye": "http-fb-hikaye:1430149798874192",
+   "youtube": "https://youtube.com/shorts/DRk1MZAU0NM",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "HATA: 17841442087566298/media: (#10) Requires instagram_content_publish permission to manage the object",
+   "instagram_hikaye": "atlandı"
+  },
+  "ig_tekrar": 1
  }
 ]
