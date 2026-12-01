@@ -40,13 +40,17 @@ def kart_klip(tarayici, sahne: dict, marka: dict, cikti: Path) -> Path:
     gecici.write_text(html, encoding="utf-8")
     sayfa = yeni_sayfa(tarayici)
     try:
-        # "load" uzak bir görsel takılınca 30 sn'de patlıyordu (davetiyeler 2026-12-01): önce DOM, sonra görselleri
-        # ayrıca bekle; bir kez yeniden dene, yine olmazsa hata yukarı (eski yedek yol devreye girer)
+        # 2026-12-01 2. tur: "domcontentloaded" CSS arka plan fotoğrafını beklemiyordu → 0. karede fotoğraf yoktu (SGB/Davetiyeler).
+        # Yine "load" beklenir (60 sn); ayrıca tüm <img> ve CSS background-image görselleri gerçekten yüklenip çözülene kadar
+        # beklenir. Uzak görsel takılırsa bir kez daha denenir; yine olmazsa hata yukarı (yedek yol).
         for deneme in range(2):
             try:
-                sayfa.goto(gecici.as_uri(), wait_until="domcontentloaded")
+                sayfa.goto(gecici.as_uri(), wait_until="load", timeout=60000)
                 sayfa.evaluate("document.fonts.ready")
                 sayfa.wait_for_function("[...document.images].every(i => i.complete)", timeout=45000)
+                eksik = sayfa.evaluate(ARKA_PLAN_BEKLE_JS)
+                if eksik:
+                    raise RuntimeError(f"arka plan görseli yüklenmedi: {eksik[:2]}")
                 break
             except Exception as e:  # noqa: BLE001
                 if deneme:
@@ -56,6 +60,24 @@ def kart_klip(tarayici, sahne: dict, marka: dict, cikti: Path) -> Path:
     finally:
         sayfa.context.close()
         gecici.unlink(missing_ok=True)
+
+
+ARKA_PLAN_BEKLE_JS = """
+async () => {
+  const urller = [...new Set([...document.querySelectorAll('*')]
+      .map(el => getComputedStyle(el).backgroundImage)
+      .flatMap(b => [...b.matchAll(/url\\(["']?([^"')]+)["']?\\)/g)].map(m => m[1])))];
+  const sonuc = await Promise.all(urller.map(u => new Promise(res => {
+      const i = new Image();
+      const bitti = ok => res(ok ? null : u);
+      i.onload = () => (i.decode ? i.decode().then(() => bitti(true), () => bitti(true)) : bitti(true));
+      i.onerror = () => bitti(false);
+      setTimeout(() => bitti(i.complete && i.naturalWidth > 0), 20000);
+      i.src = u;
+  })));
+  return sonuc.filter(Boolean);
+}
+"""
 
 
 UST_YAZI_JS = """

@@ -135,3 +135,54 @@ def test_denetimden_gecmeyen_metin_basarili_sayilmaz(ortam, monkeypatch):
     r = tazele.tazele("sgb", m, oge)
     assert r["secim"] == "eski" and r["rapor"]["durum"] == "denetimden_gecmedi"
     assert "BAŞARISIZ" in r["rapor"]["test_sonucu"]
+
+
+# ---- 2026-12-01 2. tur düzeltmeleri ----
+
+def test_rakamli_ilk_cumle_haksiz_reddedilmez(ortam, monkeypatch):
+    m, oge = ortam
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m, ilk="Sapanca'da 4 belgeli tesisten biri misiniz?"), [ad], 1.0))
+    monkeypatch.setattr(tazele, "hakem", _hakem(50, 70))
+    r = tazele.tazele("sgb", m, oge)
+    hatalar = [h for d in r["rapor"]["denemeler"] for h in d.get("hatalar", [])]
+    assert not any("ekran kancası" in h or "karakter" in h for h in hatalar), hatalar
+
+
+def test_islenmemis_arama_metni_reddettirmez_iddia_duser(ortam, monkeypatch):
+    m, oge = ortam
+    v = dict(VERI); v["aramalar"] = {**VERI["aramalar"], "sapanca": ["sapanca kahvaltı mekanları"]}
+    monkeypatch.setattr(tazele, "gunluk_veri", lambda kod, m: v)
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m, arama="sapanca kahvaltı mekanları"), [ad], 1.0))
+    monkeypatch.setattr(tazele, "hakem", _hakem(50, 70))
+    r = tazele.tazele("sgb", m, oge)
+    assert r["secim"] == "yeni"
+    assert r["rapor"]["kullanilan_arama"] == "yok" and r["rapor"]["arama_dusuldu"] == "sapanca kahvaltı mekanları"
+
+
+def test_gerceklesmemis_olay_reddedilir():
+    assert tazele.uydurma_olay(["ChatGPT'ye sorduk, siz önerildiniz mi?"], ["Asistanlar web sitelerinden derler."])
+    assert not tazele.uydurma_olay(["Sakarya'da kuaförleri ölçtük."], ["9 kuaför salonu ölçüldü (MarkaKarnem)"])
+
+
+def test_hakem_modeli_calismazsa_yeni_basarili_sayilmaz(ortam, monkeypatch):
+    m, oge = ortam
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m), [ad], 1.0))
+    monkeypatch.setattr(tazele, "hakem", lambda *a: {"eski": {"toplam": 40}, "yeni": {"toplam": 80}, "secilen": "yeni", "yontem": "kural"})
+    r = tazele.tazele("sgb", m, oge)
+    assert r["secim"] == "eski" and r["rapor"]["durum"] == "hakem_calismadi"
+
+
+def test_groq_yalniz_gerekince_yoklanir(ortam, monkeypatch):
+    m, oge = ortam
+    yoklanan = []
+    monkeypatch.setattr(tazele, "kota_yokla", lambda sag: yoklanan.extend(sag) or {a: {"durum": "var"} for a in sag})
+    monkeypatch.setattr(tazele, "_sor", lambda ad, s, i: (_yanit(oge, m), [ad], 1.0))
+    monkeypatch.setattr(tazele, "hakem", _hakem(50, 70))
+    assert tazele.tazele("sgb", m, oge)["secim"] == "yeni"
+    assert yoklanan == ["gemini"]   # Gemini metni geçti → Groq'a hiç dokunulmadı
+
+
+def test_kelime_siniri_dinamik():
+    assert tazele._kelime_siniri({"sure": 2.8}, ilk=True) == 9
+    assert tazele._kelime_siniri({"sure": 6.5}) == 14
+    assert tazele._kelime_siniri({"sure": 3.2}) == 9

@@ -353,7 +353,15 @@ def hazir_ses(oge: dict, klasor: Path) -> list | None:
 
 def bugunku(kod: str, klasor: Path) -> dict | None:
     """Bugünün plan öğesi (varlıkları indirilmiş, yolları bu klasöre açılmış). Yoksa/indirilemezse None."""
-    oge = oku(kod).get(simdi().date().isoformat())
+    gun = simdi().date().isoformat()
+    try:   # TEST (yalnız tazele dalı): tazele-test.json {"<kod>": {"plan_gunu": "YYYY-MM-DD"}} → o günün planı (ör. elle düzeltilmiş metin)
+        t = json.loads((Path(__file__).resolve().parent.parent / "tazele-test.json").read_text(encoding="utf-8")).get(kod) or {}
+        if t.get("plan_gunu"):
+            gun = str(t["plan_gunu"])
+            log(f"{kod}: TEST — {gun} günün planı kullanılıyor (tazele-test.json)")
+    except (OSError, ValueError):
+        pass
+    oge = oku(kod).get(gun)
     if not oge:
         return None
     klasor.mkdir(parents=True, exist_ok=True)

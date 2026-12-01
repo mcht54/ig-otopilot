@@ -126,6 +126,8 @@ def _uret_bir(kod: str, m: dict, tarayici, klasor: Path, senaryo: dict, aciklama
         log(f"{kod}: {not_}; ilk cümle değiştiği için hazır ses kullanılmaz, ses yeniden üretilecek")
         senaryo["acilis_onarim"] = not_
         hazir_parcalar = None
+    if kaynak == "kural":   # P0 kapısı yapay zekâ çağrısından ÖNCE: kalıp ekran metni için anlatım boşuna yazdırılmaz (kota)
+        raise SesYok(f"TASLAK: ekran metni kalıp (kural); yapay zekâ yeniden yazamadı, onaylı içerik bankasında uygun içerik yok")
     if hazir_parcalar and anlatim and len(anlatim) == len(hazir_parcalar) == len(senaryo["sahneler"]):
         anlatim_kaynagi = senaryo.get("anlatim_kaynagi") or "plan"  # ses günler önce üretildi ve denetlendi: metne dokunulmaz
     elif anlatim and len(anlatim) == len(senaryo["sahneler"]):
@@ -134,7 +136,15 @@ def _uret_bir(kod: str, m: dict, tarayici, klasor: Path, senaryo: dict, aciklama
         if anlatim_kaynagi == "kural":  # planda kota doluyken kalıp metin yazıldıysa paylaşım günü yapay zekâyla yeniden dene
             yeni, yeni_kaynak = ses.anlatim_yaz(senaryo, m)
             if yeni_kaynak != "kural":
-                anlatim, anlatim_kaynagi = yeni, yeni_kaynak
+                # 2026-12-01 2. tur: ekran kancası ile ilk ses cümlesi aynı mesajı vermeli — yeni ilk cümle ekrana sığarsa kanca
+                # olarak yazılır; sığmazsa yeni anlatım kullanılmaz (uyuşmayan kanca/ses yayınlanmaz)
+                ilk_sahne = senaryo["sahneler"][0]
+                alan = "baslik" if ilk_sahne.get("baslik") is not None else ("ust_yazi" if ilk_sahne.get("ust_yazi") is not None else None)
+                if alan and len(yeni[0].strip()) <= beyin.slot_sinir(f"s0.{alan}"):
+                    ilk_sahne[alan] = yeni[0].strip().rstrip("!")
+                    anlatim, anlatim_kaynagi = yeni, yeni_kaynak
+                else:
+                    log(f"{kod}: yeni anlatımın ilk cümlesi ekrana sığmıyor → kanca/ses uyuşmazlığı olmasın diye kullanılmadı")
         anlatim = [ses.konusma_metni(a, m) for a in anlatim]  # eski planlarda rakam/işaret kalmasın
     else:
         hazir_parcalar = None
@@ -195,7 +205,7 @@ def uret(kod: str, tarayici, klasor: Path, hazir: dict | None = None) -> dict:
                 elif taze:   # hakem eski metni seçti ya da yeni metin yazılamadı: plan metni, gerekçe kayda
                     s["tazeleme"] = taze["rapor"]
                     # yapay zekâ bu çalıştırmada zaten denendi: P0 yeniden yazma aynı sağlayıcılara tekrar sormaz (kota)
-                    tazele_denendi = (taze["rapor"].get("durum") or "") in ("denetimden_gecmedi", "saglayici_yanit_vermedi", "saglayici_kotasi_yok")
+                    tazele_denendi = (taze["rapor"].get("durum") or "") in ("denetimden_gecmedi", "saglayici_yanit_vermedi", "saglayici_kotasi_yok", "hakem_calismadi")
             aciklama_plan, anlatim_plan = hazir["aciklama"], hazir.get("anlatim")
             if (s.get("metin_kaynagi") == "kural" or s.get("anlatim_kaynagi") == "kural") and tazele_denendi:
                 log(f"{kod}: plan kalıp metin ve tazele bu çalıştırmada yeni metin yazamadı → yeniden sormadan taslak")

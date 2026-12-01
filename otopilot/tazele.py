@@ -33,7 +33,7 @@ from .ortak import gecmis, log, simdi
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; mcht-otopilot/1.0)"}
 TEKRAR_ESIK = 0.62
-GEMINI_BUTCE_SN = float(os.environ.get("TAZELE_GEMINI_SN", "40"))
+GEMINI_BUTCE_SN = float(os.environ.get("TAZELE_GEMINI_SN", "75"))   # 2026-12-01 2. tur: 40 sn akşam saatlerinde yetmiyordu
 KLISE = ("yeni sezon", "hemen keşfedin", "bugün sizlere", "merhaba", "mutlaka göz atın", "kaçırmayın", "inanılmaz", "harika bir",
          "herkesin merak ettiği", "bu videoda", "şimdi gerçek ekranda", "sizin için hazırladık")
 USLUP = {  # kullanıcı (2026-12-01): her marka kendi üslubu
@@ -108,8 +108,27 @@ def tekrar_mi(acilis: str, onceki: list[str]) -> str | None:
     return None
 
 
-def _kelime_siniri(sh: dict) -> int:
-    return max(4, min(13, round(sh.get("sure", 3) * 2.3)))
+KONUSMA_HIZI = 2.4   # Türkçe anlatım, kelime/sn (Gemini sesi ölçümü ~2.3–2.6)
+
+
+def _kelime_siniri(sh: dict, ilk: bool = False) -> int:
+    """2026-12-01 2. tur: sahne süresi konuşmaya göre uzar (film.py, en çok 8 sn) → sınır planlanan süreden değil, sahnenin
+    alabileceği konuşma süresinden: (süre − açılış/kapanış payı) × konuşma hızı. Kanca sahnesi kısa kalır (≤ 9 kelime)."""
+    hedef = min(8.0, max(float(sh.get("sure", 3)), 4.5)) - 0.7
+    sinir = max(5, min(16, round(hedef * KONUSMA_HIZI)))
+    return min(sinir, 9) if ilk else sinir
+
+
+OLAY_IDDIA = {"sorduk": "sor", "sorduğumuzda": "sor", "denedik": "dene", "test ettik": "test", "ölçtük": "ölç",
+              "inceledik": "incele", "konuştuk": "konuş", "araştırdık": "araştır", "anket yaptık": "anket"}
+
+
+def uydurma_olay(metinler: list[str], olgular: list[str]) -> list[str]:
+    """2026-12-01 2. tur: gerçekleşmemiş olay ("ChatGPT'ye sorduk") reddedilir — OLGULAR'da dayanağı yoksa."""
+    m = " ".join(str(x) for x in metinler).lower()
+    o = " ".join(str(x) for x in olgular).lower()
+    return [f"gerçekleşmemiş olay iddiası: «{k}» (OLGULAR'da dayanağı yok)" for k, kok in OLAY_IDDIA.items()
+            if re.search(r"\b" + k + r"\b", m) and kok not in o]
 
 
 _HITAP = re.compile(r"\b(siz|sizin|size|sizi)\b|(nız|niz|nuz|nüz|ınız|iniz|unuz|ünüz|sınız|siniz|sunuz|sünüz|yın|yin|yun|yün)\b", re.I)
@@ -158,7 +177,7 @@ def _gemini_hizli(sistem: str, istem: str, butce: float) -> tuple[str | None, li
             continue
         t0 = time.time()
         try:
-            j = llm.gemini_cagir(model, govde, "gemini", zaman=min(25, kalan), deneme=1)
+            j = llm.gemini_cagir(model, govde, "gemini", zaman=min(45, kalan), deneme=1)
         except llm.TavanDoldu:
             notlar.append("gemini tavanı doldu")
             break
@@ -320,7 +339,7 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
     gizli = [str(x) for x in t.get("gizli_onceki", [])]   # test: modele GÖSTERİLMEYEN önceki açılışlar → tekrar reddi canlı sınanır
     d = beyin.slotlar(senaryo)
     ilk_slot = "s0.baslik" if "s0.baslik" in d else next(iter(d))
-    sahneler = [{"no": i + 1, "tip": sh.get("tip") or sh.get("tur"), "en_cok_kelime": _kelime_siniri(sh),
+    sahneler = [{"no": i + 1, "tip": sh.get("tip") or sh.get("tur"), "en_cok_kelime": _kelime_siniri(sh, ilk=(i == 0)),
                  "ekranda": ses._sahne_yazilari(sh)} for i, sh in enumerate(senaryo["sahneler"])]
     aramalar = {k: v for k, v in veri["aramalar"].items()}
     istem_tabani = {
@@ -332,9 +351,9 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
         "slotlar": {k: {"metin": v, "en_fazla": beyin.slot_sinir(k)} for k, v in d.items()},
         "sahneler_anlatim_icin": sahneler,
         "gunluk_veri": {"durum": veri["durum"], "turkiye_gundemi_bugun": veri["gundem"], "insanlarin_aradiklari": aramalar,
-                        "kural": ("Bunlar bugün gerçekten ölçüldü. insanlarin_aradiklari içinden bu konuya EN UYGUN tek bir gerçek arama sorusunu seç "
-                                  "ve onu açılışta ya da ana cevapta DOĞAL biçimde işle (yalnız anahtar kelime serpiştirmek yetmez; o sorunun "
-                                  "cevabını ver). Hiçbiri konuyla ilgili değilse kullanilan_arama='yok' yaz. Gündem başlıkları ilgisizse KULLANMA. "
+                        "kural": ("Bunlar bugün gerçekten ölçüldü. KULLANMAK ZORUNLU DEĞİL: insanlarin_aradiklari içinde bu konuya gerçekten uyan bir soru "
+                                  "varsa onu açılışta ya da ana cevapta DOĞAL biçimde işle ve cevabını ver (anahtar kelime serpiştirmek yetmez). "
+                                  "Uyan yoksa ya da metni zorlayacaksa kullanilan_arama='yok' yaz; bu bir eksik sayılmaz. Gündem başlıkları ilgisizse KULLANMA. "
                                   "Veride olmayan trend, olay, rakam UYDURMA." if veri["durum"] != "yapilamadi" else
                                   "Bugün güncel veri ALINAMADI: trend/gündem/arama iddiası YAZMA, kullanilan_arama='yok'.")},
         "kanca_kurali": (f"En az 5 FARKLI tipte açılış kancası düşün (merak boşluğu, beklenmedik gerçek, doğrudan soru, problem, iddialı giriş, "
@@ -354,8 +373,9 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
     sistem = beyin._sistem(m) + "\n" + strateji.baglam(kod, m)
     tum_aramalar = [o for v in aramalar.values() for o in v]
     denemeler, yeni = [], None
-    kota = kota_yokla(_saglayicilar(kod))
-    aktif = [a for a in _saglayicilar(kod) if kota.get(a, {}).get("durum") != "yok"]
+    sira = _saglayicilar(kod)
+    kota = kota_yokla(sira[:1])   # Groq kotası korunur: yalnız ilk sağlayıcı şimdi yoklanır, Groq gerekince
+    aktif = [a for a in sira if a not in kota or kota[a].get("durum") != "yok"]
     log(f"{kod} kota ön kontrolü: " + "; ".join(f"{a}={v.get('durum')}" + (f" ({v.get('neden') or v.get('model') or ''})") for a, v in kota.items())
         + (f" → denenecek: {', '.join(aktif)}" if aktif else " → hiçbir sağlayıcıda kota yok, yeni metin denenmeyecek"))
     if not aktif:
@@ -365,6 +385,11 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
         _kaydet(kod, {"rapor": rapor})
         return {"secim": "eski", "rapor": rapor}
     for ad in aktif:
+        if ad not in kota:   # Groq: ancak Gemini metin getiremediyse yoklanır (gereksiz çağrı yok)
+            kota.update(kota_yokla((ad,)))
+            log(f"{kod} kota ön kontrolü ({ad}): {kota[ad].get('durum')} {kota[ad].get('neden') or ''}")
+            if kota[ad].get("durum") == "yok":
+                continue
         geri = ""
         for tur in range(2):
             istem = json.dumps(istem_tabani, ensure_ascii=False) + (f"\n\nÖNCEKİ YANIT REDDEDİLDİ, şunları düzelt: {geri}" if geri else "")
@@ -388,11 +413,17 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
             aday = beyin.slot_yaz(senaryo, yeni_sl)
             aciklama = str(y.get("aciklama", "")).strip()
             hatalar = beyin.metin_denetle(aday, aciklama, m, referans=senaryo) + ses.anlatim_denetle(anlatim, aday, m)
-            if anlatim and _norm(yeni_sl[ilk_slot]) != _norm(anlatim[0]):
-                hatalar.append(f"anlatim[0] ekrana birebir yazılacak ama {len(anlatim[0])} karakter; en çok "
-                               f"{beyin.slot_sinir(ilk_slot)} karakterlik tek cümle yaz ve slotlar['{ilk_slot}'] ile aynı olsun")
+            # 2026-12-01 2. tur hata düzeltmesi: ekran yazısı ham metin, ses cümlesi konuşma metnine çevrilmiş ("4" → "dört");
+            # ikisi de aynı dönüşümden geçirilip karşılaştırılır. Mesaj gerçek nedeni söyler.
+            if anlatim and _norm(ses.konusma_metni(yeni_sl[ilk_slot], m)) != _norm(anlatim[0]):
+                ham0 = str(y["anlatim"][0]).strip()
+                if len(ham0) > beyin.slot_sinir(ilk_slot):
+                    hatalar.append(f"ilk anlatım cümlesi ekrana birebir yazılacak ama {len(ham0)} karakter; en çok "
+                                   f"{beyin.slot_sinir(ilk_slot)} karakterlik tek cümle yaz ve slotlar['{ilk_slot}'] ile aynı olsun")
+                else:
+                    hatalar.append(f"ekran kancası (slotlar['{ilk_slot}']) ile ilk ses cümlesi aynı mesaj değil; ikisini birebir aynı yaz")
             for i, (s, sh) in enumerate(zip(anlatim, sahneler)):
-                if len(s.split()) > sh["en_cok_kelime"] + 3:
+                if len(s.split()) > sh["en_cok_kelime"] + 2:
                     hatalar.append(f"anlatım {i}: {len(s.split())} kelime (sınır {sh['en_cok_kelime']})")
             hatalar += akicilik_denetle(anlatim, kod)
             ka = str(y.get("kullanilan_arama", "yok")).strip()
@@ -404,8 +435,11 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
                 else:
                     oz = [w for w in re.findall(r"[a-zçğıöşü]{4,}", ka.lower()) if w not in ("nasıl", "neden", "nedir")]
                     metin_k = " ".join(anlatim).lower()
-                    if sum(1 for w in oz if w[:5] in metin_k) < max(1, min(2, len(oz))):
-                        hatalar.append(f"seçilen arama («{ka}») anlatımda işlenmemiş, yalnız etiket gibi kalmış")
+                    if not any(w[:5] in metin_k for w in oz):
+                        # zorunlu değil: metin reddedilmez, yalnız "aramayı kullandım" iddiası düşürülür (raporda görünür)
+                        y["arama_dusuldu"] = ka
+                        y["kullanilan_arama"] = ka = "yok"
+            hatalar += uydurma_olay(anlatim + [aciklama], senaryo.get("olgular", []))
             t_ilk = tekrar_mi(anlatim[0] if anlatim else "", onceki + gizli)
             if t_ilk:
                 hatalar.append(f"açılış son içeriklerdeki şuna çok benziyor: «{t_ilk[:60]}»")
@@ -425,6 +459,12 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
              "plan_anlatim_kaynagi": hazir.get("anlatim_kaynagi"), "test": t or None, "kota_on_kontrol": kota}
     if not yeni:
         uretildi = any(x["sonuc"] in ("denetim", "biçim hatası") for x in denemeler)
+        if not denemeler and kota and all(v.get("durum") == "yok" for v in kota.values()):
+            rapor.update(durum="saglayici_kotasi_yok", test_sonucu="sağlayıcı kotası nedeniyle test edilemedi (hakem çalıştırılmadı)",
+                         sure_sn=round(time.time() - bas, 1))
+            log(f"{kod} tazeleme: hiçbir sağlayıcıda kota yok → yeni metin denenmedi, planın metni")
+            _kaydet(kod, {"rapor": rapor})
+            return {"secim": "eski", "rapor": rapor}
         rapor.update(durum="denetimden_gecmedi" if uretildi else "saglayici_yanit_vermedi",
                      test_sonucu=("yeni metin üretildi ama denetimden geçmedi — içerik testi BAŞARISIZ (hakem çalıştırılmadı)" if uretildi
                                   else "sağlayıcı kotası/yanıtı nedeniyle test edilemedi (hakem çalıştırılmadı)"),
@@ -438,11 +478,17 @@ def tazele(kod: str, m: dict, hazir: dict) -> dict | None:
     rapor.update(hakem=hk, kullanilan_arama=str(y.get("kullanilan_arama", "yok"))[:160],
                  arama_kaynagi=("Google otomatik tamamlama (" + next((k for k, v in aramalar.items() if y.get("kullanilan_arama") in v), "-") + ")")
                  if y.get("kullanilan_arama") in tum_aramalar else None,
-                 arama_nasil=str(y.get("arama_nasil_kullanildi", ""))[:240],
+                 arama_nasil=str(y.get("arama_nasil_kullanildi", ""))[:240], arama_dusuldu=y.get("arama_dusuldu"),
                  kanca_adaylari=[str(x)[:120] for x in (y.get("kanca_adaylari") or [])][:6],
                  secilen_kanca_neden=str(y.get("secilen_kanca_neden", ""))[:200],
                  yeni_anlatim=yeni["anlatim"], yeni_aciklama=yeni["aciklama"], eski_anlatim=eski_metin["anlatim"],
                  sure_sn=round(time.time() - bas, 1))
+    if hk.get("yontem") == "kural":
+        rapor.update(durum="hakem_calismadi", test_sonucu="yeni metin denetimden geçti ama hakem modeli yanıt vermedi — başarılı sayılmaz, "
+                                                          "plan metni korunuyor (kural puanı yalnız bilgi için)")
+        log(f"{kod}: hakem modeli yanıt vermedi → yeni metin başarılı sayılmadı, plan metni korunuyor")
+        _kaydet(kod, {"rapor": rapor})
+        return {"secim": "eski", "rapor": rapor}
     rapor["test_sonucu"] = f"iki gerçek metin karşılaştırıldı ({hk.get('yontem')}): eski {hk['eski']['toplam']} / yeni {hk['yeni']['toplam']}"
     if hk["secilen"] != "yeni":
         rapor["durum"] = "eski_secildi"
