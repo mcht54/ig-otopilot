@@ -232,6 +232,8 @@ def film_yap(tarayici, sahneler: list[dict], marka: dict, klasor: Path, ad: str,
     from . import ses
     klasor.mkdir(parents=True, exist_ok=True)
     sahneler = [dict(s) for s in sahneler]
+    if sahneler and sahneler[0].get("tur") == "kart":
+        sahneler[0]["ilk"] = True   # P0 2026-12-01: kanca 0. karede görünür (kart.html .ilk)
     if hazir_parcalar and anlatim and len(hazir_parcalar) == len(anlatim):
         parcalar, kaynak = [ses.parazit_temizle(p) for p in hazir_parcalar], "plan-hazir"
     else:

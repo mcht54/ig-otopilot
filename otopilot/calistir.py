@@ -139,6 +139,11 @@ def _uret_bir(kod: str, m: dict, tarayici, klasor: Path, senaryo: dict, aciklama
     else:
         hazir_parcalar = None
         anlatim, anlatim_kaynagi = ses.anlatim_yaz(senaryo, m)
+    # P0 2026-12-01 kullanıcı kuralı: kalıp (kural) metin otomatik yayınlanmaz. Ekran metni ya da anlatım hâlâ kalıpsa
+    # onaylı içerik bankası denenir; o da yoksa içerik TASLAK kalır (yayın yok, aynı gün sonraki çalıştırmada yeniden denenir).
+    if kaynak == "kural" or anlatim_kaynagi == "kural":
+        raise SesYok(f"TASLAK: metin kalıp (ekran: {kaynak}, anlatım: {anlatim_kaynagi}); yapay zekâ yeniden yazamadı, "
+                     "onaylı içerik bankasında uygun içerik yok")
     reel, ses_kaynagi = film_yap(tarayici, senaryo["sahneler"], m, klasor, "reel", senaryo["tohum"], anlatim=anlatim,
                                  hazir_parcalar=hazir_parcalar)
     senaryo.update(anlatim=anlatim, anlatim_kaynagi=anlatim_kaynagi, ses_kaynagi=ses_kaynagi)
@@ -172,6 +177,7 @@ def uret(kod: str, tarayici, klasor: Path, hazir: dict | None = None) -> dict:
             # 2026-11-30: üretim anında günlük tazeleme — plan 7 gün önce (çoğu kez kota dolu, kalıp metinle) kuruluyordu.
             # Tazelenen metin denetimden geçerse o günün verisiyle yeniden yazılmış metin + yeni ses; sesi üretilemezse
             # planın hazır (denetlenmiş) sesli sürümüne dönülür → yayın güvenilirliği bozulmaz. Kapatmak: TAZELE=kapali
+            tazele_denendi = False
             if os.environ.get("TAZELE", "acik") != "kapali":
                 taze = None
                 try:
@@ -188,6 +194,34 @@ def uret(kod: str, tarayici, klasor: Path, hazir: dict | None = None) -> dict:
                         s["tazeleme"] = {**taze["rapor"], "durum": "ses_yok_plana_donuldu"}
                 elif taze:   # hakem eski metni seçti ya da yeni metin yazılamadı: plan metni, gerekçe kayda
                     s["tazeleme"] = taze["rapor"]
+                    # yapay zekâ bu çalıştırmada zaten denendi: P0 yeniden yazma aynı sağlayıcılara tekrar sormaz (kota)
+                    tazele_denendi = (taze["rapor"].get("durum") or "") in ("denetimden_gecmedi", "saglayici_yanit_vermedi", "saglayici_kotasi_yok")
+            aciklama_plan, anlatim_plan = hazir["aciklama"], hazir.get("anlatim")
+            if (s.get("metin_kaynagi") == "kural" or s.get("anlatim_kaynagi") == "kural") and tazele_denendi:
+                log(f"{kod}: plan kalıp metin ve tazele bu çalıştırmada yeni metin yazamadı → yeniden sormadan taslak")
+                return _uret_bir(kod, m, tarayici, klasor, s, aciklama_plan, "kural", anlatim_plan, hazir_parcalar=None)
+            if s.get("metin_kaynagi") == "kural" or s.get("anlatim_kaynagi") == "kural":
+                # P0 2026-12-01: plan kota doluyken kalıp metinle kurulmuştu → yayın anında Gemini→Groq ile yeniden yaz
+                ekran_degisti = False
+                if s.get("metin_kaynagi") == "kural":
+                    s2, ac2, k2 = beyin.parlat(s, m, kod, random.Random(s["tohum"]))
+                    if k2 != "kural" and not beyin.metin_denetle(s2, ac2, m):
+                        s, aciklama_plan, ekran_degisti = s2, ac2, True
+                        s["metin_kaynagi"] = k2
+                        log(f"{kod}: kalıp ekran metni yayın anında yeniden yazıldı ({k2})")
+                if s.get("anlatim_kaynagi") == "kural" or ekran_degisti:   # iyi (gemini/groq) anlatım boşuna yeniden yazılmaz
+                    from . import ses as _ses
+                    an2, ak2 = _ses.anlatim_yaz(s, m)
+                    if ak2 != "kural":
+                        anlatim_plan, s["anlatim_kaynagi"] = an2, ak2
+                        log(f"{kod}: anlatım yayın anında yeniden yazıldı ({ak2})")
+                    elif ekran_degisti:
+                        s["anlatim_kaynagi"] = "kural"   # yeni ekran metniyle eşleşen anlatım yazılamadı → son kapı taslağa alır
+                hazir = {**hazir, "anlatim": anlatim_plan, "aciklama": aciklama_plan, "anlatim_kaynagi": s["anlatim_kaynagi"]}
+                parcalar = None   # kalıp metnin hazır sesi kullanılmaz
+                log(f"{kod}: plan kalıp metindi → ekran: {s.get('metin_kaynagi')}, anlatım: {s.get('anlatim_kaynagi')}")
+                return _uret_bir(kod, m, tarayici, klasor, s, aciklama_plan, s.get("metin_kaynagi", "plan"), anlatim_plan,
+                                 hazir_parcalar=None)
             parcalar = plan.hazir_ses(hazir, klasor)
             log(f"{kod}: {'önceden hazırlanmış ve denetlenmiş ses kullanılıyor' if parcalar else 'hazır ses yok; ses şimdi üretilecek'}")
             return _uret_bir(kod, m, tarayici, klasor, s, hazir["aciklama"], s.get("metin_kaynagi", "plan"), hazir.get("anlatim"),
@@ -299,9 +333,13 @@ def gunluk(kod: str, zorla: bool = False) -> dict:
                 tarayici.close()
     except SesYok as e:
         inceleme = str(e).startswith("İNCELEME")
-        kayit = {"tarih": tarih, "tur": "reels", "durum": "inceleme" if inceleme else "ertelendi", "hata": str(e)[:300], "format": "?",
-                 "anahtar": "", "not_": ("açılış kesik ve güvenli tam cümle kurulamadı; hiçbir platforma paylaşılmadı, insan incelemesi bekliyor"
-                                         if inceleme else "geçerli anlatım sesi yok; bu çalıştırmada hiçbir platforma paylaşılmadı, sonraki çalıştırmada yeniden denenir")}
+        taslak = str(e).startswith("TASLAK")
+        kayit = {"tarih": tarih, "tur": "reels", "durum": "inceleme" if inceleme else ("taslak" if taslak else "ertelendi"),
+                 "hata": str(e)[:300], "format": "?", "anahtar": "",
+                 "not_": ("açılış kesik ve güvenli tam cümle kurulamadı; hiçbir platforma paylaşılmadı, insan incelemesi bekliyor" if inceleme
+                          else "kalıp metin otomatik yayınlanmaz (P0 kuralı); hiçbir platforma paylaşılmadı, onaylı içerik bankası boş — "
+                               "sonraki çalıştırmada yapay zekâyla yeniden denenir" if taslak
+                          else "geçerli anlatım sesi yok; bu çalıştırmada hiçbir platforma paylaşılmadı, sonraki çalıştırmada yeniden denenir")}
         gecmis_guncelle(kod, kayit)
         log(f"{kod}: ertelendi — {e}")
         return kayit

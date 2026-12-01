@@ -52,7 +52,7 @@
    "instagram_hikaye": "http-ig-hikaye:18003175131009948"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T19:36:10.093019+03:00",
+  "olcum_zamani": "2026-12-01T19:36:06.006233+03:00",
   "skor": 1.467
  },
  {
@@ -94,7 +94,7 @@
    "facebook_hikaye": "http-fb-hikaye:1469523085269527"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T19:36:12.590015+03:00",
+  "olcum_zamani": "2026-12-01T19:36:07.813601+03:00",
   "skor": 0.983
  },
  {
@@ -131,7 +131,7 @@
    "instagram_hikaye": "http-ig-hikaye:18143102047628327"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T19:36:14.934767+03:00",
+  "olcum_zamani": "2026-12-01T19:36:09.559320+03:00",
   "skor": 1.571
  },
  {
@@ -174,7 +174,7 @@
    "instagram_hikaye": "http-ig-hikaye:18444720511183999"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T19:36:17.176792+03:00",
+  "olcum_zamani": "2026-12-01T19:36:11.227566+03:00",
   "skor": 0.984
  },
  {
@@ -212,7 +212,7 @@
    "instagram_hikaye": "http-ig-hikaye:18111033908195119"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T19:36:19.346507+03:00",
+  "olcum_zamani": "2026-12-01T19:36:12.832514+03:00",
   "skor": 0.463
  },
  {
@@ -248,7 +248,7 @@
    "instagram_hikaye": "http-ig-hikaye:18141581638654166"
   },
   "olcum": {},
-  "olcum_zamani": "2026-11-30T19:36:21.502702+03:00"
+  "olcum_zamani": "2026-12-01T19:36:14.403498+03:00"
  },
  {
   "tarih": "2026-11-29",
@@ -281,7 +281,9 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgVTAsZR7tu/",
    "instagram_hikaye": "http-ig-hikaye:18045899564683510"
-  }
+  },
+  "olcum": {},
+  "olcum_zamani": "2026-12-01T19:36:16.062892+03:00"
  },
  {
   "tarih": "2026-11-30",
@@ -314,5 +316,43 @@
    "instagram_hikaye": "atlandı"
   },
   "ig_tekrar": 2
+ },
+ {
+  "tarih": "2026-12-01",
+  "tur": "reels",
+  "format": "model_vitrin",
+  "anahtar": "kategori:yeni-sezon-davetiyeler:2026-12-01",
+  "ek_anahtarlar": [
+   "urun:29169",
+   "urun:29110",
+   "urun:29832",
+   "urun:29137"
+  ],
+  "konu": "Yeni sezon davetiye modelleri",
+  "baslik": "Misafirleriniz düğününüzü önce zarfta görür.",
+  "metin_kaynagi": "panel",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-01/davetiyeler",
+  "anlatim": [
+   "Misafirleriniz düğününüzü önce zarfta görür.",
+   "Beyaz zarf, gold yaldız: sade ve zarif.",
+   "Siyah zarfta gold yaldız daha iddialı durur.",
+   "Lacivert mi, beyaz mı, siyah mı? Numarasını yorumlara yazın.",
+   "Basılı davetiyeye dijital davetiye hediye, modeller profilde."
+  ],
+  "ses_kaynagi": "gemini",
+  "aciklama": "Misafirleriniz düğününüzü önce zarfta görür.\n\nYeni sezonda 34 model var: lacivert zarfa gümüş yaldız, beyaz ya da siyah zarfa gold yaldız. Hepsine isim ve tarih basılıyor.\n\nBasılı davetiyede fiyat adede göre (100 ile 1000 arası) teklifle belirleniyor. Basılı davetiye alana 650 TL + KDV değerindeki dijital davetiye hediye.\n\nSizin favoriniz hangisi? Numarasını yorumlara yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nişandavetiyesi #davetiyemodelleri #gelinadayı",
+  "video_yedek": "2026-12-01-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-davetiyeler.jpg?v=y",
+  "hata": "17841475283861613/media: (#10) Requires instagram_content_publish permission to manage the object",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/4799053777044918",
+   "facebook_hikaye": "http-fb-hikaye:2411748512909411",
+   "youtube": "https://youtube.com/shorts/iY0zIvGX36o",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "HATA: 17841475283861613/media: (#10) Requires instagram_content_publish permission to manage the object",
+   "instagram_hikaye": "atlandı"
+  },
+  "ig_tekrar": 1
  }
 ]

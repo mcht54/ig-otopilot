@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8737
   },
-  "olcum_zamani": "2026-11-30T13:06:07.379337+03:00",
-  "skor": 1.181
+  "olcum_zamani": "2026-12-01T13:06:54.657317+03:00",
+  "skor": 1.422
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 2314
   },
-  "olcum_zamani": "2026-11-30T13:06:07.662328+03:00",
-  "skor": 5.89
+  "olcum_zamani": "2026-12-01T13:06:54.986429+03:00",
+  "skor": 5.75
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3411
   },
-  "olcum_zamani": "2026-11-30T13:06:07.992297+03:00",
-  "skor": 1.163
+  "olcum_zamani": "2026-12-01T13:06:55.317890+03:00",
+  "skor": 1.375
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6397
   },
-  "olcum_zamani": "2026-11-30T13:06:08.255117+03:00",
-  "skor": 0.368
+  "olcum_zamani": "2026-12-01T13:06:55.679830+03:00",
+  "skor": 0.35
  },
  {
   "tarih": "2026-11-27",
@@ -237,8 +237,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 51416
   },
-  "olcum_zamani": "2026-11-30T13:06:08.542041+03:00",
-  "skor": 1.181
+  "olcum_zamani": "2026-12-01T13:06:56.061919+03:00",
+  "skor": 1.422
  },
  {
   "tarih": "2026-11-28",
@@ -274,17 +274,17 @@
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
   "olcum": {
-   "reach": 101,
-   "views": 118,
+   "reach": 102,
+   "views": 119,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 3049
+   "ig_reels_avg_watch_time": 3024
   },
-  "olcum_zamani": "2026-11-30T13:06:08.838623+03:00",
-  "skor": 5.631
+  "olcum_zamani": "2026-12-01T13:06:56.328364+03:00",
+  "skor": 5.529
  },
  {
   "tarih": "2026-11-29",
@@ -318,7 +318,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgUlQTOsU7E/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 184,
+   "views": 207,
+   "likes": 2,
+   "comments": 0,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 87892
+  },
+  "olcum_zamani": "2026-12-01T13:06:56.689467+03:00",
+  "skor": 9.485
  },
  {
   "tarih": "2026-11-30",
@@ -351,6 +363,40 @@
    "youtube": "https://youtube.com/shorts/IH_E8Xqisa0",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgXKO0jpxAt/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-01",
+  "tur": "reels",
+  "format": "sektor_ipucu",
+  "anahtar": "sektor:saglik",
+  "ek_anahtarlar": [],
+  "konu": "Sağlık kuruluşları ve muayenehaneler internette nasıl görünüyor?",
+  "baslik": "Haritadaki telefonunuz sitenizle aynı mı?",
+  "metin_kaynagi": "panel",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-01/markakarnem",
+  "anlatim": [
+   "Haritadaki telefonunuz sitenizle aynı mı?",
+   "Hasta önce kategoriye, adrese, telefona ve çalışma saatine bakar.",
+   "Bilgiler birbirini tutmazsa hasta yanlış numarayı arayabilir.",
+   "Elli iki kontrollü ücretsiz karnenizi çıkarın."
+  ],
+  "ses_kaynagi": "gemini",
+  "aciklama": "Haritadaki telefonunuz sitenizle aynı mı?\n\nMuayenehane ya da klinik arayan hasta önce Google'daki kategoriye, adrese, telefona ve çalışma saatlerine bakar. Web sitesindeki numara profildekiyle tutmazsa yanlış numara aranabilir.\n\nMarkaKarnem web sitenizi, SEO'nuzu, Google İşletme Profilinizi ve Instagram'ınızı 52 kontrolle ücretsiz inceler.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#muayenehane #klinik #googleişletmeprofili #seo #sakarya",
+  "video_yedek": "2026-12-01-markakarnem-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-markakarnem.jpg?v=y",
+  "medya_id": "17949225450362936",
+  "link": "https://www.instagram.com/reel/DgZu1Ntgogb/",
+  "yayin_zamani": "2026-12-01T13:10:03.586068+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1516023820386943",
+   "facebook_hikaye": "http-fb-hikaye:1148614014593795",
+   "youtube": "https://youtube.com/shorts/jVArAv8eLco",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgZu1Ntgogb/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }

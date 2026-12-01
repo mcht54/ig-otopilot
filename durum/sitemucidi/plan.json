@@ -1,102 +1,4 @@
 {
- "2026-11-30": {
-  "id": "2026-11-30-sitemucidi",
-  "gun": "2026-11-30",
-  "kod": "sitemucidi",
-  "format": "ozellik",
-  "konu": "Site Mucidi özelliği: Harita",
-  "anahtar": "ozellik:map",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "ozellik:map",
-   "konu": "Site Mucidi özelliği: Harita",
-   "anahtar_kelime": "web sitesi özellikleri",
-   "olgular": [
-    "Özellik: Harita — İletişim bölümünde adresinizi gösteren harita",
-    "Esnafın derdi: Müşteri dükkânınızı ararken kaybolmasın",
-    "Örnek tema: Algoritma (Teknoloji ve yazılım, BT hizmetleri)",
-    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-teknoloji-yazilim-prestij.png",
-     "etiket": "Harita",
-     "baslik": "Müşteri dükkânınızı ararken kaybolmasın",
-     "alt": "Sitenize Harita ekleyin."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/teknoloji-yazilim-prestij/onizleme",
-     "kaydir": true,
-     "sure": 7,
-     "kaydir_px": 3600,
-     "ust_yazi": "Harita: tek tıkla açılır"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-teknoloji-yazilim-prestij.png",
-     "etiket": "Nasıl açılır?",
-     "baslik": "Harita 3 adımda",
-     "maddeler": [
-      "Temanızı seçin",
-      "Özellikler sekmesinden açın",
-      "Önizlemede hemen görün"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Siz de deneyin",
-     "alt": "Site oluşturmak ücretsiz, 7 gün deneme."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-teknoloji-yazilim-prestij.png",
-    "etiket": "İpucu",
-    "baslik": "Müşteri dükkânınızı ararken kaybolmasın",
-    "alt": "Çözüm: Harita"
-   },
-   "format": "ozellik",
-   "tam_maddeler": [
-    "Temanızı seçin",
-    "Özellikler sekmesinden açın",
-    "Önizlemede hemen görün"
-   ],
-   "tohum": "sitemucidi:2026-11-30",
-   "denenen_formatlar": [
-    "ozellik",
-    "sektor_demo",
-    "yz_arama",
-    "tema_paket"
-   ],
-   "metin_kaynagi": "kural"
-  },
-  "aciklama": "Müşteri dükkânınızı ararken kaybolmasın\nSitenize Harita ekleyin.\n\nHarita 3 adımda\n✔️ Temanızı seçin\n✔️ Özellikler sekmesinden açın\n✔️ Önizlemede hemen görün\n\nWeb sitesi özellikleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #esnaf #googledaçıkmak #dijitalpazarlama",
-  "anlatim": [
-   "Müşteri dükkânınızı ararken kaybolmasın! Sitenize Harita ekleyin!",
-   "Şimdi gerçek ekranda bakalım: Harita: tek tıkla açılır.",
-   "Harita üç adımda: Temanızı seçin, Özellikler sekmesinden açın.",
-   "Siz de deneyin. Profildeki linkten ücretsiz dene!"
-  ],
-  "anlatim_kaynagi": "kural",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-30-sitemucidi.jpg?v=0fea5b4a",
-  "olusturma": "2026-11-24T04:15:41+03:00",
-  "ses": "0a4b47fe7e",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-01": {
   "id": "2026-12-01-sitemucidi",
   "gun": "2026-12-01",
@@ -124,7 +26,7 @@
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/kapak-ivme.png",
      "etiket": "Yapay zekâ",
-     "baslik": "Siteniz yoksa yapay zekâ sizi önermez",
+     "baslik": "Yapay zekâya sorulan soruda adınız geçiyor mu?",
      "alt": "“Serdivan'da düğün salonu tavsiye eder misin?”"
     },
     {
@@ -152,7 +54,7 @@
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sitesi olmayan önerilmez",
+     "baslik": "Okunacak bir siteniz olsun",
      "alt": "3 dakikada ücretsiz oluşturun, 7 gün deneyin."
     }
    ],
@@ -176,16 +78,17 @@
     "ozellik",
     "tema_paket"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "panel",
+   "anlatim_kaynagi": "panel"
   },
-  "aciklama": "Siteniz yoksa yapay zekâ sizi önermez\n“Serdivan'da düğün salonu tavsiye eder misin?”\n\nCevabı buralardan derler\n✔️ İşletmenin web sitesi\n✔️ Google İşletme profili ve yorumlar\n✔️ Net yazılmış hizmet, adres ve telefon\n\nYapay zekâda görünmek arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #küçükişletme #googledaçıkmak #yapayzeka",
+  "aciklama": "Yapay zekâya sorulan soruda adınız geçiyor mu?\n\n\"Serdivan'da düğün salonu tavsiye eder misin?\" diye soran biri ChatGPT ya da Gemini'den bir cevap alıyor. O cevap web sitelerinden, Google İşletme profillerinden ve yorumlardan derleniyor.\n\nHizmetiniz, adresiniz, telefonunuz ve sık sorulan sorular sitede net yazılıysa yapay zekâ sizi okuyabilir.\n\nSite Mucidi ile sitenizi 3 dakikada kurun; oluşturmak ücretsiz, kaydedince 7 gün deneyin.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #yapayzeka #küçükişletme #sakarya #esnaf",
   "anlatim": [
-   "Siteniz yoksa yapay zekâ sizi önermez! “Serdivan'da düğün salonu tavsiye eder misin?”!",
-   "Cevabı buralardan derler: İşletmenin web sitesi, Google İşletme profili ve yorumlar.",
-   "Şimdi gerçek ekranda bakalım: Hizmet, adres, SSS: düzenli ve okunur.",
-   "Sitesi olmayan önerilmez. Profildeki linkten ücretsiz dene!"
+   "Yapay zekâya sorulan soruda adınız geçiyor mu?",
+   "Cevabı web sitenizden, Google profilinizden ve yorumlarınızdan topluyor.",
+   "Hizmet, adres ve sık sorulanlar sitede net olursa sizi okuyabilir.",
+   "Sitenizi üç dakikada kurun, yedi gün ücretsiz deneyin."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "panel",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
@@ -193,7 +96,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-sitemucidi.jpg?v=fcceb291",
   "olusturma": "2026-11-24T04:16:22+03:00",
   "ses": "5ecb8a81a4",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "elle_duzenleme": "2026-12-01 Claude: kalıp metin yerine elle yazıldı (kullanıcı onayı, A seçeneği)"
  },
  "2026-12-02": {
   "id": "2026-12-02-sitemucidi",
@@ -1155,6 +1059,118 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-sitemucidi.jpg?v=0cc267f4",
   "olusturma": "2026-11-30T02:19:46+03:00",
   "ses": "0997a55970",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-08": {
+  "id": "2026-12-08-sitemucidi",
+  "gun": "2026-12-08",
+  "kod": "sitemucidi",
+  "format": "yz_arama",
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "anahtar": "yz:0",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "yz:0",
+   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+   "anahtar_kelime": "yapay zekâda görünmek",
+   "olgular": [
+    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
+    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
+    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
+    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
+    "Örnek soru: Sakarya'da güvenilir bir oto servis önerir misin?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-poliklinik.png",
+     "etiket": "AI Aramaları",
+     "baslik": "Müşteriniz yapay zekâya sizi sorsa ne cevap alır?",
+     "alt": "“Sakarya'da güvenilir bir oto servis önerir misin?”"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.2,
+     "gorsel": "file://{{KLASOR}}/kapak-poliklinik.png",
+     "etiket": "Yapay zekâ neye bakar?",
+     "baslik": "Asistanlar cevabı bu kaynaklardan toplar",
+     "maddeler": [
+      "Net yazılmış web sitesi ve SSS bölümü",
+      "Google İşletme profili ve müşteri yorumları",
+      "Açık adres, telefon ve hizmet detayları"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/poliklinik/onizleme",
+     "kaydir": true,
+     "sure": 6.5,
+     "kaydir_px": 3000,
+     "ust_yazi": "SSS ve yerel veriler düzenli okunmalı"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Web siteniz yoksa yapay zekâ sizi önermez",
+     "alt": "Ücretsiz oluşturup 7 gün boyunca deneyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-poliklinik.png",
+    "etiket": "Merak Ettiniz Mi?",
+    "baslik": "Müşteriniz yapay zekâya dükkânınızı sorsa?",
+    "alt": "Sitesi olmayan işletmeler cevabın dışında kalıyor."
+   },
+   "format": "yz_arama",
+   "tam_maddeler": [
+    "İşletmenin web sitesi",
+    "Google İşletme profili ve yorumlar",
+    "Net yazılmış hizmet, adres ve telefon"
+   ],
+   "tohum": "sitemucidi:2026-12-08",
+   "denenen_formatlar": [
+    "yz_arama",
+    "tema_paket",
+    "ozellik",
+    "sektor_demo"
+   ],
+   "editor": {
+    "puan": 8.6,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 8,
+     "cta": 8,
+     "hata": 10,
+     "ozgunluk": 8
+    },
+    "notlar": "Taslak hesabın performans derslerine uygun şekilde güçlü bir soru kancasıyla açılıyor. Soru kancası izleyiciyi durduracak nitelikte, sayı karmaşası içermiyor ve olgularla tam örtüşüyor. Herhangi bir dil veya anlam hatası bulunmuyor."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yapay zekâda görünmek için işletmenizin web sitesi hazır mı? 🤖\n\nArtık insanlar ChatGPT ve Gemini gibi asistanlara işletme soruyor.\nBu sistemler bilgileri web sitelerinden ve yorumlardan derler.\nNet SSS ve verisi olan siteler yapay zekâ tarafından kolay okunur. 📌\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzeka #websitesi #sakarya #esnaf #googledaçıkmak",
+  "anlatim": [
+   "Müşterileriniz artık sizi yapay zekâya sorduğunda ne cevap alıyor?",
+   "ChatGPT ve Gemini öneri sunarken web sitenizdeki adres ve hizmet detaylarına bakar.",
+   "Gelişmiş SEO paketiyle bilgilerinizi yapay zekânın rahatça okuyacağı hale getirin.",
+   "Sitenizi hemen profildeki linkten ücretsiz deneyin!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-sitemucidi.jpg?v=791bb88d",
+  "olusturma": "2026-12-01T04:09:58+03:00",
+  "ses": "89b1530a70",
   "ses_kaynagi": "gemini"
  }
 }

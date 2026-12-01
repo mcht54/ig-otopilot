@@ -1,7 +1,7 @@
 {
  "hesaplar": {
   "mchttasarim": {
-   "instagram": false,
+   "instagram": true,
    "instagram_deneme": true,
    "instagram_hikaye": true,
    "facebook": true,
@@ -102,5 +102,5 @@
    "whatsapp": true
   }
  },
- "zaman": "2026-11-30T17:58:39+03:00"
+ "zaman": "2026-12-01T18:54:30+03:00"
 }
