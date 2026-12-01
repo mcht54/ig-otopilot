@@ -30,6 +30,17 @@ p.alt { font-weight: 500; font-size: 16px; line-height: 1.4; opacity: .92; text-
 @keyframes buyu { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
 @keyframes kb { from { transform: scale(1); } to { transform: scale(1.09); } }
 @keyframes cikis { to { opacity: 0; } }
+/* P0 2026-12-01: ilk sahnede kanca 0. karede tam görünür (giriş animasyonu yok). Yazı yerinde kalır ama sahne durağan değil:
+   zemin rengi kayar, yazı bloğu yavaşça yaklaşır, etiket nabız atar, telefon süzülür. */
+.ilk .gir, .ilk .sol, .ilk .buyu { animation: none !important; opacity: 1 !important; }
+.ilk .renkli { animation: renkkay var(--sure) ease-in-out both; }
+.ilk .guvenli { transform-origin: 0% 100%; animation: yaklas var(--sure) linear both; }
+.ilk .etiket { animation: ilknabiz 1.1s ease-in-out infinite !important; opacity: 1 !important; }
+.ilk .telefon { animation: suzul 2.4s ease-in-out infinite !important; opacity: 1 !important; }
+@keyframes ilknabiz { 0%,100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+@keyframes renkkay { from { transform: scale(1); } to { transform: scale(1.18) translateY(-3%); } }
+@keyframes yaklas { from { transform: scale(1); } to { transform: scale(1.03); } }
+@keyframes suzul { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 .madde { display: flex; gap: 12px; align-items: flex-start; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(6px); border-radius: 16px; padding: 13px 14px; font-weight: 600; font-size: 16px; line-height: 1.3; }
 .madde b { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--vurgu); color: var(--koyu); font-weight: 900; font-size: 14px; }
 .izgara { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -69,6 +80,7 @@ const gecik = (el, s) => { el.style.animationDelay = s + "s"; return el; };
 const yap = (html) => { const d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstChild; };
 const kok = document.getElementById("kok");
 const sahne = yap('<div class="sahne"></div>'); kok.appendChild(sahne);
+if (S.ilk) sahne.classList.add("ilk");
 const zemin = (url, bulanik) => url ? sahne.appendChild(yap(`<div class="zemin ${bulanik ? "bulanik" : ""}" style="background-image:url('${url}')"></div>`)) : sahne.appendChild(yap('<div class="renkli"></div>'));
 const g = () => sahne.appendChild(yap('<div class="guvenli"></div>'));
 
