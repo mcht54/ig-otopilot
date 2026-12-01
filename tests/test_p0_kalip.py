@@ -66,3 +66,12 @@ def test_son_kapi_kalip_metin_filme_gecmez(ortam, monkeypatch):
         calistir._uret_bir("sgb", beyin.guncel_marka("sgb"), None, tmp, oge["senaryo"], "x", "kural",
                            ["a"] * len(oge["senaryo"]["sahneler"]), hazir_parcalar=None)
     assert film == []
+
+
+def test_iyi_anlatim_bosuna_yeniden_yazilmaz(ortam, monkeypatch):
+    film, tmp = ortam
+    monkeypatch.setattr(beyin, "parlat", lambda s, m, kod, rnd: (s, "kural", "kural"))   # ekran yeniden yazılamadı
+    from otopilot import ses
+    monkeypatch.setattr(ses, "anlatim_yaz", lambda *a, **k: pytest.fail("gemini anlatımı yeniden yazılmamalı"))
+    with pytest.raises(calistir.SesYok, match="^TASLAK"):   # ekran kalıp kaldığı için yine taslak
+        calistir.uret("sgb", None, tmp, _hazir("sgb", metin="kural", anlatim="gemini"))

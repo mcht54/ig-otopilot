@@ -167,17 +167,21 @@ def uret(kod: str, tarayici, klasor: Path, hazir: dict | None = None) -> dict:
             aciklama_plan, anlatim_plan = hazir["aciklama"], hazir.get("anlatim")
             if s.get("metin_kaynagi") == "kural" or s.get("anlatim_kaynagi") == "kural":
                 # P0 2026-12-01: plan kota doluyken kalıp metinle kurulmuştu → yayın anında Gemini→Groq ile yeniden yaz
+                ekran_degisti = False
                 if s.get("metin_kaynagi") == "kural":
                     s2, ac2, k2 = beyin.parlat(s, m, kod, random.Random(s["tohum"]))
                     if k2 != "kural" and not beyin.metin_denetle(s2, ac2, m):
-                        s, aciklama_plan = s2, ac2
+                        s, aciklama_plan, ekran_degisti = s2, ac2, True
                         s["metin_kaynagi"] = k2
                         log(f"{kod}: kalıp ekran metni yayın anında yeniden yazıldı ({k2})")
-                from . import ses as _ses
-                an2, ak2 = _ses.anlatim_yaz(s, m)
-                if ak2 != "kural":
-                    anlatim_plan, s["anlatim_kaynagi"] = an2, ak2
-                    log(f"{kod}: kalıp anlatım yayın anında yeniden yazıldı ({ak2})")
+                if s.get("anlatim_kaynagi") == "kural" or ekran_degisti:   # iyi (gemini/groq) anlatım boşuna yeniden yazılmaz
+                    from . import ses as _ses
+                    an2, ak2 = _ses.anlatim_yaz(s, m)
+                    if ak2 != "kural":
+                        anlatim_plan, s["anlatim_kaynagi"] = an2, ak2
+                        log(f"{kod}: anlatım yayın anında yeniden yazıldı ({ak2})")
+                    elif ekran_degisti:
+                        s["anlatim_kaynagi"] = "kural"   # yeni ekran metniyle eşleşen anlatım yazılamadı → son kapı taslağa alır
                 hazir = {**hazir, "anlatim": anlatim_plan, "aciklama": aciklama_plan, "anlatim_kaynagi": s["anlatim_kaynagi"]}
                 parcalar = None   # kalıp metnin hazır sesi kullanılmaz
                 log(f"{kod}: plan kalıp metindi → ekran: {s.get('metin_kaynagi')}, anlatım: {s.get('anlatim_kaynagi')}")
