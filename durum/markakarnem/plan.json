@@ -1,110 +1,4 @@
 {
- "2026-11-30": {
-  "id": "2026-11-30-markakarnem",
-  "gun": "2026-11-30",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz 3 Adım",
-  "anahtar": "soru:internetten-nasil-musteri-bulurum",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:internetten-nasil-musteri-bulurum",
-   "konu": "İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz 3 Adım",
-   "anahtar_kelime": "i̇nternetten nasıl müşteri bulurum",
-   "olgular": [
-    "Sayfa: İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz 3 Adım",
-    "Özet: İnternetten müşteri bulmaya bugün başlamak için üç adım: aranınca bulunur olun, güven verin, ölçün. Kısa ve uygulanabilir cevap.",
-    "Kısa cevap: İnternetten müşteri bulmaya bugün başlamak için üç şey yapın: Google İşletme Profilinizi eksiksiz hale getirerek aranınca bulunur olun, web sitenizde ya da profilinizde ne yaptığınızı, fiyatın neye göre değiştiğini ve nasıl ulaşılacağını açıkça yazın, ve her yeni müşteriye sizi nereden bulduğunu sor",
-    "Önce şunu bilin: Müşteri ihtiyacı olunca arar: İnsanların büyük kısmı bir ihtiyaç doğduğunda arama yapar. Su kaçağı olan kişi tesisatçı arar. Saçını kestirmek isteyen kişi çevresindeki kuaförlere bakar. Bu yüzden amaç herkese kendinizi göstermek değil, ihtiyacı olan kişinin karşısına çıkmaktır. Bunun için en sağlam başlangıç noktası arama sonuçl",
-    "Aranınca bulunur olun: Google İşletme Profili ücretsizdir ve yerel işletmeler için en doğrudan görünürlük aracıdır. Profiliniz eksiksizse \"yakınımdaki …\" gibi aramalarda görünme şansınız artar. Bunun bir garantisi yoktur, ama eksik bir profille bu şansı baştan azaltmış olursunuz. Profilinizde şunların dolu ve doğru olduğu",
-    "Güven verin: Arayan kişi genellikle birkaç işletmeye bakıp karar verir. Fiyatı ya da konumu benzer iki işletme arasında seçimi çoğu zaman güven belirler. Güveni artıran şeyler şunlardır: Gerçek fotoğraflar: Gerçek bir ortam ve gerçek işler, \"burası gerçekten var\" hissi verir. Gerçek yorumlar: Memnun müşterinizde",
-    "Fiyatı nasıl anlatmalısınız?: Her işletme net fiyat veremeyebilir. Bu normaldir. Ama \"fiyat için arayın\" demek yerine fiyatın neye göre değiştiğini yazabilirsiniz. Bir örnek düşünelim: bir boya badana ustası olarak ücretin odanın büyüklüğüne, duvarın durumuna ve kullanılacak boyaya göre değiştiğini yazarsanız, müşteri ne bilgi v",
-    "Ulaşmayı kolaylaştırın: Telefon numaranız, mesaj yoluyla ulaşma seçeneğiniz ve adresiniz kolay bulunmalı. Müşteri size ulaşmak için uğraşıyorsa büyük ihtimalle bir sonraki işletmeye geçer. Mesajlara mümkün olduğunca çabuk yanıt vermek de fark yaratır.",
-    "Ölçün: İnternette birçok kanal var: arama sonuçları, sosyal medya, web sitesi, reklam. Hepsine aynı anda yetişmek zordur. Hangisine zaman ayıracağınızı tahmin etmek yerine veriyle görmek daha doğrudur. Bunun en basit ve güvenilir yolu şudur: her yeni müşteriye \"Bizi nereden buldunuz?\" diye sorun. Telefonda"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Soru-cevap",
-     "baslik": "İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz…",
-     "alt": "İnternetten müşteri bulmaya bugün başlamak için üç şey yapın: Google İşletme…"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
-     "maddeler": [
-      "Önce şunu bilin: Müşteri ihtiyacı olunca arar",
-      "Aranınca bulunur olun",
-      "Güven verin",
-      "Fiyatı nasıl anlatmalısınız?"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sorular/internetten-nasil-musteri-bulurum",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Soru-cevap",
-    "baslik": "İnternetten Nasıl Müşteri Bulurum? Bugün…",
-    "alt": "Cevap profildeki videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Önce şunu bilin: Müşteri ihtiyacı olunca arar",
-    "Aranınca bulunur olun",
-    "Güven verin",
-    "Fiyatı nasıl anlatmalısınız?"
-   ],
-   "tohum": "markakarnem:2026-11-30",
-   "denenen_formatlar": [
-    "soru_cevap",
-    "yerel_karne",
-    "sektor_ipucu",
-    "ornek_rapor",
-    "arac_demo"
-   ],
-   "metin_kaynagi": "kural"
-  },
-  "aciklama": "İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz…\nİnternetten müşteri bulmaya bugün başlamak için üç şey yapın: Google İşletme…\n\nBilmeniz gerekenler\n✔️ Önce şunu bilin: Müşteri ihtiyacı olunca arar\n✔️ Aranınca bulunur olun\n✔️ Güven verin\n✔️ Fiyatı nasıl anlatmalısınız?\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #küçükişletme #sakarya #googleharitalar",
-  "anlatim": [
-   "İnternetten müşteri bulmak için saatler harcamanıza gerek yok; bugün başlayabileceğiniz üç adım var!",
-   "Google profilinizi eksiksiz açın, hizmetinizi ve fiyatınızı netleştirip güven verin, gelen müşteriye nereden bulduğunu sorun.",
-   "Aramalarda görünmenizi sağlayacak bu pratik rehberin tüm ayrıntıları sitemizde sizi bekliyor.",
-   "Kendi işletmenizin durumunu görmek için ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-30-markakarnem.jpg?v=f9913797",
-  "olusturma": "2026-11-24T04:15:09+03:00",
-  "ses": "40e266d6e3",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-01": {
   "id": "2026-12-01-markakarnem",
   "gun": "2026-12-01",
@@ -933,6 +827,112 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-markakarnem.jpg?v=0c0de423",
   "olusturma": "2026-11-30T01:52:15+03:00",
   "ses": "5f79461129",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-08": {
+  "id": "2026-12-08-markakarnem",
+  "gun": "2026-12-08",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
+  "anahtar": "sektor:oto-servis-lastik",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:oto-servis-lastik",
+   "konu": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
+   "anahtar_kelime": "oto servis ve lastik işletmeleri internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
+    "Özet: Oto servis, lastikçi ve bakım işletmenizin Google Haritalar, web sitesi ve iletişim yollarının nasıl göründüğünü ücretsiz analiz edin.",
+    "Müşteri sizi nasıl buluyor?: Oto Servis & Lastik için tipik dijital karar süreci. Oto servis ve lastik ihtiyacı iki şekilde doğar: planlı bakım ve mevsimsel lastik değişimi ya da yolda kalan bir aracın acil ihtiyacı. İki durumda da sürücü genellikle yakın bir işletmeyi haritada arar, çalışma saatlerine ve yorumlara bakar, rande",
+    "Üç kanal, tek görünüm: Oto servis ve lastik işletmeleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori (oto servis, lastikçi vb.), telefon, çalışma saatleri ve konum; atölye fotoğrafları ve güncel yorumlar sürücünün kararını etkiler. Randevu için WhatsApp · Hafta içi 08:30–19:00",
+    "Instagram Sosyal vitrin: Instagram ikincil bir kanaldır; kullanılıyorsa yapılan işler, mevsimsel duyurular ve iletişim yönlendirmesi faydalı olabilir.",
+    "Web sitesi Dijital merkez: Web sitesi hizmet listesini, çalışılan markaları, adresi ve randevu ya da iletişim yolunu sunar. Mobilde tıkla-ara ve WhatsApp bağlantısı, yolda olan sürücü için en pratik yoldur. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontroller skoru düşürmez; r",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Oto servis ve lastik işletmeleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Sektörünüze özel",
+     "baslik": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
+     "alt": "Cevabı 15 saniyede"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kısaca",
+     "baslik": "Bilmeniz gerekenler",
+     "maddeler": [
+      "Müşteri sizi nasıl buluyor?",
+      "Üç kanal, tek görünüm",
+      "Google görünürlüğü Google İşletme Profili",
+      "Instagram Sosyal vitrin"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/oto-servis-lastik",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Tamamı sitede, ücretsiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sizin durumunuz ne?",
+     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Sektörünüze özel",
+    "baslik": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
+    "alt": "Cevap profildeki videoda"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-08",
+   "denenen_formatlar": [
+    "sektor_ipucu",
+    "arac_demo",
+    "soru_cevap",
+    "yerel_karne",
+    "ornek_rapor"
+   ],
+   "metin_kaynagi": "kural"
+  },
+  "aciklama": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?\nCevabı 15 saniyede\n\nBilmeniz gerekenler\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #yerelseo #esnaf",
+  "anlatim": [
+   "Yolda kalan ya da lastik değiştirecek sürücüler ilk olarak Haritalar profilinize bakıyor.",
+   "Doğru kategori, güncel çalışma saatleri ve mobilde tek tıkla arama seçeneği hayati önem taşıyor.",
+   "İşletmenizin web sitesi, Google ve sosyal medya görünürlüğünü tek ekranda kolayca inceleyin.",
+   "elli iki kontrollü ücretsiz dijital karnenizi profildeki linkten hemen çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-markakarnem.jpg?v=42ed3555",
+  "olusturma": "2026-12-01T04:05:16+03:00",
+  "ses": "7a8b422086",
   "ses_kaynagi": "gemini"
  }
 }

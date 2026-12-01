@@ -1,121 +1,4 @@
 {
- "2026-11-30": {
-  "id": "2026-11-30-davetiyeler",
-  "gun": "2026-11-30",
-  "kod": "davetiyeler",
-  "format": "dijital_davetiye",
-  "konu": "Dijital davetiye modeli: Sunnet Cini",
-  "anahtar": "dijital:ornek-sunnet-cini",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "dijital:ornek-sunnet-cini",
-   "konu": "Dijital davetiye modeli: Sunnet Cini",
-   "anahtar_kelime": "dijital davetiye",
-   "olgular": [
-    "Model: Sunnet Cini (sünnet)",
-    "Ürün açıklaması: Animasyonlu açılışlı, LCV’li, geri sayımlı ve haritalı dijital davetiye. Tek link ile WhatsApp’tan paylaşılır.",
-    "Fiyat: ₺650 (sitedeki fiyat)",
-    "Oluşturma 4 adım: model seç, bilgiler, müzik ve fotoğraf, katılım (LCV) ve kaydet.",
-    "Davetiye tek bağlantıyla WhatsApp'tan paylaşılır; misafir LCV ile katılımını bildirir.",
-    "Canlı örnek: https://www.davetiyeler.tr/d/ornek-sunnet-cini/"
-   ],
-   "sahneler": [
-    {
-     "tur": "sayfa",
-     "url": "https://www.davetiyeler.tr/d/ornek-sunnet-cini/",
-     "sure": 8.5,
-     "ust_yazi": "Sünnet davetiyeniz WhatsApp'ta böyle açılsın",
-     "eylemler": [
-      {
-       "t": 1.6,
-       "tikla": "davetiyeyi aç"
-      },
-      {
-       "t": 4.8,
-       "ust_yazi": "Animasyonlu açılış ve müzikli karşılama"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.davetiyeler.tr/d/ornek-sunnet-cini/",
-     "sure": 6.5,
-     "once_tikla": [
-      "atla"
-     ],
-     "once_js": [
-      "document.querySelectorAll('.__ust').forEach(e=>e.remove())"
-     ],
-     "kaydir": true,
-     "kaydir_px": 2400,
-     "kaydir_bas": 0.4,
-     "ust_yazi": "Harita, geri sayım ve LCV tek linkte"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.0,
-     "etiket": "4 adımda hazır",
-     "baslik": "Dijital sünnet davetiyesi nasıl hazırlanır?",
-     "maddeler": [
-      "Modelinizi seçin",
-      "Tarih, saat ve salon bilgisini yazın",
-      "Müzik ve fotoğraf ekleyin",
-      "LCV'yi belirleyip WhatsApp'tan paylaşın"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kargo beklemeden tek linkle anında paylaşın",
-     "alt": "Sunnet Cini dijital davetiye ₺650"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "kayit_url": "https://www.davetiyeler.tr/d/ornek-sunnet-cini/",
-    "etiket": "Sünnet Davetiyesi",
-    "baslik": "Sünnet davetiyeniz telefonda böyle açılsın",
-    "alt": "Canlı örneği profildeki linkten hemen inceleyin"
-   },
-   "format": "dijital_davetiye",
-   "tam_maddeler": [
-    "Modelinizi seçin",
-    "İsim, tarih ve mekânı yazın",
-    "Müzik ve fotoğraf ekleyin",
-    "Linki WhatsApp'tan gönderin"
-   ],
-   "tohum": "davetiyeler:2026-11-30",
-   "denenen_formatlar": [
-    "dijital_davetiye",
-    "model_vitrin",
-    "siparis_nasil",
-    "kampanya"
-   ],
-   "editor": {
-    "puan": null,
-    "uygulandi": false
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Sünnet için aradığınız dijital davetiye WhatsApp'ta hazır.\n\nSunnet Cini modeli animasyonlu açılışı, müziği, haritası ve geri sayımıyla misafirlerinizi karşılar.\nDavetliler LCV özelliğiyle katılım durumunu anında bildirir, liste takibi kolaylaşır.\n4 kolay adımda hazırlayıp sevdiklerinize hemen ulaştırabilirsiniz. ₺650.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#dijitaldavetiye #sünnetdavetiyesi #davetiye #davetiyemodelleri",
-  "anlatim": [
-   "Şimdi gerçek ekranda bakalım: Sünnet davetiyeniz WhatsApp'ta böyle açılsın!",
-   "Harita, geri sayım ve LCV tek linkte.",
-   "Dijital sünnet davetiyesi nasıl hazırlanır?: Modelinizi seçin, Tarih, saat ve salon bilgisini yazın.",
-   "Kargo beklemeden tek linkle anında paylaşın. Tüm modeller profildeki linkte!"
-  ],
-  "anlatim_kaynagi": "kural",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-11-30-davetiyeler.jpg?v=91e3d995",
-  "olusturma": "2026-11-24T04:14:18+03:00",
-  "ses": "4eee8b5c16",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-01": {
   "id": "2026-12-01-davetiyeler",
   "gun": "2026-12-01",
@@ -835,6 +718,119 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-davetiyeler.jpg?v=0dde341f",
   "olusturma": "2026-11-30T01:40:42+03:00",
   "ses": "45bf3de6e7",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-08": {
+  "id": "2026-12-08-davetiyeler",
+  "gun": "2026-12-08",
+  "kod": "davetiyeler",
+  "format": "dijital_davetiye",
+  "konu": "Dijital davetiye modeli: Kuru Cicek",
+  "anahtar": "dijital:ornek-kuru-cicek",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "dijital:ornek-kuru-cicek",
+   "konu": "Dijital davetiye modeli: Kuru Cicek",
+   "anahtar_kelime": "dijital davetiye",
+   "olgular": [
+    "Model: Kuru Cicek (düğün/nişan/kına)",
+    "Ürün açıklaması: Animasyonlu açılışlı, LCV’li, geri sayımlı ve haritalı dijital davetiye. Tek link ile WhatsApp’tan paylaşılır.",
+    "Fiyat: ₺650 (sitedeki fiyat)",
+    "Oluşturma 4 adım: model seç, bilgiler, müzik ve fotoğraf, katılım (LCV) ve kaydet.",
+    "Davetiye tek bağlantıyla WhatsApp'tan paylaşılır; misafir LCV ile katılımını bildirir.",
+    "Canlı örnek: https://www.davetiyeler.tr/d/ornek-kuru-cicek/"
+   ],
+   "sahneler": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.davetiyeler.tr/d/ornek-kuru-cicek/",
+     "sure": 8.5,
+     "ust_yazi": "Davetiyeniz WhatsApp'ta böyle açılır",
+     "eylemler": [
+      {
+       "t": 1.6,
+       "tikla": "davetiyeyi aç"
+      },
+      {
+       "t": 4.8,
+       "ust_yazi": "Animasyonlu açılış + müzik"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.davetiyeler.tr/d/ornek-kuru-cicek/",
+     "sure": 6.5,
+     "once_tikla": [
+      "atla"
+     ],
+     "once_js": [
+      "document.querySelectorAll('.__ust').forEach(e=>e.remove())"
+     ],
+     "kaydir": true,
+     "kaydir_px": 2400,
+     "kaydir_bas": 0.4,
+     "ust_yazi": "Geri sayım, harita, LCV tek linkte"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.0,
+     "etiket": "4 adımda hazır",
+     "baslik": "Dijital davetiye nasıl oluşturulur?",
+     "maddeler": [
+      "Modelinizi seçin",
+      "İsim, tarih ve mekânı yazın",
+      "Müzik ve fotoğraf ekleyin",
+      "Linki WhatsApp'tan gönderin"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kâğıt yok, kargo yok, bekleme yok",
+     "alt": "Dijital davetiye ₺650"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "kayit_url": "https://www.davetiyeler.tr/d/ornek-kuru-cicek/",
+    "etiket": "Dijital davetiye",
+    "baslik": "Davetiyeniz telefonda böyle açılsın",
+    "alt": "Modeli profildeki linkte"
+   },
+   "format": "dijital_davetiye",
+   "tam_maddeler": [
+    "Modelinizi seçin",
+    "İsim, tarih ve mekânı yazın",
+    "Müzik ve fotoğraf ekleyin",
+    "Linki WhatsApp'tan gönderin"
+   ],
+   "tohum": "davetiyeler:2026-12-08",
+   "denenen_formatlar": [
+    "dijital_davetiye",
+    "model_vitrin",
+    "siparis_nasil",
+    "kampanya"
+   ],
+   "metin_kaynagi": "kural"
+  },
+  "aciklama": "Dijital davetiye modeli: Kuru Cicek\n\nDijital davetiye nasıl oluşturulur?\n✔️ Modelinizi seçin\n✔️ İsim, tarih ve mekânı yazın\n✔️ Müzik ve fotoğraf ekleyin\n✔️ Linki WhatsApp'tan gönderin\n\nDijital davetiye arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #davetiyemodelleri #nikahdavetiyesi #nişandavetiyesi",
+  "anlatim": [
+   "Davetiyenizin misafirlerinizin telefonunda böyle müzikle açılmasını ister misiniz?",
+   "Kuru Çiçek modelimizle harita, geri sayım ve LCV yanıtları tek linkte toplanıyor.",
+   "Dört kolay adımda bilgilerinizi girip müziğinizi seçerek hemen oluşturabilirsiniz.",
+   "Sadece altı yüz elli liraya dijital davetiyenizi hazırlamak için tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-davetiyeler.jpg?v=ba22c9d3",
+  "olusturma": "2026-12-01T04:03:58+03:00",
+  "ses": "317044708b",
   "ses_kaynagi": "gemini"
  }
 }
