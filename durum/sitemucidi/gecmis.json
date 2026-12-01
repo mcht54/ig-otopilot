@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5605
   },
-  "olcum_zamani": "2026-11-30T12:06:10.312587+03:00",
-  "skor": 0.928
+  "olcum_zamani": "2026-12-01T12:06:52.817417+03:00",
+  "skor": 0.907
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 2676
   },
-  "olcum_zamani": "2026-11-30T12:06:10.654955+03:00",
-  "skor": 5.133
+  "olcum_zamani": "2026-12-01T12:06:53.126140+03:00",
+  "skor": 5.786
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3619
   },
-  "olcum_zamani": "2026-11-30T12:06:11.094623+03:00",
-  "skor": 1.544
+  "olcum_zamani": "2026-12-01T12:06:54.166300+03:00",
+  "skor": 1.457
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 13651
   },
-  "olcum_zamani": "2026-11-30T12:06:11.596208+03:00",
-  "skor": 1.248
+  "olcum_zamani": "2026-12-01T12:06:54.464576+03:00",
+  "skor": 1.286
  },
  {
   "tarih": "2026-11-27",
@@ -238,8 +238,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 47852
   },
-  "olcum_zamani": "2026-11-30T12:06:12.061865+03:00",
-  "skor": 0.905
+  "olcum_zamani": "2026-12-01T12:06:55.240916+03:00",
+  "skor": 0.948
  },
  {
   "tarih": "2026-11-28",
@@ -285,8 +285,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8053
   },
-  "olcum_zamani": "2026-11-30T12:06:12.396224+03:00",
-  "skor": 0.877
+  "olcum_zamani": "2026-12-01T12:06:55.518179+03:00",
+  "skor": 0.893
  },
  {
   "tarih": "2026-11-29",
@@ -320,7 +320,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgUekICudwV/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 4,
+   "views": 12,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 21017
+  },
+  "olcum_zamani": "2026-12-01T12:06:56.175884+03:00",
+  "skor": 0.973
  },
  {
   "tarih": "2026-11-30",
@@ -353,6 +365,40 @@
    "youtube": "https://youtube.com/shorts/-aevuOFL8OU",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgXDUpCTklw/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-01",
+  "tur": "reels",
+  "format": "yz_arama",
+  "anahtar": "yz:2",
+  "ek_anahtarlar": [],
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "baslik": "Yapay zekâya sorulan soruda adınız geçiyor mu?",
+  "metin_kaynagi": "panel",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-01/sitemucidi",
+  "anlatim": [
+   "Yapay zekâya sorulan soruda adınız geçiyor mu?",
+   "Cevabı web sitenizden, Google profilinizden ve yorumlarınızdan topluyor.",
+   "Hizmet, adres ve sık sorulanlar sitede net olursa sizi okuyabilir.",
+   "Sitenizi üç dakikada kurun, yedi gün ücretsiz deneyin."
+  ],
+  "ses_kaynagi": "gemini",
+  "aciklama": "Yapay zekâya sorulan soruda adınız geçiyor mu?\n\n\"Serdivan'da düğün salonu tavsiye eder misin?\" diye soran biri ChatGPT ya da Gemini'den bir cevap alıyor. O cevap web sitelerinden, Google İşletme profillerinden ve yorumlardan derleniyor.\n\nHizmetiniz, adresiniz, telefonunuz ve sık sorulan sorular sitede net yazılıysa yapay zekâ sizi okuyabilir.\n\nSite Mucidi ile sitenizi 3 dakikada kurun; oluşturmak ücretsiz, kaydedince 7 gün deneyin.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #yapayzeka #küçükişletme #sakarya #esnaf",
+  "video_yedek": "2026-12-01-sitemucidi-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-sitemucidi.jpg?v=y",
+  "medya_id": "18119484218113907",
+  "link": "https://www.instagram.com/reel/DgZoOEtM8OC/",
+  "yayin_zamani": "2026-12-01T12:12:15.799875+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2271180086947382",
+   "facebook_hikaye": "http-fb-hikaye:1108555278887287",
+   "youtube": "https://youtube.com/shorts/7ViANqO1N4M",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgZoOEtM8OC/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
