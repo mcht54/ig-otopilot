@@ -213,16 +213,30 @@ def parlat(senaryo: dict, marka: dict, kod: str, rnd: random.Random) -> tuple[di
                         "kanca_adaylari": ["<isteğe bağlı: en az 5 farklı tipte kanca adayı>"]},
     }, ensure_ascii=False)
     from . import strateji
-    yanit = llm.json_sor(_sistem(marka) + "\n" + strateji.baglam(kod, marka), istem)
-    if not yanit or not isinstance(yanit.get("slotlar"), dict):
-        log("yapay zekâ yanıtı yok → kural metni")
-        return senaryo, kural, "kural"
-    yeni = {k: str(yanit["slotlar"].get(k, v)).strip() for k, v in d.items()}
-    aday = slot_yaz(senaryo, yeni)
-    aciklama = str(yanit.get("aciklama", "")).strip()
-    hatalar = metin_denetle(aday, aciklama, marka, referans=senaryo)
-    if hatalar:
-        log("yapay zekâ metni kaliteden geçmedi → kural metni:", "; ".join(hatalar[:4]))
+    sistem = _sistem(marka) + "\n" + strateji.baglam(kod, marka)
+    # 2026-12-02: MarkaKarnem Gemini metni denetimden geçmeyince Groq HİÇ denenmeden kural metnine düşüyordu (içerik taslakta kaldı).
+    # Artık: 1. tur Gemini→Groq; metin denetimden geçmezse hatalar geri bildirilerek DİĞER sağlayıcıyla 2. tur, sonra 3. tur.
+    sira, istem_tur, hatalar, yanit = ("gemini", "groq"), istem, [], None
+    for tur in range(3):
+        yanit = llm.json_sor(sistem, istem_tur, saglayicilar=sira)
+        if not yanit or not isinstance(yanit.get("slotlar"), dict):
+            log(f"yapay zekâ yanıtı yok ({tur + 1}. tur, {'/'.join(sira)})")
+            if tur == 0:
+                break
+            continue
+        yeni = {k: str(yanit["slotlar"].get(k, v)).strip() for k, v in d.items()}
+        aday = slot_yaz(senaryo, yeni)
+        aciklama = str(yanit.get("aciklama", "")).strip()
+        hatalar = metin_denetle(aday, aciklama, marka, referans=senaryo)
+        if not hatalar:
+            break
+        log(f"yapay zekâ metni ({yanit.get('_saglayici')}, {tur + 1}. tur) denetimden geçmedi:", "; ".join(hatalar[:4]))
+        sira = ("groq", "gemini") if yanit.get("_saglayici") == "gemini" else ("gemini", "groq")
+        istem_tur = istem + "\n\nÖNCEKİ DENEMEN ŞU NEDENLERLE REDDEDİLDİ, bunları düzelterek yeniden yaz:\n- " + "\n- ".join(hatalar[:6])
+    else:
+        yanit = None
+    if not yanit or not isinstance(yanit.get("slotlar"), dict) or hatalar:
+        log("yapay zekâ denetimden geçen metin yazamadı → kural metni")
         return senaryo, kural, "kural"
     log(f"metin: {yanit.get('_saglayici')} — {yanit.get('neden', '')[:120]}")
     aday, aciklama, rapor = strateji.editor(aday, aciklama, marka, kod, slotlar, slot_yaz, slot_sinir, metin_denetle)
@@ -234,6 +248,17 @@ def parlat(senaryo: dict, marka: dict, kod: str, rnd: random.Random) -> tuple[di
 
 def _rakamlar(s: str) -> set[str]:
     return set(re.findall(r"\d+(?:[.,]\d+)?", s))
+
+
+SAYIM = re.compile(r"(?<![\d.,])(\d{1,2})\s+(kural|adım|ipucu|hata|soru|neden|yol|madde|işaret|şey|sır|fark|özellik|yöntem|taktik|"
+                   r"ayrıntı|detay|kontrol|bilgi|örnek|ders|alışkanlık|tuzak)", re.IGNORECASE)
+
+
+def _sayim_rakamlari(metin: str, senaryo: dict) -> set[str]:
+    """2026-12-02: '3 kural', '5 adım' gibi videonun kendi içerik sayımı uydurma istatistik değildir (MarkaKarnem bu yüzden
+    taslağa düştü). Sayı, senaryodaki sahne sayısını aşmıyorsa izinli; 'yüzde 73', '2 kat' gibi iddialar yine denetlenir."""
+    n = len(senaryo.get("sahneler") or [])
+    return {m.group(1) for m in SAYIM.finditer(metin or "") if 1 <= int(m.group(1)) <= max(n, 3)}
 
 
 # Kural 1 (içerik stratejisti): açılışta selam/giriş kalıbı yok, ilk cümle doğrudan kanca.
@@ -260,7 +285,7 @@ def metin_denetle(senaryo: dict, aciklama: str, marka: dict, referans: dict | No
             hatalar.append(f"{k} uzun ({len(v)}>{slot_sinir(k)})")
         if any(y in v.lower() for y in yasak):
             hatalar.append(f"{k} yasak ifade: {v}")
-        if _rakamlar(v) - izinli_rakam:
+        if _rakamlar(v) - izinli_rakam - _sayim_rakamlari(v, senaryo):
             hatalar.append(f"{k} kaynaksız rakam: {v}")
         if re.search(r"[\U0001F300-\U0001FAFF]", v):
             hatalar.append(f"{k} emoji")

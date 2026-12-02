@@ -236,9 +236,10 @@ def _groq(sistem: str, istem: str) -> str | None:
     return None
 
 
-def json_sor(sistem: str, istem: str) -> dict | None:
-    """JSON nesnesi döndürür; hiçbir sağlayıcı çalışmazsa None."""
-    for ad, f in (("gemini", _gemini), ("groq", _groq)):
+def json_sor(sistem: str, istem: str, saglayicilar: tuple[str, ...] = ("gemini", "groq")) -> dict | None:
+    """JSON nesnesi döndürür; hiçbir sağlayıcı çalışmazsa None. `saglayicilar` sırayı/alt kümeyi seçer."""
+    tablo = {"gemini": _gemini, "groq": _groq}
+    for ad, f in ((a, tablo[a]) for a in saglayicilar):
         yanit = f(sistem, istem)
         if not yanit:
             continue

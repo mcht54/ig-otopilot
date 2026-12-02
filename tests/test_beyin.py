@@ -51,7 +51,7 @@ def test_denetim_uydurma_rakam_ve_yasak_ifade():
 def test_parlat_bozuk_yanitta_kurala_duser(monkeypatch, gecici_durum):
     m = ortak.marka("sgb")
     monkeypatch.setattr(beyin.llm, "var_mi", lambda: True)
-    monkeypatch.setattr(beyin.llm, "json_sor", lambda *a: {"slotlar": {"s0.baslik": "1000 kişi bu bungalovu seçti"}, "aciklama": "x", "_saglayici": "gemini"})
+    monkeypatch.setattr(beyin.llm, "json_sor", lambda *a, **k: {"slotlar": {"s0.baslik": "1000 kişi bu bungalovu seçti"}, "aciklama": "x", "_saglayici": "gemini"})
     s, aciklama, kaynak = beyin.parlat(ornek_senaryo(), m, "sgb", random.Random(1))
     assert kaynak == "kural" and s["sahneler"][0]["baslik"] == "Kapora göndermeden 3 kontrol"
     assert m["site_kisa"] in aciklama
@@ -63,7 +63,7 @@ def test_parlat_iyi_yaniti_kullanir(monkeypatch, gecici_durum):
     iyi = {"slotlar": {"s0.baslik": "Kapora atmadan önce bunu yapın"},
            "aciklama": f"Sapanca bungalov kiralarken kapora tuzağına düşmeyin\n\nBelgeyi sorun.\n\n{m['cta']}: {m['site_kisa']}\n\n#sapanca #bungalov",
            "_saglayici": "gemini"}
-    monkeypatch.setattr(beyin.llm, "json_sor", lambda *a: iyi)
+    monkeypatch.setattr(beyin.llm, "json_sor", lambda *a, **k: iyi)
     s, aciklama, kaynak = beyin.parlat(ornek_senaryo(), m, "sgb", random.Random(1))
     assert kaynak == "gemini" and s["sahneler"][0]["baslik"] == "Kapora atmadan önce bunu yapın"
     assert s["sahneler"][1]["maddeler"] == ["Belgeyi sorun", "IBAN adını kontrol edin"]  # dokunulmayan slot korunur
