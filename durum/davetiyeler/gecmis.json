@@ -51,9 +51,18 @@
    "instagram": "https://www.instagram.com/reel/DgFFd9KCBih/",
    "instagram_hikaye": "http-ig-hikaye:18003175131009948"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-01T19:36:06.006233+03:00",
-  "skor": 1.467
+  "olcum": {
+   "reach": 122,
+   "views": 140,
+   "likes": 1,
+   "comments": 0,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2950
+  },
+  "olcum_zamani": "2026-12-02T19:36:09.386288+03:00",
+  "skor": 1.471
  },
  {
   "tarih": "2026-11-24",
@@ -93,9 +102,18 @@
    "instagram_hikaye": "http-ig-hikaye:18026901239927872",
    "facebook_hikaye": "http-fb-hikaye:1469523085269527"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-01T19:36:07.813601+03:00",
-  "skor": 0.983
+  "olcum": {
+   "reach": 118,
+   "views": 135,
+   "likes": 2,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2542
+  },
+  "olcum_zamani": "2026-12-02T19:36:09.973298+03:00",
+  "skor": 0.988
  },
  {
   "tarih": "2026-11-25",
@@ -130,9 +148,18 @@
    "instagram": "https://www.instagram.com/reel/DgK-prGuAWw/",
    "instagram_hikaye": "http-ig-hikaye:18143102047628327"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-01T19:36:09.559320+03:00",
-  "skor": 1.571
+  "olcum": {
+   "reach": 217,
+   "views": 230,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 1499
+  },
+  "olcum_zamani": "2026-12-02T19:36:10.421768+03:00",
+  "skor": 1.576
  },
  {
   "tarih": "2026-11-26",
@@ -173,9 +200,18 @@
    "instagram": "https://www.instagram.com/reel/DgNjeOphsWu/",
    "instagram_hikaye": "http-ig-hikaye:18444720511183999"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-01T19:36:11.227566+03:00",
-  "skor": 0.984
+  "olcum": {
+   "reach": 124,
+   "views": 138,
+   "likes": 2,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2088
+  },
+  "olcum_zamani": "2026-12-02T19:36:11.253409+03:00",
+  "skor": 0.988
  },
  {
   "tarih": "2026-11-27",
@@ -211,8 +247,17 @@
    "instagram": "https://www.instagram.com/reel/DgQI2g2orTs/",
    "instagram_hikaye": "http-ig-hikaye:18111033908195119"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-01T19:36:12.832514+03:00",
+  "olcum": {
+   "reach": 112,
+   "views": 132,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2771
+  },
+  "olcum_zamani": "2026-12-02T19:36:12.361048+03:00",
   "skor": 0.463
  },
  {
@@ -247,8 +292,18 @@
    "instagram": "https://www.instagram.com/reel/DgSuacsAUsj/",
    "instagram_hikaye": "http-ig-hikaye:18141581638654166"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-01T19:36:14.403498+03:00"
+  "olcum": {
+   "reach": 121,
+   "views": 132,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2332
+  },
+  "olcum_zamani": "2026-12-02T19:36:12.936483+03:00",
+  "skor": 0.744
  },
  {
   "tarih": "2026-11-29",
@@ -282,8 +337,18 @@
    "instagram": "https://www.instagram.com/reel/DgVTAsZR7tu/",
    "instagram_hikaye": "http-ig-hikaye:18045899564683510"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-01T19:36:16.062892+03:00"
+  "olcum": {
+   "reach": 106,
+   "views": 109,
+   "likes": 2,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 1576
+  },
+  "olcum_zamani": "2026-12-02T19:36:13.912277+03:00",
+  "skor": 0.995
  },
  {
   "tarih": "2026-11-30",
@@ -354,5 +419,39 @@
    "instagram_hikaye": "atlandı"
   },
   "ig_tekrar": 2
+ },
+ {
+  "tarih": "2026-12-02",
+  "tur": "reels",
+  "format": "dijital_davetiye",
+  "anahtar": "dijital:ornek-k-cerceve-bordo",
+  "ek_anahtarlar": [],
+  "konu": "Dijital davetiye modeli: Cerceve Bordo",
+  "baslik": "Cerceve Bordo modelini nasıl alırsınız?",
+  "metin_kaynagi": "groq",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-02/davetiyeler",
+  "anlatim": [
+   "Misafiriniz WhatsApp linkine tıkladığı an bordo zarf işte böylesine şık açılıyor!",
+   "Geri sayım, harita konumu ve katılım durumu tek bir ekranda toplanıyor.",
+   "Dört adımda bilgilerinizi girip müziğinizi seçerek davetiyenizi hemen hazırlayın.",
+   "Cerceve Bordo altı yüz elli, lira tüm modeller profildeki linkte!"
+  ],
+  "ses_kaynagi": "gemini",
+  "aciklama": "Bordo çerçeveli davetiyeniz telefonda böyle açılır ✨\n\nÇerçeve Bordo modeli; animasyonlu açılış, müzik, geri sayım, harita ve LCV özelliğini tek linkte toplar.\n\n4 adımda oluşturursunuz, yayımlanmadan önce tam hâliyle ön izlemesini alırsınız.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#dijitaldavetiye #düğündavetiyesi #düğünhazırlığı #davetiyemodelleri #gelinadayı",
+  "video_yedek": "2026-12-02-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-02-davetiyeler.jpg?v=y",
+  "medya_id": "17881400517566289",
+  "link": "https://www.instagram.com/reel/DgdBEVaomek/",
+  "yayin_zamani": "2026-12-02T19:47:12.177760+03:00",
+  "hikaye_id": "18118100651035282",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1465938614981847",
+   "facebook_hikaye": "http-fb-hikaye:1169106789407905",
+   "youtube": "https://youtube.com/shorts/uudl_pht0Sg",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgdBEVaomek/",
+   "instagram_hikaye": "http-ig-hikaye:18118100651035282"
+  }
  }
 ]
