@@ -52,7 +52,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8737
   },
-  "olcum_zamani": "2026-12-02T19:48:16.128133+03:00",
+  "olcum_zamani": "2026-12-02T20:46:25.537253+03:00",
   "skor": 1.117
  },
  {
@@ -98,7 +98,7 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 2314
   },
-  "olcum_zamani": "2026-12-02T19:48:16.530881+03:00",
+  "olcum_zamani": "2026-12-02T20:46:25.954631+03:00",
   "skor": 5.593
  },
  {
@@ -144,7 +144,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3411
   },
-  "olcum_zamani": "2026-12-02T19:48:17.281136+03:00",
+  "olcum_zamani": "2026-12-02T20:46:26.367217+03:00",
   "skor": 1.1
  },
  {
@@ -191,7 +191,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6397
   },
-  "olcum_zamani": "2026-12-02T19:48:17.971607+03:00",
+  "olcum_zamani": "2026-12-02T20:46:26.860890+03:00",
   "skor": 0.35
  },
  {
@@ -237,7 +237,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 51416
   },
-  "olcum_zamani": "2026-12-02T19:48:18.474336+03:00",
+  "olcum_zamani": "2026-12-02T20:46:27.391682+03:00",
   "skor": 1.117
  },
  {
@@ -283,7 +283,7 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3024
   },
-  "olcum_zamani": "2026-12-02T19:48:18.922637+03:00",
+  "olcum_zamani": "2026-12-02T20:46:27.845766+03:00",
   "skor": 5.394
  },
  {
@@ -329,7 +329,7 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 87892
   },
-  "olcum_zamani": "2026-12-02T19:48:19.397473+03:00",
+  "olcum_zamani": "2026-12-02T20:46:28.339117+03:00",
   "skor": 9.396
  },
  {
@@ -375,7 +375,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1043093
   },
-  "olcum_zamani": "2026-12-02T19:48:19.771287+03:00",
+  "olcum_zamani": "2026-12-02T20:46:28.803241+03:00",
   "skor": 1.1
  },
  {
@@ -421,16 +421,41 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 20493
   },
-  "olcum_zamani": "2026-12-02T19:48:20.214138+03:00",
+  "olcum_zamani": "2026-12-02T20:46:29.259729+03:00",
   "skor": 1.15
  },
  {
   "tarih": "2026-12-02",
   "tur": "reels",
-  "durum": "taslak",
-  "hata": "TASLAK: metin kalıp (ekran: kural, anlatım: gemini); yapay zekâ yeniden yazamadı, onaylı içerik bankasında uygun içerik yok",
-  "format": "?",
-  "anahtar": "",
-  "not_": "kalıp metin otomatik yayınlanmaz (P0 kuralı); hiçbir platforma paylaşılmadı, onaylı içerik bankası boş — sonraki çalıştırmada yapay zekâyla yeniden denenir"
+  "format": "arac_demo",
+  "anahtar": "arac:2026-12",
+  "ek_anahtarlar": [],
+  "konu": "Instagram etkileşim oranı nasıl hesaplanır",
+  "baslik": "2.000 takipçi tek başına müşteri getirmez",
+  "metin_kaynagi": "groq",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-02/markakarnem",
+  "anlatim": [
+   "Yüksek takipçi sayısı dükkânınıza tek başına tek bir müşteri bile getirmeyebilir.",
+   "Şifrenizi vermeden, sadece beğeni ve yorum sayılarınızı girerek gerçek oranınızı anında hesaplayabilirsiniz.",
+   "Doğru sonuç için tek gönderiye bakmayın, son on paylaşımınızın ortalamasını alıp Reels ile fotoğrafları ayrı ölçün.",
+   "Ücretsiz karnenizi profildeki linkten hemen çıkarın."
+  ],
+  "ses_kaynagi": "gemini",
+  "aciklama": "Instagram etkileşim oranınız kaç? 📊\n\nTakipçi sayınız kitlenizin büyüklüğünü, etkileşim oranınız ise gerçek müşteri potansiyelinizi gösterir.\n\nDoğru ölçüm için tek gönderiye bakmayın, son 10 gönderinizin ortalamasını alın.\n\nÜcretsiz hesaplama aracını kullanmak için profildeki linke tıklayın:\nmarkakarnem.com.tr\n\n#instagrametkilesim #esnaf #sakarya #dijitalpazarlama #markakarnem",
+  "video_yedek": "2026-12-02-markakarnem-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-02-markakarnem.jpg?v=y",
+  "medya_id": "18126708937984600",
+  "link": "https://www.instagram.com/reel/DgdIw-ktiAd/",
+  "yayin_zamani": "2026-12-02T20:54:25.602651+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2432976630777144",
+   "facebook_hikaye": "http-fb-hikaye:1485069430393506",
+   "youtube": "https://youtube.com/shorts/LbLmnlqsKCQ",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgdIw-ktiAd/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
  }
 ]
