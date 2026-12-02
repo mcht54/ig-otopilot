@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5605
   },
-  "olcum_zamani": "2026-12-01T12:06:52.817417+03:00",
-  "skor": 0.907
+  "olcum_zamani": "2026-12-02T12:07:13.750105+03:00",
+  "skor": 1.033
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 2676
   },
-  "olcum_zamani": "2026-12-01T12:06:53.126140+03:00",
-  "skor": 5.786
+  "olcum_zamani": "2026-12-02T12:07:14.120516+03:00",
+  "skor": 6.737
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3619
   },
-  "olcum_zamani": "2026-12-01T12:06:54.166300+03:00",
-  "skor": 1.457
+  "olcum_zamani": "2026-12-02T12:07:14.480221+03:00",
+  "skor": 1.649
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 13651
   },
-  "olcum_zamani": "2026-12-01T12:06:54.464576+03:00",
-  "skor": 1.286
+  "olcum_zamani": "2026-12-02T12:07:14.792131+03:00",
+  "skor": 1.477
  },
  {
   "tarih": "2026-11-27",
@@ -238,8 +238,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 47852
   },
-  "olcum_zamani": "2026-12-01T12:06:55.240916+03:00",
-  "skor": 0.948
+  "olcum_zamani": "2026-12-02T12:07:15.507316+03:00",
+  "skor": 1.092
  },
  {
   "tarih": "2026-11-28",
@@ -285,8 +285,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8053
   },
-  "olcum_zamani": "2026-12-01T12:06:55.518179+03:00",
-  "skor": 0.893
+  "olcum_zamani": "2026-12-02T12:07:15.784041+03:00",
+  "skor": 1.023
  },
  {
   "tarih": "2026-11-29",
@@ -331,8 +331,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 21017
   },
-  "olcum_zamani": "2026-12-01T12:06:56.175884+03:00",
-  "skor": 0.973
+  "olcum_zamani": "2026-12-02T12:07:16.166695+03:00",
+  "skor": 1.103
  },
  {
   "tarih": "2026-11-30",
@@ -366,7 +366,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgXDUpCTklw/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 2,
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 33462
+  },
+  "olcum_zamani": "2026-12-02T12:07:16.921702+03:00",
+  "skor": 0.167
  },
  {
   "tarih": "2026-12-01",
@@ -399,6 +411,41 @@
    "youtube": "https://youtube.com/shorts/7ViANqO1N4M",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgZoOEtM8OC/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-02",
+  "tur": "reels",
+  "format": "sektor_demo",
+  "anahtar": "tema:isitme-merkezi-prestij",
+  "ek_anahtarlar": [],
+  "konu": "İşitme cihazı merkezi için Duyu teması ile 3 dakikada site",
+  "baslik": "Sakarya'da işitme cihazı merkezi sahibiysen izle",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-02/sitemucidi",
+  "anlatim": [
+   "İşitme cihazı merkezi sahibiyseniz bu tasarımı sakın kaçırmayın!",
+   "Duyu temasını seçin, işletme adınızı yazıp anında önizleyin.",
+   "İri okunaklı yazıları ve premium tasarımıyla siteniz harika görünüyor!",
+   "Randevu kartı, cihaz listesi ve müşteri yorumları hepsi hazır.",
+   "Hemen oluşturup denemek için profildeki linkten ücretsiz dene!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "İşitme cihazı merkezi web sitesi 3 dakikada hazır!\n\nOdyoloji ve işitme testi hizmetlerinizi internette kolayca gösterin.\nDuyu teması; iri, okunaklı yazıları, randevu ve cihaz kartlarıyla hazır gelir.\nKod yazmadan işletme adınızı yazıp anında ön izleyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #hazırsite #sakarya #dijitalpazarlama #girişimcilik",
+  "video_yedek": "2026-12-02-sitemucidi-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-02-sitemucidi.jpg?v=y",
+  "medya_id": "18090825779513703",
+  "link": "https://www.instagram.com/reel/DgcNL9sSuuY/",
+  "yayin_zamani": "2026-12-02T12:13:44.965857+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1172233848684351",
+   "facebook_hikaye": "http-fb-hikaye:1635348721598407",
+   "youtube": "https://youtube.com/shorts/LN7__kaQ1bI",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgcNL9sSuuY/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
