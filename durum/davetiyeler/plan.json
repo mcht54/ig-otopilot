@@ -1,126 +1,4 @@
 {
- "2026-12-01": {
-  "id": "2026-12-01-davetiyeler",
-  "gun": "2026-12-01",
-  "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Yeni sezon davetiye modelleri",
-  "anahtar": "kategori:yeni-sezon-davetiyeler:2026-12-01",
-  "ek_anahtarlar": [
-   "urun:29169",
-   "urun:29110",
-   "urun:29832",
-   "urun:29137"
-  ],
-  "senaryo": {
-   "anahtar": "kategori:yeni-sezon-davetiyeler:2026-12-01",
-   "ek_anahtarlar": [
-    "urun:29169",
-    "urun:29110",
-    "urun:29832",
-    "urun:29137"
-   ],
-   "konu": "Yeni sezon davetiye modelleri",
-   "anahtar_kelime": "yeni sezon davetiye modelleri",
-   "olgular": [
-    "Kategori: Yeni Sezon Davetiyeler (34 model)",
-    "Model 1: Yatay Dikdörtgen Lacivert Zarf Gümüş Yaldızlı Davetiye – 160 — Yatay Dikdörtgen Lacivert Zarf Gümüş Yaldızlı Davetiye – 160 — yatay dikdörtgen, lacivert zarf, gümüş yaldız. Düğün ve nişan için isim ve ta",
-    "Model 2: Yatay Dikdörtgen Beyaz Zarf Gold Yaldızlı Davetiye – 15 — Yatay Dikdörtgen Beyaz Zarf Gold Yaldızlı Davetiye – 15 — yatay dikdörtgen, beyaz zarf, gold yaldız. Düğün ve nişan için isim ve tarih baskı",
-    "Model 3: Yatay Dikdörtgen Siyah Zarf Gold Yaldızlı Davetiye – 75 — Yatay Dikdörtgen Siyah Zarf Gold Yaldızlı Davetiye – 75 — yatay dikdörtgen, siyah zarf, gold yaldız. Düğün ve nişan için isim ve tarih baskı",
-    "Model 4: Yatay Dikdörtgen Siyah Zarf Gold Yaldızlı Davetiye – 155 — Yatay Dikdörtgen Siyah Zarf Gold Yaldızlı Davetiye – 155 — yatay dikdörtgen, siyah zarf, gold yaldız. Düğün ve nişan için isim ve tarih bask",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-lacivert-zarf-gumus-yaldizli-model-160-900.webp",
-     "etiket": "Yeni sezon",
-     "baslik": "Misafirleriniz düğününüzü önce zarfta görür.",
-     "alt": "34 yeni model, isim ve tarih baskılı"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.6,
-     "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-beyaz-zarf-gold-yaldizli-model-15-900.webp",
-     "etiket": "Model 2",
-     "baslik": "Beyaz zarf, gold yaldız"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.6,
-     "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-siyah-zarf-gold-yaldizli-model-75-900.webp",
-     "etiket": "Model 3",
-     "baslik": "Siyah zarf, gold yaldız"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-siyah-zarf-gold-yaldizli-model-155-900.webp",
-     "gorseller": [
-      "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-lacivert-zarf-gumus-yaldizli-model-160-900.webp",
-      "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-beyaz-zarf-gold-yaldizli-model-15-900.webp",
-      "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-siyah-zarf-gold-yaldizli-model-75-900.webp",
-      "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-siyah-zarf-gold-yaldizli-model-155-900.webp"
-     ],
-     "yazilar": [
-      "Yatay Dikdörtgen Lacivert…",
-      "Yatay Dikdörtgen Beyaz…",
-      "Yatay Dikdörtgen Siyah…",
-      "Yatay Dikdörtgen Siyah…"
-     ],
-     "baslik": "Hangisi sizin tarzınız?",
-     "alt": "Yoruma numarasını yazın"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "34 yeni sezon davetiye modeli",
-     "alt": "Basılı davetiyeye dijital davetiye hediye"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/yatay-dugun-davetiyesi-lacivert-zarf-gumus-yaldizli-model-160-900.webp",
-    "etiket": "Yeni modeller",
-    "baslik": "Yeni sezon davetiye arayanlara 4 öneri",
-    "alt": "Hangisini seçerdiniz?"
-   },
-   "format": "model_vitrin",
-   "tohum": "davetiyeler:2026-12-01",
-   "denenen_formatlar": [
-    "model_vitrin",
-    "siparis_nasil",
-    "kampanya",
-    "dijital_davetiye"
-   ],
-   "metin_kaynagi": "panel",
-   "anlatim_kaynagi": "panel"
-  },
-  "aciklama": "Misafirleriniz düğününüzü önce zarfta görür.\n\nYeni sezonda 34 model var: lacivert zarfa gümüş yaldız, beyaz ya da siyah zarfa gold yaldız. Hepsine isim ve tarih basılıyor.\n\nBasılı davetiyede fiyat adede göre (100 ile 1000 arası) teklifle belirleniyor. Basılı davetiye alana 650 TL + KDV değerindeki dijital davetiye hediye.\n\nSizin favoriniz hangisi? Numarasını yorumlara yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nişandavetiyesi #davetiyemodelleri #gelinadayı",
-  "anlatim": [
-   "Misafirleriniz düğününüzü önce zarfta görür.",
-   "Beyaz zarf, gold yaldız: sade ve zarif.",
-   "Siyah zarfta gold yaldız daha iddialı durur.",
-   "Lacivert mi, beyaz mı, siyah mı? Numarasını yorumlara yazın.",
-   "Basılı davetiyeye dijital davetiye hediye, modeller profilde."
-  ],
-  "anlatim_kaynagi": "panel",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-davetiyeler.jpg?v=98ebb176",
-  "olusturma": "2026-11-24T04:15:52+03:00",
-  "ses": "fe2cc067a1",
-  "ses_kaynagi": "gemini",
-  "elle_duzenleme": "2026-12-01 Claude: kalıp metin yerine elle yazıldı (kullanıcı onayı, A seçeneği)"
- },
  "2026-12-02": {
   "id": "2026-12-02-davetiyeler",
   "gun": "2026-12-02",
@@ -833,6 +711,91 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-davetiyeler.jpg?v=ba22c9d3",
   "olusturma": "2026-12-01T04:03:58+03:00",
   "ses": "317044708b",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-09": {
+  "id": "2026-12-09-davetiyeler",
+  "gun": "2026-12-09",
+  "kod": "davetiyeler",
+  "format": "yedek",
+  "konu": "Neden Davetiyeler.TR?",
+  "anahtar": "yedek:2026-12-09",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "yedek",
+   "anahtar": "yedek:2026-12-09",
+   "konu": "Neden Davetiyeler.TR?",
+   "anahtar_kelime": "nikah davetiyesi",
+   "olgular": [
+    "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
+    "Basılı davetiyede siparişten önce tasarım taslağı…",
+    "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
+    "Sakarya'dan Türkiye'nin her yerine gönderim"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "etiket": "Davetiyeler.TR",
+     "baslik": "Neden Davetiyeler.TR?",
+     "alt": "Tüm modeller profildeki linkte"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.6,
+     "etiket": "Kısaca",
+     "baslik": "Davetiyeler.TR ile",
+     "maddeler": [
+      "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
+      "Basılı davetiyede siparişten önce tasarım taslağı…",
+      "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
+      "Sakarya'dan Türkiye'nin her yerine gönderim"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Davetiyeler.TR"
+    }
+   ],
+   "hikaye": {
+    "etiket": "Davetiyeler.TR",
+    "baslik": "Neden Davetiyeler.TR?",
+    "alt": "Tüm modeller profildeki linkte"
+   },
+   "tam_maddeler": [
+    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
+    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
+    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
+    "Sakarya'dan Türkiye'nin her yerine gönderim"
+   ],
+   "tohum": "davetiyeler:2026-12-09",
+   "denenen_formatlar": [
+    "model_vitrin",
+    "siparis_nasil",
+    "dijital_davetiye",
+    "kampanya",
+    "yedek"
+   ],
+   "metin_kaynagi": "kural"
+  },
+  "aciklama": "Neden Davetiyeler.TR?\nTüm modeller profildeki linkte\n\nDavetiyeler.TR ile\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nNikah davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #gelinadayı #nikahdavetiyesi #sünnetdavetiyesi",
+  "anlatim": [
+   "Davetiyenizi bastırmadan önce son halini birebir kontrol etmek istemez miydiniz?",
+   "Düğün ve nişan için bin yedi yüzden fazla model sunuyor, basılıda sipariş öncesi taslağınızı iletiyoruz. Animasyonlu dijital davetiye veya Sakarya'dan tüm Türkiye'ye teslimatla hazır olun.",
+   "Tüm modeller profildeki linkte!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-davetiyeler.jpg?v=57b4805f",
+  "olusturma": "2026-12-02T04:09:13+03:00",
+  "ses": "b149c81c93",
   "ses_kaynagi": "gemini"
  }
 }

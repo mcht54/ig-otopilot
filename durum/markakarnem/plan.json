@@ -1,112 +1,4 @@
 {
- "2026-12-01": {
-  "id": "2026-12-01-markakarnem",
-  "gun": "2026-12-01",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Sağlık kuruluşları ve muayenehaneler internette nasıl görünüyor?",
-  "anahtar": "sektor:saglik",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:saglik",
-   "konu": "Sağlık kuruluşları ve muayenehaneler internette nasıl görünüyor?",
-   "anahtar_kelime": "sağlık kuruluşları ve muayenehaneler internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Sağlık kuruluşları ve muayenehaneler internette nasıl görünüyor?",
-    "Özet: Muayenehane, klinik ve sağlık kuruluşunuzun web sitesi, Google profili ve iletişim bilgilerinin nasıl göründüğünü ücretsiz analiz edin.",
-    "Müşteri sizi nasıl buluyor?: Sağlık için tipik dijital karar süreci. Sağlık hizmeti arayan kişi için öncelik; doğru uzmanlığa, doğru adrese ve güvenilir bir iletişim yoluna ulaşmaktır. Sağlık hizmetlerinin tanıtımına ilişkin mevzuat sınırlamaları olduğundan bu sektörde bilgilendirici, sade ve doğru içerik öne çıkar. Çalışma saa",
-    "Üç kanal, tek görünüm: Sağlık kuruluşları ve muayenehaneler için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Haritada doğru kategori, adres, telefon ve çalışma saatleri hastanın ilk baktığı bilgilerdir. Web sitesi ve telefon bilgisinin profil ile tutarlı olması, yanlış numaranın aranmasını önler. Randevu için arayın · Hafta içi 09:00–18:00",
-    "Instagram Sosyal vitrin: Instagram kullanılıyorsa bilgilendirici ve mevzuata uygun paylaşımlar, profilde doğru iletişim ve web sitesi bağlantısı ile tutarlı bir görünüm yeterlidir.",
-    "Web sitesi Dijital merkez: Web sitesi, uzmanlık alanlarını, hekim bilgilerini, adres ve randevu yolunu bilgilendirici bir dille sunmak için uygundur. Mobilde hızlı açılması ve tıkla-ara bağlantısı bulunması, özellikle acil olmayan randevu taleplerinde kolaylık sağlar. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçla",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Sağlık kuruluşları ve muayenehaneler için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sağlık sektörü",
-     "baslik": "Haritadaki telefonunuz sitenizle aynı mı?",
-     "alt": "Muayenehane ve klinikler için kısa kontrol"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Hasta önce neye bakar?",
-     "baslik": "İlk bakılan dört bilgi",
-     "maddeler": [
-      "Doğru kategori ve uzmanlık",
-      "Adres ve haritadaki konum",
-      "Telefon ve tıkla-ara",
-      "Çalışma saatleri"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/saglik",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Sektörünüze özel",
-    "baslik": "Haritadaki telefonunuz sitenizle aynı mı?",
-    "alt": "Cevap profildeki videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-01",
-   "denenen_formatlar": [
-    "sektor_ipucu",
-    "ornek_rapor",
-    "soru_cevap",
-    "arac_demo",
-    "yerel_karne"
-   ],
-   "metin_kaynagi": "panel",
-   "anlatim_kaynagi": "panel"
-  },
-  "aciklama": "Haritadaki telefonunuz sitenizle aynı mı?\n\nMuayenehane ya da klinik arayan hasta önce Google'daki kategoriye, adrese, telefona ve çalışma saatine bakar. Web sitesindeki numara profildekiyle tutmazsa yanlış numara aranabilir.\n\nMarkaKarnem web sitenizi, SEO'nuzu, Google İşletme Profilinizi ve Instagram'ınızı 52 kontrolle ücretsiz inceler.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#muayenehane #klinik #googleişletmeprofili #seo #sakarya",
-  "anlatim": [
-   "Haritadaki telefonunuz sitenizle aynı mı?",
-   "Hasta önce kategoriye, adrese, telefona ve çalışma saatine bakar.",
-   "Bilgiler birbirini tutmazsa hasta yanlış numarayı arayabilir.",
-   "Elli iki kontrollü ücretsiz karnenizi çıkarın."
-  ],
-  "anlatim_kaynagi": "panel",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-01-markakarnem.jpg?v=994b43ec",
-  "olusturma": "2026-11-24T04:16:00+03:00",
-  "ses": "75513347c2",
-  "ses_kaynagi": "gemini",
-  "elle_duzenleme": "2026-12-01 Claude: kalıp metin yerine elle yazıldı (kullanıcı onayı, A seçeneği)"
- },
  "2026-12-02": {
   "id": "2026-12-02-markakarnem",
   "gun": "2026-12-02",
@@ -935,6 +827,112 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-markakarnem.jpg?v=42ed3555",
   "olusturma": "2026-12-01T04:05:16+03:00",
   "ses": "7a8b422086",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-09": {
+  "id": "2026-12-09-markakarnem",
+  "gun": "2026-12-09",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Google İşletme Profili Eksikleri Nasıl Bulunur?",
+  "anahtar": "soru:google-isletme-profili-eksikleri",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:google-isletme-profili-eksikleri",
+   "konu": "Google İşletme Profili Eksikleri Nasıl Bulunur?",
+   "anahtar_kelime": "google i̇şletme profili eksikleri nasıl bulunur",
+   "olgular": [
+    "Sayfa: Google İşletme Profili Eksikleri Nasıl Bulunur?",
+    "Özet: Google İşletme Profilinizde müşteri kaybettiren eksikleri bulun: kategori, çalışma saatleri, fotoğraf, yorum ve iletişim bilgileri adım adım kontrol.",
+    "Kısa cevap: Google İşletme Profili eksiklerini bulmak için profilinizi bir müşteri gözüyle açın ve beş alanı kontrol edin: doğru birincil kategori, güncel çalışma saatleri, gerçek ve güncel fotoğraflar, yorum sayısı ile yanıtlar, telefon ve web sitesi bilgisi. Google, eksiksiz ve doğru bilgilerin yerel sonuçlar",
+    "Kısa cevap: Google İşletme Profili eksiklerini bulmanın en kolay yolu, profilinizi bir müşteri gibi açıp beş alana bakmaktır: doğru birincil kategori, güncel çalışma saatleri, gerçek ve güncel fotoğraflar, yorumlar ile yanıtlar, telefon ve web sitesi bilgisi. Google, eksiksiz ve doğru bilgilerin yerel sonuçlard",
+    "Neden önemli?: Google'a göre yerel sonuçlar başlıca alaka, mesafe ve öne çıkma ölçütlerine göre belirlenir. Alaka, profilinizin kişinin aramasıyla ne kadar örtüştüğünü anlatır. Eksiksiz ve doğru bilgi bu eşleşmeye yardım eder. Mesafe ise sizin elinizde değildir; ama diğer iki ölçütte profilinizi düzenli tutmak siz",
+    "Başlamadan önce: Profilinize müşteri gözüyle bakın: Yönetim ekranı yerine, müşterinin gördüğü ekranı açın: Google'da ya da Haritalar'da işletmenizin adını ve bulunduğunuz semti yazarak arayın. Aynı aramayı telefonunuzdan da yapın; çoğu müşteri sizi telefonda görür. İşinizi anlatan genel bir arama da deneyin (örneğin kuaförse \"yakınımdaki kuaför\" gibi",
+    "Kategori: Birincil kategori, işletmenizin ne yaptığını Google'a söyleyen en önemli alandır. Neye bakın Birincil kategori işinizi gerçekten anlatıyor mu? Yalnızca \"Mağaza\" gibi geniş bir kategori mi seçili?",
+    "Çalışma saatleri: Saatleri eksik ya da güncel olmayan profil, müşteriyi kapalı kapıyla karşılaştırabilir. Bu, tek bir kötü deneyimle yorum puanınıza da yansıyabilir. Neye bakın Haftanın her günü için saat girilmiş mi? Gerçekten kapalı olduğunuz günler \"kapalı\" olarak işaretli mi?",
+    "Fotoğraflar: Fotoğraflar, müşterinin sizi tanımasını ve kapınızı bulmasını kolaylaştırır. Neye bakın Dış cephe fotoğrafı var mı? Sokakta sizi arayan biri için en işe yarar görsel çoğu zaman budur. İç mekân, ürün veya hizmet ve ekip fotoğrafları eklenmiş mi?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Soru-cevap",
+     "baslik": "Google İşletme Profili Eksikleri Nasıl Bulunur?",
+     "alt": "Google İşletme Profili eksiklerini bulmak için profilinizi bir müşteri gözüyle…"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kısaca",
+     "baslik": "Bilmeniz gerekenler",
+     "maddeler": [
+      "Neden önemli?",
+      "Başlamadan önce: Profilinize müşteri gözüyle bakın",
+      "Kategori",
+      "Çalışma saatleri"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/google-isletme-profili-eksikleri",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Tamamı sitede, ücretsiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sizin durumunuz ne?",
+     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Soru-cevap",
+    "baslik": "Google İşletme Profili Eksikleri Nasıl Bulunur?",
+    "alt": "Cevap profildeki videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Neden önemli?",
+    "Başlamadan önce: Profilinize müşteri gözüyle bakın",
+    "Kategori",
+    "Çalışma saatleri"
+   ],
+   "tohum": "markakarnem:2026-12-09",
+   "denenen_formatlar": [
+    "arac_demo",
+    "soru_cevap",
+    "sektor_ipucu",
+    "yerel_karne",
+    "ornek_rapor"
+   ],
+   "metin_kaynagi": "kural"
+  },
+  "aciklama": "Google İşletme Profili Eksikleri Nasıl Bulunur?\nGoogle İşletme Profili eksiklerini bulmak için profilinizi bir müşteri gözüyle…\n\nBilmeniz gerekenler\n✔️ Neden önemli?\n✔️ Başlamadan önce: Profilinize müşteri gözüyle bakın\n✔️ Kategori\n✔️ Çalışma saatleri\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #googleharitalar #dijitalpazarlama #instagramipuçları",
+  "anlatim": [
+   "Müşterilerinizi haritada kaybetmenizin ana sebebi profilinizdeki görünmeyen eksiklerdir.",
+   "Dükkânınızı müşteri gözüyle aratıp kategori, çalışma saati ve fotoğraf eksiklerini hemen kontrol edin.",
+   "Tüm bu kontrol noktalarını tek ekranda ve saniyeler içinde kolayca inceleyin.",
+   "Ücretsiz elli iki kontrol içeren dijital karnenizi profildeki linkten hemen çıkarın!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-markakarnem.jpg?v=e5ce6a21",
+  "olusturma": "2026-12-02T04:10:39+03:00",
+  "ses": "af103af7fd",
   "ses_kaynagi": "gemini"
  }
 }
