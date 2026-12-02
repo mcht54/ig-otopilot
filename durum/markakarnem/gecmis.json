@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8737
   },
-  "olcum_zamani": "2026-12-01T13:06:54.657317+03:00",
-  "skor": 1.422
+  "olcum_zamani": "2026-12-02T13:26:31.170767+03:00",
+  "skor": 1.117
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 2314
   },
-  "olcum_zamani": "2026-12-01T13:06:54.986429+03:00",
-  "skor": 5.75
+  "olcum_zamani": "2026-12-02T13:26:31.842393+03:00",
+  "skor": 5.593
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3411
   },
-  "olcum_zamani": "2026-12-01T13:06:55.317890+03:00",
-  "skor": 1.375
+  "olcum_zamani": "2026-12-02T13:26:32.187406+03:00",
+  "skor": 1.1
  },
  {
   "tarih": "2026-11-26",
@@ -191,7 +191,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6397
   },
-  "olcum_zamani": "2026-12-01T13:06:55.679830+03:00",
+  "olcum_zamani": "2026-12-02T13:26:32.536271+03:00",
   "skor": 0.35
  },
  {
@@ -237,8 +237,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 51416
   },
-  "olcum_zamani": "2026-12-01T13:06:56.061919+03:00",
-  "skor": 1.422
+  "olcum_zamani": "2026-12-02T13:26:32.894194+03:00",
+  "skor": 1.117
  },
  {
   "tarih": "2026-11-28",
@@ -283,8 +283,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3024
   },
-  "olcum_zamani": "2026-12-01T13:06:56.328364+03:00",
-  "skor": 5.529
+  "olcum_zamani": "2026-12-02T13:26:33.214843+03:00",
+  "skor": 5.394
  },
  {
   "tarih": "2026-11-29",
@@ -329,8 +329,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 87892
   },
-  "olcum_zamani": "2026-12-01T13:06:56.689467+03:00",
-  "skor": 9.485
+  "olcum_zamani": "2026-12-02T13:26:33.613855+03:00",
+  "skor": 9.396
  },
  {
   "tarih": "2026-11-30",
@@ -364,7 +364,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgXKO0jpxAt/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 12,
+   "views": 14,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 1043093
+  },
+  "olcum_zamani": "2026-12-02T13:26:33.938371+03:00",
+  "skor": 1.1
  },
  {
   "tarih": "2026-12-01",
@@ -398,6 +410,27 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgZu1Ntgogb/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 8,
+   "views": 17,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 20493
+  },
+  "olcum_zamani": "2026-12-02T13:26:34.269403+03:00",
+  "skor": 1.15
+ },
+ {
+  "tarih": "2026-12-02",
+  "tur": "reels",
+  "durum": "taslak",
+  "hata": "TASLAK: metin kalıp (ekran: kural, anlatım: gemini); yapay zekâ yeniden yazamadı, onaylı içerik bankasında uygun içerik yok",
+  "format": "?",
+  "anahtar": "",
+  "not_": "kalıp metin otomatik yayınlanmaz (P0 kuralı); hiçbir platforma paylaşılmadı, onaylı içerik bankası boş — sonraki çalıştırmada yapay zekâyla yeniden denenir"
  }
 ]
