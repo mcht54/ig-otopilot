@@ -52,7 +52,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5605
   },
-  "olcum_zamani": "2026-12-03T13:51:20.405734+03:00",
+  "olcum_zamani": "2026-12-03T14:09:21.890103+03:00",
   "skor": 1.288
  },
  {
@@ -98,7 +98,7 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 2676
   },
-  "olcum_zamani": "2026-12-03T13:51:21.714963+03:00",
+  "olcum_zamani": "2026-12-03T14:09:22.608919+03:00",
   "skor": 8.109
  },
  {
@@ -144,7 +144,7 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3619
   },
-  "olcum_zamani": "2026-12-03T13:51:22.548503+03:00",
+  "olcum_zamani": "2026-12-03T14:09:22.936204+03:00",
   "skor": 2.075
  },
  {
@@ -191,7 +191,7 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 13651
   },
-  "olcum_zamani": "2026-12-03T13:51:23.295613+03:00",
+  "olcum_zamani": "2026-12-03T14:09:23.364301+03:00",
   "skor": 1.816
  },
  {
@@ -238,7 +238,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 47852
   },
-  "olcum_zamani": "2026-12-03T13:51:24.216407+03:00",
+  "olcum_zamani": "2026-12-03T14:09:23.817118+03:00",
   "skor": 1.337
  },
  {
@@ -285,7 +285,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8053
   },
-  "olcum_zamani": "2026-12-03T13:51:25.115030+03:00",
+  "olcum_zamani": "2026-12-03T14:09:24.105281+03:00",
   "skor": 1.262
  },
  {
@@ -331,7 +331,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 21017
   },
-  "olcum_zamani": "2026-12-03T13:51:25.768230+03:00",
+  "olcum_zamani": "2026-12-03T14:09:24.459364+03:00",
   "skor": 1.384
  },
  {
@@ -377,7 +377,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 33462
   },
-  "olcum_zamani": "2026-12-03T13:51:26.271044+03:00",
+  "olcum_zamani": "2026-12-03T14:09:24.904065+03:00",
   "skor": 0.2
  },
  {
@@ -423,7 +423,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 42647
   },
-  "olcum_zamani": "2026-12-03T13:51:26.762098+03:00",
+  "olcum_zamani": "2026-12-03T14:09:25.255177+03:00",
   "skor": 0.1
  },
  {
@@ -470,14 +470,14 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 15801
   },
-  "olcum_zamani": "2026-12-03T13:51:27.182936+03:00",
+  "olcum_zamani": "2026-12-03T14:09:25.641931+03:00",
   "skor": 0.2
  },
  {
   "tarih": "2026-12-03",
   "tur": "reels",
   "durum": "taslak",
-  "hata": "TASLAK: metin kalıp (ekran: kural, anlatım: gemini); yapay zekâ yeniden yazamadı, onaylı içerik bankasında uygun içerik yok",
+  "hata": "TASLAK: metin kalıp (ekran: kural, anlatım: kural); yapay zekâ yeniden yazamadı, onaylı içerik bankasında uygun içerik yok",
   "format": "?",
   "anahtar": "",
   "not_": "kalıp metin otomatik yayınlanmaz (P0 kuralı); hiçbir platforma paylaşılmadı, onaylı içerik bankası boş — sonraki çalıştırmada yapay zekâyla yeniden denenir"
