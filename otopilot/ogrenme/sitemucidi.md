@@ -1,21 +1,23 @@
 # Öğrenme dersleri (otomatik — hesabın kendi ölçümünden; senaryo yazarı bu dosyayı okur)
 
-## Ne tutuyor (otomatik, son güncelleme 2026-11-30) — @sitemucidi
-Öğrenme döngüsü (Pzt/Per) bu bölümü hesabın kendi ölçümünden yeniden yazar — elle düzenleme. Veri: son 60 günün 6 olgun Reels'i (24 saati geçmiş), ölçüt: görüntülenme. Marka kurallarıyla çelişirse marka kuralları geçerli; örnek cümleleri KOPYALAMA, işe yarayan mekanizmayı kullan.
+## Ne tutuyor (otomatik, son güncelleme 2026-12-03) — @sitemucidi
+Öğrenme döngüsü (Pzt/Per) bu bölümü hesabın kendi ölçümünden yeniden yazar — elle düzenleme. Veri: son 60 günün 9 olgun Reels'i (24 saati geçmiş), ölçüt: görüntülenme. Marka kurallarıyla çelişirse marka kuralları geçerli; örnek cümleleri KOPYALAMA, işe yarayan mekanizmayı kullan.
 
-**En iyiler:** “Yapay zekâ önerdiği işletmeyi nereden biliyor?” (85) · “Oto servis ve tamir için 3 dakikada web sitesi” (18)
-**En zayıflar:** “Lojistik firman için 3 dakikada hazır site” (6) · “Gece gelen teklif talebi de kaybolmasın” (9)
+**En iyiler:** “Yapay zekâ önerdiği işletmeyi nereden biliyor?” (85) · “Oto servis ve tamir için 3 dakikada web sitesi” (18) · “Hangisi sizin işletmenize uyar?” (12)
+**En zayıflar:** “Yapay zekâya sorulan soruda adınız geçiyor mu?” (2) · “Lojistik firman için 3 dakikada hazır site” (6) · “Müşteri dükkânınızı ararken kaybolmasın” (6)
 
 **Ne tutuyor:**
-- Açılışı soru ile yapılan videolar (örneğin 2 videonun ortalaması 48 görüntülenme) düz bilgiye göre daha iyi performans gösterme eğiliminde.
-- En iyi ilk %25'lik dilimdeki videoların ortalama izleme süresi 8.2 saniyeye ulaşıyor.
-- Salı günü öğle saatlerinde paylaşılan ve soru açılışı kullanan 'yz_arama' formatlı video 85 görüntülenme ile en yüksek erişimi yakaladı.
+- “yz_arama” serisindeki 2 video ortalama 44 görüntülenme alarak öne çıkıyor.
+- “soru” ile başlayan 4 video ortalama 28 görüntülenme elde etti.
+- Hafta içi paylaşılan 7 video ortalama 20 görüntülenmeye ulaştı.
 **Ne tutmuyor:**
-- Somut sayı içeren videolar (3 adet video ortalaması 12 görüntülenme) sayı içermeyenlere göre daha düşük kalıyor.
-- Düz bilgi veya iddia ile açılan 4 videonun ortalaması 11 görüntülenmede kaldı.
-- Hafta içi çarşamba günü paylaşılan düz bilgi açılışlı 'ozellik' formatlı video 9 görüntülenmede kaldı.
+- “ozellik” formatındaki 2 video ortalama 8 görüntülenmede kaldı.
+- “düz bilgi/iddia” ile açılış yapan 5 video ortalama 10 görüntülenme aldı.
+- Hafta sonu paylaşılan 2 video ortalama 12 görüntülenmeyle düşük kaldı.
 **Bu haftanın kuralları (uy):**
-1. İlk cümlede soru kancası kullan; çünkü soru açılışlı 2 videonun ortalaması 48 görüntülenmeyle öne çıkıyor.
-2. Somut sayı kullanımına dikkat et; sayı içeren 3 videonun ortalaması 12 görüntülenmede kaldı.
-3. İzlenme süresini 8.2 saniyenin üzerine çıkar; en iyi %25'lik dilimde ortalama süre bu seviyede.
+1. Yapay zekâ konusunu işleyen “yz_arama” serisi videolarına ağırlık ver, çünkü bu format 2 videoda ortalama 44 görüntülenme getirdi.
+2. Videoların açılışını soru cümleleriyle yap, “soru” formatlı 4 video ortalama 28 görüntülenme üretti.
+3. Paylaşımlarını hafta içi günlerinde yap, hafta içi paylaşılan 7 video ortalama 20 görüntülenme sağladı.
+**Zamanlama notu (bilgi; paylaşım saatini plan belirler):** gün: “hafta içi” olan 7 video ort. 20, “hafta sonu” olan 2 video ort. 12
+**Seri önerisi (kod değiştirilmez, plan kullanıcı onayıyla):** “yz_arama” (2 video, ort. 44) en iyi; “ozellik” (2 video, ort. 8) en zayıf → “yz_arama” serisine daha çok gün verilebilir.
 _(çözümleme: gemini:gemini-flash-lite-latest)_
