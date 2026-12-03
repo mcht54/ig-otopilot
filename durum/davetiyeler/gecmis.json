@@ -61,8 +61,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2950
   },
-  "olcum_zamani": "2026-12-03T19:36:24.434111+03:00",
-  "skor": 1.467
+  "olcum_zamani": "2026-12-03T21:27:57.130298+03:00",
+  "skor": 1.5
  },
  {
   "tarih": "2026-11-24",
@@ -112,8 +112,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2542
   },
-  "olcum_zamani": "2026-12-03T19:36:24.903962+03:00",
-  "skor": 0.984
+  "olcum_zamani": "2026-12-03T21:27:57.807378+03:00",
+  "skor": 1.004
  },
  {
   "tarih": "2026-11-25",
@@ -158,8 +158,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1499
   },
-  "olcum_zamani": "2026-12-03T19:36:25.264233+03:00",
-  "skor": 1.569
+  "olcum_zamani": "2026-12-03T21:27:58.219040+03:00",
+  "skor": 1.601
  },
  {
   "tarih": "2026-11-26",
@@ -210,8 +210,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2088
   },
-  "olcum_zamani": "2026-12-03T19:36:25.916327+03:00",
-  "skor": 0.984
+  "olcum_zamani": "2026-12-03T21:27:58.773518+03:00",
+  "skor": 1.004
  },
  {
   "tarih": "2026-11-27",
@@ -257,8 +257,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2774
   },
-  "olcum_zamani": "2026-12-03T19:36:26.299689+03:00",
-  "skor": 0.463
+  "olcum_zamani": "2026-12-03T21:27:59.784856+03:00",
+  "skor": 0.471
  },
  {
   "tarih": "2026-11-28",
@@ -302,8 +302,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2321
   },
-  "olcum_zamani": "2026-12-03T19:36:26.757894+03:00",
-  "skor": 0.742
+  "olcum_zamani": "2026-12-03T21:28:00.232053+03:00",
+  "skor": 0.756
  },
  {
   "tarih": "2026-11-29",
@@ -347,8 +347,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1576
   },
-  "olcum_zamani": "2026-12-03T19:36:27.125873+03:00",
-  "skor": 0.99
+  "olcum_zamani": "2026-12-03T21:28:00.572528+03:00",
+  "skor": 1.011
  },
  {
   "tarih": "2026-11-30",
@@ -452,7 +452,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgdBEVaomek/",
    "instagram_hikaye": "http-ig-hikaye:18118100651035282"
-  }
+  },
+  "olcum": {
+   "reach": 115,
+   "views": 119,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 1339
+  },
+  "olcum_zamani": "2026-12-03T21:28:01.512713+03:00",
+  "skor": 0.742
  },
  {
   "tarih": "2026-12-03",
