@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5605
   },
-  "olcum_zamani": "2026-12-02T12:07:13.750105+03:00",
-  "skor": 1.033
+  "olcum_zamani": "2026-12-03T12:07:18.057436+03:00",
+  "skor": 1.2
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 2676
   },
-  "olcum_zamani": "2026-12-02T12:07:14.120516+03:00",
-  "skor": 6.737
+  "olcum_zamani": "2026-12-03T12:07:18.863521+03:00",
+  "skor": 8.064
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3619
   },
-  "olcum_zamani": "2026-12-02T12:07:14.480221+03:00",
-  "skor": 1.649
+  "olcum_zamani": "2026-12-03T12:07:19.281583+03:00",
+  "skor": 1.9
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 13651
   },
-  "olcum_zamani": "2026-12-02T12:07:14.792131+03:00",
-  "skor": 1.477
+  "olcum_zamani": "2026-12-03T12:07:19.943474+03:00",
+  "skor": 1.736
  },
  {
   "tarih": "2026-11-27",
@@ -238,8 +238,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 47852
   },
-  "olcum_zamani": "2026-12-02T12:07:15.507316+03:00",
-  "skor": 1.092
+  "olcum_zamani": "2026-12-03T12:07:20.306588+03:00",
+  "skor": 1.289
  },
  {
   "tarih": "2026-11-28",
@@ -285,8 +285,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8053
   },
-  "olcum_zamani": "2026-12-02T12:07:15.784041+03:00",
-  "skor": 1.023
+  "olcum_zamani": "2026-12-03T12:07:20.683546+03:00",
+  "skor": 1.2
  },
  {
   "tarih": "2026-11-29",
@@ -331,8 +331,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 21017
   },
-  "olcum_zamani": "2026-12-02T12:07:16.166695+03:00",
-  "skor": 1.103
+  "olcum_zamani": "2026-12-03T12:07:21.025943+03:00",
+  "skor": 1.275
  },
  {
   "tarih": "2026-11-30",
@@ -377,8 +377,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 33462
   },
-  "olcum_zamani": "2026-12-02T12:07:16.921702+03:00",
-  "skor": 0.167
+  "olcum_zamani": "2026-12-03T12:07:21.394088+03:00",
+  "skor": 0.2
  },
  {
   "tarih": "2026-12-01",
@@ -412,7 +412,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgZoOEtM8OC/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 1,
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 42647
+  },
+  "olcum_zamani": "2026-12-03T12:07:21.703560+03:00",
+  "skor": 0.1
  },
  {
   "tarih": "2026-12-02",
@@ -448,5 +460,14 @@
    "instagram": "https://www.instagram.com/reel/DgcNL9sSuuY/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
+ },
+ {
+  "tarih": "2026-12-03",
+  "tur": "reels",
+  "durum": "taslak",
+  "hata": "TASLAK: metin kalıp (ekran: kural, anlatım: kural); yapay zekâ yeniden yazamadı, onaylı içerik bankasında uygun içerik yok",
+  "format": "?",
+  "anahtar": "",
+  "not_": "kalıp metin otomatik yayınlanmaz (P0 kuralı); hiçbir platforma paylaşılmadı, onaylı içerik bankası boş — sonraki çalıştırmada yapay zekâyla yeniden denenir"
  }
 ]
