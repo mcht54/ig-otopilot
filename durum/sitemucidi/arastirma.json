@@ -1,46 +1,44 @@
 {
  "trendler": [
-  "Gerçek işletme sahiplerinin ağızından gelen 'öncesi-sonrası' dönüşüm hikayeleri",
-  "Yapay zekâ asistanlarının müşteri iletişimini (arama yanıtlama, randevu alma) nasıl otomatize ettiği gösterimleri",
-  "Tek bir araç veya yöntemin basitçe izah edildiği 'hızlı ipucu' formatı",
-  "Jenerik kurumsal tanıtımlar yerine, sahibiyle doğrudan konuşan samimi vaka çalışmaları"
+  "Yapay zekâ araçlarının (Claude vb.) küçük işletmeler için otomatik site kurma ve Google Maps entegrasyonu süreçleri",
+  "Gerçek esnaf hikayeleri ve 'sıfırdan zirveye' dönüşüm anlatıları (özellikle e-ticaret ve dijitalleşme odaklı)",
+  "Teknik detaylardan kaçınılan, sonuca (satış, görünürlük, gece-gündüz çalışma) odaklanan kanıt içeren videolar",
+  "Yapay zekâ asistanlarının telefon ve müşteri ilişkilerinde kullanım senaryoları"
  ],
  "kancalar": [
-  "Dolandırıcı aradığında telefonu asistanıma verdiğim an",
-  "Gece 01:00'da bile satış yapmanın tek sırrı",
-  "Web siteniz sizi gece uyurken de çalışıyor mu?",
-  "Google Maps'ten müşteri kaçırmayın: Bu ücretsiz araç",
-  "Eski siteniz sizi mi yavaşlatıyor? İşte farkı yaratan detay"
+  "Eskiden ticaret sadece gündüz yapılırdı, şimdi gece 1'de bile satış yapıyoruz",
+  "Siteniz yoksa yapay zekâ sizi bulamaz: Claude ile 1 günde site kurulumu",
+  "Dolandırıcı aradı, telefonu yapay zekâ asistanıma verdim",
+  "En zor kısmı başlamak; doğru altyapıyla gerisi çok kolay",
+  "Google Maps'i lead (müşteri) makinesine dönüştüren ücretsiz araç"
  ],
  "rakip_dersleri": [
-  "En yüksek etkileşimi alan içerikler, teknik jargon içermeyen, işletme sahibinin kendi ağzından anlatılan gerçek hayat senaryolarıdır.",
-  "Yapay zekâ konulu içerikler, soyut fayda yerine somut bir olay (örneğin dolandırıcı araması) üzerinden anlatıldığında viral potansiyeli çok daha yüksektir.",
-  "Kısa videolarda (Reels/Shorts) 'nasıl yapılır' adımları yerine 'sonuç ne oldu' odaklı anlatım, teknikten anlamayan hedef kitlede daha fazla güven oluşturur.",
-  "Ücretsiz araç veya basit yöntem vaat eden başlıklar, pahalı ajans korkusu taşıyan esnaf için engel kırıcı unsurdur."
+  "Teknik jargon yerine 'huzur', 'rahatlık' ve 'satış' gibi duygusal ve fayda odaklı anlamlara vurgu yapmak izlenme ve etkileşimi artırıyor",
+  "Gerçek müşteri (esnaf) yüzlerine ve kendi ağzından yapılan tanıklıklar, ürün özelliklerinden çok daha yüksek etkileşim getiriyor",
+  "Yapay zekâ araçlarının 'sihirbazlık' (otomasyon) yönü, teknik bilmeyen kitle için büyük bir merak ve ilgi unsuru",
+  "Kısa ve net süreç anlatımları (örneğin '1 günde kur', 'yeni kurulum') karmaşık algıyı kırıyor"
  ],
  "sorular": [],
  "mevsim": [],
  "kacinilacak": [
-  "Teknik terimler (SEO, backend, API vb.) kullanmak",
-  "Uzun süreç vurgusu veya 'projelerimiz' gibi jenerik kurumsal dil",
-  "Yalnızca logolu veya marka odaklı tanıtım videoları",
-  "Pahalılık algısı yaratan lüks veya karmaşık özellik seti sunumu",
-  "Korku pompalayarak (kaybetme korkusu) satış yapmaya çalışmak"
+  "Teknik terimler, kodlama detayları veya karmaşık altyapı anlatımları",
+  "Uzun, bürokratik süreç zamanı vaat eden veya pahalı ajans hissi veren mesajlar",
+  "Sadece ürün özelliğini (feature) listelemek; müşterinin acısını (acı) çözen faydayı (benefit) ön plana çıkarmamak",
+  "Google ve yapay zekâ görünürlüğü konusundaki gerilimi yok sayarak sadece 'güzel site tasarımına' odaklanmak"
  ],
  "farklilasma": [
-  "Rakiplerin e-ticaret platformlarına odaklanması yerine, hizmet sektörü (kuaför, servis, klinik) için 'Yerelde Görünürlük' (Google Haritalar + AI Arama) odağında içerik üretmek",
-  "Yapay zekâyı sadece bir 'araç' olarak değil, işini 7/24 yöneten 'sanal çalışan' olarak konumlandırmak",
-  "'Ajans korkusu'nu çözmek için sürecin 48 saatte tamamlandığını ve teknik yükümlülüğün sıfır olduğunu kanıtlayan hızlı kurulum demosları",
-  "Esnafın kendi sesini ve yüzünü kullanan, onlara 'sen işini yap, dijitali biz/askan hallederiz' mesajını veren kişiselleştirilmiş vaka çalışmaları"
+  "Rakiplerin e-ticaret ve SaaS odaklı duruşuna karşı, braket olarak kuaför, oto servis, usta gibi 'fiziksel dükkan sahiplerine' özel 'yerel görünürlük' ve 'Google Maps/AI arama optimizasyonu' konularında derinleşmek",
+  "'Pahalı ajans ve uzun süreç' korkusunu, 'yapay zekâ destekli, hızlandırılmış ve şeffaf' süreçle doğrudan karşılamak (rakiplerin çoğu marka hikayesini anlatırken biz süreç şeffaflığına odaklanıyoruz)",
+  "Yapay zekâ aramalarında (AI Search) nasıl görünüleceğine dair eğitim ve strateji içerikleri sunmak (rakipler genellikle sadece site kurulumu satıyor, biz 'bulunabilirlik' satıyoruz)",
+  "Doğrudan 'teknikten anlamayan' esnafa hitap eden, jargonsuz ve pratik 'dükkân sahibi rehberleri' şeklinde içerikler üretmek"
  ],
- "tarih": "2026-11-26",
- "son_deneme": "2026-12-03T04:03:56.097065+03:00",
- "durum": "basarisiz",
+ "tarih": "2026-12-03",
+ "son_deneme": "2026-12-03T13:00:32.470121+03:00",
+ "durum": "basarili",
  "kaynaklar": [
   "instagram.com/syncoretr",
   "instagram.com/ikas",
   "instagram.com/ideasoft",
   "instagram.com/ticimax"
- ],
- "neden": "yanıt yok"
+ ]
 }
