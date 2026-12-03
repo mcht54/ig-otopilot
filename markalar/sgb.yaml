@@ -19,7 +19,7 @@ anahtar_kelimeler: [sapanca bungalov, güvenilir bungalov, sapanca jakuzili bung
 etiketler: ["#sapanca", "#sapancabungalov", "#bungalov", "#sapancagölü", "#bungalovtatili", "#jakuzilibungalov", "#haftasonu", "#balayı", "#sakarya", "#tinyhouse"]
 cta: Belgeli bungalovlar profildeki linkte
 yasak_ifadeler: [garanti, en ucuz, "%100", rezervasyon yap]
-saat: {reels: "19:00", hikaye: "11:30"}
+saat: {reels: "18:00", hikaye: "11:30"}
 formatlar: {guvenlik_ipucu: 3, rehber: 3, belge_sorgula: 1, isletme_davet: 1}
 ses: {gemini: Zephyr, edge: tr-TR-EmelNeural, ton_en: "attention-grabbing, energetic yet trustworthy"}
 muzik: {hava: sicak, tempo: 106, ton: G}

@@ -16,7 +16,7 @@ Gemini/Groq ücretsiz katman (yoksa kural motoru), Instagram Graph API.
 | 6. Yayın | Video Instagram'a doğrudan yüklenir (barındırma gerekmez): önce Reels (akışta da görünür), sonra hikâye. |
 | 7. Öğrenme | Sonraki günlerde 24 saati geçen gönderilerin ölçümleri çekilir, skorlanır; iyi giden formatların ağırlığı artar, en iyi/zayıf kancalar yapay zekâya örnek verilir. |
 
-**Saatler** (`markalar/*.yaml` → `saat.reels`): Site Mucidi 12:30, MarkaKarnem 13:30, Bungalov 19:00, Davetiyeler 20:00.
+**Saatler** (`markalar/*.yaml` → `saat.reels`): Site Mucidi 12:30, MarkaKarnem 13:30, Bungalov 18:00, Davetiyeler 20:00.
 GitHub zamanlayıcısı 30 dk kadar gecikebilir; 22:00'deki ek çalıştırma hata vereni yeniden dener.
 
 ## Formatlar

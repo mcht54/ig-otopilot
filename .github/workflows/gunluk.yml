@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: "5 9 * * *"    # 12:05 TR → Site Mucidi (12:30)
     - cron: "5 10 * * *"   # 13:05 TR → MarkaKarnem (13:30)
-    - cron: "35 15 * * *"  # 18:35 TR → Bungalov (19:00)
+    - cron: "35 14 * * *"  # 17:35 TR → Bungalov (18:00)
     - cron: "35 16 * * *"  # 19:35 TR → Davetiyeler (20:00)
     - cron: "0 19 * * *"   # 22:00 TR → kaçan ya da hata veren varsa yeniden dener
   workflow_dispatch:
