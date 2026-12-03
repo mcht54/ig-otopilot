@@ -1,33 +1,38 @@
 {
  "trendler": [
-  "Somut, görsel kanıtları (ö. ticari mekan detayları) içerik olarak paketlenmesi",
-  "Teknik hata çözüm videoları (Reklam hesabı aktif değil vb.)",
-  "Kısa ve net 'sonuç odaklı' vaatte bulunulan tanıtımlar"
+  "Somut ve görsel 'gizem çözme' formatı: Örneğin bir ürünün neden o noktada durduğunu veya bir pazarlama taktiğinin arkasındaki mantığı kısa sürede açıklayan videolar.",
+  "Kısa ve öz 'hata düzeltme' içerikleri: 'Bunu yanlış yapıyorsunuz' veya 'Bunu durdurun' temelli, aciliyet içeren ve pratik çözüm sunan kısa videolar.",
+  "Günlük iş hayatından anlık kesitler: Fuarcılık, sahne arkası veya müşteri etkileşimi gibi 'gerçek zamanlı' his veren, filtrelenmemiş (raw) görüntüler."
  ],
  "kancalar": [
-  "\"Bu çikolata oraya tesadüfen konmadı\" (Merak uyandıran, bağlama dayalı açılış)",
-  "\"Dükkanınızı taşımadan daha işlek bir sokağa nasıl taşırsınız?\" (Çözüm odaklı soru)",
-  "\"Google reklamında boşa para harcamayı durdurun\" (Acı noktasına dokunan uyarı)"
+  "O obje oraya tesadüfen konmadı.",
+  "Bu minik detay, pazarlama stratejinizin belki de en önemli parçası.",
+  "Dükkanınızı taşımadan daha işlek bir sokağa taşımak ister misiniz?",
+  "Google reklamı bütçenizi bu şekilde harcıyorsanız acilen durdurun.",
+  "İşte biz bunu gerçek yapıyoruz."
  ],
  "rakip_dersleri": [
-  "Fuarcılık gibi büyük etkinliklerde bulunan ajanslar, 'arkadaşlık' ve 'güçlü marka' algısı yaratmak için geri plan videoları çekerek 24 katı etkileşim almıştır; bu, 'biz sizin yanınızdayız' mesajının samimiyetle verildiği",
-  "Teknik sorunları (örneğin reklam hesabı hatası) 60 saniyeden kısa sürede, direkt ekranda göstererek anlatan Shorts formatı, hedef kitle (esnaf) tarafından ilgi görmüştür çünkü esnaf teknik kelimelerden değil, görünen hat",
-  "Kullanıcı yorumları veya etkileşimi yüksek olan içeriklerde, markanın kendi hizmet listesini (NFC, web, logo) bir bütün olarak değil, spesifik bir probleme (kartvizit yığınının çözümlenmesi) odaklanmıştır."
+  "Somut örnekler soyut teorilere göre daha yüksek etkileşim alır; 'neden çıkamıyorum' sorusunu soyut kurallarla değil, 'şu restoranda şu detay var' gibi somut senaryolarla açıklamak izlenmeyi artırır.",
+  "Negatif çerçeveleme (kaybetme korkusu/hata düzeltme) pozitif çervelemeye (sadece başarı hikayesi) göre daha güçlü bir durdurma (stop-scrolling) etkisi yaratır.",
+  "Teknolojik çözümleri (NFC, SEO) anlatırken, son kullanıcının (esnafın) kaybettiği zaman veya paranın somut etkisine vurgu yapmak, kurumsal dil kullanmaktan daha etkilidir.",
+  "Fuarcılık ve saha çalışması gibi 'saha kanıtları' güven inşa eder; sadece masa başı strateji paylaşmak yerine 'şu an bir esnafa bunu uyguluyorum' formatı samimiyet katar."
  ],
  "sorular": [],
  "mevsim": [],
  "kacinilacak": [
-  "Sadece 'Sakarya Reklam Ajansı olarak...' ile başlayan, markanın kendini beğenip hizmet listesini sunan statik feed paylaşımları (Bu format rakiplerde 1.0-1.2 kat gibi düşük performans göstermiştir).",
-  "Esnafın anlayamayacağı teknik jargonlar (SEO algoritmaları, backlink vb.) içeren, 'profesyonel çözümler sunuyoruz' gibi soyut cümleler.",
-  "Görsel kanıtı olmayan, sadece metin tabanlı 'dijital güç' vaatleri."
+  "Sadece hizmet listesi okuyan, statik ve kurumsal dil kullanan 'hakkımızda' tarzı içerikler (verilerde düşük etkileşimle sonuçlanmış).",
+  "Teknoloji jargonuna boğulmuş, esnafın anlayamayacağı teknik terimler (NFC, API, algoritma detayları) içeren açıklamalar.",
+  "Somut bir problem veya çözüme değinmeyen, sadece 'birlikte büyüyoruz' gibi soyut motivasyon cümleleri.",
+  "Hızlı tüketilen platformlarda uzun ve detaylı metin blokları."
  ],
  "farklilasma": [
-  "Rakipler 'ajans hizmetini' tanıtırken, biz 'esnafın Google Haritalar'daki sıralamasını' göstererek sonuç odaklı büyüme paylaşacağız.",
-  "Teknik hatalar yerine, 'Google'da neden çıkmıyorum?' sorusuna basit, görsel ve adım adım (screen recording) çözümler sunarak teknik bilginin eksikliğini gideren bir 'esnaf tercümanı' rolü üstleneceğiz.",
-  "Fuarcılık gibi etkinlik kovalamak yerine, yerel mekanların (restoran, kuaför) kendi caddelerinde çekilen, 'seni buraya çıkıyoruz' diyen niş odaklı mikro içerikler üreteceğiz."
+  "Rakipler 'dijital kimlik' ve 'marka stratejisi' gibi üst düzey kavramlara oynarken, biz 'Google Haritalar sıralaması' ve 'Yerel Arama Görünürlüğü' gibi esnafın cebini doğrudan etkileyen, ölçülebilir sonuçlara odaklanıyor",
+  "Rakipler genelde B2B ajans dili konuşurken, biz esnafla günlük dilinde konuşup 'Google'da neden çıkmıyorum?' sorusuna teknik bilgi gerektirmeyen, adım adım 'yap-boz' tarzı çözümler sunuyoruz.",
+  "Rakipler NFC kartvizit gibi donanımsal çözümlere ağırlık verirken, biz 'dijital vitrin' (Google İşletme Profili) ve 'sosyal kanıt' (yorum yönetimi) gibi yazılımsal ve stratejik yerel SEO taktiklerine odaklanıyoruz.",
+  "Rakipler 'biz yapıyoruz' derken, biz esnafa 'sen de 5 dakikada bunu yapabilirsin' diyen, yetkinlik kazandırıcı (empowerment) bir eğitim-taktik hibrit formatı benimsiyoruz."
  ],
- "tarih": "2026-11-26",
- "son_deneme": "2026-11-26T14:29:52.592196+03:00",
+ "tarih": "2026-12-03",
+ "son_deneme": "2026-12-03T04:02:31.100193+03:00",
  "durum": "basarili",
  "kaynaklar": [
   "instagram.com/eleganzaajans",
