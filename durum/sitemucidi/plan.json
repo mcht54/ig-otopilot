@@ -23,38 +23,38 @@
      "telefon": true,
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/paket-egitim-kurs-vizyon.png",
-     "etiket": "Aynı tema, 3 paket",
-     "baslik": "Hangisi sizin işletmenize uyar?",
-     "alt": "Egitim-Kurs teması"
+     "etiket": "Kurs Sahipleri Dikkat",
+     "baslik": "Kursunuz için hangi görünüm öğrenci çeker?",
+     "alt": "Paket yükseldikçe hareketli alanlar ve ek bölümler artıyor."
     },
     {
      "tur": "kart",
      "tip": "telefon",
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/paket-egitim-kurs-yalin.png",
-     "baslik": "Yalın paket"
+     "baslik": "Yalın Paket: Sade ve hızlı başlangıç"
     },
     {
      "tur": "kart",
      "tip": "telefon",
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/paket-egitim-kurs-vizyon.png",
-     "baslik": "Vizyon paket"
+     "baslik": "Vizyon ve Premium: Hareketli ve zengin içerik"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Yorumlara tercihinizi yazın",
-     "alt": "Ücretsiz oluşturun, 7 gün deneyin."
+     "baslik": "Sizce kursunuza hangi paket daha çok uyar?",
+     "alt": "Ücretsiz oluşturun, 7 gün boyunca hemen deneyin."
     }
    ],
    "hikaye": {
     "telefon": true,
     "gorsel": "file://{{KLASOR}}/paket-egitim-kurs-yalin.png",
-    "etiket": "Anket",
-    "baslik": "Yalın mı, Premium mu?",
-    "alt": "Videoda üçünü karşılaştırdık"
+    "etiket": "Kurs Tasarımı",
+    "baslik": "Sizce Yalın mı yoksa Premium mu?",
+    "alt": "Paketleri inceledik, kararı siz verin."
    },
    "format": "tema_paket",
    "tohum": "sitemucidi:2026-12-04",
@@ -64,14 +64,28 @@
     "yz_arama",
     "sektor_demo"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "gemini",
+   "editor": {
+    "puan": 6.4,
+    "uygulandi": true,
+    "puanlar": {
+     "kanca": 6,
+     "kitle": 6,
+     "tek_mesaj": 7,
+     "deger": 6,
+     "cta": 7,
+     "hata": 9,
+     "ozgunluk": 4
+    },
+    "notlar": "Özgünlük puanı düşük çünkü benzer paket karşılaştırma başlığı son içeriklerde kullanılmıştı. Kanca ve başlıklar kurs sahiplerinin ilgisini çekecek merak sorusuyla güçlendirildi."
+   }
   },
-  "aciklama": "Hangisi sizin işletmenize uyar?\nEgitim-Kurs teması\n\nHazır web sitesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #esnaf #sakarya #dijitalpazarlama",
+  "aciklama": "Kursunuz için hazır web sitesi seçerken bunlara dikkat edin! 📱\n\nEgitim-Kurs temasının Yalın, Vizyon ve Premium paketlerini inceledik. Paket yükseldikçe sitedeki hareketli alanlar ve ek bölümler artıyor.\n\nKodlama bilmenize gerek yok; oluşturmak tamamen ücretsiz, kaydedince 7 gün boyunca deneyebilirsiniz.\n\nProfildeki linkten hemen inceleyin: sitemucidi.com.tr 🎯\n\n#hazırsite #websitesi #kurs #eğitim #küçükişletme",
   "anlatim": [
-   "Eğitim merkeziniz için tek bir tasarımla üç farklı havayı yakalamak ister misiniz?",
-   "Yalın paketle sade, anlaşılır ve doğrudan derslerinize odaklanan bir başlangıç yapabilirsiniz.",
-   "Vizyon pakette ise artan hareketli bölümler ve zengin detaylarla kursunuz anında fark edilir.",
-   "Sizce hangisi daha şık; profildeki linkten ücretsiz oluşturup yedi gün deneyin."
+   "Kursunuz için hangi web sitesi görünümü daha çok öğrenci çeker?",
+   "Yalın paket, temel bilgileri sunan sade ve hızlı bir başlangıç sağlar.",
+   "Vizyon ve Premium paketlerde ise hareketli alanlar ile ek bölümler artar.",
+   "Kursunuza en çok uyan tasarımı profildeki linkten ücretsiz deneyin."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -80,7 +94,6 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-04-sitemucidi.jpg?v=3d9cfacb",
   "olusturma": "2026-11-27T03:30:29+03:00",
-  "ses": "b856c447d7",
   "ses_kaynagi": "gemini"
  },
  "2026-12-05": {
