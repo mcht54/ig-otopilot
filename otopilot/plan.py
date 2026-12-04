@@ -289,6 +289,43 @@ def ses_hazir_mi(oge: dict) -> bool:
     return bool(oge.get("ses")) and oge["ses"] == ses_imza(oge.get("anlatim") or [])
 
 
+def metin_parlat(kodlar: list[str] | None = None, en_cok: int = 4) -> int:
+    """2026-12-04: kota doluyken kalıp (kural) ekran metniyle kurulmuş plan günlerini, yayın gününü BEKLEMEDEN ilk uygun plan
+    çalıştırmasında yapay zekâyla yeniden yazar. Eskiden bu iş yayın anına kalıyordu; akşam kotası bitince içerik taslağa düşüyordu
+    (Davetiyeler 3 Ara). Ekran metni değişirse anlatım da yeniden yazılır ve ses imzası geçersizleşir → ses_hazirla yeniden üretir."""
+    bugun, kodlar = simdi().date(), kodlar or marka_kodlari()
+    yapilan, basarisiz = 0, 0
+    for i in range(0, PLAN_GUN + 1):
+        gun = (bugun + dt.timedelta(days=i)).isoformat()
+        for kod in kodlar:
+            p = oku(kod)
+            oge = p.get(gun)
+            if not oge or (oge.get("senaryo") or {}).get("metin_kaynagi") != "kural":
+                continue
+            if yapilan >= en_cok or basarisiz >= 2:
+                return yapilan
+            m = beyin.guncel_marka(kod)
+            s = oge["senaryo"]
+            s2, ac2, k2 = beyin.parlat(s, m, kod, random.Random(s["tohum"]))
+            if k2 == "kural" or beyin.metin_denetle(s2, ac2, m, referans=s):
+                basarisiz += 1
+                log(f"kalıp metin parlatılamadı ({kod} {gun}); sonraki plan çalıştırmasında yeniden denenecek")
+                continue
+            s2["metin_kaynagi"] = k2
+            an2, ak2 = ses.anlatim_yaz(s2, m)
+            if ak2 == "kural":   # yeni ekranla uyumlu anlatım yazılamadı → eski (iyi) anlatımı ve sesini koru, ekranı da değiştirme
+                basarisiz += 1
+                log(f"kalıp metin parlatıldı ama anlatım yazılamadı ({kod} {gun}); değişiklik uygulanmadı")
+                continue
+            oge.update(senaryo=s2, aciklama=ac2, anlatim=an2, anlatim_kaynagi=ak2)
+            oge.pop("ses", None)
+            p[gun] = oge
+            yaz(kod, p)
+            yapilan += 1
+            log(f"kalıp metin önceden parlatıldı: {kod} {gun} ({k2}/{ak2})")
+    return yapilan
+
+
 def ses_hazirla(kodlar: list[str] | None = None, en_cok: int = SES_EN_COK, saat_serbest: bool = False) -> int:
     """Sesi olmayan (ya da anlatımı panelden değişmiş) plan günlerine, en yakın günden başlayarak ses üretir."""
     import numpy as np

@@ -135,20 +135,20 @@
      "sure": 2.8,
      "gorsel": null,
      "etiket": "Soru-cevap",
-     "baslik": "Meta Açıklama Nasıl Yazılır? Google'ın Önerileri ve Örnekler",
-     "alt": "Meta açıklama, sayfanın ne sunduğunu bir iki cümleyle anlatan ve arama sonucunda…"
+     "baslik": "Google'da başlığın altındaki yazıyı kim yazar?",
+     "alt": "Cevap: siz. Adı meta açıklama."
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
+     "etiket": "Meta açıklama",
+     "baslik": "Doğru yazmanın yolu",
      "maddeler": [
-      "Meta açıklama ne işe yarar?",
-      "Meta açıklama nasıl yazılır?",
-      "Google'ın önerileri",
-      "Uzunluk"
+      "Her sayfaya ayrı açıklama yazın",
+      "Sayfanın ne sunduğunu net özetleyin",
+      "İlk cümleyi güçlü tutun",
+      "Uzunluğu Google önerisine göre ayarlayın"
      ]
     },
     {
@@ -161,21 +161,21 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
+     "ust_yazi": "Rehberin tamamı sitede, ücretsiz"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
+     "baslik": "Sitenizde bu eksik mi?",
      "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
     }
    ],
    "hikaye": {
     "gorsel": null,
     "etiket": "Soru-cevap",
-    "baslik": "Meta Açıklama Nasıl Yazılır? Google'ın Önerileri ve Örnekler",
-    "alt": "Cevap profildeki videoda"
+    "baslik": "Google'daki o yazıyı siz yazıyorsunuz",
+    "alt": "Nasıl yazılır? Videoda"
    },
    "format": "soru_cevap",
    "tam_maddeler": [
@@ -192,9 +192,9 @@
     "sektor_ipucu",
     "yerel_karne"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Meta Açıklama Nasıl Yazılır? Google'ın Önerileri ve Örnekler\nMeta açıklama, sayfanın ne sunduğunu bir iki cümleyle anlatan ve arama sonucunda…\n\nBilmeniz gerekenler\n✔️ Meta açıklama ne işe yarar?\n✔️ Meta açıklama nasıl yazılır?\n✔️ Google'ın önerileri\n✔️ Uzunluk\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #küçükişletme #sakarya #markaskoru",
+  "aciklama": "Google'da başlığın altındaki yazıyı kim yazar?\nCevap: siz. Adı meta açıklama.\n\nDoğru yazmanın yolu\n✔️ Meta açıklama ne işe yarar?\n✔️ Meta açıklama nasıl yazılır?\n✔️ Google'ın önerileri\n✔️ Uzunluk\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #küçükişletme #sakarya #markaskoru",
   "anlatim": [
    "Google'da arama sonuçlarının altında ne yazdığını hiç düşündünüz mü?",
    "Her sayfanıza özel, içeriği net özetleyen ve ilk cümlesi güçlü metinler yazmalısınız.",
@@ -203,7 +203,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-markakarnem.jpg?v=3f4caa79",
@@ -240,21 +240,21 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Soru-cevap",
-     "baslik": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler…",
-     "alt": "Google Haritalar'daki sıralama alaka, mesafe ve öne çıkma durumuna göre belirlenir"
+     "etiket": "Google Haritalar",
+     "baslik": "Haritada sıranızı 3 şey belirliyor",
+     "alt": "Alaka, mesafe ve öne çıkma"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
+     "etiket": "Ne yapabilirsiniz?",
+     "baslik": "Etkileyebildiğiniz sinyaller",
      "maddeler": [
-      "Üç etkeni sade bir dille anlayalım",
-      "Neden herkes farklı sıralama görür?",
-      "Etkileyebildiğiniz sinyaller",
-      "Profilin eksiksizliği"
+      "Mesafeyi değiştiremezsiniz",
+      "Profili eksiksiz doldurun",
+      "Kategoriyi net seçin",
+      "Her yoruma çözüm odaklı yanıt verin"
      ]
     },
     {
@@ -273,14 +273,14 @@
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
+     "baslik": "Sizin profiliniz ne durumda?",
      "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "Soru-cevap",
-    "baslik": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler…",
+    "etiket": "Google Haritalar",
+    "baslik": "Haritada sıranızı 3 şey belirliyor",
     "alt": "Cevap profildeki videoda"
    },
    "format": "soru_cevap",
@@ -298,9 +298,9 @@
     "sektor_ipucu",
     "ornek_rapor"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler…\nGoogle Haritalar'daki sıralama alaka, mesafe ve öne çıkma durumuna göre belirlenir\n\nBilmeniz gerekenler\n✔️ Üç etkeni sade bir dille anlayalım\n✔️ Neden herkes farklı sıralama görür?\n✔️ Etkileyebildiğiniz sinyaller\n✔️ Profilin eksiksizliği\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #esnaf #markaskoru #dijitalpazarlama",
+  "aciklama": "Haritada sıranızı 3 şey belirliyor\nAlaka, mesafe ve öne çıkma\n\nEtkileyebildiğiniz sinyaller\n✔️ Üç etkeni sade bir dille anlayalım\n✔️ Neden herkes farklı sıralama görür?\n✔️ Etkileyebildiğiniz sinyaller\n✔️ Profilin eksiksizliği\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #esnaf #markaskoru #dijitalpazarlama",
   "anlatim": [
    "Google Haritalar'da sıralamanızı belirleyen yalnızca üç temel sinyal var.",
    "Mesafeyi değiştiremezsiniz; fakat eksiksiz profil ve gerçek müşteri yorumlarıyla alaka düzeyinizi artırabilirsiniz.",
@@ -309,7 +309,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-markakarnem.jpg?v=0dbb4716",
@@ -458,21 +458,21 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Sektörünüze özel",
-     "baslik": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
+     "etiket": "Oto servis ve lastikçi",
+     "baslik": "Yolda kalan sürücü önce nereye bakar?",
      "alt": "Cevabı 15 saniyede"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
+     "etiket": "Sürücünün gözünden",
+     "baslik": "Haritada olması gerekenler",
      "maddeler": [
-      "Müşteri sizi nasıl buluyor?",
-      "Üç kanal, tek görünüm",
-      "Google görünürlüğü Google İşletme Profili",
-      "Instagram Sosyal vitrin"
+      "Doğru kategori",
+      "Güncel çalışma saatleri",
+      "Mobilde tek tıkla arama",
+      "Web, Google ve Instagram uyumu"
      ]
     },
     {
@@ -485,20 +485,20 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
+     "ust_yazi": "Hepsini tek ekranda görün"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
+     "baslik": "Sizin işletmeniz ne durumda?",
      "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "Sektörünüze özel",
-    "baslik": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
+    "etiket": "Oto servis ve lastikçi",
+    "baslik": "Yolda kalan sürücü önce nereye bakar?",
     "alt": "Cevap profildeki videoda"
    },
    "format": "sektor_ipucu",
@@ -516,9 +516,9 @@
     "yerel_karne",
     "ornek_rapor"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?\nCevabı 15 saniyede\n\nBilmeniz gerekenler\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #yerelseo #esnaf",
+  "aciklama": "Yolda kalan sürücü önce nereye bakar?\nCevabı 15 saniyede\n\nHaritada olması gerekenler\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #yerelseo #esnaf",
   "anlatim": [
    "Yolda kalan ya da lastik değiştirecek sürücüler ilk olarak Haritalar profilinize bakıyor.",
    "Doğru kategori, güncel çalışma saatleri ve mobilde tek tıkla arama seçeneği hayati önem taşıyor.",
@@ -527,7 +527,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-markakarnem.jpg?v=42ed3555",
@@ -564,21 +564,21 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Soru-cevap",
-     "baslik": "Google İşletme Profili Eksikleri Nasıl Bulunur?",
-     "alt": "Google İşletme Profili eksiklerini bulmak için profilinizi bir müşteri gözüyle…"
+     "etiket": "İşletme Profili",
+     "baslik": "Müşteriyi haritada kaybettiren eksikler",
+     "alt": "Profilinize bir de müşteri gözüyle bakın"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
+     "etiket": "Kontrol edin",
+     "baslik": "En sık görülen eksikler",
      "maddeler": [
-      "Neden önemli?",
-      "Başlamadan önce: Profilinize müşteri gözüyle bakın",
-      "Kategori",
-      "Çalışma saatleri"
+      "Yanlış ya da eksik kategori",
+      "Güncel olmayan çalışma saatleri",
+      "Az ya da eski fotoğraf",
+      "Dükkânı müşteri gibi aratıp bakın"
      ]
     },
     {
@@ -591,21 +591,21 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
+     "ust_yazi": "Tamamı tek ekranda, ücretsiz"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
+     "baslik": "Sizin profilinizde eksik var mı?",
      "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "Soru-cevap",
-    "baslik": "Google İşletme Profili Eksikleri Nasıl Bulunur?",
-    "alt": "Cevap profildeki videoda"
+    "etiket": "İşletme Profili",
+    "baslik": "Haritada müşteri kaybettiren eksikler",
+    "alt": "Kontrol listesi videoda"
    },
    "format": "soru_cevap",
    "tam_maddeler": [
@@ -622,9 +622,9 @@
     "yerel_karne",
     "ornek_rapor"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Google İşletme Profili Eksikleri Nasıl Bulunur?\nGoogle İşletme Profili eksiklerini bulmak için profilinizi bir müşteri gözüyle…\n\nBilmeniz gerekenler\n✔️ Neden önemli?\n✔️ Başlamadan önce: Profilinize müşteri gözüyle bakın\n✔️ Kategori\n✔️ Çalışma saatleri\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #googleharitalar #dijitalpazarlama #instagramipuçları",
+  "aciklama": "Müşteriyi haritada kaybettiren eksikler\nProfilinize bir de müşteri gözüyle bakın\n\nEn sık görülen eksikler\n✔️ Neden önemli?\n✔️ Başlamadan önce: Profilinize müşteri gözüyle bakın\n✔️ Kategori\n✔️ Çalışma saatleri\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #googleharitalar #dijitalpazarlama #instagramipuçları",
   "anlatim": [
    "Müşterilerinizi haritada kaybetmenizin ana sebebi profilinizdeki görünmeyen eksiklerdir.",
    "Dükkânınızı müşteri gözüyle aratıp kategori, çalışma saati ve fotoğraf eksiklerini hemen kontrol edin.",
@@ -633,7 +633,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-markakarnem.jpg?v=e5ce6a21",
@@ -670,21 +670,21 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Sektörünüze özel",
-     "baslik": "Diş klinikleri internette nasıl görünüyor?",
+     "etiket": "Diş klinikleri",
+     "baslik": "Hasta kliniğinizi aramadan önce ne görüyor?",
      "alt": "Cevabı 15 saniyede"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
+     "etiket": "Hastanın gözünden",
+     "baslik": "Üç kanal, tek izlenim",
      "maddeler": [
-      "Müşteri sizi nasıl buluyor?",
-      "Üç kanal, tek görünüm",
-      "Google görünürlüğü Google İşletme Profili",
-      "Instagram Sosyal vitrin"
+      "Google profili: yorumlar ve saatler",
+      "Web sitesi: hizmetler ve randevu",
+      "Instagram: klinikten gerçek kareler",
+      "Üçü aynı bilgiyi vermeli"
      ]
     },
     {
@@ -703,14 +703,14 @@
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
+     "baslik": "Kliniğiniz ne durumda?",
      "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "Sektörünüze özel",
-    "baslik": "Diş klinikleri internette nasıl görünüyor?",
+    "etiket": "Diş klinikleri",
+    "baslik": "Hasta kliniğinizi önce nerede görüyor?",
     "alt": "Cevap profildeki videoda"
    },
    "format": "sektor_ipucu",
@@ -728,24 +728,22 @@
     "ornek_rapor",
     "soru_cevap"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Diş klinikleri internette nasıl görünüyor?\nCevabı 15 saniyede\n\nBilmeniz gerekenler\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #dijitalpazarlama #yerelseo #instagramipuçları",
+  "aciklama": "Hasta kliniğinizi aramadan önce ne görüyor?\nCevabı 15 saniyede\n\nÜç kanal, tek izlenim\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #dijitalpazarlama #yerelseo #instagramipuçları",
   "anlatim": [
-   "Diş klinikleri internette nasıl görünüyor? Cevabı on beş saniyede!",
-   "Bilmeniz gerekenler: Müşteri sizi nasıl buluyor?, Üç kanal, tek görünüm.",
-   "Şimdi gerçek ekranda bakalım: Tamamı sitede, ücretsiz.",
-   "Sizin durumunuz ne? Ücretsiz karnenizi profildeki linkten çıkarın!"
+   "Diş kliniği arayan biri sizi daha aramadan Google'da, sitenizde ve Instagram'da görüyor.",
+   "Haritada yorumlar ve çalışma saatleri, sitede hizmetler ve randevu, Instagram'da kliniğinizden gerçek kareler olmalı.",
+   "Bu üç kanalın aynı bilgiyi verip vermediğini tek ekranda görebilirsiniz.",
+   "Elli iki kontrollü ücretsiz karnenizi profildeki linkten çıkarın."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-markakarnem.jpg?v=4f7ebd14",
-  "olusturma": "2026-12-03T04:11:56+03:00",
-  "ses": "4390f7e696",
-  "ses_kaynagi": "gemini"
+  "olusturma": "2026-12-03T04:11:56+03:00"
  },
  "2026-12-11": {
   "id": "2026-12-11-markakarnem",
@@ -776,21 +774,21 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Soru-cevap",
-     "baslik": "Google İşletme Profili Açma: Haritalara İşletme Ekleme",
-     "alt": "Google Haritalara işletme eklemek için ücretsiz bir Google İşletme Profili açarsınız"
+     "etiket": "Google Haritalar",
+     "baslik": "Haritada yoksanız müşteri sizi bulamaz",
+     "alt": "Google İşletme Profili ücretsiz açılır"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
+     "etiket": "Adım adım",
+     "baslik": "Profil açmadan önce",
      "maddeler": [
-      "Kısaca ne yapacaksınız?",
-      "Önce kontrol edin: profiliniz zaten var mı?",
-      "Kimler profil açabilir?",
-      "Profili açarken girilen bilgiler"
+      "Profiliniz zaten var mı, önce kontrol edin",
+      "Kimlerin açabileceğini öğrenin",
+      "Ad, adres, kategori ve telefonu hazırlayın",
+      "Bilgileri sitenizle aynı yazın"
      ]
     },
     {
@@ -803,21 +801,21 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
+     "ust_yazi": "Rehberin tamamı sitede, ücretsiz"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
+     "baslik": "Profiliniz hazır mı?",
      "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "Soru-cevap",
-    "baslik": "Google İşletme Profili Açma: Haritalara İşletme Ekleme",
-    "alt": "Cevap profildeki videoda"
+    "etiket": "Google Haritalar",
+    "baslik": "Haritada yoksanız müşteri sizi bulamaz",
+    "alt": "Adımlar profildeki videoda"
    },
    "format": "soru_cevap",
    "tam_maddeler": [
@@ -834,23 +832,21 @@
     "yerel_karne",
     "ornek_rapor"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Google İşletme Profili Açma: Haritalara İşletme Ekleme\nGoogle Haritalara işletme eklemek için ücretsiz bir Google İşletme Profili açarsınız\n\nBilmeniz gerekenler\n✔️ Kısaca ne yapacaksınız?\n✔️ Önce kontrol edin: profiliniz zaten var mı?\n✔️ Kimler profil açabilir?\n✔️ Profili açarken girilen bilgiler\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #dijitalpazarlama #esnaf",
+  "aciklama": "Haritada yoksanız müşteri sizi bulamaz\nGoogle İşletme Profili ücretsiz açılır\n\nProfil açmadan önce\n✔️ Kısaca ne yapacaksınız?\n✔️ Önce kontrol edin: profiliniz zaten var mı?\n✔️ Kimler profil açabilir?\n✔️ Profili açarken girilen bilgiler\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #dijitalpazarlama #esnaf",
   "anlatim": [
-   "Google İşletme Profili Açma: Haritalara İşletme Ekleme!",
-   "Bilmeniz gerekenler: Kısaca ne yapacaksınız?, Önce kontrol edin: profiliniz zaten var mı?",
-   "Şimdi gerçek ekranda bakalım: Tamamı sitede, ücretsiz.",
-   "Sizin durumunuz ne? Ücretsiz karnenizi profildeki linkten çıkarın!"
+   "Google Haritalar'da işletmeniz yoksa, sizi arayan müşteri karşısında rakibinizi buluyor.",
+   "Önce profiliniz zaten açılmış mı bakın; sonra adınızı, adresinizi, kategorinizi ve telefonunuzu sitenizle aynı yazın.",
+   "Adım adım rehberin tamamı sitemizde, ücretsiz.",
+   "Elli iki kontrollü ücretsiz karnenizi profildeki linkten çıkarın."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-markakarnem.jpg?v=3cf033da",
-  "olusturma": "2026-12-04T04:07:20+03:00",
-  "ses": "f0a6ccd58b",
-  "ses_kaynagi": "gemini"
+  "olusturma": "2026-12-04T04:07:20+03:00"
  }
 }

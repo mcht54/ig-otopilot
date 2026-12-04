@@ -23,20 +23,20 @@
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "etiket": "Davetiyeler.TR",
-     "baslik": "Neden Davetiyeler.TR?",
-     "alt": "Tüm modeller profildeki linkte"
+     "etiket": "Davetiye seçmeden önce",
+     "baslik": "Davetiyede sürprizi kim sever?",
+     "alt": "Bastırmadan önce taslağınızı görün"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.6,
-     "etiket": "Kısaca",
-     "baslik": "Davetiyeler.TR ile",
+     "etiket": "Davetiyeler.TR farkı",
+     "baslik": "Kararsız kalmayın",
      "maddeler": [
-      "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
-      "Basılı davetiyede siparişten önce tasarım taslağı…",
-      "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
+      "1.700+ model: düğün, nişan, kına, sünnet",
+      "Baskıdan önce taslak onayınıza gelir",
+      "Dijital davetiye: LCV, geri sayım, harita",
       "Sakarya'dan Türkiye'nin her yerine gönderim"
      ]
     },
@@ -44,13 +44,13 @@
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Davetiyeler.TR"
+     "baslik": "Modeller profildeki linkte"
     }
    ],
    "hikaye": {
     "etiket": "Davetiyeler.TR",
-    "baslik": "Neden Davetiyeler.TR?",
-    "alt": "Tüm modeller profildeki linkte"
+    "baslik": "Davetiyede sürprize yer yok",
+    "alt": "Taslağı görün, sonra bastırın"
    },
    "tam_maddeler": [
     "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
@@ -66,9 +66,9 @@
     "kampanya",
     "yedek"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Neden Davetiyeler.TR?\nTüm modeller profildeki linkte\n\nDavetiyeler.TR ile\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nDijital davetiye arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nişandavetiyesi #sünnetdavetiyesi #kınadavetiyesi",
+  "aciklama": "Davetiyede sürprizi kim sever?\nBastırmadan önce taslağınızı görün\n\nKararsız kalmayın\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nDijital davetiye arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nişandavetiyesi #sünnetdavetiyesi #kınadavetiyesi",
   "anlatim": [
    "Davetiye seçerken kararsız kalıp sürprizlerle karşılaşmak istemiyor musunuz?",
    "Düğünden kınaya bin yedi yüzden fazla model, sipariş öncesi tasarım taslağı ve LCV'li dijital seçenekler Sakarya'dan tüm Türkiye'ye ulaşıyor.",
@@ -76,7 +76,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-04-davetiyeler.jpg?v=03b59c7c",
@@ -306,20 +306,20 @@
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "etiket": "Davetiyeler.TR",
-     "baslik": "Nikah davetiyesi için bilmeniz gerekenler",
-     "alt": "Tüm modeller profildeki linkte"
+     "etiket": "Nikah davetiyesi",
+     "baslik": "Bastırmadan önce bu detaya dikkat",
+     "alt": "Sürprizi baskıdan sonra yaşamayın"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.6,
-     "etiket": "Kısaca",
-     "baslik": "Davetiyeler.TR ile",
+     "etiket": "Kontrol listesi",
+     "baslik": "Nikah davetiyesinde doğru sıra",
      "maddeler": [
-      "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
-      "Basılı davetiyede siparişten önce tasarım taslağı…",
-      "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
+      "Taslağı baskıdan önce onaylayın",
+      "1.700+ model arasından tarzınızı seçin",
+      "Dijital versiyonda LCV ile katılımı görün",
       "Sakarya'dan Türkiye'nin her yerine gönderim"
      ]
     },
@@ -327,13 +327,13 @@
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Davetiyeler.TR"
+     "baslik": "Tüm modeller profildeki linkte"
     }
    ],
    "hikaye": {
-    "etiket": "Davetiyeler.TR",
-    "baslik": "Nikah davetiyesi için bilmeniz gerekenler",
-    "alt": "Tüm modeller profildeki linkte"
+    "etiket": "Nikah davetiyesi",
+    "baslik": "Bastırmadan önce bu detaya dikkat",
+    "alt": "Kontrol listesi videoda"
    },
    "tam_maddeler": [
     "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
@@ -349,9 +349,9 @@
     "dijital_davetiye",
     "yedek"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Nikah davetiyesi için bilmeniz gerekenler\nTüm modeller profildeki linkte\n\nDavetiyeler.TR ile\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nNikah davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #dijitaldavetiye #nişandavetiyesi #düğünhazırlığı",
+  "aciklama": "Bastırmadan önce bu detaya dikkat\nSürprizi baskıdan sonra yaşamayın\n\nNikah davetiyesinde doğru sıra\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nNikah davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #dijitaldavetiye #nişandavetiyesi #düğünhazırlığı",
   "anlatim": [
    "Davetiye basılmadan önce sürpriz yaşamak istemiyorsanız bu detaya dikkat edin!",
    "Düğün ve nikah için bin yedi yüzden fazla seçenekle, basılı davetiyede sipariş öncesi tasarım taslağı sunuyor; animasyonlu ve LCV'li dijital modelleri Sakarya'dan tüm Türkiye'ye ulaştırıyoruz.",
@@ -359,7 +359,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-davetiyeler.jpg?v=0dde341f",
@@ -392,7 +392,7 @@
      "tur": "sayfa",
      "url": "https://www.davetiyeler.tr/d/ornek-kuru-cicek/",
      "sure": 8.5,
-     "ust_yazi": "Davetiyeniz WhatsApp'ta böyle açılır",
+     "ust_yazi": "Misafiriniz linke dokununca bu açılır",
      "eylemler": [
       {
        "t": 1.6,
@@ -400,7 +400,7 @@
       },
       {
        "t": 4.8,
-       "ust_yazi": "Animasyonlu açılış + müzik"
+       "ust_yazi": "Animasyonlu açılış ve müzik"
       }
      ]
     },
@@ -424,7 +424,7 @@
      "tip": "liste",
      "sure": 5.0,
      "etiket": "4 adımda hazır",
-     "baslik": "Dijital davetiye nasıl oluşturulur?",
+     "baslik": "Kuru Çiçek davetiyeniz 4 adımda",
      "maddeler": [
       "Modelinizi seçin",
       "İsim, tarih ve mekânı yazın",
@@ -445,7 +445,7 @@
     "kayit_url": "https://www.davetiyeler.tr/d/ornek-kuru-cicek/",
     "etiket": "Dijital davetiye",
     "baslik": "Davetiyeniz telefonda böyle açılsın",
-    "alt": "Modeli profildeki linkte"
+    "alt": "Kuru Çiçek modeli profildeki linkte"
    },
    "format": "dijital_davetiye",
    "tam_maddeler": [
@@ -461,9 +461,9 @@
     "siparis_nasil",
     "kampanya"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Dijital davetiye modeli: Kuru Cicek\n\nDijital davetiye nasıl oluşturulur?\n✔️ Modelinizi seçin\n✔️ İsim, tarih ve mekânı yazın\n✔️ Müzik ve fotoğraf ekleyin\n✔️ Linki WhatsApp'tan gönderin\n\nDijital davetiye arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #davetiyemodelleri #nikahdavetiyesi #nişandavetiyesi",
+  "aciklama": "Dijital davetiye modeli: Kuru Cicek\n\nKuru Çiçek davetiyeniz 4 adımda\n✔️ Modelinizi seçin\n✔️ İsim, tarih ve mekânı yazın\n✔️ Müzik ve fotoğraf ekleyin\n✔️ Linki WhatsApp'tan gönderin\n\nDijital davetiye arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #davetiyemodelleri #nikahdavetiyesi #nişandavetiyesi",
   "anlatim": [
    "Davetiyenizin misafirlerinizin telefonunda böyle müzikle açılmasını ister misiniz?",
    "Kuru Çiçek modelimizle harita, geri sayım ve LCV yanıtları tek linkte toplanıyor.",
@@ -472,7 +472,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-davetiyeler.jpg?v=ba22c9d3",
@@ -504,20 +504,20 @@
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "etiket": "Davetiyeler.TR",
-     "baslik": "Neden Davetiyeler.TR?",
-     "alt": "Tüm modeller profildeki linkte"
+     "etiket": "Baskıdan önce",
+     "baslik": "Son halini görmeden davetiye bastırmayın",
+     "alt": "Taslak önce onayınıza gelir, sonra baskı"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.6,
-     "etiket": "Kısaca",
-     "baslik": "Davetiyeler.TR ile",
+     "etiket": "Nasıl çalışır?",
+     "baslik": "Davetiyeler.TR'de sipariş",
      "maddeler": [
-      "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
-      "Basılı davetiyede siparişten önce tasarım taslağı…",
-      "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
+      "1.700+ model arasından seçin",
+      "Tasarım taslağı onayınıza gelir",
+      "İsterseniz animasyonlu dijital davetiye",
       "Sakarya'dan Türkiye'nin her yerine gönderim"
      ]
     },
@@ -525,13 +525,13 @@
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Davetiyeler.TR"
+     "baslik": "Modeller profildeki linkte"
     }
    ],
    "hikaye": {
     "etiket": "Davetiyeler.TR",
-    "baslik": "Neden Davetiyeler.TR?",
-    "alt": "Tüm modeller profildeki linkte"
+    "baslik": "Son halini görmeden bastırmayın",
+    "alt": "Taslak onayınıza gelir"
    },
    "tam_maddeler": [
     "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
@@ -547,9 +547,9 @@
     "kampanya",
     "yedek"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Neden Davetiyeler.TR?\nTüm modeller profildeki linkte\n\nDavetiyeler.TR ile\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nNikah davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #gelinadayı #nikahdavetiyesi #sünnetdavetiyesi",
+  "aciklama": "Son halini görmeden davetiye bastırmayın\nTaslak önce onayınıza gelir, sonra baskı\n\nDavetiyeler.TR'de sipariş\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nNikah davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #gelinadayı #nikahdavetiyesi #sünnetdavetiyesi",
   "anlatim": [
    "Davetiyenizi bastırmadan önce son halini birebir kontrol etmek istemez miydiniz?",
    "Düğün ve nişan için bin yedi yüzden fazla model sunuyor, basılıda sipariş öncesi taslağınızı iletiyoruz. Animasyonlu dijital davetiye veya Sakarya'dan tüm Türkiye'ye teslimatla hazır olun.",
@@ -557,7 +557,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-davetiyeler.jpg?v=57b4805f",
@@ -589,34 +589,34 @@
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "etiket": "Davetiyeler.TR",
-     "baslik": "Davetiyeler.TR ne işe yarar?",
-     "alt": "Tüm modeller profildeki linkte"
+     "etiket": "Düğün hazırlığı",
+     "baslik": "Davetiye derdini tek adreste bitirin",
+     "alt": "Basılı da dijital de aynı yerde"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.6,
-     "etiket": "Kısaca",
-     "baslik": "Davetiyeler.TR ile",
+     "etiket": "Tek adreste",
+     "baslik": "Davetiyeler.TR'de neler var?",
      "maddeler": [
-      "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
-      "Basılı davetiyede siparişten önce tasarım taslağı…",
-      "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
-      "Sakarya'dan Türkiye'nin her yerine gönderim"
+      "Düğün, nişan, nikah, kına, sünnet: 1.700+ model",
+      "Baskı öncesi tasarım taslağı onayı",
+      "WhatsApp'tan paylaşılan dijital davetiye",
+      "Türkiye'nin her yerine gönderim"
      ]
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Davetiyeler.TR"
+     "baslik": "Modeller profildeki linkte"
     }
    ],
    "hikaye": {
-    "etiket": "Davetiyeler.TR",
-    "baslik": "Davetiyeler.TR ne işe yarar?",
-    "alt": "Tüm modeller profildeki linkte"
+    "etiket": "Düğün hazırlığı",
+    "baslik": "Davetiye derdini tek adreste bitirin",
+    "alt": "Basılı ve dijital modeller"
    },
    "tam_maddeler": [
     "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
@@ -632,23 +632,21 @@
     "siparis_nasil",
     "yedek"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Davetiyeler.TR ne işe yarar?\nTüm modeller profildeki linkte\n\nDavetiyeler.TR ile\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nDüğün davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #davetiyemodelleri #nişandavetiyesi #kınadavetiyesi",
+  "aciklama": "Davetiye derdini tek adreste bitirin\nBasılı da dijital de aynı yerde\n\nDavetiyeler.TR'de neler var?\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nDüğün davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #davetiyemodelleri #nişandavetiyesi #kınadavetiyesi",
   "anlatim": [
-   "Davetiyeler.TR ne işe yarar? Tüm modeller profildeki linkte!",
-   "Davetiyeler.TR ile: Düğün, nişan, nikah, kına, sünnet için bin yedi yüz+, Basılı davetiyede siparişten önce tasarım taslağı.",
-   "Davetiyeler.TR. Tüm modeller profildeki linkte!"
+   "Davetiye için tek tek yer gezmenize gerek yok, hepsi tek adreste.",
+   "Düğünden sünnete bin yedi yüzden fazla model var; basılıda taslak önce onayınıza gelir, dijitalde LCV'li ve haritalı link WhatsApp'tan gider.",
+   "Tüm modeller profildeki linkte, beğendiğinizi yorumlara yazın."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-davetiyeler.jpg?v=211660a1",
-  "olusturma": "2026-12-03T04:08:42+03:00",
-  "ses": "9882030850",
-  "ses_kaynagi": "gemini"
+  "olusturma": "2026-12-03T04:08:42+03:00"
  },
  "2026-12-11": {
   "id": "2026-12-11-davetiyeler",

@@ -664,6 +664,11 @@ def plan_komutu() -> int:
             yeni = plan.hafta_plani(tarayici)
         finally:
             tarayici.close()
+    try:   # kalıp ekran metni yayın gününe kalmasın (akşam kota bitince taslağa düşüyordu)
+        parlak = plan.metin_parlat()
+        log(f"kalıp metin parlatma: {parlak} plan günü yeniden yazıldı")
+    except Exception as e:
+        log(f"kalıp metin parlatma çalışmadı: {type(e).__name__}: {str(e)[:160]}")
     try:
         sesli = plan.ses_hazirla()
         log(f"ses hazırlama: {sesli} plan gününe denetlenmiş ses eklendi")

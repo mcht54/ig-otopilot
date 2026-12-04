@@ -141,8 +141,8 @@
      "sure": 2.8,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/ahsap-verandali-bungalov.jpg",
      "etiket": "Tesis sahiplerine",
-     "baslik": "Misafir sizi sahte ilanlardan nasıl ayırt etsin?",
-     "alt": "Belgeniz görünür olsun"
+     "baslik": "Misafir sizi sahte ilandan nasıl ayırsın?",
+     "alt": "Cevap: belgeniz görünür olmalı"
     },
     {
      "tur": "kart",
@@ -150,7 +150,7 @@
      "sure": 5.0,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-a-frame-bungalov.jpg",
      "etiket": "Doğrulanmış tesis",
-     "baslik": "Misafirin güvendiği şeyler",
+     "baslik": "Misafirin güvendiği 3 işaret",
      "maddeler": [
       "Bakanlık belgesi doğrulanmış",
       "Telefon numarası doğrulanmış",
@@ -187,9 +187,9 @@
     "belge_sorgula",
     "isletme_davet"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Misafir sizi sahte ilanlardan nasıl ayırt etsin?\nBelgeniz görünür olsun\n\nMisafirin güvendiği şeyler\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalov #balayı #sapancagölü",
+  "aciklama": "Misafir sizi sahte ilandan nasıl ayırsın?\nCevap: belgeniz görünür olmalı\n\nMisafirin güvendiği 3 işaret\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalov #balayı #sapancagölü",
   "anlatim": [
    "Sapanca'da üç yüz yetmiş dört belgeli tesis var, peki misafir sahte ilanlar arasından sizi nasıl ayırt edecek?",
    "Bakanlık belgenizi doğrulayıp tesisinizi sahte hesaplara karşı hemen korumaya alın.",
@@ -198,7 +198,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-sgb.jpg?v=43ee187e",
@@ -586,19 +586,19 @@
      "tip": "rakam",
      "sure": 3.4,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/bungalov-ic-mekan-sicak-havuz.jpg",
-     "etiket": "Bakanlık kaydı",
+     "etiket": "Sapanca tesisleri",
      "rakam": "374",
-     "baslik": "Sapanca'daki belgeli tesis sayısı",
-     "alt": "Kasım 2026 verisi"
+     "baslik": "Belgeli tesislerden biri misiniz?",
+     "alt": "Kasım 2026 Bakanlık verisi"
     },
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/somineli-bungalov-salon.jpg",
-     "etiket": "Tesis sahiplerine",
-     "baslik": "Misafir sizi sahte ilanlardan nasıl ayırt etsin?",
-     "alt": "Belgeniz görünür olsun"
+     "etiket": "Sahte ilan riski",
+     "baslik": "Fotoğraflarınız başka ilanda olmasın",
+     "alt": "Belgeniz doğrulansın, misafir sizi tanısın"
     },
     {
      "tur": "kart",
@@ -606,7 +606,7 @@
      "sure": 5.0,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/sobali-tiny-house-ic-mekan.jpg",
      "etiket": "Doğrulanmış tesis",
-     "baslik": "Misafirin güvendiği şeyler",
+     "baslik": "Komisyonsuz, doğrudan iletişim",
      "maddeler": [
       "Bakanlık belgesi doğrulanmış",
       "Telefon numarası doğrulanmış",
@@ -624,7 +624,7 @@
    "hikaye": {
     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/ahsap-verandali-bungalov.jpg",
     "etiket": "Belgeli tesis",
-    "baslik": "Belgeniz misafire güven versin",
+    "baslik": "Fotoğraflarınız sahte ilanda olmasın",
     "alt": "Başvuru profildeki linkte"
    },
    "format": "belgeli_ayirt",
@@ -643,9 +643,9 @@
     "kurucu_tesis",
     "belge_sorgula"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Misafir sizi sahte ilanlardan nasıl ayırt etsin?\nBelgeniz görünür olsun\n\nMisafirin güvendiği şeyler\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #tinyhouse #bungalovtatili #balayı",
+  "aciklama": "Fotoğraflarınız başka ilanda olmasın\nBelgeniz doğrulansın, misafir sizi tanısın\n\nKomisyonsuz, doğrudan iletişim\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #tinyhouse #bungalovtatili #balayı",
   "anlatim": [
    "Sapanca'daki üç yüz yetmiş dört belgeli işletmeden biri misiniz?",
    "Fotoğraflarınız sahte ilanlarda harcanmasın, Bakanlık belgeniz doğrudan doğrulansın.",
@@ -654,7 +654,7 @@
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-sgb.jpg?v=d959539f",
@@ -689,8 +689,8 @@
      "sure": 2.8,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/somineli-bungalov-salon.jpg",
      "etiket": "Tesis sahiplerine",
-     "baslik": "Bungalovunuzun fotoğraflarıyla sahte hesap açılmış olabilir",
-     "alt": "Misafiriniz de siz de zarar görüyorsunuz"
+     "baslik": "Fotoğraflarınızla sahte hesap açılmış olabilir",
+     "alt": "Zararı misafir de siz de görürsünüz"
     },
     {
      "tur": "kart",
@@ -712,7 +712,7 @@
      "kaydir": true,
      "kaydir_px": 2200,
      "kaydir_bas": 0.3,
-     "ust_yazi": "Neden bu kadar kontrol?"
+     "ust_yazi": "Bu kontroller sizi korumak için"
     },
     {
      "tur": "kart",
@@ -744,24 +744,22 @@
     "isletme_davet",
     "kurucu_tesis"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Bungalovunuzun fotoğraflarıyla sahte hesap açılmış olabilir\nMisafiriniz de siz de zarar görüyorsunuz\n\nDoğrulanmış tesis olun\n✔️ Belgeniz Bakanlık kaydıyla eşleştirilir\n✔️ Sahiplik telefonla teyit edilir\n✔️ Doğrulanmış numaranız başka hesapta kullanılamaz\n\nSapanca bungalov işletmesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #jakuzilibungalov #balayı #sapancagölü",
+  "aciklama": "Fotoğraflarınızla sahte hesap açılmış olabilir\nZararı misafir de siz de görürsünüz\n\nDoğrulanmış tesis olun\n✔️ Belgeniz Bakanlık kaydıyla eşleştirilir\n✔️ Sahiplik telefonla teyit edilir\n✔️ Doğrulanmış numaranız başka hesapta kullanılamaz\n\nSapanca bungalov işletmesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #jakuzilibungalov #balayı #sapancagölü",
   "anlatim": [
-   "Bungalovunuzun fotoğraflarıyla sahte hesap açılmış olabilir! Misafiriniz de siz de zarar görüyorsunuz!",
-   "Doğrulanmış tesis olun: Belgeniz Bakanlık kaydıyla eşleştirilir, Sahiplik telefonla teyit edilir.",
-   "Şimdi gerçek ekranda bakalım: Neden bu kadar kontrol?",
-   "Tesisinizi ücretsiz ekleyin. Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte!"
+   "Bungalovunuzun fotoğraflarıyla açılan sahte bir hesap, sizin adınıza misafirden kapora isteyebilir.",
+   "Doğrulanmış tesis olduğunuzda belgeniz Bakanlık kaydıyla eşleşir, sahipliğiniz telefonla teyit edilir.",
+   "Doğrulanan numaranız başka bir hesapta kullanılamaz; misafir gerçek tesise ulaşır.",
+   "Tesisinizi ücretsiz ekleyin, başvuru profildeki linkte."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: sahte_ilan_isletme formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: sahte_ilan_isletme formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-sgb.jpg?v=362587c8",
-  "olusturma": "2026-12-03T04:12:08+03:00",
-  "ses": "6f23bccf75",
-  "ses_kaynagi": "gemini"
+  "olusturma": "2026-12-03T04:12:08+03:00"
  },
  "2026-12-11": {
   "id": "2026-12-11-sgb",
@@ -792,8 +790,8 @@
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
      "etiket": "Bakanlık kaydı",
      "rakam": "374",
-     "baslik": "Sapanca'daki belgeli tesis sayısı",
-     "alt": "Kasım 2026 verisi"
+     "baslik": "Sapanca'da kaç belgeli tesis var?",
+     "alt": "Kasım 2026 Bakanlık verisi"
     },
     {
      "tur": "kart",
@@ -801,8 +799,8 @@
      "sure": 2.8,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/gol-manzarali-jakuzili-bungalov.jpg",
      "etiket": "Tesis sahiplerine",
-     "baslik": "Misafir sizi sahte ilanlardan nasıl ayırt etsin?",
-     "alt": "Belgeniz görünür olsun"
+     "baslik": "Sahte ilanlar arasında nasıl seçilirsiniz?",
+     "alt": "Belgeniz ilanda görünür olsun"
     },
     {
      "tur": "kart",
@@ -810,7 +808,7 @@
      "sure": 5.0,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/ahsap-verandali-bungalov.jpg",
      "etiket": "Doğrulanmış tesis",
-     "baslik": "Misafirin güvendiği şeyler",
+     "baslik": "Misafiri ikna eden 3 işaret",
      "maddeler": [
       "Bakanlık belgesi doğrulanmış",
       "Telefon numarası doğrulanmış",
@@ -828,7 +826,7 @@
    "hikaye": {
     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/somineli-bungalov-salon.jpg",
     "etiket": "Belgeli tesis",
-    "baslik": "Belgeniz misafire güven versin",
+    "baslik": "Misafir sizi belgenizle tanısın",
     "alt": "Başvuru profildeki linkte"
    },
    "format": "belgeli_ayirt",
@@ -847,23 +845,21 @@
     "belge_sorgula",
     "guvenlik_ipucu"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Misafir sizi sahte ilanlardan nasıl ayırt etsin?\nBelgeniz görünür olsun\n\nMisafirin güvendiği şeyler\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #sakarya #balayı #jakuzilibungalov",
+  "aciklama": "Sahte ilanlar arasında nasıl seçilirsiniz?\nBelgeniz ilanda görünür olsun\n\nMisafiri ikna eden 3 işaret\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #sakarya #balayı #jakuzilibungalov",
   "anlatim": [
-   "üç yüz yetmiş dört! Kasım iki bin yirmi altı verisi!",
-   "Misafir sizi sahte ilanlardan nasıl ayırt etsin? Belgeniz görünür olsun.",
-   "Misafirin güvendiği şeyler: Bakanlık belgesi doğrulanmış, Telefon numarası doğrulanmış.",
-   "Tesisinizi ücretsiz ekleyin. Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte!"
+   "Sapanca'da Bakanlık belgeli üç yüz yetmiş dört tesis var; peki misafir sizinkini nasıl ayırt edecek?",
+   "Sahte ilanların arasında belgeniz görünmüyorsa fark edilmeniz zorlaşır.",
+   "Doğrulanmış belge, doğrulanmış numara ve komisyonsuz doğrudan iletişim: misafirin güvendiği üç işaret bu.",
+   "Tesisinizi ücretsiz ekleyin, başvuru profildeki linkte."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-sgb.jpg?v=8e75f16b",
-  "olusturma": "2026-12-04T04:07:38+03:00",
-  "ses": "220992814f",
-  "ses_kaynagi": "gemini"
+  "olusturma": "2026-12-04T04:07:38+03:00"
  }
 }
