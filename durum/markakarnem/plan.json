@@ -1,120 +1,4 @@
 {
- "2026-12-03": {
-  "id": "2026-12-03-markakarnem",
-  "gun": "2026-12-03",
-  "kod": "markakarnem",
-  "format": "yerel_karne",
-  "konu": "Sakarya Otel & Konaklama dijital karnesi",
-  "anahtar": "yerel:otel-konaklama:2026-12",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "yerel:otel-konaklama:2026-12",
-   "konu": "Sakarya Otel & Konaklama dijital karnesi",
-   "anahtar_kelime": "sakarya otel & konaklama",
-   "olgular": [
-    "Sakarya'daki 17 otel & konaklama işletmesinin ölçülen dijital görünürlüğü: medyan Marka Skoru 77/100 ve en sık görülen eksikler.",
-    "Çalışma saatleri: ölçülen işletmelerin %53'sinde eksik",
-    "Yerel işletme (LocalBusiness) verisi: ölçülen işletmelerin %82'sinde eksik",
-    "Yöntem: Bu sayfa, Ekim 2026 – Kasım 2026 arasında MarkaKarnem ile analiz edilen 17 farklı Sakarya otel & konaklama işletmesinin herkese açık verilerinden (web sitesi ve Google İşletme Profili) hesaplanır. Her işletmenin en son analizi kullanılır; i"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sakarya Otel Karnesi",
-     "baslik": "Sakarya'daki otellerin %82'sinde bu kritik eksik var",
-     "alt": "17 konaklama işletmesinin dijital verilerini analiz ettik."
-    },
-    {
-     "tur": "kart",
-     "tip": "rakam",
-     "sure": 3.6,
-     "etiket": "Çalışma Saatleri",
-     "rakam": "%53",
-     "baslik": "İşletmelerin %53'ünde çalışma saatleri girilmemiş",
-     "alt": "Her iki otelden birinde bu temel bilgi profilde eksik."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.0,
-     "etiket": "Teknik Eksik: %82",
-     "baslik": "%82'sinde yerel işletme (LocalBusiness) verisi yok",
-     "maddeler": [
-      "Web sitelerinde yerel işletme verisi bulunmuyor"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "rakam",
-     "sure": 3.4,
-     "etiket": "Sektör Skor Durumu",
-     "rakam": "77",
-     "baslik": "Medyan Marka Skoru: 77/100",
-     "alt": "Sizin konaklama işletmeniz bu puanın neresinde?"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "İşletmenizin Marka Skorunu ücretsiz görün",
-     "alt": "Web sitesi ve profiliniz için 52 kontrolle analiz yapın."
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Sakarya Otelleri",
-    "baslik": "Otellerin %82'sinde aynı eksik var: Sizde durum ne?",
-    "alt": "17 işletmenin analiz sonuçları için videoyu inceleyin."
-   },
-   "format": "yerel_karne",
-   "tam_maddeler": [
-    "Yerel işletme (LocalBusiness) verisi: %82 eksik"
-   ],
-   "tohum": "markakarnem:2026-12-03",
-   "denenen_formatlar": [
-    "yerel_karne",
-    "soru_cevap",
-    "sektor_ipucu",
-    "ornek_rapor",
-    "arac_demo"
-   ],
-   "editor": {
-    "puan": 6.9,
-    "uygulandi": true,
-    "puanlar": {
-     "kanca": 6,
-     "kitle": 7,
-     "tek_mesaj": 7,
-     "deger": 8,
-     "cta": 7,
-     "hata": 8,
-     "ozgunluk": 5
-    },
-    "notlar": "Daha önce işlenen Sakarya otelleri konusu tekrarlandığı için özgünlük ve kanca puanı düşük kaldı. İlk ekrandaki kanca, merak uyandıracak somut eksik verisi (%82) öne çıkarılarak güçlendirildi. Esnafın kolay anlayabileceği daha doğrudan bir dil kullanıldı."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Sakarya'daki 17 otel & konaklama işletmesinin dijital görünürlüğünü analiz ettik.\n\nÖlçülen işletmelerin %82'sinde yerel işletme (LocalBusiness) verisi, %53'ünde ise çalışma saatleri eksik çıktı. Sektörün medyan Marka Skoru ise 77/100.\n\nKendi işletmenizin durumunu 52 kontrolle ücretsiz öğrenmek için profildeki linke tıklayın: markakarnem.com.tr\n\n#sakarya #googleişletmeprofili #markaskoru #yerelseo #otelisletmeciligi",
-  "anlatim": [
-   "Sakarya'daki otellerin yüzde seksen ikisi internette çok kritik bir eksiğe sahip.",
-   "İncelediğimiz işletmelerin yüzde elli üçünde en basit çalışma saatleri bile girilmemiş.",
-   "Yüzde seksen ikisinin web sitesinde ise yerel işletme verisi bulunmuyor.",
-   "Sektörün medyan Marka Skoru yetmiş yedi, peki sizinki kaç?",
-   "Ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yerel_karne formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-03-markakarnem.jpg?v=027276e3",
-  "olusturma": "2026-11-26T03:24:24+03:00",
-  "ses": "1ba0097bf4",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-04": {
   "id": "2026-12-04-markakarnem",
   "gun": "2026-12-04",
@@ -861,6 +745,112 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-markakarnem.jpg?v=4f7ebd14",
   "olusturma": "2026-12-03T04:11:56+03:00",
   "ses": "4390f7e696",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-11": {
+  "id": "2026-12-11-markakarnem",
+  "gun": "2026-12-11",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Google İşletme Profili Açma: Haritalara İşletme Ekleme",
+  "anahtar": "soru:google-isletme-profili-nasil-acilir",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:google-isletme-profili-nasil-acilir",
+   "konu": "Google İşletme Profili Açma: Haritalara İşletme Ekleme",
+   "anahtar_kelime": "google i̇şletme profili açma",
+   "olgular": [
+    "Sayfa: Google İşletme Profili Açma: Haritalara İşletme Ekleme",
+    "Özet: Google Haritalara işletme ekleme ücretsizdir. Google İşletme Profili açma, haritada görünen işletmeyi sahiplenme ve doğrulama adımlarını görün.",
+    "Kısa cevap: Google Haritalara işletme eklemek için ücretsiz bir Google İşletme Profili açarsınız. business.google.com/add adresinden işletme adını, kategorisini, adresini ya da hizmet bölgesini ve iletişim bilgilerini girersiniz, ardından Google'ın sunduğu yöntemle doğrularsınız. İşletmeniz Google Haritalar'da ",
+    "Kısaca ne yapacaksınız?: Google İşletme Profili, işletmenizin Google Haritalar ve Google Arama'da görünmesini sağlayan ücretsiz bir kayıttır. Profili business.google.com/add adresinden açarsınız. İşletme adını, kategorisini, adresini ya da hizmet bölgesini ve iletişim bilgilerini girersiniz. Ardından Google'ın size sunduğu ",
+    "Önce kontrol edin: profiliniz zaten var mı?: Profil açmadan önce Google Haritalar'da işletmenizin adını arayın. Sonuçlarda işletmeniz çıkıyorsa ve \"Bu işletmenin sahibi misiniz?\" bağlantısı görünüyorsa profil zaten vardır, yalnızca doğrulanmamıştır. Bu durumda yeni profil açmayın, mevcut profili sahiplenin. Örneğin bir kuaför salonunu devraldı",
+    "Kimler profil açabilir?: Yalnızca uygun işletmeler profil açabilir. Google, adresin doğru olmasını ve kendi yönergelerine uymasını açıkça şart koşar. Müşterinizle yüz yüze görüşen ya da müşterinizin yanına giden gerçek bir işletmeniz varsa genellikle bu çerçeveye girersiniz. Yönergelere uyup uymadığınızdan emin değilseniz p",
+    "Profili açarken girilen bilgiler: Aşağıdaki bilgiler profilin temelidir. Burada yapılan hatalar sonradan düzeltilebilir ama doğrulamayı geciktirebilir. İlk girişte doğru yapmak işinizi kolaylaştırır.",
+    "Alanları doldururken pratik ipuçları: İşletme adı: Tabelanızda \"Güneş Kafe\" yazıyorsa profilde de aynen böyle yazın. \"Güneş Kafe - En İyi Kahve Kadıköy\" gibi bir ad yönergelere aykırıdır. Kategori: Geniş bir kategori yerine işinizi en iyi anlatan kategoriyi seçin. Pastane işletiyorsanız genel bir yeme içme kategorisi yerine pastaneyi ta",
+    "Doğrulama yöntemleri: Google'ın yardım sayfasına göre yöntemler aşağıdaki gibidir. Hangisinin sunulacağını Google belirler, siz seçemezsiniz. Telefon ya da SMS: İşletme numaranıza gelen kodu girersiniz. Sesli yanıt sistemine (IVR) bağlı hatlarda çalışmaz. E-posta: Belirtilen adrese gelen adımları izlersiniz. Canlı video "
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Soru-cevap",
+     "baslik": "Google İşletme Profili Açma: Haritalara İşletme Ekleme",
+     "alt": "Google Haritalara işletme eklemek için ücretsiz bir Google İşletme Profili açarsınız"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kısaca",
+     "baslik": "Bilmeniz gerekenler",
+     "maddeler": [
+      "Kısaca ne yapacaksınız?",
+      "Önce kontrol edin: profiliniz zaten var mı?",
+      "Kimler profil açabilir?",
+      "Profili açarken girilen bilgiler"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/google-isletme-profili-nasil-acilir",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Tamamı sitede, ücretsiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sizin durumunuz ne?",
+     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Soru-cevap",
+    "baslik": "Google İşletme Profili Açma: Haritalara İşletme Ekleme",
+    "alt": "Cevap profildeki videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Kısaca ne yapacaksınız?",
+    "Önce kontrol edin: profiliniz zaten var mı?",
+    "Kimler profil açabilir?",
+    "Profili açarken girilen bilgiler"
+   ],
+   "tohum": "markakarnem:2026-12-11",
+   "denenen_formatlar": [
+    "soru_cevap",
+    "sektor_ipucu",
+    "arac_demo",
+    "yerel_karne",
+    "ornek_rapor"
+   ],
+   "metin_kaynagi": "kural"
+  },
+  "aciklama": "Google İşletme Profili Açma: Haritalara İşletme Ekleme\nGoogle Haritalara işletme eklemek için ücretsiz bir Google İşletme Profili açarsınız\n\nBilmeniz gerekenler\n✔️ Kısaca ne yapacaksınız?\n✔️ Önce kontrol edin: profiliniz zaten var mı?\n✔️ Kimler profil açabilir?\n✔️ Profili açarken girilen bilgiler\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #dijitalpazarlama #esnaf",
+  "anlatim": [
+   "Google İşletme Profili Açma: Haritalara İşletme Ekleme!",
+   "Bilmeniz gerekenler: Kısaca ne yapacaksınız?, Önce kontrol edin: profiliniz zaten var mı?",
+   "Şimdi gerçek ekranda bakalım: Tamamı sitede, ücretsiz.",
+   "Sizin durumunuz ne? Ücretsiz karnenizi profildeki linkten çıkarın!"
+  ],
+  "anlatim_kaynagi": "kural",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-markakarnem.jpg?v=3cf033da",
+  "olusturma": "2026-12-04T04:07:20+03:00",
+  "ses": "f0a6ccd58b",
   "ses_kaynagi": "gemini"
  }
 }
