@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8737
   },
-  "olcum_zamani": "2026-12-03T13:06:45.542021+03:00",
-  "skor": 1.117
+  "olcum_zamani": "2026-12-04T13:07:09.319608+03:00",
+  "skor": 1.265
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 2314
   },
-  "olcum_zamani": "2026-12-03T13:06:46.517446+03:00",
-  "skor": 5.593
+  "olcum_zamani": "2026-12-04T13:07:09.712807+03:00",
+  "skor": 5.933
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3411
   },
-  "olcum_zamani": "2026-12-03T13:06:46.872730+03:00",
-  "skor": 1.1
+  "olcum_zamani": "2026-12-04T13:07:10.148952+03:00",
+  "skor": 1.238
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6397
   },
-  "olcum_zamani": "2026-12-03T13:06:47.277425+03:00",
-  "skor": 0.35
+  "olcum_zamani": "2026-12-04T13:07:10.555369+03:00",
+  "skor": 0.368
  },
  {
   "tarih": "2026-11-27",
@@ -237,8 +237,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 51416
   },
-  "olcum_zamani": "2026-12-03T13:06:47.615628+03:00",
-  "skor": 1.117
+  "olcum_zamani": "2026-12-04T13:07:10.939708+03:00",
+  "skor": 1.265
  },
  {
   "tarih": "2026-11-28",
@@ -283,8 +283,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3024
   },
-  "olcum_zamani": "2026-12-03T13:06:47.954114+03:00",
-  "skor": 5.394
+  "olcum_zamani": "2026-12-04T13:07:11.284306+03:00",
+  "skor": 5.717
  },
  {
   "tarih": "2026-11-29",
@@ -329,8 +329,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 87892
   },
-  "olcum_zamani": "2026-12-03T13:06:48.422302+03:00",
-  "skor": 9.396
+  "olcum_zamani": "2026-12-04T13:07:11.700267+03:00",
+  "skor": 9.916
  },
  {
   "tarih": "2026-11-30",
@@ -375,8 +375,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1043093
   },
-  "olcum_zamani": "2026-12-03T13:06:48.760394+03:00",
-  "skor": 1.1
+  "olcum_zamani": "2026-12-04T13:07:12.134152+03:00",
+  "skor": 1.225
  },
  {
   "tarih": "2026-12-01",
@@ -421,8 +421,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 20493
   },
-  "olcum_zamani": "2026-12-03T13:06:49.088094+03:00",
-  "skor": 1.15
+  "olcum_zamani": "2026-12-04T13:07:12.509108+03:00",
+  "skor": 1.311
  },
  {
   "tarih": "2026-12-02",
@@ -456,7 +456,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgdIw-ktiAd/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 2,
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 518903
+  },
+  "olcum_zamani": "2026-12-04T13:07:12.886055+03:00",
+  "skor": 0.105
  },
  {
   "tarih": "2026-12-03",
@@ -490,6 +502,41 @@
    "youtube": "https://youtube.com/shorts/hU4GXxLzs3I",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/Dge4ikboSNv/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-04",
+  "tur": "reels",
+  "format": "yerel_karne",
+  "anahtar": "yerel:guzellik-kuafor:2026-12",
+  "ek_anahtarlar": [],
+  "konu": "Sakarya Güzellik & Kuaför dijital karnesi",
+  "baslik": "Mağazanız haritada üstte mi?",
+  "metin_kaynagi": "groq",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-04/markakarnem",
+  "anlatim": [
+   "Sakarya Veri: Mağazanız Haritada Üstte mi?",
+   "Ana Eksik yüzde yetmiş beş: Yerel İşletme Bilgisi Yok",
+   "Teknik Detay: Diğer Sık Görülen Hata – Yapısal Veri yüzde elli",
+   "Sektör Ortalaması: Medyan Skor yüz üzerinden seksen sekiz",
+   "Siz de ölçtürün: elli iki kontrol ücretsiz"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Güzellik salonunuz Google'da görünüyor mu?\nSakarya'dan 9 işletmeyi inceledik.\nYerel verisi eksik olan %75'te.\nSkorunuzu öğrenin, adım atın.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#sakaryagüzellik #kuafor #esnaf #yerelseo #markaskoru",
+  "video_yedek": "2026-12-04-markakarnem-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-04-markakarnem.jpg?v=y",
+  "medya_id": "18170912395421552",
+  "link": "https://www.instagram.com/reel/DghdrwzsWsR/",
+  "yayin_zamani": "2026-12-04T13:14:09.200292+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1473546371651941",
+   "facebook_hikaye": "http-fb-hikaye:2518700828656141",
+   "youtube": "https://youtube.com/shorts/KbRV_QP2Rzc",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DghdrwzsWsR/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
