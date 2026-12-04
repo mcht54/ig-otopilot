@@ -195,7 +195,49 @@ def baglam(kod: str, m: dict) -> str:
     if ogr.exists():
         parcalar.append("KENDİ ÖLÇÜMÜMÜZDEN DERSLER (bu hesabın gerçek izlenme verisi; marka kurallarıyla çelişirse marka kuralları geçerli):\n"
                         + ogr.read_text(encoding="utf-8")[:3000])
+    km = kalite_metni(kod)
+    if km:
+        parcalar.append(km)
     return "\n".join(parcalar)
+
+
+# ---------------- kalite öğrenmesi ----------------
+# 2026-12-05 kullanıcı: "puan sadece ölçülüp kalmasın, bir önceki puana göre bir sonraki içerikte artmak için arka planda
+# çalışsın". Editör puanı yayını DURDURMAZ; her puan + not durum/<kod>/kalite_gecmis.json'a yazılır, sonraki metin
+# istemine (baglam) son puanlar, hedef ve zayıf ölçütler eklenir.
+
+def _kalite_yol(kod: str) -> pathlib.Path:
+    return DURUM / kod / "kalite_gecmis.json"
+
+
+def kalite_kaydet(kod: str, rapor: dict) -> None:
+    if not isinstance(rapor, dict) or rapor.get("puan") is None:
+        return
+    try:
+        yol = _kalite_yol(kod)
+        g = json.loads(yol.read_text(encoding="utf-8")) if yol.exists() else []
+        zayif = sorted(((float(v), k) for k, v in (rapor.get("puanlar") or {}).items() if isinstance(v, (int, float))))[:2]
+        g.append({"zaman": simdi().isoformat(timespec="minutes"), "puan": rapor["puan"],
+                  "zayif": [f"{k} {v:g}" for v, k in zayif], "not": str(rapor.get("notlar") or "")[:220]})
+        json_kaydet(yol, g[-40:])
+    except Exception as e:  # noqa: BLE001
+        log(f"kalite geçmişi yazılamadı: {e}")
+
+
+def kalite_metni(kod: str, adet: int = 6) -> str:
+    try:
+        yol = _kalite_yol(kod)
+        g = json.loads(yol.read_text(encoding="utf-8"))[-adet:] if yol.exists() else []
+    except Exception:  # noqa: BLE001
+        return ""
+    if not g:
+        return ""
+    p = [x["puan"] for x in g]
+    hedef = min(10.0, max(round(p[-1] + 0.5, 1), 8.0))
+    satir = [f"- {x['zaman'][:10]} puan {x['puan']} (zayıf: {', '.join(x.get('zayif') or [])}) {x.get('not', '')}" for x in reversed(g)]
+    return (f"KALİTE ÖĞRENMESİ (editörün son {len(g)} içeriğe verdiği puanlar: {', '.join(map(str, p))}). Bu içeriğin HEDEFİ en az "
+            f"{hedef}/10: önceki içeriklerin zayıf ölçütlerini (kanca, değer, cta, yazım...) bu metinde özellikle güçlendir, "
+            "aynı hataları tekrarlama:\n" + "\n".join(satir[:6]))
 
 
 # ---------------- editör ----------------
@@ -232,6 +274,7 @@ def editor(senaryo: dict, aciklama: str, m: dict, kod: str, slotlar_f, slot_yaz_
     puanlar = [float(v) for v in y["puanlar"].values() if isinstance(v, (int, float))]
     ort = round(sum(puanlar) / len(puanlar), 1) if puanlar else None
     rapor.update(puan=ort, puanlar=y["puanlar"], notlar=str(y.get("notlar", ""))[:300])
+    kalite_kaydet(kod, rapor)
     hata_puani = y["puanlar"].get("hata", 10)
     if ort is not None and (ort < ESIK or (isinstance(hata_puani, (int, float)) and hata_puani < 8)):
         degisen = {k: str(v).strip() for k, v in (y.get("slotlar") or {}).items() if k in d and str(v).strip()}
