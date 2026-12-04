@@ -52,7 +52,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5605
   },
-  "olcum_zamani": "2026-12-03T14:25:43.585756+03:00",
+  "olcum_zamani": "2026-12-04T12:06:58.277653+03:00",
   "skor": 1.288
  },
  {
@@ -98,7 +98,7 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 2676
   },
-  "olcum_zamani": "2026-12-03T14:25:44.009291+03:00",
+  "olcum_zamani": "2026-12-04T12:06:58.868399+03:00",
   "skor": 8.109
  },
  {
@@ -144,7 +144,7 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3619
   },
-  "olcum_zamani": "2026-12-03T14:25:44.372235+03:00",
+  "olcum_zamani": "2026-12-04T12:06:59.201702+03:00",
   "skor": 2.075
  },
  {
@@ -191,7 +191,7 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 13651
   },
-  "olcum_zamani": "2026-12-03T14:25:45.223874+03:00",
+  "olcum_zamani": "2026-12-04T12:06:59.566195+03:00",
   "skor": 1.816
  },
  {
@@ -238,7 +238,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 47852
   },
-  "olcum_zamani": "2026-12-03T14:25:45.429659+03:00",
+  "olcum_zamani": "2026-12-04T12:06:59.877468+03:00",
   "skor": 1.337
  },
  {
@@ -285,7 +285,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8053
   },
-  "olcum_zamani": "2026-12-03T14:25:46.127107+03:00",
+  "olcum_zamani": "2026-12-04T12:07:00.140297+03:00",
   "skor": 1.262
  },
  {
@@ -331,7 +331,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 21017
   },
-  "olcum_zamani": "2026-12-03T14:25:46.456162+03:00",
+  "olcum_zamani": "2026-12-04T12:07:00.476319+03:00",
   "skor": 1.384
  },
  {
@@ -377,7 +377,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 33462
   },
-  "olcum_zamani": "2026-12-03T14:25:46.700653+03:00",
+  "olcum_zamani": "2026-12-04T12:07:00.838689+03:00",
   "skor": 0.2
  },
  {
@@ -423,7 +423,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 42647
   },
-  "olcum_zamani": "2026-12-03T14:25:46.967899+03:00",
+  "olcum_zamani": "2026-12-04T12:07:01.159930+03:00",
   "skor": 0.1
  },
  {
@@ -470,7 +470,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 15801
   },
-  "olcum_zamani": "2026-12-03T14:25:47.278905+03:00",
+  "olcum_zamani": "2026-12-04T12:07:01.488576+03:00",
   "skor": 0.2
  },
  {
@@ -504,6 +504,40 @@
    "youtube": "https://youtube.com/shorts/lGpx1HCBQ4g",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgfB0epAMhI/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-04",
+  "tur": "reels",
+  "format": "tema_paket",
+  "anahtar": "paket:egitim-kurs",
+  "ek_anahtarlar": [],
+  "konu": "Egitim-Kurs teması üç pakette",
+  "baslik": "Kursun için hangi web site paketi daha uygun?",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-04/sitemucidi",
+  "anlatim": [
+   "Eğitim kurumunuz için en doğru web sitesi paketi hangisi?",
+   "Yalın paketle bilgilerinizi sade ve net şekilde sunabilirsiniz.",
+   "Paket yükseldikçe daha fazla alan ve hareketli bölümler ekleyebilirsiniz.",
+   "Sitenizi hemen ücretsiz oluşturun, yedi gün boyunca kendiniz deneyin."
+  ],
+  "ses_kaynagi": "gemini",
+  "aciklama": "Kursun için web sitesi seçerken kararsız mısın?\n\nEğitim-Kurs temasını 3 pakette incele. Paket yükseldikçe hareketli alanlar ve ek bölümler artıyor.\n\nSitedeki gerçek ön izlemeyle hemen bak. Ücretsiz oluştur, 7 gün boyunca dene.\n\nProfildeki bağlantıdan hemen başla: sitemucidi.com.tr\n\n#hazırwebsitesi #sakarya #esnaf #küçükişletme #dijitalpazarlama",
+  "video_yedek": "2026-12-04-sitemucidi-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-04-sitemucidi.jpg?v=y",
+  "medya_id": "18126061280057517",
+  "link": "https://www.instagram.com/reel/DghXXkjhAnj/",
+  "yayin_zamani": "2026-12-04T12:18:56.547849+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1628007268561442",
+   "facebook_hikaye": "http-fb-hikaye:1497235465679205",
+   "youtube": "https://youtube.com/shorts/FsH8aBf31r0",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DghXXkjhAnj/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
