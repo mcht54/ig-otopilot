@@ -1068,7 +1068,9 @@
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-sitemucidi.jpg?v=00bfada3",
-  "olusturma": "2026-12-03T04:12:21+03:00"
+  "olusturma": "2026-12-03T04:12:21+03:00",
+  "ses": "b1e65dd1ad",
+  "ses_kaynagi": "gemini"
  },
  "2026-12-11": {
   "id": "2026-12-11-sitemucidi",
