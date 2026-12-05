@@ -7,5 +7,14 @@
    "ozgunluk 5"
   ],
   "not": "Mevcut kanca ('Nikah davetiyesi seçerken işinizi ne kolaylaştırır?') oldukça jenerik ve izleyiciyi durduracak duygusal tetikleyiciden yoksun. Kitlenin en büyük çekincesi olan 'yazım/baskı hatası korkusu' ve sürecin kontr"
+ },
+ {
+  "zaman": "2026-12-06T01:42+03:00",
+  "puan": 8.4,
+  "zayif": [
+   "cta 8",
+   "deger 8"
+  ],
+  "not": "Kanca, kuraldaki 'en fazla 8 kelimelik soru veya net iddia' ilkesine ve kitlenin en büyük endişesi olan yazım/baskı hatası korkusuna göre daha vurucu hale getirildi. CTA doğrudan bio linkine yönlendirecek şekilde netleşt"
  }
 ]

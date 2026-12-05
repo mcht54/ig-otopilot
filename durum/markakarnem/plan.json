@@ -1,110 +1,4 @@
 {
- "2026-12-05": {
-  "id": "2026-12-05-markakarnem",
-  "gun": "2026-12-05",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Meta Açıklama Nasıl Yazılır? Google'ın Önerileri ve Örnekler",
-  "anahtar": "soru:meta-aciklama-nasil-yazilir",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:meta-aciklama-nasil-yazilir",
-   "konu": "Meta Açıklama Nasıl Yazılır? Google'ın Önerileri ve Örnekler",
-   "anahtar_kelime": "meta açıklama nasıl yazılır",
-   "olgular": [
-    "Sayfa: Meta Açıklama Nasıl Yazılır? Google'ın Önerileri ve Örnekler",
-    "Özet: Meta açıklama her sayfa için benzersiz olmalı, sayfayı doğru özetlemeli ve anahtar kelime dizisi olmamalı. Google'ın önerileri, uzunluk ve örnekler.",
-    "Kısa cevap: Meta açıklama, sayfanın ne sunduğunu bir iki cümleyle anlatan ve arama sonucunda başlığın altında görünebilen metindir. Google her sayfa için benzersiz, sayfanın içeriğini doğru özetleyen bir açıklama yazmayı; uzun anahtar kelime dizilerinden kaçınmayı önerir. Google'a göre resmi bir uzunluk sınırı ",
-    "Kısa cevap: Meta açıklama, sayfanın ne sunduğunu bir iki cümleyle anlatan metindir. Arama sonucunda başlığın altında görünebilir. İyi bir meta açıklama o sayfaya özgüdür, içeriği doğru özetler ve anahtar kelime listesi gibi okunmaz. Google için resmi bir uzunluk sınırı yoktur, ancak sonuç cihaz genişliğine göre",
-    "Meta açıklama ne işe yarar?: Meta açıklama, sayfanın HTML kodundaki <meta name=\"description\" content=\"...\"> etiketidir. Google, bu metin sayfayı içerikteki diğer bölümlerden daha iyi anlatıyorsa onu arama sonucundaki özet (snippet) olarak kullanabilir. Bu her zaman olmaz. Google, yapılan aramaya göre sayfadaki başka bir bölümü ",
-    "Meta açıklama nasıl yazılır?: Yazmadan önce şu soruları yanıtlayın: Bu sayfayı kim, hangi ihtiyaçla arıyor olabilir? Sayfada o kişinin aradığı hangi bilgi var? Rakip sonuçlardan ayrılan, gerçekten doğru olan bir yön var mı? Örneğin hızlı randevu, şehir içi teslimat ya da belirli bir hizmet.",
-    "Google'ın önerileri: Her sayfa için benzersiz yazın. Google, sitedeki tüm sayfalarda aynı ya da benzer açıklamaların faydalı olmadığını belirtir. Hizmet sayfanızla iletişim sayfanızın açıklaması aynı olmamalı. Çok sayıda ürün sayfanız varsa her birinin ayırt edici bilgisini (ör. içerik, boyut, kullanım alanı) yazın. Say",
-    "Uzunluk: Google'a göre meta açıklamanın resmi bir uzunluk sınırı yoktur. Ancak arama sonucunda cihaz genişliğine göre kısaltılır; aynı metin telefonda ve bilgisayarda farklı yerde kesilebilir. Bu yüzden karakter sayısı peşinde koşmak yerine şunu yapın: en önemli bilgiyi ilk cümleye koyun. Metin kısaltılsa bi",
-    "Örnekler: "
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Soru-cevap",
-     "baslik": "Google'da başlığın altındaki yazıyı kim yazar?",
-     "alt": "Cevap: siz. Adı meta açıklama."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Meta açıklama",
-     "baslik": "Doğru yazmanın yolu",
-     "maddeler": [
-      "Her sayfaya ayrı açıklama yazın",
-      "Sayfanın ne sunduğunu net özetleyin",
-      "İlk cümleyi güçlü tutun",
-      "Uzunluğu Google önerisine göre ayarlayın"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/meta-aciklama-nasil-yazilir",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Rehberin tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sitenizde bu eksik mi?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Soru-cevap",
-    "baslik": "Google'daki o yazıyı siz yazıyorsunuz",
-    "alt": "Nasıl yazılır? Videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Meta açıklama ne işe yarar?",
-    "Meta açıklama nasıl yazılır?",
-    "Google'ın önerileri",
-    "Uzunluk"
-   ],
-   "tohum": "markakarnem:2026-12-05",
-   "denenen_formatlar": [
-    "arac_demo",
-    "soru_cevap",
-    "ornek_rapor",
-    "sektor_ipucu",
-    "yerel_karne"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Google'da başlığın altındaki yazıyı kim yazar?\nCevap: siz. Adı meta açıklama.\n\nDoğru yazmanın yolu\n✔️ Meta açıklama ne işe yarar?\n✔️ Meta açıklama nasıl yazılır?\n✔️ Google'ın önerileri\n✔️ Uzunluk\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #küçükişletme #sakarya #markaskoru",
-  "anlatim": [
-   "Google'da arama sonuçlarının altında ne yazdığını hiç düşündünüz mü?",
-   "Her sayfanıza özel, içeriği net özetleyen ve ilk cümlesi güçlü metinler yazmalısınız.",
-   "Google'ın tüm önerilerini ve örneklerini sitemizdeki sade rehberde topladık.",
-   "Ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-markakarnem.jpg?v=3f4caa79",
-  "olusturma": "2026-11-28T03:10:48+03:00",
-  "ses": "b3a5c5943c",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-06": {
   "id": "2026-12-06-markakarnem",
   "gun": "2026-12-06",
@@ -865,6 +759,126 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-12-markakarnem.jpg?v=b5fd5b21",
   "olusturma": "2026-12-05T04:10:38+03:00",
   "ses": "09dd22a386",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-13": {
+  "id": "2026-12-13-markakarnem",
+  "gun": "2026-12-13",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Otomotiv işletmeleri internette nasıl görünüyor?",
+  "anahtar": "sektor:otomotiv",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:otomotiv",
+   "konu": "Otomotiv işletmeleri internette nasıl görünüyor?",
+   "anahtar_kelime": "otomotiv işletmeleri internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Otomotiv işletmeleri internette nasıl görünüyor?",
+    "Özet: Oto galeri ve otomotiv işletmenizin Google profili, web sitesi ve Instagram görünürlüğünü analiz edin; iletişim ve güven unsurlarını kontrol edin.",
+    "Müşteri sizi nasıl buluyor?: Otomotiv için tipik dijital karar süreci. Araç almak ya da satmak isteyen kişi, birden fazla galeriyi ya da bayiyi karşılaştırır; işletmenin ne kadar süredir faaliyette olduğunu, yorumlarını ve iletişim kolaylığını değerlendirir. Galeri ve bayilerde güven unsurları öne çıkar; araç bilgisini hızlıca ",
+    "Üç kanal, tek görünüm: Otomotiv işletmeleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori, konum, çalışma saatleri ve telefon; galeriyi ve araçları gösteren güncel fotoğraflar ve yorumlar karşılaştırma sırasında belirleyici olabilir. Araç bilgisi için WhatsApp",
+    "Instagram Sosyal vitrin: Instagram; yeni gelen araçları, teslimatları ve galeriyi göstermek için uygundur. Paylaşım sıklığı ve profildeki iletişim yönlendirmesi, ilgiyi görüşmeye çevirmede rol oynar.",
+    "Web sitesi Dijital merkez: Web sitesi işletmeyi tanıtmak, iletişim yollarını ve adresi göstermek için kullanılır. Güven unsurlarının (işletme bilgisi, adres, iletişim) görünür olması ve sayfanın mobilde hızlı açılması önemlidir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontro",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Otomotiv işletmeleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Dijital Görünürlük",
+     "baslik": "Otomotiv işletmeleri internette nasıl görünüyor?",
+     "alt": "Araç arayan müşteriler yorumlara ve fotoğraflara bakar"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Öne Çıkanlar",
+     "baslik": "Güven Veren Dijital Vitrin",
+     "maddeler": [
+      "Güncel araç fotoğrafları ve yorumlar",
+      "Profilde doğru konum ve WhatsApp bilgisi",
+      "Instagram'da teslimat paylaşımları",
+      "Mobilde hızlı açılan web sitesi"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/otomotiv",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "52 kontrolle ücretsiz karne"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Galerinizi dijitalde güvenle öne çıkarın",
+     "alt": "Profilinizdeki eksikleri ücretsiz karnenizle görün"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Galeri ve Otomotiv",
+    "baslik": "Araç satarken dijital vitrininiz ne kadar hazır?",
+    "alt": "Eksikleri görmek için detaylar videoda"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-13",
+   "denenen_formatlar": [
+    "yerel_karne",
+    "ornek_rapor",
+    "sektor_ipucu",
+    "soru_cevap",
+    "arac_demo"
+   ],
+   "editor": {
+    "puan": 8.7,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8.5,
+     "kitle": 8.5,
+     "tek_mesaj": 9.0,
+     "deger": 8.5,
+     "cta": 8.5,
+     "hata": 9.5,
+     "ozgunluk": 8.5
+    },
+    "notlar": "Önceki içeriklerde defalarca tekrarlanan '... nasıl görünüyor?' soru kalıbı kaldırıldı; hesap verilerine göre en yüksek izlenmeyi getiren 'düz iddia' kancasına geçildi. Otomotiv/galeri esnafının en çok ihtiyaç duyduğu güven unsurları ve hızlı iletişim ön plana çıkarıldı, CTA netleştirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Otomotiv işletmeleri internette nasıl görünüyor, birlikte bakalım.\n\nAraç almak isteyen müşteriler yorumlara, fotoğraflara ve hızlı iletişime dikkat eder. 🚗\nGoogle profili, web sitesi ve sosyal medyanın tutarlılığı güven oluşturur.\nDijital durumunuzu 52 kontrolle tek raporda inceleyin.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #yerelseo #küçükişletme #markaskoru",
+  "anlatim": [
+   "Araç arayan müşteri kapınızı çalmadan önce internetteki yorumlarınıza ve araç fotoğraflarınıza bakıyor.",
+   "Google profilinizdeki WhatsApp bilgisi, teslimat paylaşımlarınız ve hızlı açılan siteniz güven oluşturur.",
+   "Google, Instagram ve sitenizi elli iki kontrolle tarayıp galerinizin dijital eksiklerini tek raporda gösteriyoruz.",
+   "Ücretsiz karnenizi profildeki linkten hemen çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-13-markakarnem.jpg?v=b756d944",
+  "olusturma": "2026-12-06T01:43:53+03:00",
+  "ses": "3eadb7bba2",
   "ses_kaynagi": "gemini"
  }
 }

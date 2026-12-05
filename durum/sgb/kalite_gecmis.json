@@ -7,5 +7,14 @@
    "kanca 5"
   ],
   "not": "Kanca son derece zayıftı ve izleyiciyi durduracak güçte değildi. '5 dakikada başvuru başlar' ve caption'daki 'Sapanca bungalov işletmesi için kaçırmayın' ifadeleri dil ve anlatım bozukluğu içeriyordu. Kanca, işletme sahi"
+ },
+ {
+  "zaman": "2026-12-06T01:44+03:00",
+  "puan": 8.0,
+  "zayif": [
+   "ozgunluk 7",
+   "cta 8"
+  ],
+  "not": "Önceki geri bildirimde belirtilen 'Sapanca bungalov işletmesi için...' şeklindeki dil ve anlatım bozukluğu caption'da tekrar etmişti, çoğul ve akıcı ifadeyle düzeltildi. CTA daha net hale getirildi."
  }
 ]

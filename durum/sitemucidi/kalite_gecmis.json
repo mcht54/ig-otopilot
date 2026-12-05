@@ -7,5 +7,14 @@
    "cta 9"
   ],
   "not": "Kanca, kitle içgörüsüne ve hesaptaki son ölçümlere (soru kalıbı ve yz_arama serisi başarısına) tam uyuyor. Metinler akıcı, mesaj net, karakter sınırlarına uyulmuş ve olgular dışına çıkılmamış."
+ },
+ {
+  "zaman": "2026-12-06T01:45+03:00",
+  "puan": 9.6,
+  "zayif": [
+   "cta 9.5",
+   "deger 9.5"
+  ],
+  "not": "Kanca güçlü ve son ölçüm kurallarına (soru kalıbı ve yapay zekâ konusu) tam uyuyor. Son paylaşılan 'Yapay zekâya sorulan soruda adınız geçiyor mu?' içeriğiyle birebir tekrara düşmemek için kapak/hareketli başlık daha özg"
  }
 ]
