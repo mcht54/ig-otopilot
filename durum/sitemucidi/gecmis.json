@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 5605
   },
-  "olcum_zamani": "2026-12-04T12:06:58.277653+03:00",
-  "skor": 1.288
+  "olcum_zamani": "2026-12-05T12:06:17.319700+03:00",
+  "skor": 1.4
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 2676
   },
-  "olcum_zamani": "2026-12-04T12:06:58.868399+03:00",
-  "skor": 8.109
+  "olcum_zamani": "2026-12-05T12:06:17.632984+03:00",
+  "skor": 8.168
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3619
   },
-  "olcum_zamani": "2026-12-04T12:06:59.201702+03:00",
-  "skor": 2.075
+  "olcum_zamani": "2026-12-05T12:06:17.923180+03:00",
+  "skor": 2.3
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 13651
   },
-  "olcum_zamani": "2026-12-04T12:06:59.566195+03:00",
-  "skor": 1.816
+  "olcum_zamani": "2026-12-05T12:06:18.319502+03:00",
+  "skor": 1.918
  },
  {
   "tarih": "2026-11-27",
@@ -238,8 +238,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 47852
   },
-  "olcum_zamani": "2026-12-04T12:06:59.877468+03:00",
-  "skor": 1.337
+  "olcum_zamani": "2026-12-05T12:06:19.178490+03:00",
+  "skor": 1.4
  },
  {
   "tarih": "2026-11-28",
@@ -285,8 +285,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8053
   },
-  "olcum_zamani": "2026-12-04T12:07:00.140297+03:00",
-  "skor": 1.262
+  "olcum_zamani": "2026-12-05T12:06:19.599724+03:00",
+  "skor": 1.343
  },
  {
   "tarih": "2026-11-29",
@@ -331,8 +331,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 21017
   },
-  "olcum_zamani": "2026-12-04T12:07:00.476319+03:00",
-  "skor": 1.384
+  "olcum_zamani": "2026-12-05T12:06:19.998244+03:00",
+  "skor": 1.525
  },
  {
   "tarih": "2026-11-30",
@@ -377,7 +377,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 33462
   },
-  "olcum_zamani": "2026-12-04T12:07:00.838689+03:00",
+  "olcum_zamani": "2026-12-05T12:06:20.285319+03:00",
   "skor": 0.2
  },
  {
@@ -423,7 +423,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 42647
   },
-  "olcum_zamani": "2026-12-04T12:07:01.159930+03:00",
+  "olcum_zamani": "2026-12-05T12:06:20.637476+03:00",
   "skor": 0.1
  },
  {
@@ -470,7 +470,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 15801
   },
-  "olcum_zamani": "2026-12-04T12:07:01.488576+03:00",
+  "olcum_zamani": "2026-12-05T12:06:21.011531+03:00",
   "skor": 0.2
  },
  {
@@ -505,7 +505,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgfB0epAMhI/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 3,
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 38147
+  },
+  "olcum_zamani": "2026-12-05T12:06:21.427915+03:00",
+  "skor": 0.3
  },
  {
   "tarih": "2026-12-04",
@@ -538,6 +550,41 @@
    "youtube": "https://youtube.com/shorts/FsH8aBf31r0",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DghXXkjhAnj/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-05",
+  "tur": "reels",
+  "format": "sektor_demo",
+  "anahtar": "tema:ambar",
+  "ek_anahtarlar": [],
+  "konu": "Lojistik için Ambar teması ile 3 dakikada site",
+  "baslik": "Nakliye firması sahibiysen bu 3 dakikayı izle",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-05/sitemucidi",
+  "anlatim": [
+   "Nakliye firmanız var ama internette profesyonel görünmüyor musunuz?",
+   "Ambar temasını seçip işletme adınızı yazın, siteniz anında hazırlansın.",
+   "Tam ekran fotoğraf slaytı ve animasyonlu geçişlerle güven verin.",
+   "Çizgili çağrı bandı ve koyu müşteri yorumlarıyla fark yaratın.",
+   "Sihirbazla hemen oluşturun, profildeki linkten yedi gün ücretsiz deneyin."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Nakliye ve taşımacılık işiniz için ambar teması hazır! Kod bilmeden, ajans beklemeden sitenizi 3 dakikada kurun. Tam ekran slayt, animasyonlu geçişler ve koyu müşteri yorumları ile hizmetlerinizi sergileyin.\n\nSitenizi ücretsiz oluşturun, 7 gün boyunca deneyin: sitemucidi.com.tr\n\n#nakliye #lojistik #tasimacilik #depolama #websitesi",
+  "video_yedek": "2026-12-05-sitemucidi-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-sitemucidi.jpg?v=y",
+  "medya_id": "18584829022076441",
+  "link": "https://www.instagram.com/reel/Dgj7TwxBeOl/",
+  "yayin_zamani": "2026-12-05T12:11:26.832933+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1512414174321396",
+   "facebook_hikaye": "http-fb-hikaye:29129260870078740",
+   "youtube": "https://youtube.com/shorts/JhRgO-2bIfk",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/Dgj7TwxBeOl/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
