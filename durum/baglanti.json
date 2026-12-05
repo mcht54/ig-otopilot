@@ -3,68 +3,68 @@
   "instagram": {
    "durum": "tamam",
    "mesaj": "Hesap okunabiliyor, yayın izni var",
-   "zaman": "2026-12-04T12:02:25+03:00"
+   "zaman": "2026-12-05T10:24:10+03:00"
   },
   "facebook": {
    "durum": "tamam",
    "mesaj": "Sayfa anahtarı geçerli",
-   "zaman": "2026-12-04T12:02:25+03:00"
+   "zaman": "2026-12-05T10:24:10+03:00"
   },
   "youtube": {
    "durum": "tamam",
    "mesaj": "YouTube yetkisi geçerli",
-   "zaman": "2026-12-04T12:02:25+03:00"
+   "zaman": "2026-12-05T10:24:10+03:00"
   }
  },
  "sitemucidi": {
   "instagram": {
    "durum": "tamam",
    "mesaj": "Hesap okunabiliyor, yayın izni var",
-   "zaman": "2026-12-04T12:02:31+03:00"
+   "zaman": "2026-12-05T10:24:14+03:00"
   },
   "facebook": {
    "durum": "tamam",
    "mesaj": "Sayfa anahtarı geçerli",
-   "zaman": "2026-12-04T12:02:31+03:00"
+   "zaman": "2026-12-05T10:24:14+03:00"
   },
   "youtube": {
    "durum": "tamam",
    "mesaj": "YouTube yetkisi geçerli",
-   "zaman": "2026-12-04T12:02:31+03:00"
+   "zaman": "2026-12-05T10:24:14+03:00"
   }
  },
  "markakarnem": {
   "instagram": {
    "durum": "tamam",
    "mesaj": "Hesap okunabiliyor, yayın izni var",
-   "zaman": "2026-12-04T12:02:27+03:00"
+   "zaman": "2026-12-05T10:24:12+03:00"
   },
   "facebook": {
    "durum": "tamam",
    "mesaj": "Sayfa anahtarı geçerli",
-   "zaman": "2026-12-04T12:02:27+03:00"
+   "zaman": "2026-12-05T10:24:12+03:00"
   },
   "youtube": {
    "durum": "tamam",
    "mesaj": "YouTube yetkisi geçerli",
-   "zaman": "2026-12-04T12:02:27+03:00"
+   "zaman": "2026-12-05T10:24:12+03:00"
   }
  },
  "sgb": {
   "instagram": {
    "durum": "hata",
-   "zaman": "2026-12-04T12:02:29+03:00",
+   "zaman": "2026-12-05T10:24:13+03:00",
    "mesaj": "Yayın izni yok: Instagram hesabı IG-Otopilot sistem kullanıcısına 'Tam kontrol' ile atanmalı (Meta İşletme ayarları → Sistem kullanıcıları → Varlık ata → Instagram hesapları)"
   },
   "facebook": {
    "durum": "tamam",
    "mesaj": "Sayfa anahtarı geçerli",
-   "zaman": "2026-12-04T12:02:29+03:00"
+   "zaman": "2026-12-05T10:24:13+03:00"
   },
   "youtube": {
    "durum": "hata",
    "mesaj": "Bağlantı denemesi başarısız",
-   "zaman": "2026-12-04T12:02:29+03:00"
+   "zaman": "2026-12-05T10:24:13+03:00"
   }
  }
 }
