@@ -61,8 +61,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2950
   },
-  "olcum_zamani": "2026-12-04T19:38:06.248757+03:00",
-  "skor": 1.5
+  "olcum_zamani": "2026-12-05T19:35:50.881229+03:00",
+  "skor": 1.433
  },
  {
   "tarih": "2026-11-24",
@@ -112,8 +112,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2542
   },
-  "olcum_zamani": "2026-12-04T19:38:06.682766+03:00",
-  "skor": 1.004
+  "olcum_zamani": "2026-12-05T19:35:51.380276+03:00",
+  "skor": 0.97
  },
  {
   "tarih": "2026-11-25",
@@ -158,8 +158,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1499
   },
-  "olcum_zamani": "2026-12-04T19:38:07.667679+03:00",
-  "skor": 1.601
+  "olcum_zamani": "2026-12-05T19:35:51.746514+03:00",
+  "skor": 1.554
  },
  {
   "tarih": "2026-11-26",
@@ -210,8 +210,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2088
   },
-  "olcum_zamani": "2026-12-04T19:38:08.070468+03:00",
-  "skor": 1.004
+  "olcum_zamani": "2026-12-05T19:35:52.107093+03:00",
+  "skor": 0.971
  },
  {
   "tarih": "2026-11-27",
@@ -257,7 +257,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2774
   },
-  "olcum_zamani": "2026-12-04T19:38:08.510677+03:00",
+  "olcum_zamani": "2026-12-05T19:35:52.561440+03:00",
   "skor": 0.471
  },
  {
@@ -302,8 +302,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2321
   },
-  "olcum_zamani": "2026-12-04T19:38:08.881690+03:00",
-  "skor": 0.756
+  "olcum_zamani": "2026-12-05T19:35:52.984496+03:00",
+  "skor": 0.739
  },
  {
   "tarih": "2026-11-29",
@@ -347,8 +347,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1593
   },
-  "olcum_zamani": "2026-12-04T19:38:09.299693+03:00",
-  "skor": 1.01
+  "olcum_zamani": "2026-12-05T19:35:53.360892+03:00",
+  "skor": 0.972
  },
  {
   "tarih": "2026-11-30",
@@ -454,17 +454,17 @@
    "instagram_hikaye": "http-ig-hikaye:18118100651035282"
   },
   "olcum": {
-   "reach": 115,
-   "views": 119,
+   "reach": 116,
+   "views": 120,
    "likes": 1,
    "comments": 0,
-   "saved": 0,
+   "saved": 1,
    "shares": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 1339
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 1381
   },
-  "olcum_zamani": "2026-12-04T19:38:10.333642+03:00",
-  "skor": 0.742
+  "olcum_zamani": "2026-12-05T19:35:53.737432+03:00",
+  "skor": 1.456
  },
  {
   "tarih": "2026-12-03",
@@ -506,6 +506,39 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgiKcPeBKOm/",
    "instagram_hikaye": "http-ig-hikaye:18063213776588809"
+  }
+ },
+ {
+  "tarih": "2026-12-05",
+  "tur": "reels",
+  "format": "yedek",
+  "anahtar": "yedek:2026-12-05",
+  "ek_anahtarlar": [],
+  "konu": "Davetiyeler.TR ne işe yarar?",
+  "baslik": "Davetiye sürecinde size nasıl kolaylık sağlıyoruz?",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-05/davetiyeler",
+  "anlatim": [
+   "Davetiye sürecinde yazım hatası yaşama stresine tamamen son veriyoruz!",
+   "Düğün, nişan ve kına için bin yedi yüzden fazla seçenek sunuyor, baskı öncesi WhatsApp'tan onay alıyoruz; LCV, harita ve animasyonlu dijital davetiyelerinizi Sakarya'dan tüm Türkiye'ye ulaştırıyoruz!",
+   "Siz de hemen inceleyin, tüm modeller profildeki linkte!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "En özel gününüz için dijital davetiye ve basılı modeller bir arada!\n\n1.700+ model seçeneğiyle düğün, nişan ve kına hazırlıklarınızı kolaylaştırıyoruz.\nBaskı öncesi onayınıza gelen tasarım taslağı ile hata riskini ortadan kaldırın.\nAnimasyon, LCV ve konum içeren dijital davetiyenizi WhatsApp'tan tek tıkla paylaşın.\nSakarya'dan tüm Türkiye'ye güvenle ulaştırıyoruz. ✉️✨\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #dijitaldavetiye #düğünhazırlığı #gelinadayı #davetiyemodelleri",
+  "video_yedek": "2026-12-05-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-davetiyeler.jpg?v=y",
+  "medya_id": "18108132218634320",
+  "link": "https://www.instagram.com/reel/Dgku3H3AHWA/",
+  "yayin_zamani": "2026-12-05T19:41:58.105090+03:00",
+  "hikaye_id": "17928736737447801",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2675173742955133",
+   "facebook_hikaye": "http-fb-hikaye:1463621165343842",
+   "youtube": "https://youtube.com/shorts/AHzIbfR8Y3E",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/Dgku3H3AHWA/",
+   "instagram_hikaye": "http-ig-hikaye:17928736737447801"
   }
  }
 ]
