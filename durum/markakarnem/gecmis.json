@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8737
   },
-  "olcum_zamani": "2026-12-04T13:07:09.319608+03:00",
-  "skor": 1.265
+  "olcum_zamani": "2026-12-05T13:06:09.939056+03:00",
+  "skor": 1.472
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 2314
   },
-  "olcum_zamani": "2026-12-04T13:07:09.712807+03:00",
-  "skor": 5.933
+  "olcum_zamani": "2026-12-05T13:06:10.377587+03:00",
+  "skor": 6.333
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3411
   },
-  "olcum_zamani": "2026-12-04T13:07:10.148952+03:00",
-  "skor": 1.238
+  "olcum_zamani": "2026-12-05T13:06:10.969854+03:00",
+  "skor": 1.431
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6397
   },
-  "olcum_zamani": "2026-12-04T13:07:10.555369+03:00",
-  "skor": 0.368
+  "olcum_zamani": "2026-12-05T13:06:11.533268+03:00",
+  "skor": 0.389
  },
  {
   "tarih": "2026-11-27",
@@ -237,8 +237,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 51416
   },
-  "olcum_zamani": "2026-12-04T13:07:10.939708+03:00",
-  "skor": 1.265
+  "olcum_zamani": "2026-12-05T13:06:11.941978+03:00",
+  "skor": 1.472
  },
  {
   "tarih": "2026-11-28",
@@ -283,8 +283,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3024
   },
-  "olcum_zamani": "2026-12-04T13:07:11.284306+03:00",
-  "skor": 5.717
+  "olcum_zamani": "2026-12-05T13:06:12.496457+03:00",
+  "skor": 6.096
  },
  {
   "tarih": "2026-11-29",
@@ -329,8 +329,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 87892
   },
-  "olcum_zamani": "2026-12-04T13:07:11.700267+03:00",
-  "skor": 9.916
+  "olcum_zamani": "2026-12-05T13:06:13.055817+03:00",
+  "skor": 10.508
  },
  {
   "tarih": "2026-11-30",
@@ -375,8 +375,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1043093
   },
-  "olcum_zamani": "2026-12-04T13:07:12.134152+03:00",
-  "skor": 1.225
+  "olcum_zamani": "2026-12-05T13:06:13.482473+03:00",
+  "skor": 1.396
  },
  {
   "tarih": "2026-12-01",
@@ -421,8 +421,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 20493
   },
-  "olcum_zamani": "2026-12-04T13:07:12.509108+03:00",
-  "skor": 1.311
+  "olcum_zamani": "2026-12-05T13:06:13.929677+03:00",
+  "skor": 1.538
  },
  {
   "tarih": "2026-12-02",
@@ -467,8 +467,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 518903
   },
-  "olcum_zamani": "2026-12-04T13:07:12.886055+03:00",
-  "skor": 0.105
+  "olcum_zamani": "2026-12-05T13:06:14.388747+03:00",
+  "skor": 0.111
  },
  {
   "tarih": "2026-12-03",
@@ -503,7 +503,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/Dge4ikboSNv/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 8,
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 24838
+  },
+  "olcum_zamani": "2026-12-05T13:06:14.833837+03:00",
+  "skor": 0.444
  },
  {
   "tarih": "2026-12-04",
@@ -537,6 +549,40 @@
    "youtube": "https://youtube.com/shorts/KbRV_QP2Rzc",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DghdrwzsWsR/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-05",
+  "tur": "reels",
+  "format": "soru_cevap",
+  "anahtar": "soru:meta-aciklama-nasil-yazilir",
+  "ek_anahtarlar": [],
+  "konu": "Meta Açıklama Nasıl Yazılır? Google'ın Önerileri ve Örnekler",
+  "baslik": "Google'da başlığın altındaki yazıyı kim yazar?",
+  "metin_kaynagi": "claude",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-05/markakarnem",
+  "anlatim": [
+   "Google'da arama sonuçlarının altında ne yazdığını hiç düşündünüz mü?",
+   "Her sayfanıza özel, içeriği net özetleyen ve ilk cümlesi güçlü metinler yazmalısınız.",
+   "Google'ın tüm önerilerini ve örneklerini sitemizdeki sade rehberde topladık.",
+   "Ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Google'da başlığın altındaki yazıyı kim yazar?\nCevap: siz. Adı meta açıklama.\n\nDoğru yazmanın yolu:\n✔️ Meta açıklama ne işe yarar?\n✔️ Meta açıklama nasıl yazılır?\n✔️ Google'ın önerileri\n✔️ Uzunluk\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #küçükişletme #sakarya #markaskoru",
+  "video_yedek": "2026-12-05-markakarnem-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-markakarnem.jpg?v=y",
+  "medya_id": "17961561801256517",
+  "link": "https://www.instagram.com/reel/DgkB4ZNoXkq/",
+  "yayin_zamani": "2026-12-05T13:09:01.592044+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1099449619784697",
+   "facebook_hikaye": "http-fb-hikaye:3362274480629733",
+   "youtube": "https://youtube.com/shorts/zbnfPxdyCWQ",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgkB4ZNoXkq/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
