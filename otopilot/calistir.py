@@ -681,6 +681,9 @@ def plan_komutu() -> int:
         tut |= {f"{g}-{kod}{u}" for g in plan.oku(kod) for u in (".jpg", ".zip", "-ses.npz")}
         tut |= {f"{k['tarih']}-{kod}.jpg" for k in gecmis(kod) if k.get("tarih", "") >= (simdi().date() - dt.timedelta(days=15)).isoformat()}
         tut |= {k["video_yedek"] for k in gecmis(kod) if k.get("video_yedek") and k.get("tarih", "") >= (simdi().date() - dt.timedelta(days=3)).isoformat()}
+        # Yarış koruması: günlük koşu videoyu yükleyip gecmis.json'u henüz commit etmeden plan koşusu temizlerse
+        # yeni yedek silinir (2026-12-04 davetiyeler → WhatsApp 404). Son 3 günün yedeklerini adından koru.
+        tut |= {f"{(simdi().date() - dt.timedelta(days=i)).isoformat()}-{kod}{u}" for i in range(4) for u in ("-reel.mp4", ".jpg")}
     plan.temizle(tut)
     log(f"plan: {yeni} yeni gün, panel: {len(sonuc['uygulanan'])} uygulandı, {len(sonuc['reddedilen'])} reddedildi, {len(sonuc['tanitim'])} tanıtım")
     return 0
