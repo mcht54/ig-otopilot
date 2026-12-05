@@ -1,110 +1,4 @@
 {
- "2026-12-04": {
-  "id": "2026-12-04-markakarnem",
-  "gun": "2026-12-04",
-  "kod": "markakarnem",
-  "format": "yerel_karne",
-  "konu": "Sakarya Güzellik & Kuaför dijital karnesi",
-  "anahtar": "yerel:guzellik-kuafor:2026-12",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "yerel:guzellik-kuafor:2026-12",
-   "konu": "Sakarya Güzellik & Kuaför dijital karnesi",
-   "anahtar_kelime": "sakarya güzellik & kuaför",
-   "olgular": [
-    "Sakarya'daki 9 güzellik & kuaför işletmesinin ölçülen dijital görünürlüğü: medyan Marka Skoru 88/100 ve en sık görülen eksikler.",
-    "Yerel işletme (LocalBusiness) verisi: ölçülen işletmelerin %75'sinde eksik",
-    "Yapısal veri (schema.org): ölçülen işletmelerin %50'sinde eksik",
-    "Yöntem: Bu sayfa, Ekim 2026 – Kasım 2026 arasında MarkaKarnem ile analiz edilen 9 farklı Sakarya güzellik & kuaför işletmesinin herkese açık verilerinden (web sitesi ve Google İşletme Profili) hesaplanır. Her işletmenin en son analizi kullanılır; i"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sakarya Güncel Veri",
-     "baslik": "Mağazanız haritada üstte mi?",
-     "alt": "9 işletmeyi analiz ettik"
-    },
-    {
-     "tur": "kart",
-     "tip": "rakam",
-     "sure": 3.6,
-     "etiket": "Ana Eksik (%75)",
-     "rakam": "%75",
-     "baslik": "Yerel işletme bilgisi yok",
-     "alt": "Google sizi tanıyamaz"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.0,
-     "etiket": "Teknik Detay",
-     "baslik": "Diğer Sık Görülen Hata",
-     "maddeler": [
-      "Yapısal veri (schema.org): %50"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "rakam",
-     "sure": 3.4,
-     "etiket": "Sektör Ortalaması",
-     "rakam": "88",
-     "baslik": "Medyan Skor: 88/100",
-     "alt": "Siz kaçıncı sıradasınız?"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Siz de ölçtürün",
-     "alt": "52 kontrol, ücretsiz"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Sakarya Kaartı",
-    "baslik": "Güzellik & Kuaförde kritik hata",
-    "alt": "Veri yoksa sıralama zayıf"
-   },
-   "format": "yerel_karne",
-   "tam_maddeler": [
-    "Yapısal veri (schema.org): %50 eksik"
-   ],
-   "tohum": "markakarnem:2026-12-04",
-   "denenen_formatlar": [
-    "yerel_karne",
-    "sektor_ipucu",
-    "soru_cevap",
-    "arac_demo",
-    "ornek_rapor"
-   ],
-   "editor": {
-    "puan": null,
-    "uygulandi": false
-   },
-   "metin_kaynagi": "groq"
-  },
-  "aciklama": "Güzellik salonunuz Google'ı görüyor mu?\nSakarya'dan 9 işletmeyi inceledik.\nYerel verisi eksik olan %75'te.\nSkorunuzu öğrenin, adım atın.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#sakaryagüzellik #kuafor #esnaf #yerelseo #markaskoru",
-  "anlatim": [
-   "Sakarya Veri: Mağazanız Haritada Üstte mi?",
-   "Ana Eksik yüzde yetmiş beş: Yerel İşletme Bilgisi Yok",
-   "Teknik Detay: Diğer Sık Görülen Hata – Yapısal Veri yüzde elli",
-   "Sektör Ortalaması: Medyan Skor yüz üzerinden seksen sekiz",
-   "Siz de ölçtürün: elli iki kontrol ücretsiz"
-  ],
-  "anlatim_kaynagi": "groq",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yerel_karne formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-04-markakarnem.jpg?v=ca328c08",
-  "olusturma": "2026-11-27T03:28:33+03:00",
-  "ses": "dc6889c529",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-05": {
   "id": "2026-12-05-markakarnem",
   "gun": "2026-12-05",
@@ -849,6 +743,126 @@
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-markakarnem.jpg?v=3cf033da",
-  "olusturma": "2026-12-04T04:07:20+03:00"
+  "olusturma": "2026-12-04T04:07:20+03:00",
+  "ses": "71ecfc6f7d",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-12": {
+  "id": "2026-12-12-markakarnem",
+  "gun": "2026-12-12",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Web Sitesi SEO Analizi: Kendi Sitenizi 20 Dakikada Kontrol Edin",
+  "anahtar": "soru:web-sitesi-seo-analizi",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:web-sitesi-seo-analizi",
+   "konu": "Web Sitesi SEO Analizi: Kendi Sitenizi 20 Dakikada Kontrol Edin",
+   "anahtar_kelime": "web sitesi seo analizi",
+   "olgular": [
+    "Sayfa: Web Sitesi SEO Analizi: Kendi Sitenizi 20 Dakikada Kontrol Edin",
+    "Özet: Tarayıcınız ve ücretsiz Google araçlarıyla web sitenizin SEO durumunu kendiniz kontrol edin: dizin, başlıklar, mobil, hız, bağlantılar ve yerel bilgiler.",
+    "Kısa cevap: Web sitenizin SEO durumunu kendiniz kontrol etmek için beş şeye bakın: sitenin Google dizininde olup olmadığı (`site:` araması ve Search Console), her sayfanın başlık ve açıklaması, mobilde kullanılabilirlik, yüklenme hızı ve kırık bağlantılar. Bu kontroller ücretsiz araçlarla yaklaşık yirmi dakikad",
+    "İhtiyacınız olanlar: Bir tarayıcı (bilgisayarda) Google Search Console erişimi (yoksa kurulum 10 dakika sürer) Sitenizin sayfa listesi",
+    "1. Dizin kontrolü (3 dakika): Google'da site:alanadiniz.com yazın. Çıkan sonuç sayısı ve sayfalar, sitenizin dizindeki görünümü hakkında fikir verir. Search Console'da Sayfalar raporu hangi sayfaların neden dizinde olmadığını listeler.",
+    "2. Başlık ve açıklama (5 dakika): Arama sonucunda sitenizin nasıl göründüğüne bakın. Tüm sayfalarda aynı başlık varsa ya da açıklama anlamsız bir metinden oluşuyorsa, sayfa başlıklarını (title) ve meta açıklamaları sayfa bazında düzenleyin. Tarayıcıda sayfaya sağ tıklayıp Sayfa kaynağını görüntüle diyerek <title> ve meta name=\"descr",
+    "3. Mobil kontrol (4 dakika): Sitenizi telefonunuzda açın: yazılar yakınlaştırmadan okunuyor mu, butonlar parmakla rahat tıklanıyor mu, telefon numarasına dokununca arama başlıyor mu?",
+    "4. Hız (4 dakika): Google PageSpeed Insights'a adresinizi girin. Rapordaki Core Web Vitals değerleri (LCP, INP, CLS) ve \"Fırsatlar\" bölümü en sık yavaşlık nedenlerini gösterir. Çoğu küçük sitede ilk sorun büyük görsellerdir.",
+    "5. Bağlantılar ve iletişim (4 dakika): Menüdeki her bağlantıya tıklayın; hata sayfasına düşen var mı? İletişim sayfasında adres ve telefon metin olarak yazılı mı? Google Haritalar bağlantısı çalışıyor mu?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "SEO Rehberi",
+     "baslik": "Sitenizi 20 dakikada ücretsiz araçlarla test edin",
+     "alt": "Dizin, başlık, mobil uyum, hız ve linkleri kendiniz kontrol edebilirsiniz."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "5 Adım",
+     "baslik": "20 dakikalık kontrol listesi",
+     "maddeler": [
+      "Google dizin kontrolü: site: araması yapın",
+      "Sayfa başlıkları ve açıklamaları kontrol edin",
+      "Mobil butonları ve telefon bağlantısını deneyin",
+      "PageSpeed ile yüklenme hızına ve görsellere bakın"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/web-sitesi-seo-analizi",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Kırık link ve iletişim sayfası kontrolü"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sitenizin durumu nasıl?",
+     "alt": "52 kontrollü ücretsiz analiz raporunuzu görün"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Pratik SEO",
+    "baslik": "Web sitenizi 20 dakikada test edin",
+    "alt": "Adım adım kontrol listesi videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "İhtiyacınız olanlar",
+    "1. Dizin kontrolü (3 dakika)",
+    "2. Başlık ve açıklama (5 dakika)",
+    "3. Mobil kontrol (4 dakika)"
+   ],
+   "tohum": "markakarnem:2026-12-12",
+   "denenen_formatlar": [
+    "soru_cevap",
+    "yerel_karne",
+    "sektor_ipucu",
+    "ornek_rapor",
+    "arac_demo"
+   ],
+   "editor": {
+    "puan": 7.1,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 6,
+     "kitle": 7,
+     "tek_mesaj": 8,
+     "deger": 8,
+     "cta": 6,
+     "hata": 8,
+     "ozgunluk": 7
+    },
+    "notlar": "Kanca zayıf ve genel bir rehber başlığı gibi kalmış; izleyiciyi durduracak iddia tonu eksik. Kapanıştaki soru (s3.baslik) hesaptaki 'soru yerine net iddia/yönlendirme' kuralına uymuyor. Açıklamadaki yazım hatası ('seo') ve resmiyet esnaf diline göre düzenlendi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Web sitesi seo analizi için 20 dakika ayırıp temel eksikleri bulun.\n\nSitenizin Google dizinindeki yerini, mobil uyumunu ve açılış hızını ücretsiz araçlarla inceleyebilirsiniz.\nÖzellikle büyük görseller ve eksik sayfa başlıkları ziyaretçi kaybettirir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #webanalizi #yerelseo #küçükişletme #dijitalpazarlama",
+  "anlatim": [
+   "Web sitenizin aramalarda çıkmamasının sebebi genellikle yirmi dakikada çözeceğiniz beş basit ayrıntıdır.",
+   "Google'da site araması yapıp dizine bakın, başlıkları inceleyin ve telefonunuzdan açılma hızını test edin.",
+   "Menüdeki tüm bağlantıları tıklayıp harita ve iletişim bilgilerinizin eksiksiz çalıştığından emin olun.",
+   "Ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-12-markakarnem.jpg?v=b5fd5b21",
+  "olusturma": "2026-12-05T04:10:38+03:00"
  }
 }

@@ -1,101 +1,4 @@
 {
- "2026-12-04": {
-  "id": "2026-12-04-sitemucidi",
-  "gun": "2026-12-04",
-  "kod": "sitemucidi",
-  "format": "tema_paket",
-  "konu": "Egitim-Kurs teması üç pakette",
-  "anahtar": "paket:egitim-kurs",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "paket:egitim-kurs",
-   "konu": "Egitim-Kurs teması üç pakette",
-   "anahtar_kelime": "hazır web sitesi",
-   "olgular": [
-    "Egitim-Kurs temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
-    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-egitim-kurs-vizyon.png",
-     "etiket": "Kurs Sahipleri Dikkat",
-     "baslik": "Kursunuz için hangi görünüm öğrenci çeker?",
-     "alt": "Paket yükseldikçe hareketli alanlar ve ek bölümler artıyor."
-    },
-    {
-     "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-egitim-kurs-yalin.png",
-     "baslik": "Yalın Paket: Sade ve hızlı başlangıç"
-    },
-    {
-     "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-egitim-kurs-vizyon.png",
-     "baslik": "Vizyon ve Premium: Hareketli ve zengin içerik"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizce kursunuza hangi paket daha çok uyar?",
-     "alt": "Ücretsiz oluşturun, 7 gün boyunca hemen deneyin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/paket-egitim-kurs-yalin.png",
-    "etiket": "Kurs Tasarımı",
-    "baslik": "Sizce Yalın mı yoksa Premium mu?",
-    "alt": "Paketleri inceledik, kararı siz verin."
-   },
-   "format": "tema_paket",
-   "tohum": "sitemucidi:2026-12-04",
-   "denenen_formatlar": [
-    "tema_paket",
-    "ozellik",
-    "yz_arama",
-    "sektor_demo"
-   ],
-   "metin_kaynagi": "gemini",
-   "editor": {
-    "puan": 6.4,
-    "uygulandi": true,
-    "puanlar": {
-     "kanca": 6,
-     "kitle": 6,
-     "tek_mesaj": 7,
-     "deger": 6,
-     "cta": 7,
-     "hata": 9,
-     "ozgunluk": 4
-    },
-    "notlar": "Özgünlük puanı düşük çünkü benzer paket karşılaştırma başlığı son içeriklerde kullanılmıştı. Kanca ve başlıklar kurs sahiplerinin ilgisini çekecek merak sorusuyla güçlendirildi."
-   }
-  },
-  "aciklama": "Kursunuz için hazır web sitesi seçerken bunlara dikkat edin! 📱\n\nEgitim-Kurs temasının Yalın, Vizyon ve Premium paketlerini inceledik. Paket yükseldikçe sitedeki hareketli alanlar ve ek bölümler artıyor.\n\nKodlama bilmenize gerek yok; oluşturmak tamamen ücretsiz, kaydedince 7 gün boyunca deneyebilirsiniz.\n\nProfildeki linkten hemen inceleyin: sitemucidi.com.tr 🎯\n\n#hazırsite #websitesi #kurs #eğitim #küçükişletme",
-  "anlatim": [
-   "Kursunuz için hangi web sitesi görünümü daha çok öğrenci çeker?",
-   "Yalın paket, temel bilgileri sunan sade ve hızlı bir başlangıç sağlar.",
-   "Vizyon ve Premium paketlerde ise hareketli alanlar ile ek bölümler artar.",
-   "Kursunuza en çok uyan tasarımı profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-04-sitemucidi.jpg?v=3d9cfacb",
-  "olusturma": "2026-11-27T03:30:29+03:00",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-05": {
   "id": "2026-12-05-sitemucidi",
   "gun": "2026-12-05",
@@ -1166,6 +1069,118 @@
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-sitemucidi.jpg?v=000f78b6",
-  "olusturma": "2026-12-04T04:07:54+03:00"
+  "olusturma": "2026-12-04T04:07:54+03:00",
+  "ses": "ac50fe8ef2",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-12": {
+  "id": "2026-12-12-sitemucidi",
+  "gun": "2026-12-12",
+  "kod": "sitemucidi",
+  "format": "yz_arama",
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "anahtar": "yz:0",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "yz:0",
+   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+   "anahtar_kelime": "yapay zekâda görünmek",
+   "olgular": [
+    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
+    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
+    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
+    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
+    "Örnek soru: Sakarya'da güvenilir bir oto servis önerir misin?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-vadi.png",
+     "etiket": "Yapay zekâ araması",
+     "baslik": "ChatGPT'ye soran bir müşteri sizi bulabilir mi?",
+     "alt": "Sakarya'da güvenilir bir servis arayanlar artık yapay zekâya soruyor."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.2,
+     "gorsel": "file://{{KLASOR}}/kapak-vadi.png",
+     "etiket": "Öneri kaynağı",
+     "baslik": "Yapay zekâ öneriyi nereden derler?",
+     "maddeler": [
+      "Hizmetleri açıkça yazılmış web sitesinden",
+      "Google İşletme profilindeki bilgilerden",
+      "Adres, telefon ve soru-cevap bölümlerinden"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/vadi/onizleme",
+     "kaydir": true,
+     "sure": 6.5,
+     "kaydir_px": 3000,
+     "ust_yazi": "Net bilgiler yapay zekâyı besler"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Web siteniz yoksa öneri listesinde yoksunuz",
+     "alt": "Sitenizi 3 dakikada ücretsiz kurun, 7 gün deneyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-vadi.png",
+    "etiket": "Önemli detay",
+    "baslik": "Müşteriler dükkânınızı ChatGPT'ye soruyor",
+    "alt": "Siteniz yoksa sizi tavsiye edemez, hemen ücretsiz deneyin."
+   },
+   "format": "yz_arama",
+   "tam_maddeler": [
+    "İşletmenin web sitesi",
+    "Google İşletme profili ve yorumlar",
+    "Net yazılmış hizmet, adres ve telefon"
+   ],
+   "tohum": "sitemucidi:2026-12-12",
+   "denenen_formatlar": [
+    "yz_arama",
+    "sektor_demo",
+    "tema_paket",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": 9.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 9,
+     "cta": 9,
+     "hata": 10,
+     "ozgunluk": 8
+    },
+    "notlar": "Kanca, kitle içgörüsüne ve hesaptaki son ölçümlere (soru kalıbı ve yz_arama serisi başarısına) tam uyuyor. Metinler akıcı, mesaj net, karakter sınırlarına uyulmuş ve olgular dışına çıkılmamış."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yapay zekâda görünmek için işletmenizin neye ihtiyacı var?\n\nMüşteriler artık ChatGPT ve Gemini gibi araçlara doğrudan esnaf ve usta soruyor.\nBu asistanlar bilgiyi açık adresi, hizmetleri ve soru-cevapları olan web sitelerinden topluyor.\nSitesi olmayan dükkân bu öneri listelerinde yer bulamıyor.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzeka #websitesi #küçükişletme #dijitalpazarlama #sakarya",
+  "anlatim": [
+   "Müşteriniz ChatGPT'ye güvenilir bir oto servis sorduğunda sizin adınızı verebilir mi?",
+   "Bu asistanlar öneri yaparken açık adresinizi, telefonunuzu ve web sitenizdeki detaylı hizmetleri tarar.",
+   "Site Mucidi'nin Gelişmiş SEO paketiyle yerel yapılandırılmış veriniz hazır olur, yapay zekâ sizi okur.",
+   "Öneri listesinde yerinizi almak için profildeki linkten üç dakikada ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-12-sitemucidi.jpg?v=7b7c0948",
+  "olusturma": "2026-12-05T04:15:03+03:00"
  }
 }
