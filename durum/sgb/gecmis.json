@@ -43,9 +43,18 @@
    "instagram": "https://www.instagram.com/reel/DgFJOPAheyQ/",
    "instagram_hikaye": "http-ig-hikaye:18034155644683260"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-04T17:37:54.906193+03:00",
-  "skor": 1.046
+  "olcum": {
+   "reach": 110,
+   "views": 116,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2029
+  },
+  "olcum_zamani": "2026-12-05T17:36:18.461215+03:00",
+  "skor": 1.055
  },
  {
   "tarih": "2026-11-24",
@@ -80,9 +89,18 @@
    "instagram_hikaye": "http-ig-hikaye:18435374833147302",
    "facebook_hikaye": "http-fb-hikaye:1669049468018998"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-04T17:37:56.288833+03:00",
-  "skor": 2.142
+  "olcum": {
+   "reach": 106,
+   "views": 125,
+   "likes": 0,
+   "comments": 0,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3371
+  },
+  "olcum_zamani": "2026-12-05T17:36:18.864445+03:00",
+  "skor": 2.17
  },
  {
   "tarih": "2026-11-25",
@@ -121,9 +139,18 @@
   "hikaye_tekrar": 1,
   "hikaye_id": "18094167131299912",
   "hikaye_hata": null,
-  "olcum": {},
-  "olcum_zamani": "2026-12-04T17:37:57.642445+03:00",
-  "skor": 0.462
+  "olcum": {
+   "reach": 100,
+   "views": 108,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3650
+  },
+  "olcum_zamani": "2026-12-05T17:36:19.194484+03:00",
+  "skor": 0.472
  },
  {
   "tarih": "2026-11-26",
@@ -159,9 +186,18 @@
    "instagram": "https://www.instagram.com/reel/DgNcvQcs46T/",
    "instagram_hikaye": "http-ig-hikaye:18002390160013105"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-04T17:37:59.057672+03:00",
-  "skor": 1.047
+  "olcum": {
+   "reach": 118,
+   "views": 123,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 9121
+  },
+  "olcum_zamani": "2026-12-05T17:36:19.462258+03:00",
+  "skor": 1.057
  },
  {
   "tarih": "2026-11-27",
@@ -196,9 +232,18 @@
    "instagram": "https://www.instagram.com/reel/DgQBtEATtYV/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-04T17:38:00.437847+03:00",
-  "skor": 0.321
+  "olcum": {
+   "reach": 70,
+   "views": 74,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3508
+  },
+  "olcum_zamani": "2026-12-05T17:36:19.914520+03:00",
+  "skor": 0.33
  },
  {
   "tarih": "2026-11-28",
@@ -234,8 +279,18 @@
    "instagram": "https://www.instagram.com/reel/DgSoQObASgB/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-04T17:38:01.888186+03:00"
+  "olcum": {
+   "reach": 251,
+   "views": 268,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 1821
+  },
+  "olcum_zamani": "2026-12-05T17:36:20.228518+03:00",
+  "skor": 2.124
  },
  {
   "tarih": "2026-11-29",
@@ -270,8 +325,18 @@
    "instagram": "https://www.instagram.com/reel/DgVLNrvIfL7/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
-  "olcum": {},
-  "olcum_zamani": "2026-12-04T17:38:03.230693+03:00"
+  "olcum": {
+   "reach": 105,
+   "views": 109,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2243
+  },
+  "olcum_zamani": "2026-12-05T17:36:20.781020+03:00",
+  "skor": 0.495
  },
  {
   "tarih": "2026-11-30",
@@ -432,5 +497,39 @@
    "instagram_hikaye": "atlandı"
   },
   "ig_tekrar": 3
+ },
+ {
+  "tarih": "2026-12-05",
+  "tur": "reels",
+  "format": "belgeli_ayirt",
+  "anahtar": "ayirt:49",
+  "ek_anahtarlar": [],
+  "konu": "Belgeli tesisin misafire güven vermesi",
+  "baslik": "Sapanca'daki belgeli tesis sayısı",
+  "metin_kaynagi": "claude",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-05/sgb",
+  "anlatim": [
+   "Sapanca'da üç yüz yetmiş dört belgeli tesis var, peki misafir sahte ilanlar arasından sizi nasıl ayırt edecek?",
+   "Bakanlık belgenizi doğrulayıp tesisinizi sahte hesaplara karşı hemen korumaya alın.",
+   "Komisyon ödemeden misafirlerle telefon ve WhatsApp üzerinden doğrudan iletişim kurun.",
+   "Tesisinizi ücretsiz ekleyin, başvuru profildeki linkte."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Misafir sizi sahte ilandan nasıl ayırsın?\nCevap: Belgeniz görünür olmalı.\n\nMisafirin güvendiği 3 işaret:\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca'da belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: Başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalov #balayı #sapancagölü",
+  "video_yedek": "2026-12-05-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-05-sgb.jpg?v=y",
+  "medya_id": "18020597561975908",
+  "link": "https://www.instagram.com/reel/DgkhFwyhiWW/",
+  "yayin_zamani": "2026-12-05T17:41:35.459257+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1131782749725018",
+   "facebook_hikaye": "http-fb-hikaye:1805156974111401",
+   "youtube": "https://youtube.com/shorts/0xooWQ26wTw",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgkhFwyhiWW/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
  }
 ]
