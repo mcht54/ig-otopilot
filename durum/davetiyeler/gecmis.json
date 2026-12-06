@@ -61,8 +61,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2950
   },
-  "olcum_zamani": "2026-12-05T19:35:50.881229+03:00",
-  "skor": 1.433
+  "olcum_zamani": "2026-12-06T19:37:17.765212+03:00",
+  "skor": 1.385
  },
  {
   "tarih": "2026-11-24",
@@ -112,8 +112,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2542
   },
-  "olcum_zamani": "2026-12-05T19:35:51.380276+03:00",
-  "skor": 0.97
+  "olcum_zamani": "2026-12-06T19:37:18.071828+03:00",
+  "skor": 0.941
  },
  {
   "tarih": "2026-11-25",
@@ -158,8 +158,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1499
   },
-  "olcum_zamani": "2026-12-05T19:35:51.746514+03:00",
-  "skor": 1.554
+  "olcum_zamani": "2026-12-06T19:37:18.395830+03:00",
+  "skor": 1.511
  },
  {
   "tarih": "2026-11-26",
@@ -210,8 +210,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2088
   },
-  "olcum_zamani": "2026-12-05T19:35:52.107093+03:00",
-  "skor": 0.971
+  "olcum_zamani": "2026-12-06T19:37:18.702465+03:00",
+  "skor": 0.944
  },
  {
   "tarih": "2026-11-27",
@@ -257,8 +257,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2774
   },
-  "olcum_zamani": "2026-12-05T19:35:52.561440+03:00",
-  "skor": 0.471
+  "olcum_zamani": "2026-12-06T19:37:19.089025+03:00",
+  "skor": 0.463
  },
  {
   "tarih": "2026-11-28",
@@ -302,8 +302,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2321
   },
-  "olcum_zamani": "2026-12-05T19:35:52.984496+03:00",
-  "skor": 0.739
+  "olcum_zamani": "2026-12-06T19:37:19.465561+03:00",
+  "skor": 0.721
  },
  {
   "tarih": "2026-11-29",
@@ -347,8 +347,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1593
   },
-  "olcum_zamani": "2026-12-05T19:35:53.360892+03:00",
-  "skor": 0.972
+  "olcum_zamani": "2026-12-06T19:37:19.795252+03:00",
+  "skor": 0.943
  },
  {
   "tarih": "2026-11-30",
@@ -454,17 +454,17 @@
    "instagram_hikaye": "http-ig-hikaye:18118100651035282"
   },
   "olcum": {
-   "reach": 116,
-   "views": 120,
+   "reach": 117,
+   "views": 123,
    "likes": 1,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 1381
+   "ig_reels_avg_watch_time": 1392
   },
-  "olcum_zamani": "2026-12-05T19:35:53.737432+03:00",
-  "skor": 1.456
+  "olcum_zamani": "2026-12-06T19:37:20.584755+03:00",
+  "skor": 1.403
  },
  {
   "tarih": "2026-12-03",
@@ -506,7 +506,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgiKcPeBKOm/",
    "instagram_hikaye": "http-ig-hikaye:18063213776588809"
-  }
+  },
+  "olcum": {
+   "reach": 125,
+   "views": 139,
+   "likes": 1,
+   "comments": 0,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2646
+  },
+  "olcum_zamani": "2026-12-06T19:37:20.964200+03:00",
+  "skor": 1.376
  },
  {
   "tarih": "2026-12-05",
@@ -539,6 +551,39 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/Dgku3H3AHWA/",
    "instagram_hikaye": "http-ig-hikaye:17928736737447801"
+  }
+ },
+ {
+  "tarih": "2026-12-06",
+  "tur": "reels",
+  "format": "yedek",
+  "anahtar": "yedek:2026-12-06",
+  "ek_anahtarlar": [],
+  "konu": "Davetiyeler.TR ne işe yarar?",
+  "baslik": "1.700+ model ve onaylı baskı süreci burada",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-06/davetiyeler",
+  "anlatim": [
+   "Davetiyeniz basılmadan önce taslağını görüp onaylayabileceğinizi biliyor muydunuz?",
+   "Bin yedi yüzden fazla seçenek, animasyonlu dijital çözümler ve Türkiye'nin her yerine kargo fırsatı sizi bekliyor.",
+   "Tarzınıza en uygun davetiyeyi keşfetmek için tüm modeller profildeki linkte!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Hayalinizdeki düğün davetiyesi için ihtiyacınız olan her şey burada! ✨\n\n1.700+ model seçeneği arasından tarzınızı seçin.\nBasılı davetiyenizde baskı öncesi onay taslağı alın.\nDijital davetiye ile LCV ve konumu tek linkle paylaşın. ✉️\nSakarya'dan Türkiye'nin her yerine gönderim yapıyoruz.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#düğünhazırlığı #düğündavetiyesi #dijitaldavetiye #davetiyemodelleri #gelinadayı",
+  "video_yedek": "2026-12-06-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-davetiyeler.jpg?v=y",
+  "medya_id": "17932536084429793",
+  "link": "https://www.instagram.com/reel/DgnUJBFqdfc/",
+  "yayin_zamani": "2026-12-06T19:46:11.526400+03:00",
+  "hikaye_id": "18110817223965378",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1465003035232461",
+   "facebook_hikaye": "http-fb-hikaye:1156854026833144",
+   "youtube": "https://youtube.com/shorts/qBM2ILU4_jQ",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgnUJBFqdfc/",
+   "instagram_hikaye": "http-ig-hikaye:18110817223965378"
   }
  }
 ]
