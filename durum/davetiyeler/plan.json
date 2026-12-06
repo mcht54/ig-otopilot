@@ -1,103 +1,4 @@
 {
- "2026-12-06": {
-  "id": "2026-12-06-davetiyeler",
-  "gun": "2026-12-06",
-  "kod": "davetiyeler",
-  "format": "yedek",
-  "konu": "Davetiyeler.TR ne işe yarar?",
-  "anahtar": "yedek:2026-12-06",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "format": "yedek",
-   "anahtar": "yedek:2026-12-06",
-   "konu": "Davetiyeler.TR ne işe yarar?",
-   "anahtar_kelime": "düğün davetiyesi",
-   "olgular": [
-    "1.700+ düğün, nişan, nikah, kına ve sünnet modeli",
-    "Basılı davetiyede sipariş öncesi taslak onayı",
-    "Dijital davetiyede animasyon, LCV, harita ve link",
-    "Sakarya'dan Türkiye'nin her yerine kargo gönderimi"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "etiket": "Davetiyeler.TR",
-     "baslik": "1.700+ model ve onaylı baskı süreci burada",
-     "alt": "Tüm modeller profildeki linkte"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.6,
-     "etiket": "Öne Çıkanlar",
-     "baslik": "Davetiyeler.TR size ne sunuyor?",
-     "maddeler": [
-      "1.700+ düğün, nişan, nikah, kına ve sünnet modeli",
-      "Basılı davetiyede sipariş öncesi taslak onayı",
-      "Dijital davetiyede animasyon, LCV, harita ve link",
-      "Sakarya'dan Türkiye'nin her yerine kargo gönderimi"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Tüm modeller profildeki linkte: davetiyeler.tr"
-    }
-   ],
-   "hikaye": {
-    "etiket": "Hazırlık Rehberi",
-    "baslik": "Davetiye sürecinde kafanız nasıl rahat eder?",
-    "alt": "Modelleri ve özellikleri incelemek için profildeki linke tıklayın."
-   },
-   "tam_maddeler": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
-    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
-   ],
-   "tohum": "davetiyeler:2026-12-06",
-   "denenen_formatlar": [
-    "kampanya",
-    "model_vitrin",
-    "dijital_davetiye",
-    "siparis_nasil",
-    "yedek"
-   ],
-   "editor": {
-    "puan": 5.9,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 4,
-     "kitle": 5,
-     "tek_mesaj": 6,
-     "deger": 5,
-     "cta": 7,
-     "hata": 10,
-     "ozgunluk": 4
-    },
-    "notlar": "Mevcut başlıklar ve kanca 'Davetiyeler.TR size ne sunuyor?' şeklinde genel ve tanıtım odaklı kaldığı için izleyiciyi durdurma gücü zayıftı. Kitlenin en büyük stresi olan 'yazım hatası ve kargo/teslimat kaygısı' öne çıkarılarak kanca güçlendirildi ve metinler güncellendi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Hayalinizdeki düğün davetiyesi için ihtiyacınız olan her şey burada! ✨\n\n1.700+ model seçeneği arasından tarzınızı seçin.\nBasılı davetiyenizde baskı öncesi onay taslağı alın.\nDijital davetiye ile LCV ve konumu tek linkle paylaşın. ✉️\nSakarya'dan Türkiye'nin her yerine gönderim yapıyoruz.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#düğünhazırlığı #düğündavetiyesi #dijitaldavetiye #davetiyemodelleri #gelinadayı",
-  "anlatim": [
-   "Davetiyeniz basılmadan önce taslağını görüp onaylayabileceğinizi biliyor muydunuz?",
-   "Bin yedi yüzden fazla seçenek, animasyonlu dijital çözümler ve Türkiye'nin her yerine kargo fırsatı sizi bekliyor.",
-   "Tarzınıza en uygun davetiyeyi keşfetmek için tüm modeller profildeki linkte!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-davetiyeler.jpg?v=5dea1906",
-  "olusturma": "2026-11-29T01:39:10+03:00",
-  "ses": "047ede26e1",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-07": {
   "id": "2026-12-07-davetiyeler",
   "gun": "2026-12-07",
@@ -752,5 +653,92 @@
   "olusturma": "2026-12-06T01:42:37+03:00",
   "ses": "5b9b596541",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-14": {
+  "id": "2026-12-14-davetiyeler",
+  "gun": "2026-12-14",
+  "kod": "davetiyeler",
+  "format": "yedek",
+  "konu": "Nikah davetiyesi için bilmeniz gerekenler",
+  "anahtar": "yedek:2026-12-14",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "yedek",
+   "anahtar": "yedek:2026-12-14",
+   "konu": "Nikah davetiyesi için bilmeniz gerekenler",
+   "anahtar_kelime": "nikah davetiyesi",
+   "olgular": [
+    "Düğün, nişan, nikah için 1.700+ model",
+    "Siparişten önce taslak onayınızda",
+    "Dijitalde LCV ve geri sayım var",
+    "Sakarya'dan Türkiye'ye gönderim"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "etiket": "Davetiyeler.TR",
+     "baslik": "Nikah davetiyesinde isim hatası yapmayın",
+     "alt": "Tüm modeller profildeki linkte"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.6,
+     "etiket": "Çözüm",
+     "baslik": "Güvenli basım için:",
+     "maddeler": [
+      "Düğün, nişan, nikah için 1.700+ model",
+      "Siparişten önce taslak onayınızda",
+      "Dijitalde LCV ve geri sayım var",
+      "Sakarya'dan Türkiye'ye gönderim"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Davetiyeler.TR"
+    }
+   ],
+   "hikaye": {
+    "etiket": "Davetiyeler.TR",
+    "baslik": "Nikah davetiyesinde hatasız basım",
+    "alt": "Tüm modeller profildeki linkte"
+   },
+   "tam_maddeler": [
+    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
+    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
+    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
+    "Sakarya'dan Türkiye'nin her yerine gönderim"
+   ],
+   "tohum": "davetiyeler:2026-12-14",
+   "denenen_formatlar": [
+    "model_vitrin",
+    "kampanya",
+    "dijital_davetiye",
+    "siparis_nasil",
+    "yedek"
+   ],
+   "editor": {
+    "puan": null,
+    "uygulandi": false
+   },
+   "metin_kaynagi": "groq"
+  },
+  "aciklama": "Nikah davetiyesinde en büyük pişmanlık: yazım hatası. 🛑\nBiz de bu yüzden baskıdan önce taslağı mutlaka onayınıza sunuyoruz.\nAyrıca dijital davetiyede LCV ve geri sayım ile misafirlerinizi tek linkle bilgilendirirsiniz.\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#nikahdavetiyesi #davetiye #düğündavetiyesi #dijitaldavetiye #düğünhazırlığı",
+  "anlatim": [
+   "Davetiyenizde isim veya tarih yanlış basılırsa?",
+   "Bin yedi yüzü aşkın model arasından seçin; siparişten önce taslağınızı onaylayıp dijitalde LCV ve geri sayımla Sakarya'dan tüm Türkiye'ye ulaştırın.",
+   "Tarzınıza en uygun tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-14-davetiyeler.jpg?v=c0961034",
+  "olusturma": "2026-12-07T01:59:54+03:00"
  }
 }

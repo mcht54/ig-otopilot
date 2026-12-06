@@ -1,116 +1,4 @@
 {
- "2026-12-06": {
-  "id": "2026-12-06-sitemucidi",
-  "gun": "2026-12-06",
-  "kod": "sitemucidi",
-  "format": "yz_arama",
-  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-  "anahtar": "yz:3",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "yz:3",
-   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-   "anahtar_kelime": "yapay zekâda görünmek",
-   "olgular": [
-    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
-    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
-    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
-    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
-    "Örnek soru: Yakınımda iyi bir kuaför hangisi?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-restoran-kafe-prestij.png",
-     "etiket": "Yapay Zekâ Araması",
-     "baslik": "ChatGPT'ye işletmenizi sorsalar ne cevap verir?",
-     "alt": "“Yakınımda güvenilir bir kuaför var mı?”"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.2,
-     "gorsel": "file://{{KLASOR}}/kapak-restoran-kafe-prestij.png",
-     "etiket": "Yapay Zekâ Kaynakları",
-     "baslik": "Cevabı nereden topluyor?",
-     "maddeler": [
-      "Net bilgili web sitesi",
-      "Google İşletme profili ve yorumlar",
-      "Adres, telefon ve SSS içeriği"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/restoran-kafe-prestij/onizleme",
-     "kaydir": true,
-     "sure": 6.5,
-     "kaydir_px": 3000,
-     "ust_yazi": "Adres ve SSS net olmalı"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Web siteniz yoksa önerilmezsiniz",
-     "alt": "3 dakikada oluşturun, 7 gün ücretsiz deneyin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-restoran-kafe-prestij.png",
-    "etiket": "Esnafa Önemli Uyarı",
-    "baslik": "Müşteriler artık yapay zekâya soruyor",
-    "alt": "Web siteniz yoksa cevabın dışında kalırsınız"
-   },
-   "format": "yz_arama",
-   "tam_maddeler": [
-    "İşletmenin web sitesi",
-    "Google İşletme profili ve yorumlar",
-    "Net yazılmış hizmet, adres ve telefon"
-   ],
-   "tohum": "sitemucidi:2026-12-06",
-   "denenen_formatlar": [
-    "yz_arama",
-    "tema_paket",
-    "ozellik",
-    "sektor_demo"
-   ],
-   "editor": {
-    "puan": 7.6,
-    "uygulandi": true,
-    "puanlar": {
-     "kanca": 8,
-     "kitle": 8,
-     "tek_mesaj": 9,
-     "deger": 8,
-     "cta": 8,
-     "hata": 6,
-     "ozgunluk": 6
-    },
-    "notlar": "Açılış kancası merak uyandırıcı ancak OLGULAR metninde yer almayan 'Sakarya' şehir ismi eklenmiş ve konu son paylaşılan içeriklerle benzerlik taşıyor. OLGULAR dışına çıkmamak için şehir ifadesi slot ve açıklamadan kaldırıldı."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Yapay zekâda görünmek için işletmenizin net bir web sitesi olmalı. 🧠\n\nİnsanlar artık işletme önerilerini ChatGPT ve Gemini'ye soruyor.\nBu sistemler cevabı web sitenizdeki hizmet, adres ve SSS'lerden toplar.\nGelişmiş SEO paketiyle yerel verilerinizi yapay zekânın okuyacağı şekilde sunun.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzekadagörünmek #kuaför #websitesi #esnaf #googledaçıkmak",
-  "anlatim": [
-   "Müşterileriniz yapay zekâya 'Yakınımda iyi bir kuaför var mı?' diye sorsa siz çıkar mısınız?",
-   "ChatGPT cevabı web sitenizden, Google İşletme profilinizden ve SSS içeriğinizden derler.",
-   "Gelişmiş SEO paketimiz adres ve SSS bilgilerinizi yapay zekânın okuyacağı yapıya kavuşturur.",
-   "Siteniz yoksa önerilmezsiniz; profildeki linkten üç dakikada oluşturup yedi gün ücretsiz deneyin!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-sitemucidi.jpg?v=be2c77d6",
-  "olusturma": "2026-11-29T02:01:21+03:00",
-  "ses": "10c8b7abae",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-07": {
   "id": "2026-12-07-sitemucidi",
   "gun": "2026-12-07",
@@ -1090,5 +978,101 @@
   "olusturma": "2026-12-06T01:45:30+03:00",
   "ses": "a758fd65ce",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-14": {
+  "id": "2026-12-14-sitemucidi",
+  "gun": "2026-12-14",
+  "kod": "sitemucidi",
+  "format": "tema_paket",
+  "konu": "Dis-Klinigi teması üç pakette",
+  "anahtar": "paket:dis-klinigi",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "paket:dis-klinigi",
+   "konu": "Dis-Klinigi teması üç pakette",
+   "anahtar_kelime": "hazır web sitesi",
+   "olgular": [
+    "Dis-Klinigi temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
+    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-dis-klinigi-vizyon.png",
+     "etiket": "Diş Kliniği Teması",
+     "baslik": "Kliniğiniz için hangi paket daha doğru?",
+     "alt": "Paket yükseldikçe hareket ve ek bölümler artar"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-dis-klinigi-yalin.png",
+     "baslik": "Yalın: Sade ve temel görünüm"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-dis-klinigi-vizyon.png",
+     "baslik": "Vizyon ve Premium: Zengin bölümler"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sizce kliniğinize hangi paket uyar?",
+     "alt": "Sitede ücretsiz oluşturun, 7 gün deneyin"
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/paket-dis-klinigi-yalin.png",
+    "etiket": "Klinik Tasarımları",
+    "baslik": "Diş kliniğiniz için hangi paket uygun?",
+    "alt": "Yalın, Vizyon ve Premium paket farklarını izleyin"
+   },
+   "format": "tema_paket",
+   "tohum": "sitemucidi:2026-12-14",
+   "denenen_formatlar": [
+    "tema_paket",
+    "yz_arama",
+    "sektor_demo",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": 9.6,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.5,
+     "kitle": 9.6,
+     "tek_mesaj": 9.8,
+     "deger": 9.5,
+     "cta": 9.6,
+     "hata": 10.0,
+     "ozgunluk": 9.5
+    },
+    "notlar": "Taslak net, soru kalıbıyla başlayan kanca ölçüm verilerine uygun ve sektör odaklı. Paket hiyerarşisi ve 7 günlük ücretsiz deneme vaadi somut olarak aktarılmış, olgulara sadık kalınmış."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Diş kliniğiniz için hazır web sitesi paketlerini karşılaştırdık.\n\nDiş Kliniği temasında Yalın, Vizyon ve Premium seçenekleri yer alıyor.\nPaket yükseldikçe sitenizdeki hareket ve ek bölümler genişliyor.\nGerçek tema önizlemelerini hemen inceleyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#hazırwebsitesi #küçükişletme #sakarya #dijitalpazarlama",
+  "anlatim": [
+   "Kliniğiniz için hangi paket daha doğru? Paket yükseldikçe hareket ve ek bölümler artar!",
+   "Yalın: Sade ve temel görünüm.",
+   "Vizyon ve Premium: Zengin bölümler.",
+   "Sizce kliniğinize hangi paket uyar? Profildeki linkten ücretsiz dene!"
+  ],
+  "anlatim_kaynagi": "kural",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-14-sitemucidi.jpg?v=3eb6d48b",
+  "olusturma": "2026-12-07T02:28:48+03:00"
  }
 }

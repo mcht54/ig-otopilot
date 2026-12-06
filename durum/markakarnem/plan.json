@@ -1,110 +1,4 @@
 {
- "2026-12-06": {
-  "id": "2026-12-06-markakarnem",
-  "gun": "2026-12-06",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler, Neler Etkilemez?",
-  "anahtar": "soru:google-haritalarda-ust-siralara-cikmak",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:google-haritalarda-ust-siralara-cikmak",
-   "konu": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler, Neler Etkilemez?",
-   "anahtar_kelime": "google haritalar'da üst sıralara çıkmak",
-   "olgular": [
-    "Sayfa: Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler, Neler Etkilemez?",
-    "Özet: Google Haritalar sıralaması alaka, mesafe ve öne çıkma durumuna göre belirlenir. Etkileyebileceğiniz sinyaller, efsaneler ve gerçekçi beklentiler.",
-    "Kısa cevap: Google Haritalar'daki sıralama alaka, mesafe ve öne çıkma durumuna göre belirlenir. Mesafeyi değiştiremezsiniz; ama alaka düzeyini eksiksiz bir profille, öne çıkma durumunu ise gerçek müşteri yorumları, yorumlara yanıt, güçlü bir web sitesi ve işletmenizden başka sitelerde tutarlı şekilde bahsedilme",
-    "Kısa cevap: Google Haritalar'daki sıralama üç temel etkene göre belirlenir: alaka, mesafe ve öne çıkma durumu. Mesafeyi değiştiremezsiniz. Alaka düzeyini eksiksiz bir profille, öne çıkma durumunu ise gerçek müşteri yorumları, yorumlara verdiğiniz yanıtlar, güçlü bir web sitesi ve işletmenizden başka sitelerde t",
-    "Üç etkeni sade bir dille anlayalım: Alaka: Profiliniz, aranan şeyle ne kadar örtüşüyor? Kategoriniz, hizmetleriniz ve açıklamanız ne kadar net? Mesafe: Arayan kişi sizden ne kadar uzakta? Konum belirtmeden arama yapılsa bile Google, kişinin bulunduğu yeri dikkate alabilir. Öne çıkma: İşletmeniz ne kadar tanınıyor ve güvenilir görünüyo",
-    "Neden herkes farklı sıralama görür?: Harita sonuçları arama yapan kişinin konumuna göre değişir. Dükkânınızın önünde yapılan bir arama ile şehrin diğer ucunda yapılan arama farklı sonuç verir. Bu yüzden \"Haritalar'da kaçıncıyım?\" sorusunun tek bir cevabı yoktur. Belirli konumlardan ve belirli aramalarla ölçmek gerekir.",
-    "Etkileyebildiğiniz sinyaller: ",
-    "Profilin eksiksizliği: Ana kategoriyi işletmenizin gerçekte yaptığı işe en yakın seçenekle belirleyin. Geniş ve belirsiz bir kategori yerine, işinizi en iyi anlatanı seçin. Sunduğunuz hizmetleri tek tek ekleyin. Sunmadığınız bir hizmeti sırf aramalarda çıkmak için yazmayın. Çalışma saatlerini doğru girin. Bayram veya tati",
-    "Yorumlar: Hizmeti aldıktan sonra memnun kalan müşterinize yorum bırakmayı nazikçe önerin. Bunu yüz yüze söylemek ya da profilinizin bağlantısını mesajla göndermek yeterlidir. Her yoruma yanıt verin. Olumlu yorumda teşekkür etmeniz, olumsuz yorumda sakin ve çözüm odaklı yazmanız yeterlidir. Yanıtlarınızı sizi "
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Google Haritalar",
-     "baslik": "Haritada sıranızı 3 şey belirliyor",
-     "alt": "Alaka, mesafe ve öne çıkma"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Ne yapabilirsiniz?",
-     "baslik": "Etkileyebildiğiniz sinyaller",
-     "maddeler": [
-      "Mesafeyi değiştiremezsiniz",
-      "Profili eksiksiz doldurun",
-      "Kategoriyi net seçin",
-      "Her yoruma çözüm odaklı yanıt verin"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/google-haritalarda-ust-siralara-cikmak",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizin profiliniz ne durumda?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Google Haritalar",
-    "baslik": "Haritada sıranızı 3 şey belirliyor",
-    "alt": "Cevap profildeki videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Üç etkeni sade bir dille anlayalım",
-    "Neden herkes farklı sıralama görür?",
-    "Etkileyebildiğiniz sinyaller",
-    "Profilin eksiksizliği"
-   ],
-   "tohum": "markakarnem:2026-12-06",
-   "denenen_formatlar": [
-    "arac_demo",
-    "yerel_karne",
-    "soru_cevap",
-    "sektor_ipucu",
-    "ornek_rapor"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Haritada sıranızı 3 şey belirliyor\nAlaka, mesafe ve öne çıkma\n\nEtkileyebildiğiniz sinyaller\n✔️ Üç etkeni sade bir dille anlayalım\n✔️ Neden herkes farklı sıralama görür?\n✔️ Etkileyebildiğiniz sinyaller\n✔️ Profilin eksiksizliği\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #esnaf #markaskoru #dijitalpazarlama",
-  "anlatim": [
-   "Google Haritalar'da sıralamanızı belirleyen yalnızca üç temel sinyal var.",
-   "Mesafeyi değiştiremezsiniz; fakat eksiksiz profil ve gerçek müşteri yorumlarıyla alaka düzeyinizi artırabilirsiniz.",
-   "Kategorinizi net belirleyip gelen her yoruma çözüm odaklı yanıt vererek fark yaratın.",
-   "Ücretsiz karnenizi profildeki linkten hemen çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-markakarnem.jpg?v=0dbb4716",
-  "olusturma": "2026-11-29T01:44:44+03:00",
-  "ses": "902b1815bf",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-07": {
   "id": "2026-12-07-markakarnem",
   "gun": "2026-12-07",
@@ -880,5 +774,121 @@
   "olusturma": "2026-12-06T01:43:53+03:00",
   "ses": "3eadb7bba2",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-14": {
+  "id": "2026-12-14-markakarnem",
+  "gun": "2026-12-14",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Yerel SEO Nedir?",
+  "anahtar": "soru:yerel-seo",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:yerel-seo",
+   "konu": "Yerel SEO Nedir?",
+   "anahtar_kelime": "yerel seo nedir",
+   "olgular": [
+    "Sayfa: Yerel SEO Nedir?",
+    "Özet: Yerel SEO, belirli bir bölgede hizmet veren işletmelerin o bölgede yapılan aramalarda ve Google Haritalar'da görünür olmasına yönelik çalışmalardır.",
+    "Kısa cevap: Yerel SEO, fiziksel bir konumda ya da belirli bir hizmet bölgesinde çalışan işletmelerin, o bölgede yapılan aramalarda (\"yakınımdaki kuaför\", \"Serdivan diş hekimi\" gibi) ve Google Haritalar'da görünür olmasına yönelik çalışmalardır. Google İşletme Profili, web sitesindeki yerel bilgiler ve işletmeni",
+    "Genel SEO'dan farkı: Yerel aramalarda Google, sonuçları arama yapan kişinin konumuna göre şekillendirir ve çoğu zaman harita sonuçlarını (yerel paket) gösterir. Google'a göre yerel sıralamada alaka, mesafe ve öne çıkma belirleyicidir.",
+    "İlgili rehberler: SEO puanı sorgulama Küçük işletmeler için SEO Meta açıklama nasıl yazılır Title etiketi nasıl yazılır",
+    "Kendi durumunuzu görün: İşletmenizin durumunu tahmin etmeyin. Ücretsiz MarkaKarnenizi oluşturun. Web siteniz, Google İşletme Profiliniz ve Instagram'ınız 52 kontrolle ölçülür; ölçülemeyen bilgi tahmin edilmez.",
+    "Sık sorulan sorular: "
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Yerel Görünürlük",
+     "baslik": "Dükkanınıza müşteri getiren güç: Yerel SEO",
+     "alt": "Google Haritalar'da ve yakındaki aramalarda öne çıkmanın temel mantığı."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Nasıl Çalışır?",
+     "baslik": "Google sıralamayı neye göre belirler?",
+     "maddeler": [
+      "Alaka: Profiliniz ve siteniz aramayla eşleşmeli",
+      "Mesafe: Arama yapan kişinin dükkanınıza uzaklığı",
+      "Öne çıkma: Yorumlar, puanlar ve bilinirlik gücü",
+      "Harita paketi: En üstteki yerel işletme alanı"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sozluk/yerel-seo",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Tahmin etmeyin, ölçüm yapın"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "İşletmenizin yerel gücünü hemen ölçün",
+     "alt": "52 kontrolle hazırlanan ücretsiz karne profildeki linkte."
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Harita Görünürlüğü",
+    "baslik": "Yerel SEO işletmenize ne kazandırır?",
+    "alt": "Kapınızın önündeki müşteriyi kaçırmamak için videoyu izleyin."
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Genel SEO'dan farkı",
+    "Yerel SEO, fiziksel bir konumda ya da belirli bir…",
+    "Yerel aramalarda Google, sonuçları arama yapan…",
+    "Küçük işletmeler için SEO"
+   ],
+   "tohum": "markakarnem:2026-12-14",
+   "denenen_formatlar": [
+    "soru_cevap",
+    "arac_demo",
+    "ornek_rapor",
+    "yerel_karne",
+    "sektor_ipucu"
+   ],
+   "editor": {
+    "puan": 6.9,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 5,
+     "kitle": 6,
+     "tek_mesaj": 8,
+     "deger": 7,
+     "cta": 8,
+     "hata": 8,
+     "ozgunluk": 6
+    },
+    "notlar": "Kanca ve başlıklar soru formatında yazılmıştı; hesap verilerine göre soru açılışları düşük izlenme aldığı için düz iddia kalıbına çevrildi. 'Yerel SEO' gibi esnafın uzak olduğu teknik jargon yerine 'Google Haritalar' ve 'müşteri' vurgusu öne çıkarıldı. Tüm karakter sınırlarına uyuldu."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yerel SEO nedir ve işletmenizi haritada nasıl öne çıkarır?\n\n\"Yakınımdaki kuaför\" gibi yerel aramalarda Google; alaka düzeyi, mesafe ve işletmenizin öne çıkma gücüne göre sıralama yapar.\n\nFiziksel konumu olan işletmeler için haritada görünür olmak en doğrudan müşteri kaynağıdır.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#yerelseo #googleharitalar #googleişletmeprofili #küçükişletme #esnaf",
+  "anlatim": [
+   "Dükkânınızın önünden geçen değil, haritada yakınınızda arama yapan müşteri size gerçek satışı yaptırır.",
+   "Google Haritalar; profilinizdeki alaka düzeyine, müşteriye olan mesafenize ve yorumlarınızın gücüne göre sıralama yapar.",
+   "İşletmenizin yerel aramalardaki durumunu tahminlerle değil, elli iki farklı kontrolle hemen ölçebilirsiniz.",
+   "Ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-14-markakarnem.jpg?v=e23379db",
+  "olusturma": "2026-12-07T02:10:38+03:00"
  }
 }

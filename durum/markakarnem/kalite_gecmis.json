@@ -16,5 +16,14 @@
    "deger 8.5"
   ],
   "not": "Önceki içeriklerde defalarca tekrarlanan '... nasıl görünüyor?' soru kalıbı kaldırıldı; hesap verilerine göre en yüksek izlenmeyi getiren 'düz iddia' kancasına geçildi. Otomotiv/galeri esnafının en çok ihtiyaç duyduğu gü"
+ },
+ {
+  "zaman": "2026-12-07T02:08+03:00",
+  "puan": 6.9,
+  "zayif": [
+   "kanca 5",
+   "kitle 6"
+  ],
+  "not": "Kanca ve başlıklar soru formatında yazılmıştı; hesap verilerine göre soru açılışları düşük izlenme aldığı için düz iddia kalıbına çevrildi. 'Yerel SEO' gibi esnafın uzak olduğu teknik jargon yerine 'Google Haritalar' ve "
  }
 ]
