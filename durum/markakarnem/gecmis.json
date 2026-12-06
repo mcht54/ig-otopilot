@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8737
   },
-  "olcum_zamani": "2026-12-05T13:06:09.939056+03:00",
-  "skor": 1.472
+  "olcum_zamani": "2026-12-06T13:06:03.122928+03:00",
+  "skor": 1.432
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 2314
   },
-  "olcum_zamani": "2026-12-05T13:06:10.377587+03:00",
-  "skor": 6.333
+  "olcum_zamani": "2026-12-06T13:06:03.687714+03:00",
+  "skor": 6.019
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3411
   },
-  "olcum_zamani": "2026-12-05T13:06:10.969854+03:00",
-  "skor": 1.431
+  "olcum_zamani": "2026-12-06T13:06:04.134655+03:00",
+  "skor": 1.389
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6397
   },
-  "olcum_zamani": "2026-12-05T13:06:11.533268+03:00",
-  "skor": 0.389
+  "olcum_zamani": "2026-12-06T13:06:04.565976+03:00",
+  "skor": 0.368
  },
  {
   "tarih": "2026-11-27",
@@ -237,8 +237,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 51416
   },
-  "olcum_zamani": "2026-12-05T13:06:11.941978+03:00",
-  "skor": 1.472
+  "olcum_zamani": "2026-12-06T13:06:04.961362+03:00",
+  "skor": 1.432
  },
  {
   "tarih": "2026-11-28",
@@ -283,8 +283,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3024
   },
-  "olcum_zamani": "2026-12-05T13:06:12.496457+03:00",
-  "skor": 6.096
+  "olcum_zamani": "2026-12-06T13:06:05.454403+03:00",
+  "skor": 5.791
  },
  {
   "tarih": "2026-11-29",
@@ -329,8 +329,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 87892
   },
-  "olcum_zamani": "2026-12-05T13:06:13.055817+03:00",
-  "skor": 10.508
+  "olcum_zamani": "2026-12-06T13:06:05.907765+03:00",
+  "skor": 9.965
  },
  {
   "tarih": "2026-11-30",
@@ -375,8 +375,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1043093
   },
-  "olcum_zamani": "2026-12-05T13:06:13.482473+03:00",
-  "skor": 1.396
+  "olcum_zamani": "2026-12-06T13:06:06.290774+03:00",
+  "skor": 1.35
  },
  {
   "tarih": "2026-12-01",
@@ -421,8 +421,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 20493
   },
-  "olcum_zamani": "2026-12-05T13:06:13.929677+03:00",
-  "skor": 1.538
+  "olcum_zamani": "2026-12-06T13:06:06.942986+03:00",
+  "skor": 1.499
  },
  {
   "tarih": "2026-12-02",
@@ -467,8 +467,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 518903
   },
-  "olcum_zamani": "2026-12-05T13:06:14.388747+03:00",
-  "skor": 0.111
+  "olcum_zamani": "2026-12-06T13:06:07.428470+03:00",
+  "skor": 0.105
  },
  {
   "tarih": "2026-12-03",
@@ -514,8 +514,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 24838
   },
-  "olcum_zamani": "2026-12-05T13:06:14.833837+03:00",
-  "skor": 0.444
+  "olcum_zamani": "2026-12-06T13:06:07.821672+03:00",
+  "skor": 0.421
  },
  {
   "tarih": "2026-12-04",
@@ -550,7 +550,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DghdrwzsWsR/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 17,
+   "views": 18,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 63584
+  },
+  "olcum_zamani": "2026-12-06T13:06:08.260655+03:00",
+  "skor": 1.402
  },
  {
   "tarih": "2026-12-05",
@@ -583,6 +595,40 @@
    "youtube": "https://youtube.com/shorts/zbnfPxdyCWQ",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgkB4ZNoXkq/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-06",
+  "tur": "reels",
+  "format": "soru_cevap",
+  "anahtar": "soru:google-haritalarda-ust-siralara-cikmak",
+  "ek_anahtarlar": [],
+  "konu": "Google Haritalar'da Üst Sıralara Çıkmak: Neler Etkiler, Neler Etkilemez?",
+  "baslik": "Haritada sıranızı 3 şey belirliyor",
+  "metin_kaynagi": "claude",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-06/markakarnem",
+  "anlatim": [
+   "Google Haritalar'da sıralamanızı belirleyen yalnızca üç temel sinyal var.",
+   "Mesafeyi değiştiremezsiniz; fakat eksiksiz profil ve gerçek müşteri yorumlarıyla alaka düzeyinizi artırabilirsiniz.",
+   "Kategorinizi net belirleyip gelen her yoruma çözüm odaklı yanıt vererek fark yaratın.",
+   "Ücretsiz karnenizi profildeki linkten hemen çıkarın."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Haritada sıranızı 3 şey belirliyor\nAlaka, mesafe ve öne çıkma\n\nEtkileyebildiğiniz sinyaller\n✔️ Üç etkeni sade bir dille anlayalım\n✔️ Neden herkes farklı sıralama görür?\n✔️ Etkileyebildiğiniz sinyaller\n✔️ Profilin eksiksizliği\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #esnaf #markaskoru #dijitalpazarlama",
+  "video_yedek": "2026-12-06-markakarnem-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-markakarnem.jpg?v=y",
+  "medya_id": "18021784328972205",
+  "link": "https://www.instagram.com/reel/DgmnILBBXA2/",
+  "yayin_zamani": "2026-12-06T13:12:49.665758+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1574794284454820",
+   "facebook_hikaye": "http-fb-hikaye:2239190323660500",
+   "youtube": "https://youtube.com/shorts/KI92XeQiPtM",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgmnILBBXA2/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
