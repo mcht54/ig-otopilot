@@ -53,7 +53,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2029
   },
-  "olcum_zamani": "2026-12-05T17:36:18.461215+03:00",
+  "olcum_zamani": "2026-12-06T17:36:03.772013+03:00",
   "skor": 1.055
  },
  {
@@ -99,7 +99,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3371
   },
-  "olcum_zamani": "2026-12-05T17:36:18.864445+03:00",
+  "olcum_zamani": "2026-12-06T17:36:04.091300+03:00",
   "skor": 2.17
  },
  {
@@ -149,7 +149,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3650
   },
-  "olcum_zamani": "2026-12-05T17:36:19.194484+03:00",
+  "olcum_zamani": "2026-12-06T17:36:04.396748+03:00",
   "skor": 0.472
  },
  {
@@ -196,7 +196,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 9121
   },
-  "olcum_zamani": "2026-12-05T17:36:19.462258+03:00",
+  "olcum_zamani": "2026-12-06T17:36:04.714023+03:00",
   "skor": 1.057
  },
  {
@@ -242,7 +242,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3508
   },
-  "olcum_zamani": "2026-12-05T17:36:19.914520+03:00",
+  "olcum_zamani": "2026-12-06T17:36:05.034082+03:00",
   "skor": 0.33
  },
  {
@@ -289,7 +289,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1821
   },
-  "olcum_zamani": "2026-12-05T17:36:20.228518+03:00",
+  "olcum_zamani": "2026-12-06T17:36:05.419030+03:00",
   "skor": 2.124
  },
  {
@@ -335,7 +335,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2243
   },
-  "olcum_zamani": "2026-12-05T17:36:20.781020+03:00",
+  "olcum_zamani": "2026-12-06T17:36:05.764461+03:00",
   "skor": 0.495
  },
  {
@@ -529,6 +529,40 @@
    "youtube": "https://youtube.com/shorts/0xooWQ26wTw",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgkhFwyhiWW/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-06",
+  "tur": "reels",
+  "format": "belgeli_ayirt",
+  "anahtar": "ayirt:49",
+  "ek_anahtarlar": [],
+  "konu": "Belgeli tesisin misafire güven vermesi",
+  "baslik": "Sapanca'da 374 belgeli konaklama tesisi var",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-06/sgb",
+  "anlatim": [
+   "Sapanca'daki üç yüz yetmiş dört belgeli tesisten biriyseniz misafir sizi sahte hesaplardan nasıl ayırt edecek?",
+   "Fotoğraflarınızın çalınmasını engelleyin, Bakanlık belgenizi doğrulatarak öne çıkın.",
+   "Sıfır komisyonla misafirler size telefon ve WhatsApp üzerinden doğrudan ulaşsın.",
+   "Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Sapanca belgeli bungalov tesisinizi güvenle sunmanın net yolu.\n\nSapanca'da 374 belgeli konaklama tesisi bulunuyor. Komisyonsuz yapımızla misafir doğrudan telefon veya WhatsApp ile sizinle görüşür.\nBakanlık belgeniz doğrulanır, sahte ilan riskine karşı bilgileriniz korunur.\n\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapancabungalov #bungalov #sapanca #sakarya #tinyhouse",
+  "video_yedek": "2026-12-06-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-06-sgb.jpg?v=y",
+  "medya_id": "18422861743081874",
+  "link": "https://www.instagram.com/reel/DgnGqkWIb5O/",
+  "yayin_zamani": "2026-12-06T17:48:29.303454+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1848917902809504",
+   "facebook_hikaye": "http-fb-hikaye:1560192035937691",
+   "youtube": "https://youtube.com/shorts/XxeOS7Thj-c",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgnGqkWIb5O/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
