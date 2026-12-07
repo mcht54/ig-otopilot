@@ -52,8 +52,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 8737
   },
-  "olcum_zamani": "2026-12-06T13:06:03.122928+03:00",
-  "skor": 1.432
+  "olcum_zamani": "2026-12-07T13:06:12.616161+03:00",
+  "skor": 1.422
  },
  {
   "tarih": "2026-11-24",
@@ -98,8 +98,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 2314
   },
-  "olcum_zamani": "2026-12-06T13:06:03.687714+03:00",
-  "skor": 6.019
+  "olcum_zamani": "2026-12-07T13:06:13.813910+03:00",
+  "skor": 5.75
  },
  {
   "tarih": "2026-11-25",
@@ -144,8 +144,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3411
   },
-  "olcum_zamani": "2026-12-06T13:06:04.134655+03:00",
-  "skor": 1.389
+  "olcum_zamani": "2026-12-07T13:06:14.510930+03:00",
+  "skor": 1.375
  },
  {
   "tarih": "2026-11-26",
@@ -191,8 +191,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 6397
   },
-  "olcum_zamani": "2026-12-06T13:06:04.565976+03:00",
-  "skor": 0.368
+  "olcum_zamani": "2026-12-07T13:06:15.683759+03:00",
+  "skor": 0.35
  },
  {
   "tarih": "2026-11-27",
@@ -237,8 +237,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 51416
   },
-  "olcum_zamani": "2026-12-06T13:06:04.961362+03:00",
-  "skor": 1.432
+  "olcum_zamani": "2026-12-07T13:06:16.321574+03:00",
+  "skor": 1.422
  },
  {
   "tarih": "2026-11-28",
@@ -283,8 +283,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 3024
   },
-  "olcum_zamani": "2026-12-06T13:06:05.454403+03:00",
-  "skor": 5.791
+  "olcum_zamani": "2026-12-07T13:06:16.884578+03:00",
+  "skor": 5.529
  },
  {
   "tarih": "2026-11-29",
@@ -329,8 +329,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 87892
   },
-  "olcum_zamani": "2026-12-06T13:06:05.907765+03:00",
-  "skor": 9.965
+  "olcum_zamani": "2026-12-07T13:06:17.597288+03:00",
+  "skor": 9.485
  },
  {
   "tarih": "2026-11-30",
@@ -375,8 +375,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1043093
   },
-  "olcum_zamani": "2026-12-06T13:06:06.290774+03:00",
-  "skor": 1.35
+  "olcum_zamani": "2026-12-07T13:06:18.183836+03:00",
+  "skor": 1.329
  },
  {
   "tarih": "2026-12-01",
@@ -421,8 +421,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 20493
   },
-  "olcum_zamani": "2026-12-06T13:06:06.942986+03:00",
-  "skor": 1.499
+  "olcum_zamani": "2026-12-07T13:06:19.078133+03:00",
+  "skor": 1.494
  },
  {
   "tarih": "2026-12-02",
@@ -467,8 +467,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 518903
   },
-  "olcum_zamani": "2026-12-06T13:06:07.428470+03:00",
-  "skor": 0.105
+  "olcum_zamani": "2026-12-07T13:06:19.751888+03:00",
+  "skor": 0.1
  },
  {
   "tarih": "2026-12-03",
@@ -514,8 +514,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 24838
   },
-  "olcum_zamani": "2026-12-06T13:06:07.821672+03:00",
-  "skor": 0.421
+  "olcum_zamani": "2026-12-07T13:06:20.303352+03:00",
+  "skor": 0.4
  },
  {
   "tarih": "2026-12-04",
@@ -561,8 +561,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 63584
   },
-  "olcum_zamani": "2026-12-06T13:06:08.260655+03:00",
-  "skor": 1.402
+  "olcum_zamani": "2026-12-07T13:06:21.234353+03:00",
+  "skor": 1.365
  },
  {
   "tarih": "2026-12-05",
@@ -596,7 +596,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgkB4ZNoXkq/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 75,
+   "views": 81,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 875
+  },
+  "olcum_zamani": "2026-12-07T13:06:21.705279+03:00",
+  "skor": 4.217
  },
  {
   "tarih": "2026-12-06",
@@ -629,6 +641,40 @@
    "youtube": "https://youtube.com/shorts/KI92XeQiPtM",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgmnILBBXA2/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-07",
+  "tur": "reels",
+  "format": "ornek_rapor",
+  "anahtar": "ornek:2026-12",
+  "ek_anahtarlar": [],
+  "konu": "MarkaKarnem raporunda neler var",
+  "baslik": "Dijitaldeki gizli eksiklerinizi gösteren rapor tam olarak bu",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-07/markakarnem",
+  "anlatim": [
+   "İşletmenizin dijitalde neden geride kaldığını gösteren rapor tam olarak böyle görünüyor.",
+   "Marka skorunuzu ve öncelikle atmanız gereken adımları tek ekranda netçe görüyorsunuz.",
+   "Web siteniz, Google İşletme Profili ve Instagram hesabınız tam elli iki farklı kontrolle inceleniyor.",
+   "Ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "İşletmeniz için ücretsiz seo analizi ve dijital karne raporu. 📊\n\nWeb sitesi, Google İşletme Profili ve Instagram 52 farklı kontrolle analiz edilir.\nMarka Skoru ve öncelikli tespitler tek bir raporda sunulur.\nDijitaldeki eksiklerinizi somut adımlarla net biçimde görürsünüz.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr 🔗\n\n#seo #googleişletmeprofili #markaskoru #yerelseo",
+  "video_yedek": "2026-12-07-markakarnem-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-markakarnem.jpg?v=y",
+  "medya_id": "18146709988610423",
+  "link": "https://www.instagram.com/reel/DgpL3HioD63/",
+  "yayin_zamani": "2026-12-07T13:12:20.693747+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/4625189561055506",
+   "facebook_hikaye": "http-fb-hikaye:2073034080320075",
+   "youtube": "https://youtube.com/shorts/sA0Sx8hxkU8",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgpL3HioD63/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
