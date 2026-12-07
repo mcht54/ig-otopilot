@@ -61,8 +61,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2950
   },
-  "olcum_zamani": "2026-12-06T19:37:17.765212+03:00",
-  "skor": 1.385
+  "olcum_zamani": "2026-12-07T19:36:12.506777+03:00",
+  "skor": 1.424
  },
  {
   "tarih": "2026-11-24",
@@ -112,8 +112,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2542
   },
-  "olcum_zamani": "2026-12-06T19:37:18.071828+03:00",
-  "skor": 0.941
+  "olcum_zamani": "2026-12-07T19:36:12.975439+03:00",
+  "skor": 0.961
  },
  {
   "tarih": "2026-11-25",
@@ -158,8 +158,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1499
   },
-  "olcum_zamani": "2026-12-06T19:37:18.395830+03:00",
-  "skor": 1.511
+  "olcum_zamani": "2026-12-07T19:36:13.384213+03:00",
+  "skor": 1.539
  },
  {
   "tarih": "2026-11-26",
@@ -210,8 +210,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2088
   },
-  "olcum_zamani": "2026-12-06T19:37:18.702465+03:00",
-  "skor": 0.944
+  "olcum_zamani": "2026-12-07T19:36:13.785260+03:00",
+  "skor": 0.963
  },
  {
   "tarih": "2026-11-27",
@@ -257,7 +257,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2774
   },
-  "olcum_zamani": "2026-12-06T19:37:19.089025+03:00",
+  "olcum_zamani": "2026-12-07T19:36:14.193906+03:00",
   "skor": 0.463
  },
  {
@@ -302,8 +302,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2321
   },
-  "olcum_zamani": "2026-12-06T19:37:19.465561+03:00",
-  "skor": 0.721
+  "olcum_zamani": "2026-12-07T19:36:14.659536+03:00",
+  "skor": 0.731
  },
  {
   "tarih": "2026-11-29",
@@ -347,8 +347,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1593
   },
-  "olcum_zamani": "2026-12-06T19:37:19.795252+03:00",
-  "skor": 0.943
+  "olcum_zamani": "2026-12-07T19:36:15.061946+03:00",
+  "skor": 0.965
  },
  {
   "tarih": "2026-11-30",
@@ -463,8 +463,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1392
   },
-  "olcum_zamani": "2026-12-06T19:37:20.584755+03:00",
-  "skor": 1.403
+  "olcum_zamani": "2026-12-07T19:36:15.537853+03:00",
+  "skor": 1.443
  },
  {
   "tarih": "2026-12-03",
@@ -517,8 +517,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2646
   },
-  "olcum_zamani": "2026-12-06T19:37:20.964200+03:00",
-  "skor": 1.376
+  "olcum_zamani": "2026-12-07T19:36:16.007668+03:00",
+  "skor": 1.415
  },
  {
   "tarih": "2026-12-05",
@@ -551,7 +551,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/Dgku3H3AHWA/",
    "instagram_hikaye": "http-ig-hikaye:17928736737447801"
-  }
+  },
+  "olcum": {
+   "reach": 123,
+   "views": 133,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2458
+  },
+  "olcum_zamani": "2026-12-07T19:36:16.348276+03:00",
+  "skor": 0.733
  },
  {
   "tarih": "2026-12-06",
@@ -584,6 +596,39 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgnUJBFqdfc/",
    "instagram_hikaye": "http-ig-hikaye:18110817223965378"
+  }
+ },
+ {
+  "tarih": "2026-12-07",
+  "tur": "reels",
+  "format": "yedek",
+  "anahtar": "yedek:2026-12-07",
+  "ek_anahtarlar": [],
+  "konu": "Nikah davetiyesi için bilmeniz gerekenler",
+  "baslik": "Bastırmadan önce bu detaya dikkat",
+  "metin_kaynagi": "claude",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-07/davetiyeler",
+  "anlatim": [
+   "Davetiye basılmadan önce sürpriz yaşamak istemiyorsanız bu detaya dikkat edin!",
+   "Düğün ve nikah için bin yedi yüzden fazla seçenekle, basılı davetiyede sipariş öncesi tasarım taslağı sunuyor; animasyonlu ve LCV'li dijital modelleri Sakarya'dan tüm Türkiye'ye ulaştırıyoruz.",
+   "Tüm modeller profildeki linkte sizleri bekliyor!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Bastırmadan önce bu detaya dikkat.\nSürprizi baskıdan sonra yaşamayın.\n\nNikâh davetiyesinde doğru sıra:\n✔️ Düğün, nişan, nikâh, kına, sünnet için 1.700+ davetiye modeli.\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir.\n✔️ Dijital davetiye; animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır.\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim.\n\nNikâh davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #dijitaldavetiye #nişandavetiyesi #düğünhazırlığı",
+  "video_yedek": "2026-12-07-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-davetiyeler.jpg?v=y",
+  "medya_id": "18080025962753049",
+  "link": "https://www.instagram.com/reel/Dgp4HVetQNP/",
+  "yayin_zamani": "2026-12-07T19:39:02.674256+03:00",
+  "hikaye_id": "18046387475836503",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2647478492343830",
+   "facebook_hikaye": "http-fb-hikaye:4653095734928034",
+   "youtube": "https://youtube.com/shorts/VMuAxmVt9us",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/Dgp4HVetQNP/",
+   "instagram_hikaye": "http-ig-hikaye:18046387475836503"
   }
  }
 ]
