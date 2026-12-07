@@ -1,22 +1,23 @@
 # Öğrenme dersleri (otomatik — hesabın kendi ölçümünden; senaryo yazarı bu dosyayı okur)
 
-## Ne tutuyor (otomatik, son güncelleme 2026-12-03) — @markakarnem.com.tr
-Öğrenme döngüsü (Pzt/Per) bu bölümü hesabın kendi ölçümünden yeniden yazar — elle düzenleme. Veri: son 60 günün 12 olgun Reels'i (24 saati geçmiş), ölçüt: görüntülenme. Marka kurallarıyla çelişirse marka kuralları geçerli; örnek cümleleri KOPYALAMA, işe yarayan mekanizmayı kullan.
+## Ne tutuyor (otomatik, son güncelleme 2026-12-07) — @markakarnem.com.tr
+Öğrenme döngüsü (Pzt/Per) bu bölümü hesabın kendi ölçümünden yeniden yazar — elle düzenleme. Veri: son 60 günün 16 olgun Reels'i (24 saati geçmiş), ölçüt: görüntülenme. Marka kurallarıyla çelişirse marka kuralları geçerli; örnek cümleleri KOPYALAMA, işe yarayan mekanizmayı kullan.
 
-**En iyiler:** “Marka Karnem ile markanızın dijitaldeki potansiyelini birlikte ortaya çıkaralım.” (1.065) · “📞 Telefon çaldı…” (242) · “Temizlik şirketleri internette nasıl görünüyor?” (207)
-**En zayıflar:** “Sakarya'da güzellik & kuaför işletmelerini ölçtük” (11) · “İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz…” (14) · “İşletmenizin dijital karnesi böyle görünür” (16)
+**En iyiler:** “Marka Karnem ile markanızın dijitaldeki potansiyelini birlikte ortaya çıkaralım.” (1.065) · “📞 Telefon çaldı…” (242) · “Temizlik şirketleri internette nasıl görünüyor?” (207) · “Markanız dijital dünyada gerçekten ne kadar güçlü?” (176)
+**En zayıflar:** “2.000 takipçi tek başına müşteri getirmez” (4) · “Sakarya'da güzellik & kuaför işletmelerini ölçtük” (11) · “Sakarya'daki otellerin %82'sinde bu kritik eksik var” (12) · “İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz…” (14)
 
 **Ne tutuyor:**
-- “sektor_ipucu” formatındaki 4 video ortalama 116 görüntülenme aldı.
-- “düz bilgi/iddia” açılışına sahip 5 video ortalama 270 görüntülenme ile öne çıktı.
-- 2026-10-30 tarihli Cuma videosu 1065 görüntülenme ile en yüksek erişime ulaştı.
+- Düz bilgi veya iddia içeren 7 videonun ortalaması 195 görüntülenmeye ulaştı.
+- Sektör ipucu formatındaki 4 videonun ortalaması 116 görüntülenme aldı.
+- Öğle saat diliminde yayınlanan 13 video ortalama 132 görüntülenme elde etti.
 **Ne tutmuyor:**
-- “yerel_karne” formatındaki 2 video ortalama 14 görüntülenmede kaldı.
-- “soru” ile başlayan 7 video ortalama 96 görüntülenme alabildi.
-- Gün adı veya zaman sözcüğü içeren 2026-11-30 tarihli video 14 görüntülenmede kaldı.
+- Somut sayı içeren 2 video ortalama 8 görüntülenmede kaldı.
+- Yerel karne formatındaki 4 video ortalama 15 görüntülenme aldı.
+- Soruyla başlayan 9 video ortalama 86 görüntülenmeyle düşük performans gösterdi.
 **Bu haftanın kuralları (uy):**
-1. Açılışlarda soru yerine “düz bilgi/iddia” formatını kullanın; bu gruptaki 5 video ortalama 270 görüntülenme aldı.
-2. Format seçiminde “sektor_ipucu” serisine odaklanın, çünkü bu konudaki 4 video ortalama 116 görüntülenme elde etti.
-3. İlk cümleyi kısa veya orta tutun; 1065 görüntülenen en iyi gönderide 9-15 kelimelik orta uzunlukta cümle kullanıldı.
-**Seri önerisi (kod değiştirilmez, plan kullanıcı onayıyla):** “sektor_ipucu” (4 video, ort. 116) en iyi; “yerel_karne” (2 video, ort. 14) en zayıf → “sektor_ipucu” serisine daha çok gün verilebilir.
+1. Açılışta soru kullanmak yerine düz bilgi veya iddia tercih edin çünkü bu formattaki 7 video 195 ortalama görüntülenmeye ulaştı.
+2. İçeriklerde sektör ipucu formatına odaklanın, çünkü bu gruptaki 4 video 116 ortalama görüntülenme elde etti.
+3. Metinlerde somut sayılara yer vermeyin, çünkü sayı barındıran 2 video ortalama yalnızca 8 görüntülenme aldı.
+**Zamanlama notu (bilgi; paylaşım saatini plan belirler):** saat dilimi: “öğle (12-16)” olan 13 video ort. 132, “akşam (16-21)” olan 2 video ort. 90
+**Seri önerisi (kod değiştirilmez, plan kullanıcı onayıyla):** “sektor_ipucu” (4 video, ort. 116) en iyi; “yerel_karne” (4 video, ort. 15) en zayıf → “sektor_ipucu” serisine daha çok gün verilebilir.
 _(çözümleme: gemini:gemini-flash-lite-latest)_
