@@ -53,8 +53,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2029
   },
-  "olcum_zamani": "2026-12-06T17:36:03.772013+03:00",
-  "skor": 1.055
+  "olcum_zamani": "2026-12-07T17:37:19.176716+03:00",
+  "skor": 1.594
  },
  {
   "tarih": "2026-11-24",
@@ -99,8 +99,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3371
   },
-  "olcum_zamani": "2026-12-06T17:36:04.091300+03:00",
-  "skor": 2.17
+  "olcum_zamani": "2026-12-07T17:37:19.568069+03:00",
+  "skor": 3.842
  },
  {
   "tarih": "2026-11-25",
@@ -149,8 +149,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3650
   },
-  "olcum_zamani": "2026-12-06T17:36:04.396748+03:00",
-  "skor": 0.472
+  "olcum_zamani": "2026-12-07T17:37:19.921119+03:00",
+  "skor": 0.474
  },
  {
   "tarih": "2026-11-26",
@@ -196,8 +196,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 9121
   },
-  "olcum_zamani": "2026-12-06T17:36:04.714023+03:00",
-  "skor": 1.057
+  "olcum_zamani": "2026-12-07T17:37:20.257311+03:00",
+  "skor": 1.559
  },
  {
   "tarih": "2026-11-27",
@@ -242,8 +242,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3508
   },
-  "olcum_zamani": "2026-12-06T17:36:05.034082+03:00",
-  "skor": 0.33
+  "olcum_zamani": "2026-12-07T17:37:20.527388+03:00",
+  "skor": 0.332
  },
  {
   "tarih": "2026-11-28",
@@ -289,8 +289,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1821
   },
-  "olcum_zamani": "2026-12-06T17:36:05.419030+03:00",
-  "skor": 2.124
+  "olcum_zamani": "2026-12-07T17:37:21.237808+03:00",
+  "skor": 3.07
  },
  {
   "tarih": "2026-11-29",
@@ -335,8 +335,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2243
   },
-  "olcum_zamani": "2026-12-06T17:36:05.764461+03:00",
-  "skor": 0.495
+  "olcum_zamani": "2026-12-07T17:37:21.566876+03:00",
+  "skor": 0.498
  },
  {
   "tarih": "2026-11-30",
@@ -530,7 +530,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgkhFwyhiWW/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 98,
+   "views": 112,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2267
+  },
+  "olcum_zamani": "2026-12-07T17:37:22.023268+03:00",
+  "skor": 0.464
  },
  {
   "tarih": "2026-12-06",
@@ -563,6 +575,40 @@
    "youtube": "https://youtube.com/shorts/XxeOS7Thj-c",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgnGqkWIb5O/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-07",
+  "tur": "reels",
+  "format": "basvuru_adimlari",
+  "anahtar": "basvuru:50",
+  "ek_anahtarlar": [],
+  "konu": "Tesis başvurusu adım adım",
+  "baslik": "Komisyon ödemeden misafir çekmenin 4 adımı",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-07/sgb",
+  "anlatim": [
+   "Aracılara komisyon ödemeden misafirlerin doğrudan sizi aramasını ister misiniz?",
+   "Formu doldurun, Bakanlık doğrulamasının ardından panelinizden ilanınızı hemen yayına alın.",
+   "Turizm belgenizle sahte hesaplara karşı korunun, tıklamalarınızı panelden günlük izleyin.",
+   "Tesisinizi ücretsiz ekleyin, başvuru profildeki linkte."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Sapanca bungalov işletme başvurusu ile komisyonsuz listelenin. 🌲\n\nBakanlık belgesi olan tesisler için kayıt süreci çok kolay.\nMisafirler sizi komisyonsuz ve doğrudan telefonla arar.\nİşletmenizin bilgileri sahte hesaplara karşı korunur. 📲\n\nTesisinizi ücretsiz ekleyin: Başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapancabungalov #bungalov #sapanca #sakarya #tinyhouse",
+  "video_yedek": "2026-12-07-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-sgb.jpg?v=y",
+  "medya_id": "18118287146142932",
+  "link": "https://www.instagram.com/reel/DgpqlW4B5iO/",
+  "yayin_zamani": "2026-12-07T17:40:55.606441+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/2371038830399197",
+   "facebook_hikaye": "http-fb-hikaye:2368831646989664",
+   "youtube": "https://youtube.com/shorts/EH7LXzAVoe8",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgpqlW4B5iO/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
