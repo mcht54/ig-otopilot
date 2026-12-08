@@ -53,8 +53,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2029
   },
-  "olcum_zamani": "2026-12-07T17:37:19.176716+03:00",
-  "skor": 1.594
+  "olcum_zamani": "2026-12-08T17:36:00.111524+03:00",
+  "skor": 1.055
  },
  {
   "tarih": "2026-11-24",
@@ -99,8 +99,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3371
   },
-  "olcum_zamani": "2026-12-07T17:37:19.568069+03:00",
-  "skor": 3.842
+  "olcum_zamani": "2026-12-08T17:36:00.872207+03:00",
+  "skor": 2.17
  },
  {
   "tarih": "2026-11-25",
@@ -149,8 +149,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3650
   },
-  "olcum_zamani": "2026-12-07T17:37:19.921119+03:00",
-  "skor": 0.474
+  "olcum_zamani": "2026-12-08T17:36:01.250209+03:00",
+  "skor": 0.472
  },
  {
   "tarih": "2026-11-26",
@@ -196,8 +196,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 9121
   },
-  "olcum_zamani": "2026-12-07T17:37:20.257311+03:00",
-  "skor": 1.559
+  "olcum_zamani": "2026-12-08T17:36:01.714129+03:00",
+  "skor": 1.057
  },
  {
   "tarih": "2026-11-27",
@@ -242,8 +242,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3508
   },
-  "olcum_zamani": "2026-12-07T17:37:20.527388+03:00",
-  "skor": 0.332
+  "olcum_zamani": "2026-12-08T17:36:02.069103+03:00",
+  "skor": 0.33
  },
  {
   "tarih": "2026-11-28",
@@ -289,8 +289,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1821
   },
-  "olcum_zamani": "2026-12-07T17:37:21.237808+03:00",
-  "skor": 3.07
+  "olcum_zamani": "2026-12-08T17:36:02.377245+03:00",
+  "skor": 2.124
  },
  {
   "tarih": "2026-11-29",
@@ -326,17 +326,17 @@
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
   "olcum": {
-   "reach": 105,
-   "views": 109,
+   "reach": 106,
+   "views": 110,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2243
+   "ig_reels_avg_watch_time": 2236
   },
-  "olcum_zamani": "2026-12-07T17:37:21.566876+03:00",
-  "skor": 0.498
+  "olcum_zamani": "2026-12-08T17:36:02.763319+03:00",
+  "skor": 0.5
  },
  {
   "tarih": "2026-11-30",
@@ -532,17 +532,17 @@
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
   "olcum": {
-   "reach": 98,
-   "views": 112,
+   "reach": 99,
+   "views": 113,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2267
+   "ig_reels_avg_watch_time": 2253
   },
-  "olcum_zamani": "2026-12-07T17:37:22.023268+03:00",
-  "skor": 0.464
+  "olcum_zamani": "2026-12-08T17:36:03.218314+03:00",
+  "skor": 0.467
  },
  {
   "tarih": "2026-12-06",
@@ -576,7 +576,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgnGqkWIb5O/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 82,
+   "views": 93,
+   "likes": 1,
+   "comments": 0,
+   "saved": 0,
+   "shares": 1,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 2810
+  },
+  "olcum_zamani": "2026-12-08T17:36:03.705732+03:00",
+  "skor": 3.984
  },
  {
   "tarih": "2026-12-07",
@@ -609,6 +621,40 @@
    "youtube": "https://youtube.com/shorts/EH7LXzAVoe8",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgpqlW4B5iO/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-08",
+  "tur": "reels",
+  "format": "sahte_ilan_isletme",
+  "anahtar": "sahte-isletme:50",
+  "ek_anahtarlar": [],
+  "konu": "İşletmenin fotoğraflarıyla açılan sahte hesaplar",
+  "baslik": "Fotoğraflarınız başka bir hesapta kullanılıyor olabilir",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-08/sgb",
+  "anlatim": [
+   "Bungalovunuzun fotoğraflarıyla sahte hesaplar açılıp markanıza zarar veriliyor olabilir!",
+   "Bakanlık belgenizi teyit ederek tesisinizi sahte ilan kopyalarına karşı korumaya alıyoruz.",
+   "Panelinizden günlük tıklamaları izlerken komisyonsuz şekilde misafirle doğrudan konuşursunuz.",
+   "Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "📌 Bir Sapanca bungalov işletmesi sahte hesap riskinden nasıl korunur?\n\nTesis belgeniz Bakanlık kaydıyla eşleştirilir ve telefonla teyit edilir.\nDoğrulanmış belgeniz başka bir hesapta kullanılamaz.\nMisafir, işletmenizi doğrudan arar, aracı ve komisyon yoktur.\n\nTesisinizi ücretsiz ekleyin: Başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapancabungalov #sapanca #bungalov #sakarya",
+  "video_yedek": "2026-12-08-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-sgb.jpg?v=y",
+  "medya_id": "18140269969658574",
+  "link": "https://www.instagram.com/reel/DgsPMriqYyi/",
+  "yayin_zamani": "2026-12-08T17:39:14.270452+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1858716842127776",
+   "facebook_hikaye": "http-fb-hikaye:1384113950360883",
+   "youtube": "https://youtube.com/shorts/Nt-37ZcpNRw",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/DgsPMriqYyi/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
