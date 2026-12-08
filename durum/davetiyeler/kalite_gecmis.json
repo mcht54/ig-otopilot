@@ -25,5 +25,14 @@
    "cta 7"
   ],
   "not": "Açılış kancası daha merak uyandırıcı hale getirildi. Olgularda yer almayan lokasyon bilgisi açıklamadan temizlendi ve CTA güçlendirildi."
+ },
+ {
+  "zaman": "2026-12-08T22:16+03:00",
+  "puan": 7.0,
+  "zayif": [
+   "kanca 6",
+   "ozgunluk 6"
+  ],
+  "not": "Mevcut kanca kitlenin en büyük korkusu olan 'yazım/baskı hatası' endişesini doğrudan tetiklemiyordu ve jenerikti. S1 maddelerindeki mesajlar tek bir odak noktasına toplandı, baskı öncesi taslak onay güvencesi öne çıkarıl"
  }
 ]
