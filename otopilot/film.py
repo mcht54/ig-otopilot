@@ -205,6 +205,31 @@ EN_UZUN_SAHNE = 8.0
 SON_PAY = 2.0     # son konuşmadan sonra müziğin yavaşça sönmesi için (2026-11-23: "ses bir anda gidiyor")
 
 
+YAZI_TIPLERI = ("kapak", "liste", "rakam")
+
+
+def _yazi_sahnelerine_gorsel(tarayici, sahneler: list[dict], klasor: Path, ad: str) -> None:
+    """2026-12-10: Instagram "çoğunluğu yazı olan" Reels'i önermez (MarkaKarnem: 4 sahnenin 3'ü düz zeminde yazı, erişim 5-15).
+    Görseli olmayan kapak/liste/rakam sahnelerine videodaki gerçek görüntüyü zemin yapar: senaryodaki ilk görsel,
+    yoksa ilk sayfa sahnesinin (gerçek site/rapor) ekran görüntüsü. Alınamazsa sahne eskisi gibi kalır."""
+    eksik = [s for s in sahneler if s.get("tur") == "kart" and s.get("tip") in YAZI_TIPLERI and not s.get("gorsel")]
+    if not eksik:
+        return
+    kaynak = next((s["gorsel"] for s in sahneler if s.get("tur") == "kart" and s.get("gorsel")), None)
+    if not kaynak:
+        sayfa = next((s for s in sahneler if s.get("tur") == "sayfa"), None)
+        if sayfa:
+            try:
+                from .kaynak import ekran_goruntusu
+                url = Path(sayfa["html_yol"]).as_uri() if sayfa.get("html_yol") else sayfa["url"]
+                kaynak = ekran_goruntusu(tarayici, url, klasor / f"{ad}-zemin.png", once_tikla=sayfa.get("once_tikla")).as_uri()
+            except Exception as e:  # noqa: BLE001
+                log(f"film: zemin görüntüsü alınamadı: {type(e).__name__}")
+    if kaynak:
+        for s in eksik:
+            s["gorsel"] = kaynak
+
+
 def film_yap(tarayici, sahneler: list[dict], marka: dict, klasor: Path, ad: str, tohum: str,
              anlatim: list[str] | None = None, hazir_parcalar: list | None = None) -> tuple[Path, str]:
     """Videoyu üretir; (yol, ses_kaynagi) döner. Anlatım varsa sahne süreleri konuşmaya göre uzar ve her satır
@@ -223,6 +248,7 @@ def film_yap(tarayici, sahneler: list[dict], marka: dict, klasor: Path, ad: str,
             son = i == len(sahneler) - 1
             gerek = SES_ONCE + len(p) / ses.SR + SES_SONRA + (SON_PAY if son else GECIS)  # son sahnede sönüş payı: konuşma kesilmez
             sh["sure"] = round(min(max(sh.get("sure", 3.0), gerek), EN_UZUN_SAHNE + (SON_PAY if son else 0)), 2)
+    _yazi_sahnelerine_gorsel(tarayici, sahneler, klasor, ad)
     klipler = []
     for i, sahne in enumerate(sahneler):
         klipler.append(klip_uret(tarayici, sahne, marka, klasor / f"{ad}-s{i:02d}.mp4"))

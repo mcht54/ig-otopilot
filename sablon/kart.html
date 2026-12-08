@@ -124,6 +124,16 @@ p.alt { font-weight: 500; font-size: 16px; line-height: 1.4; opacity: .92; text-
 .isik-gecis { position: absolute; inset: -30% -60%; pointer-events: none; mix-blend-mode: soft-light;
   background: linear-gradient(105deg, transparent 42%, rgba(255,255,255,.5) 50%, transparent 58%); transform: translateX(-60%); animation: isikgec 1.4s cubic-bezier(.4,0,.2,1) .3s both; }
 @keyframes isikgec { to { transform: translateX(60%); } }
+
+/* 2026-12-10: tam ekran gerçek görüntü sahneleri (Instagram önerisi: kenarlıksız, yazı ağırlıklı olmayan video) */
+.tamekran { position: absolute; inset: 0; overflow: hidden; background: #fff; }
+.tamekran img { width: 100%; display: block; animation: kaydir var(--sure) cubic-bezier(.4,0,.2,1) both; }
+@keyframes kaydir { from { transform: translateY(0); } to { transform: translateY(min(0px, calc(720px - 100%) * .35)); } }
+.karartma.alt-koyu { background: linear-gradient(180deg, rgba(0,0,0,.25) 0%, transparent 22%, rgba(0,0,0,.6) 46%, rgba(0,0,0,.93) 66%); }
+.karartma.kapak-koyu { background: linear-gradient(180deg, rgba(0,0,0,.3) 0%, transparent 20%, rgba(0,0,0,.55) 44%, rgba(0,0,0,.92) 64%); }
+.karartma.tam-koyu { background: linear-gradient(180deg, rgba(0,0,0,.72), rgba(0,0,0,.82)); }
+.zemin.yari { filter: blur(3px) saturate(1.05); }
+.hap { align-self: flex-start; background: var(--ana); color: #fff; font-weight: 800; font-size: 19px; line-height: 1.2; padding: 10px 15px; border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.35); text-wrap: balance; }
 </style>
 </head>
 <body>
@@ -144,23 +154,23 @@ const g = () => sahne.appendChild(yap('<div class="guvenli"></div>'));
 
 const T = {
   kapak() {
-    if (S.telefon) {
-      sahne.appendChild(yap('<div class="renkli"></div>'));
-      const k = g(); k.style.gap = "12px"; k.style.top = "92px";
+    if (S.telefon) {  // 2026-12-10: Instagram "kenarlıklı" videoyu önermez → site görüntüsü kenardan kenara, yavaş kayar
+      sahne.appendChild(yap(`<div class="tamekran"><img src="${S.gorsel}"></div>`));
+      sahne.appendChild(yap('<div class="isik-gecis"></div>')); sahne.appendChild(yap('<div class="karartma alt-koyu"></div>'));
+      const k = g(); k.style.justifyContent = "flex-end"; k.style.gap = "12px"; k.style.right = "60px";
       if (S.etiket) k.appendChild(gecik(yap(`<div class="etiket vurgu sol">${esc(S.etiket)}</div>`), .1));
-      k.appendChild(gecik(yap(`<h1 class="gir" style="font-size:32px">${esc(S.baslik)}</h1>`), .25));
+      k.appendChild(gecik(yap(`<h1 class="gir" style="font-size:34px">${esc(S.baslik)}</h1>`), .25));
       if (S.alt) k.appendChild(gecik(yap(`<p class="alt gir">${esc(S.alt)}</p>`), .6));
-      const t = sahne.appendChild(gecik(yap(`<div class="telefon tel-alt buyu"><div class="ekran"><img src="${S.gorsel}"></div></div>`), .45));
       return;
     }
-    const z = zemin(S.gorsel); if (S.gorsel) { z.classList.add("cek"); sahne.appendChild(yap('<div class="isik-gecis"></div>')); sahne.appendChild(yap('<div class="karartma"></div>')); }
+    const z = zemin(S.gorsel); if (S.gorsel) { z.classList.add("cek"); sahne.appendChild(yap('<div class="isik-gecis"></div>')); sahne.appendChild(yap('<div class="karartma kapak-koyu"></div>')); }
     const k = g(); k.style.justifyContent = "flex-end"; k.style.gap = "14px";
     if (S.etiket) k.appendChild(gecik(yap(`<div class="etiket sol">${esc(S.etiket)}</div>`), .15));
     k.appendChild(gecik(yap(`<h1 class="gir">${esc(S.baslik)}</h1>`), .3));
     if (S.alt) k.appendChild(gecik(yap(`<p class="alt gir">${esc(S.alt)}</p>`), .75));
   },
   liste() {
-    zemin(S.gorsel, true);
+    if (S.gorsel) { zemin(S.gorsel).classList.add("yari"); sahne.appendChild(yap('<div class="karartma tam-koyu"></div>')); } else zemin(null);
     const k = g(); k.style.justifyContent = "center"; k.style.gap = "12px";
     if (S.etiket) k.appendChild(gecik(yap(`<div class="etiket vurgu sol">${esc(S.etiket)}</div>`), .1));
     k.appendChild(gecik(yap(`<h2 class="gir" style="margin-bottom:6px">${esc(S.baslik)}</h2>`), .2));
@@ -190,11 +200,10 @@ const T = {
     k.appendChild(gecik(yap(`<h2 class="gir">${esc(S.baslik)}</h2>`), .6));
     if (S.alt) k.appendChild(gecik(yap(`<p class="alt gir">${esc(S.alt)}</p>`), 1.0));
   },
-  telefon() {
-    sahne.appendChild(yap('<div class="renkli"></div>'));
-    const k = g(); k.style.justifyContent = "center"; k.style.gap = "16px";
-    k.appendChild(gecik(yap(`<h2 class="gir" style="text-align:center;font-size:23px">${esc(S.baslik)}</h2>`), .1));
-    const t = k.appendChild(gecik(yap(`<div class="telefon buyu"><div class="ekran"><img src="${S.gorsel}"></div></div>`), .3));
+  telefon() {  // 2026-12-10: tam ekran gerçek ekran görüntüsü (çerçeveli telefon yerine)
+    sahne.appendChild(yap(`<div class="tamekran"><img src="${S.gorsel}"></div>`));
+    const k = g(); k.style.justifyContent = "flex-start"; k.style.right = "60px";
+    k.appendChild(gecik(yap(`<div class="hap gir">${esc(S.baslik)}</div>`), .1));
   },
   cta() {
     sahne.appendChild(yap('<div class="renkli"></div>'));
