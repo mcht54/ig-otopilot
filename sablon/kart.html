@@ -97,6 +97,33 @@ p.alt { font-weight: 500; font-size: 16px; line-height: 1.4; opacity: .92; text-
 .td .site { align-self: flex-start; background: var(--ana); color: #fff; font-family: "M"; font-weight: 700; font-size: 14px; letter-spacing: .04em; padding: 10px 16px; border-radius: 999px; box-shadow: 0 10px 24px rgba(122,31,43,.25); }
 .td .imza { position: absolute; left: 0; right: 0; bottom: 124px; text-align: center; font-family: "GV"; font-size: 22px; color: var(--vurgu); opacity: .9; }
 .td.ilk .gir, .td.ilk .sol, .td.ilk .buyu, .td.ilk .yatir { animation: none !important; opacity: 1 !important; }
+
+/* Davetiye kapak v2 (2026-12-10): tam ekran fotoğraf + yaldız yakın planından geri çekilen kamera (birincil),
+   yaldızın üstünden geçen ışık (ikincil), süzülen altın tozu + sıcak vinyet (ortam). Premium: (.4,0,.2,1), aşımsız. */
+.td .kapak-foto { position: absolute; inset: 0; overflow: hidden; background: #2b211c; }
+.td .kapak-foto .kf-arka { position: absolute; inset: -12%; background-size: cover; background-position: center; filter: blur(22px) brightness(.62) saturate(1.1) sepia(.25); }
+.td .kapak-foto .kf { position: absolute; left: 0; right: 0; top: 52px; height: 405px; background-size: cover; background-position: center;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 9%, #000 86%, transparent 100%); mask-image: linear-gradient(180deg, transparent 0%, #000 9%, #000 86%, transparent 100%);
+  transform-origin: 50% 42%; animation: gericekil var(--sure) cubic-bezier(.4,0,.2,1) both; }
+@keyframes gericekil { 0% { transform: scale(1.55); } 72% { transform: scale(1.02); } 100% { transform: scale(1); } }
+.td .kapak-foto .isik { position: absolute; inset: -30% -60%; background: linear-gradient(105deg, transparent 42%, rgba(255,236,190,.0) 44%, rgba(255,236,190,.55) 50%, rgba(255,236,190,0) 56%, transparent 58%);
+  mix-blend-mode: soft-light; transform: translateX(-60%); animation: yaldiz 1.6s cubic-bezier(.4,0,.2,1) .35s both; }
+@keyframes yaldiz { to { transform: translateX(60%); } }
+.td .kapak-foto .vinyet { position: absolute; inset: 0; background: radial-gradient(120% 75% at 50% 38%, transparent 45%, rgba(40,22,14,.45) 100%),
+  linear-gradient(180deg, rgba(30,18,12,.28) 0%, transparent 18%, transparent 55%, rgba(30,18,12,.35) 100%); }
+.td .toz { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: radial-gradient(circle, #ffe9b8 0%, #c9a15b 55%, transparent 70%);
+  filter: blur(.4px); opacity: 0; animation: suzulen var(--d) ease-in-out var(--g) infinite; }
+@keyframes suzulen { 0% { opacity: 0; transform: translate(0, 0) scale(.6); } 25% { opacity: .9; } 100% { opacity: 0; transform: translate(var(--x), -140px) scale(1.1); } }
+.td .kapak-kart { position: absolute; left: 16px; right: 64px; bottom: 160px; background: rgba(251,246,238,.93); backdrop-filter: blur(8px);
+  border: 1px solid rgba(201,161,91,.7); border-radius: 4px; padding: 16px 18px 15px; box-shadow: 0 18px 40px rgba(30,18,12,.35); display: flex; flex-direction: column; gap: 8px; }
+.td .kapak-kart::after { content: ""; position: absolute; inset: 4px; border: 1px solid rgba(201,161,91,.3); border-radius: 2px; pointer-events: none; }
+
+/* Genel kapak (tüm markalar, 2026-12-10): ilk saniyede kamera yakın plandan geri çekilir + ışık geçer → 0. kare durağan değil */
+.zemin.cek { transform-origin: 50% 40%; animation: cekil var(--sure) cubic-bezier(.4,0,.2,1) both; }
+@keyframes cekil { 0% { transform: scale(1.28); } 75% { transform: scale(1.03); } 100% { transform: scale(1); } }
+.isik-gecis { position: absolute; inset: -30% -60%; pointer-events: none; mix-blend-mode: soft-light;
+  background: linear-gradient(105deg, transparent 42%, rgba(255,255,255,.5) 50%, transparent 58%); transform: translateX(-60%); animation: isikgec 1.4s cubic-bezier(.4,0,.2,1) .3s both; }
+@keyframes isikgec { to { transform: translateX(60%); } }
 </style>
 </head>
 <body>
@@ -126,7 +153,7 @@ const T = {
       const t = sahne.appendChild(gecik(yap(`<div class="telefon tel-alt buyu"><div class="ekran"><img src="${S.gorsel}"></div></div>`), .45));
       return;
     }
-    zemin(S.gorsel); if (S.gorsel) sahne.appendChild(yap('<div class="karartma"></div>'));
+    const z = zemin(S.gorsel); if (S.gorsel) { z.classList.add("cek"); sahne.appendChild(yap('<div class="isik-gecis"></div>')); sahne.appendChild(yap('<div class="karartma"></div>')); }
     const k = g(); k.style.justifyContent = "flex-end"; k.style.gap = "14px";
     if (S.etiket) k.appendChild(gecik(yap(`<div class="etiket sol">${esc(S.etiket)}</div>`), .15));
     k.appendChild(gecik(yap(`<h1 class="gir">${esc(S.baslik)}</h1>`), .3));
@@ -208,16 +235,17 @@ const kagit = () => { sahne.appendChild(yap('<div class="kagit"></div>')); };
 const cerceve = () => sahne.appendChild(yap('<div class="cerceve"></div>'));
 const TD = {
   kapak() {
-    kagit();
-    const f = sahne.appendChild(yap('<div class="foto-ust"></div>'));
-    if (S.gorsel) f.appendChild(yap(`<div class="zemin" style="background-image:url('${S.gorsel}')"></div>`));
-    cerceve();
-    if (S.foto_not) sahne.appendChild(gecik(yap(`<div class="sol" style="position:absolute;left:24px;top:92px;background:rgba(251,246,238,.94);color:var(--murekkep);font-family:M;font-weight:700;font-size:11px;padding:7px 11px;max-width:300px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.12)">${esc(S.foto_not)}</div>`), .2));
-    const k = g(); k.style.justifyContent = "flex-end"; k.style.gap = "10px"; k.style.right = "60px";
-    if (S.etiket) k.appendChild(gecik(yap(`<div class="ust-etiket sol" style="align-self:flex-start;background:var(--kagit);padding:6px 10px;border-radius:999px;border:1px solid rgba(201,161,91,.5)">${esc(S.etiket)}</div>`), .1));
-    k.appendChild(gecik(yap(`<h1 class="serif gir" style="font-size:42px;line-height:.98">${esc(S.baslik)}</h1>`), .2));
-    k.appendChild(gecik(yap('<div class="cizgi gir" style="width:150px">◆</div>'), .4));
-    if (S.alt) k.appendChild(gecik(yap(`<p class="alt2 gir">${esc(S.alt)}</p>`), .55));
+    const f = sahne.appendChild(yap('<div class="kapak-foto"></div>'));
+    if (S.gorsel) { f.appendChild(yap(`<div class="kf-arka" style="background-image:url('${S.gorsel}')"></div>`)); f.appendChild(yap(`<div class="kf" style="background-image:url('${S.gorsel}')"></div>`)); }
+    f.appendChild(yap('<div class="isik"></div>')); f.appendChild(yap('<div class="vinyet"></div>'));
+    [[60,330,3.6,0,18],[120,420,4.2,.6,-12],[210,300,3.9,1.1,10],[300,380,4.6,.3,-20],[90,250,4.0,1.6,14],[250,450,3.7,2.0,-8],[340,280,4.4,.9,12],[170,360,4.1,2.4,-16]]
+      .forEach(([x, y, d, gg, dx]) => sahne.appendChild(yap(`<div class="toz" style="left:${x}px;top:${y}px;--d:${d}s;--g:${gg}s;--x:${dx}px"></div>`)));
+    sahne.appendChild(yap('<div class="cerceve" style="border-color:rgba(255,236,190,.55)"></div>'));
+    if (S.foto_not) sahne.appendChild(gecik(yap(`<div class="sol" style="position:absolute;left:24px;top:92px;background:rgba(251,246,238,.94);color:var(--murekkep);font-family:M;font-weight:700;font-size:11px;padding:7px 11px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);max-width:300px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(S.foto_not)}</div>`), .2));
+    const k = sahne.appendChild(yap('<div class="kapak-kart gir"></div>'));
+    if (S.etiket) k.appendChild(yap(`<div class="ust-etiket">${esc(S.etiket)}</div>`));
+    k.appendChild(yap(`<h1 class="serif" style="font-size:34px;line-height:1">${esc(S.baslik)}</h1>`));
+    if (S.alt) k.appendChild(yap(`<p class="alt2" style="font-size:13px">${esc(S.alt)}</p>`));
   },
   hikaye() { TD.kapak(); },
   urun() {
