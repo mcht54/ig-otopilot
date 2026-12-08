@@ -34,5 +34,59 @@
    "ozgunluk 6"
   ],
   "not": "Mevcut kanca kitlenin en büyük korkusu olan 'yazım/baskı hatası' endişesini doğrudan tetiklemiyordu ve jenerikti. S1 maddelerindeki mesajlar tek bir odak noktasına toplandı, baskı öncesi taslak onay güvencesi öne çıkarıl"
+ },
+ {
+  "zaman": "2026-12-09T01:04+03:00",
+  "puan": 8.9,
+  "zayif": [
+   "cta 8.5",
+   "deger 8.5"
+  ],
+  "not": "Kanca 5 kelimede net bir bütçe tasarrufu vaadi sunuyor ve kitle içgörüsüne tam oturuyor. Süreç (kodun e-postaya gelmesi) ve model sayısı (19 model) net aktarılmış. Dil ve mantık hatası bulunmuyor."
+ },
+ {
+  "zaman": "2026-12-09T01:08+03:00",
+  "puan": 9.6,
+  "zayif": [
+   "deger 9.4",
+   "ozgunluk 9.4"
+  ],
+  "not": "Kanca 6 kelimeye indirilip karşıtlık ve merak hissi güçlendirildi. Kural 13 gereğince video sonundaki 'nişanlına gönder' çağrısı açıklama metninin son satırına da birebir taşındı. Baskı öncesi WhatsApp onayı ve hediye di"
+ },
+ {
+  "zaman": "2026-12-09T01:13+03:00",
+  "puan": 7.4,
+  "zayif": [
+   "hata 6",
+   "kanca 7"
+  ],
+  "not": "Kancada '4 model' vaat edilmesine rağmen sahnelerde (s1, s2, s3) yalnızca 3 model tanıtılmıştı; bu tutarsızlık giderilerek sayı 3 olarak eşitlendi. Kanca 6 kelimeye çekilerek Kural 10'a tam uyumlu ve daha vurucu hale get"
+ },
+ {
+  "zaman": "2026-12-09T01:17+03:00",
+  "puan": 9.2,
+  "zayif": [
+   "kanca 8.8",
+   "ozgunluk 8.8"
+  ],
+  "not": "Taslak kitle içgörüsüne, kurallara ve olgulara son derece sadık. Kural 10 gereği kanca 7 kelime sınırındaydı ancak izleyiciyi durduracak ikilem ve merak hissini artırmak için 'Düğününüz için gold mu, şeffaf mı?' (6 kelim"
+ },
+ {
+  "zaman": "2026-12-09T01:20+03:00",
+  "puan": 9.8,
+  "zayif": [
+   "ozgunluk 9.6",
+   "deger 9.7"
+  ],
+  "not": "Taslak kurallara ve kitle içgörüsüne tam uyumlu: Kanca 6 kelimeyle (Kural 10) doğrudan ikilem açıyor, kapak başlığı 4 kelimeyle güvenli alanda (Kural 14), 3 somut model net sergileniyor ve CTA 'kaydedin, nişanlınıza heme"
+ },
+ {
+  "zaman": "2026-12-09T01:25+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Taslak tüm kurallara ve kitle içgörüsüne eksiksiz uyuyor. Kanca 6 kelimeyle (Kural 10) güçlü bir ikilem kurarak merak uyandırıyor, kapak başlığı 6 kelimeyle sınırda ve güvenli alanda (Kural 14). Sahnelerdeki modeller olg"
  }
 ]

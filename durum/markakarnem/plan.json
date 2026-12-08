@@ -1,110 +1,4 @@
 {
- "2026-12-08": {
-  "id": "2026-12-08-markakarnem",
-  "gun": "2026-12-08",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
-  "anahtar": "sektor:oto-servis-lastik",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:oto-servis-lastik",
-   "konu": "Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
-   "anahtar_kelime": "oto servis ve lastik işletmeleri internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Oto servis ve lastik işletmeleri internette nasıl görünüyor?",
-    "Özet: Oto servis, lastikçi ve bakım işletmenizin Google Haritalar, web sitesi ve iletişim yollarının nasıl göründüğünü ücretsiz analiz edin.",
-    "Müşteri sizi nasıl buluyor?: Oto Servis & Lastik için tipik dijital karar süreci. Oto servis ve lastik ihtiyacı iki şekilde doğar: planlı bakım ve mevsimsel lastik değişimi ya da yolda kalan bir aracın acil ihtiyacı. İki durumda da sürücü genellikle yakın bir işletmeyi haritada arar, çalışma saatlerine ve yorumlara bakar, rande",
-    "Üç kanal, tek görünüm: Oto servis ve lastik işletmeleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori (oto servis, lastikçi vb.), telefon, çalışma saatleri ve konum; atölye fotoğrafları ve güncel yorumlar sürücünün kararını etkiler. Randevu için WhatsApp · Hafta içi 08:30–19:00",
-    "Instagram Sosyal vitrin: Instagram ikincil bir kanaldır; kullanılıyorsa yapılan işler, mevsimsel duyurular ve iletişim yönlendirmesi faydalı olabilir.",
-    "Web sitesi Dijital merkez: Web sitesi hizmet listesini, çalışılan markaları, adresi ve randevu ya da iletişim yolunu sunar. Mobilde tıkla-ara ve WhatsApp bağlantısı, yolda olan sürücü için en pratik yoldur. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontroller skoru düşürmez; r",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Oto servis ve lastik işletmeleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Oto servis ve lastikçi",
-     "baslik": "Yolda kalan sürücü önce nereye bakar?",
-     "alt": "Cevabı 15 saniyede"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Sürücünün gözünden",
-     "baslik": "Haritada olması gerekenler",
-     "maddeler": [
-      "Doğru kategori",
-      "Güncel çalışma saatleri",
-      "Mobilde tek tıkla arama",
-      "Web, Google ve Instagram uyumu"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/oto-servis-lastik",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Hepsini tek ekranda görün"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizin işletmeniz ne durumda?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Oto servis ve lastikçi",
-    "baslik": "Yolda kalan sürücü önce nereye bakar?",
-    "alt": "Cevap profildeki videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-08",
-   "denenen_formatlar": [
-    "sektor_ipucu",
-    "arac_demo",
-    "soru_cevap",
-    "yerel_karne",
-    "ornek_rapor"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Yolda kalan sürücü önce nereye bakar?\nCevabı 15 saniyede\n\nHaritada olması gerekenler\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #yerelseo #esnaf",
-  "anlatim": [
-   "Yolda kalan ya da lastik değiştirecek sürücüler ilk olarak Haritalar profilinize bakıyor.",
-   "Doğru kategori, güncel çalışma saatleri ve mobilde tek tıkla arama seçeneği hayati önem taşıyor.",
-   "İşletmenizin web sitesi, Google ve sosyal medya görünürlüğünü tek ekranda kolayca inceleyin.",
-   "elli iki kontrollü ücretsiz dijital karnenizi profildeki linkten hemen çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-08-markakarnem.jpg?v=42ed3555",
-  "olusturma": "2026-12-01T04:05:16+03:00",
-  "ses": "7a8b422086",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-09": {
   "id": "2026-12-09-markakarnem",
   "gun": "2026-12-09",
@@ -900,5 +794,123 @@
   "olusturma": "2026-12-08T04:15:21+03:00",
   "ses": "9c51c715e4",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-16": {
+  "id": "2026-12-16-markakarnem",
+  "gun": "2026-12-16",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Eğitim kurumları ve kurslar internette nasıl görünüyor?",
+  "anahtar": "sektor:egitim",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:egitim",
+   "konu": "Eğitim kurumları ve kurslar internette nasıl görünüyor?",
+   "anahtar_kelime": "eğitim kurumları ve kurslar internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Eğitim kurumları ve kurslar internette nasıl görünüyor?",
+    "Özet: Kurs, dershane ve eğitim kurumunuzun web sitesi, Google profili ve Instagram görünürlüğünü analiz edin; kayıt ve iletişim yollarını kontrol edin.",
+    "Müşteri sizi nasıl buluyor?: Eğitim için tipik dijital karar süreci. Eğitim hizmetlerinde karar genellikle veli ve öğrencinin birlikte yaptığı bir araştırmanın sonunda verilir. Programlar, konum, iletişim ve kurumun güncel faaliyetleri incelenir; kayıt dönemlerinde bilgiye hızlı ulaşmak önem kazanır. Web sitesi programları anla",
+    "Üç kanal, tek görünüm: Eğitim kurumları ve kurslar için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori, adres, telefon ve çalışma saatleri; kurumun fotoğrafları ve yorumlar, velinin ilk izlenimini oluşturur. Ön kayıt ve bilgi için DM · Hafta içi 10:00–20:00",
+    "Instagram Sosyal vitrin: Instagram; etkinlikleri, sınıf ortamını ve başarı yerine süreçleri göstermek için uygundur. Düzenli paylaşım ve profilde kayıt/iletişim yönlendirmesi önemlidir.",
+    "Web sitesi Dijital merkez: Web sitesi; programları, eğitim kadrosunu, konumu ve kayıt yolunu anlatmak için temel alandır. Sayfa başlıklarının ve açıklamalarının programları doğru yansıtması, arama sonuçlarında kurumun ne sunduğunun anlaşılmasını sağlar. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplan",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Eğitim kurumları ve kurslar için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Kurslar ve Kolejler",
+     "baslik": "Veliler kurs seçerken ilk buraya bakıyor",
+     "alt": "Kayıt döneminde dijital vitrinin önemi büyük"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Dijital Vitrin",
+     "baslik": "Karar anında etkili olan üç temas noktası",
+     "maddeler": [
+      "Haritada güncel adres, telefon ve veli yorumları",
+      "Instagram'da sınıf ortamı ve aktif etkinlikler",
+      "Web sitesinde açık ders programı ve kayıt adımları",
+      "Üç kanalın birbiriyle tam tutarlı görünmesi"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/egitim",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Eksikleri tek raporda ücretsiz görün"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kursunuzun dijital karnesini hemen kontrol edin",
+     "alt": "Rehberi kaydedin, ücretsiz karnenizi çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Kurslar İçin",
+    "baslik": "Veliler internette kurs ararken neye dikkat eder",
+    "alt": "Detaylar ve ücretsiz analiz profilde"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-16",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "arac_demo",
+    "sektor_ipucu",
+    "soru_cevap",
+    "yerel_karne"
+   ],
+   "editor": {
+    "puan": 8.8,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8.5,
+     "kitle": 9.0,
+     "tek_mesaj": 8.8,
+     "deger": 8.6,
+     "cta": 8.8,
+     "hata": 9.2,
+     "ozgunluk": 8.5
+    },
+    "notlar": "Taslak genel olarak kurallara ve kitle içgörüsüne uygun. Hesap öğrenmelerine göre kapaktaki soru yapısı düz iddiaya çevrildi, giriş alt metni daha somut ve ikna edici hale getirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Eğitim kurumları ve kurslar internette nasıl görünüyor inceledik.\n\nVeli ve öğrencinin karar sürecinde harita yorumları, Instagram paylaşımları ve web sitesindeki ders programı belirleyici oluyor. Kayıt döneminde bu kanalların birbiriyle tutarlı olması güven aşılıyor.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\nBu rehberi kaydedin ve kurum yöneticinize gönderin.\n\n#googleharitalar #yerelseo #küçükişletme #markaskoru #dijitalpazarlama",
+  "anlatim": [
+   "Veliler kurs seçerken ilk buraya bakıyor.",
+   "Haritadaki veli yorumları, Instagramdaki sınıf ortamı ve sitedeki net kayıt adımları velinin güvenini doğrudan belirliyor.",
+   "Kursunuzun üç kanaldaki durumunu elli iki kontrolden geçirip eksikleri tek raporda gösteriyoruz.",
+   "Bu rehberi kaydedin, ücretsiz karnenizi profildeki linkten hemen çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-16-markakarnem.jpg?v=a84d94dc",
+  "olusturma": "2026-12-09T01:28:57+03:00"
  }
 }

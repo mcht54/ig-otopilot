@@ -34,5 +34,14 @@
    "hata 6"
   ],
   "not": "Görsel metinler ve kanca başarılı. Ancak metin içindeki harekete geçirici mesajda (CTA) hedef kitle çelişkisi tespit edildi: İçerik misafire yönelik belge doğrulama rehberi sunarken, açıklamadaki CTA 'Tesisinizi ücretsiz"
+ },
+ {
+  "zaman": "2026-12-09T01:32+03:00",
+  "puan": 9.0,
+  "zayif": [
+   "cta 9",
+   "deger 9"
+  ],
+  "not": "Kanca soru formatında ve işletme sahibinin sahte hesap endişesini doğrudan yakalıyor. Açıklamada tespit edilen art arda iki nokta kullanımı ve ifade pürüzü giderildi; CTA kuralına tam uyum sağlandı."
  }
 ]
