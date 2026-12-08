@@ -1,116 +1,4 @@
 {
- "2026-12-07": {
-  "id": "2026-12-07-markakarnem",
-  "gun": "2026-12-07",
-  "kod": "markakarnem",
-  "format": "ornek_rapor",
-  "konu": "MarkaKarnem raporunda neler var",
-  "anahtar": "ornek:2026-12",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "ornek:2026-12",
-   "konu": "MarkaKarnem raporunda neler var",
-   "anahtar_kelime": "ücretsiz seo analizi",
-   "olgular": [
-    "Tam MarkaKarnenin neler içerdiğini gösteren örnek rapor. İşletme ve değerler örnektir; gerçek bir işletmeye ait değildir.",
-    "Web sitesi, Google İşletme Profili ve Instagram 52 kontrolle analiz edilir.",
-    "Rapor bölümleri: Marka Skoru, Analiz kapsamı, Toplam tespit, Öncelikli alan, Öncelikli bulgular, Kanal skorları, Kontrol sonuçları, Tespit akışı"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Örnek rapor",
-     "baslik": "Dijitaldeki gizli eksiklerinizi gösteren rapor tam olarak bu",
-     "alt": "Marka Skoru, kanal analizleri ve öncelikli adımlar tek raporda toplanır."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/ornek-rapor",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "sure": 8.0,
-     "kaydir": true,
-     "kaydir_px": 3200,
-     "kaydir_oran": 0.8,
-     "ust_yazi": "Skor, kanal sonuçları ve öncelikli adımlar"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.0,
-     "etiket": "52 kontrol",
-     "baslik": "Tek raporda üç farklı kanal incelenir",
-     "maddeler": [
-      "Web sitesi teknik durumu",
-      "Google İşletme Profili performansı",
-      "Instagram hesabı görünürlüğü"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kendi işletmenizin karnesini görün",
-     "alt": "Öncelikli eksiklerinizi belirleyin ve adımları atın."
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Örnek rapor",
-    "baslik": "İşletmenizin dijital karnesini inceleyin",
-    "alt": "Detaylı örnek raporu görmek için profildeki linke tıklayın."
-   },
-   "format": "ornek_rapor",
-   "tam_maddeler": [
-    "Web sitesi",
-    "Google İşletme Profili",
-    "Instagram"
-   ],
-   "tohum": "markakarnem:2026-12-07",
-   "denenen_formatlar": [
-    "yerel_karne",
-    "ornek_rapor",
-    "soru_cevap",
-    "arac_demo",
-    "sektor_ipucu"
-   ],
-   "editor": {
-    "puan": 8.9,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 8,
-     "kitle": 9,
-     "tek_mesaj": 9,
-     "deger": 8,
-     "cta": 9,
-     "hata": 10,
-     "ozgunluk": 9
-    },
-    "notlar": "Açılış, öğrenme kuralına uygun olarak soru yerine doğrudan iddia ve rakam içeren düz bilgiye çevrildi. Mesaj netleştirildi, CTA güçlendirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "İşletmeniz için ücretsiz seo analizi ve dijital karne raporu. 📊\n\nWeb sitesi, Google İşletme Profili ve Instagram 52 farklı kontrolle analiz edilir.\nMarka Skoru ve öncelikli tespitler tek bir raporda sunulur.\nDijitaldeki eksiklerinizi somut adımlarla net biçimde görürsünüz.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr 🔗\n\n#seo #googleişletmeprofili #markaskoru #yerelseo",
-  "anlatim": [
-   "İşletmenizin dijitalde neden geride kaldığını gösteren rapor tam olarak böyle görünüyor.",
-   "Marka skorunuzu ve öncelikle atmanız gereken adımları tek ekranda netçe görüyorsunuz.",
-   "Web siteniz, Google İşletme Profili ve Instagram hesabınız tam elli iki farklı kontrolle inceleniyor.",
-   "Ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: ornek_rapor formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-markakarnem.jpg?v=0c0de423",
-  "olusturma": "2026-11-30T01:52:15+03:00",
-  "ses": "5f79461129",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-08": {
   "id": "2026-12-08-markakarnem",
   "gun": "2026-12-08",
@@ -892,5 +780,123 @@
   "olusturma": "2026-12-07T02:10:38+03:00",
   "ses": "320c1d03e5",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-15": {
+  "id": "2026-12-15-markakarnem",
+  "gun": "2026-12-15",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor?",
+  "anahtar": "sektor:fotograf-organizasyon",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:fotograf-organizasyon",
+   "konu": "Fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor?",
+   "anahtar_kelime": "fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor?",
+    "Özet: Düğün fotoğrafçısı, stüdyo ve organizasyon firmanızın Instagram, web sitesi ve Google görünürlüğünü analiz edin; portfolyo ve iletişim eksiklerini görün.",
+    "Müşteri sizi nasıl buluyor?: Fotoğraf & Organizasyon için tipik dijital karar süreci. Fotoğraf ve organizasyon hizmetlerinde müşteri önce tarza bakar: portfolyoyu inceler, beğendiği işlerin sahibine ulaşmak ister. Düğün, nişan ya da kurumsal etkinlik gibi tarihe bağlı işlerde müsaitliği hızlıca sorabilmek önemlidir. Instagram ç",
+    "Üç kanal, tek görünüm: Fotoğrafçılar ve organizasyon firmaları için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Stüdyosu olan işletmeler için Google profili konum, çalışma saatleri ve iletişim bilgisini gösterir. Web sitesi bağlantısı ve güncel fotoğraflar, profili inceleyen kişiyi portfolyoya yönlendirir. Tarih sormak için DM · Stüdyo randevulu",
+    "Instagram Sosyal vitrin: Instagram bu sektörde ana vitrindir. Marka tutarlılığı, düzenli paylaşım, biyografide hizmet türü ve iletişim yolu, işleri beğenen kişinin talep oluşturmasını kolaylaştırır.",
+    "Web sitesi Dijital merkez: Web sitesi; kategorilere ayrılmış portfolyo, hizmet paketleri ve iletişim formu için uygundur. Görsellerin optimize edilmesi ve alternatif metinlerinin bulunması hem hız hem de arama motorlarının içeriği anlaması açısından önemlidir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından h",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Fotoğrafçılar ve organizasyon firmaları için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Fotoğraf & Organizasyon",
+     "baslik": "Müşteri teklif almadan önce portfolyo ve iletişime bakar",
+     "alt": "İşte dijital kanallarda dikkat edilen temel detaylar"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Öncelikli Detaylar",
+     "baslik": "Müşterinin kararını etkileyen ana noktalar",
+     "maddeler": [
+      "Instagram ana vitrindir, biyografide iletişim olmalı",
+      "Google İşletme Profili adres ve saatleri göstermeli",
+      "Web sitesi kategorili portfolyo sunmalı",
+      "Görseller optimize edilip hızlı açılmalı"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/fotograf-organizasyon",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Raporun tamamı sitede, inceleyebilirsiniz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kendi işletmenizin dijital görünürlüğünü görün",
+     "alt": "Ücretsiz karnenizi profildeki linkten çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Fotoğraf & Organizasyon",
+    "baslik": "Müşteri teklif almadan önce dijital vitrininize bakar",
+    "alt": "Detayları görmek için videoyu izleyin"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-15",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "sektor_ipucu",
+    "soru_cevap",
+    "yerel_karne",
+    "arac_demo"
+   ],
+   "editor": {
+    "puan": 6.9,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 6,
+     "kitle": 7,
+     "tek_mesaj": 8,
+     "deger": 7,
+     "cta": 7,
+     "hata": 6,
+     "ozgunluk": 7
+    },
+    "notlar": "Kanca cümlesi etkileşimi artıracak iddialı bir tona çekildi. s3.baslik alanındaki 'görünürlüğünü görün' anlatım bozukluğu düzeltildi. Hesap ölçümlerine uygun olarak soru kalıpları yerine net iddia cümleleri yerleştirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor 📸\n\nFotoğraf ve organizasyon sektöründe müşteri önce tarza ve portfolyoya bakar 📍\nInstagram ana vitrinken, Google profili konum ve iletişim bilgisini sunar.\nWeb sitesi ise kategorilere ayrılmış portfolyo ile talebi kolaylaştırır 📊\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #sakarya #dijitalpazarlama #esnaf",
+  "anlatim": [
+   "Düğün ve organizasyon müşterisi fiyat sormadan önce portfolyonuza ve iletişim kolaylığınıza bakar.",
+   "Instagram ana vitrininizken Google konumu, web sitesi ise hızlı açılan kategorili portfolyonuzu göstermelidir.",
+   "Tüm dijital kanallarınızın birbiriyle uyumunu gösteren raporun tamamını sitemizde inceleyebilirsiniz.",
+   "Ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-15-markakarnem.jpg?v=17165186",
+  "olusturma": "2026-12-08T04:15:21+03:00"
  }
 }

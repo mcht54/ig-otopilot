@@ -1,89 +1,4 @@
 {
- "2026-12-07": {
-  "id": "2026-12-07-davetiyeler",
-  "gun": "2026-12-07",
-  "kod": "davetiyeler",
-  "format": "yedek",
-  "konu": "Nikah davetiyesi için bilmeniz gerekenler",
-  "anahtar": "yedek:2026-12-07",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "format": "yedek",
-   "anahtar": "yedek:2026-12-07",
-   "konu": "Nikah davetiyesi için bilmeniz gerekenler",
-   "anahtar_kelime": "nikah davetiyesi",
-   "olgular": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
-    "Basılı davetiyede siparişten önce tasarım taslağı…",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "etiket": "Nikah davetiyesi",
-     "baslik": "Bastırmadan önce bu detaya dikkat",
-     "alt": "Sürprizi baskıdan sonra yaşamayın"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.6,
-     "etiket": "Kontrol listesi",
-     "baslik": "Nikah davetiyesinde doğru sıra",
-     "maddeler": [
-      "Taslağı baskıdan önce onaylayın",
-      "1.700+ model arasından tarzınızı seçin",
-      "Dijital versiyonda LCV ile katılımı görün",
-      "Sakarya'dan Türkiye'nin her yerine gönderim"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Tüm modeller profildeki linkte"
-    }
-   ],
-   "hikaye": {
-    "etiket": "Nikah davetiyesi",
-    "baslik": "Bastırmadan önce bu detaya dikkat",
-    "alt": "Kontrol listesi videoda"
-   },
-   "tam_maddeler": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
-    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
-   ],
-   "tohum": "davetiyeler:2026-12-07",
-   "denenen_formatlar": [
-    "siparis_nasil",
-    "model_vitrin",
-    "kampanya",
-    "dijital_davetiye",
-    "yedek"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Bastırmadan önce bu detaya dikkat\nSürprizi baskıdan sonra yaşamayın\n\nNikah davetiyesinde doğru sıra\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nNikah davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #dijitaldavetiye #nişandavetiyesi #düğünhazırlığı",
-  "anlatim": [
-   "Davetiye basılmadan önce sürpriz yaşamak istemiyorsanız bu detaya dikkat edin!",
-   "Düğün ve nikah için bin yedi yüzden fazla seçenekle, basılı davetiyede sipariş öncesi tasarım taslağı sunuyor; animasyonlu ve LCV'li dijital modelleri Sakarya'dan tüm Türkiye'ye ulaştırıyoruz.",
-   "Tüm modeller profildeki linkte sizleri bekliyor!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-davetiyeler.jpg?v=0dde341f",
-  "olusturma": "2026-11-30T01:40:42+03:00",
-  "ses": "45bf3de6e7",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-08": {
   "id": "2026-12-08-davetiyeler",
   "gun": "2026-12-08",
@@ -742,5 +657,130 @@
   "olusturma": "2026-12-07T01:59:54+03:00",
   "ses": "3da729bc2a",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-15": {
+  "id": "2026-12-15-davetiyeler",
+  "gun": "2026-12-15",
+  "kod": "davetiyeler",
+  "format": "dijital_davetiye",
+  "konu": "Dijital davetiye modeli: Cam Sampanya",
+  "anahtar": "dijital:ornek-k-cam-sampanya",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "dijital:ornek-k-cam-sampanya",
+   "konu": "Dijital davetiye modeli: Cam Sampanya",
+   "anahtar_kelime": "dijital davetiye",
+   "olgular": [
+    "Model: Cam Sampanya (düğün/nişan/kına)",
+    "Ürün açıklaması: Animasyonlu açılışlı, LCV’li, geri sayımlı ve haritalı dijital davetiye. Tek link ile WhatsApp’tan paylaşılır.",
+    "Fiyat: ₺650 (sitedeki fiyat)",
+    "Oluşturma 4 adım: model seç, bilgiler, müzik ve fotoğraf, katılım (LCV) ve kaydet.",
+    "Davetiye tek bağlantıyla WhatsApp'tan paylaşılır; misafir LCV ile katılımını bildirir.",
+    "Canlı örnek: https://www.davetiyeler.tr/d/ornek-k-cam-sampanya/"
+   ],
+   "sahneler": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.davetiyeler.tr/d/ornek-k-cam-sampanya/",
+     "sure": 8.5,
+     "ust_yazi": "Cam Sampanya böyle açılır",
+     "eylemler": [
+      {
+       "t": 1.6,
+       "tikla": "davetiyeyi aç"
+      },
+      {
+       "t": 4.8,
+       "ust_yazi": "Animasyonlu açılış + müzik"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.davetiyeler.tr/d/ornek-k-cam-sampanya/",
+     "sure": 6.5,
+     "once_tikla": [
+      "atla"
+     ],
+     "once_js": [
+      "document.querySelectorAll('.__ust').forEach(e=>e.remove())"
+     ],
+     "kaydir": true,
+     "kaydir_px": 2400,
+     "kaydir_bas": 0.4,
+     "ust_yazi": "Geri sayım, harita, LCV tek linkte"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.0,
+     "etiket": "4 adımda hazır",
+     "baslik": "Cam Sampanya nasıl hazırlanır?",
+     "maddeler": [
+      "Modelinizi seçin",
+      "İsim, tarih ve mekânı girin",
+      "Müzik ve fotoğraf ekleyin",
+      "Linki WhatsApp'tan gönderin"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kâğıt yok, kargo yok, bekleme yok",
+     "alt": "Dijital davetiye ₺650"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "kayit_url": "https://www.davetiyeler.tr/d/ornek-k-cam-sampanya/",
+    "etiket": "Dijital davetiye",
+    "baslik": "Cam Sampanya modelini görün",
+    "alt": "Modeli profildeki linkte"
+   },
+   "format": "dijital_davetiye",
+   "tam_maddeler": [
+    "Modelinizi seçin",
+    "İsim, tarih ve mekânı yazın",
+    "Müzik ve fotoğraf ekleyin",
+    "Linki WhatsApp'tan gönderin"
+   ],
+   "tohum": "davetiyeler:2026-12-15",
+   "denenen_formatlar": [
+    "dijital_davetiye",
+    "siparis_nasil",
+    "model_vitrin",
+    "kampanya"
+   ],
+   "editor": {
+    "puan": 7.4,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 7,
+     "kitle": 8,
+     "tek_mesaj": 9,
+     "deger": 8,
+     "cta": 7,
+     "hata": 6,
+     "ozgunluk": 7
+    },
+    "notlar": "Açılış kancası daha merak uyandırıcı hale getirildi. Olgularda yer almayan lokasyon bilgisi açıklamadan temizlendi ve CTA güçlendirildi."
+   },
+   "metin_kaynagi": "groq"
+  },
+  "aciklama": "Cam Sampanya dijital davetiyesi böyle açılır. Animasyonlu giriş, LCV ve geri sayım tek linke sığar. Sakarya'dan Türkiye'nin her yerinde çalışır. Tüm modeller profildeki linkte: davetiyeler.tr\n#dijitaldavetiye #düğündavetiyesi #davetiye #düğünhazırlığı",
+  "anlatim": [
+   "Tek bir linkle düğün davetiyenizi tüm misafirlerinize ulaştırmak ister misiniz?",
+   "Cam Sampanya modeli animasyonla açılıyor; içinde haritası, müziği ve katılım bildirimi hazır geliyor.",
+   "Modelinizi seçip bilgilerinizi girin, fotoğrafınızı ekleyip sadece dört adımda hemen oluşturun.",
+   "Altı yüz elli liraya kendi dijital davetiyenizi hazırlamak için tüm modeller profildeki linkte!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-15-davetiyeler.jpg?v=056ad5e3",
+  "olusturma": "2026-12-08T04:12:33+03:00"
  }
 }

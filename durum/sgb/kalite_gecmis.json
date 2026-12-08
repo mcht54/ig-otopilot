@@ -25,5 +25,14 @@
    "kanca 8"
   ],
   "not": "Kanca ve alt başlıklar tesis sahiplerinin kapora ve sahte hesap endişelerini doğrudan hedefleyecek şekilde güçlendirildi. Metin içi anlatım akıcı hale getirildi, çift iki nokta üst üste ve imla pürüzleri giderildi."
+ },
+ {
+  "zaman": "2026-12-08T04:18+03:00",
+  "puan": 7.6,
+  "zayif": [
+   "cta 6",
+   "hata 6"
+  ],
+  "not": "Görsel metinler ve kanca başarılı. Ancak metin içindeki harekete geçirici mesajda (CTA) hedef kitle çelişkisi tespit edildi: İçerik misafire yönelik belge doğrulama rehberi sunarken, açıklamadaki CTA 'Tesisinizi ücretsiz"
  }
 ]

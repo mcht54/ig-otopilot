@@ -16,5 +16,14 @@
    "deger 8"
   ],
   "not": "Kanca, kuraldaki 'en fazla 8 kelimelik soru veya net iddia' ilkesine ve kitlenin en büyük endişesi olan yazım/baskı hatası korkusuna göre daha vurucu hale getirildi. CTA doğrudan bio linkine yönlendirecek şekilde netleşt"
+ },
+ {
+  "zaman": "2026-12-08T04:08+03:00",
+  "puan": 7.4,
+  "zayif": [
+   "hata 6",
+   "cta 7"
+  ],
+  "not": "Açılış kancası daha merak uyandırıcı hale getirildi. Olgularda yer almayan lokasyon bilgisi açıklamadan temizlendi ve CTA güçlendirildi."
  }
 ]

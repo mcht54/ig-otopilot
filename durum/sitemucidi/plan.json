@@ -1,222 +1,4 @@
 {
- "2026-12-07": {
-  "id": "2026-12-07-sitemucidi",
-  "gun": "2026-12-07",
-  "kod": "sitemucidi",
-  "format": "sektor_demo",
-  "konu": "Mobilya ve dekorasyon için Ahşap teması ile 3 dakikada site",
-  "anahtar": "tema:ahsap",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "tema:ahsap",
-   "konu": "Mobilya ve dekorasyon için Ahşap teması ile 3 dakikada site",
-   "anahtar_kelime": "mobilya ve dekorasyon web sitesi",
-   "olgular": [
-    "Tema: Ahşap — Mobilya ve dekorasyon markaları için sıcak, zarif vitrin",
-    "Uygun sektörler: Mobilya ve dekorasyon, İç mimarlık, Ev tekstili",
-    "Tema açıklaması: Doğal tonlar, sıcak ahşap fotoğrafları, ürün kartları ve 3B katmanlı görsel blok. Mobilya üreticileri, iç mimarlar ve dekorasyon mağazaları için.",
-    "Öne çıkanlar: Ürün koleksiyonu kartları; Showroom galerisi; Sipariş süreci; Doğal renk paleti",
-    "Videoda örnek işletme adı: Temel Yapı İnşaat (gerçek işletme değil)",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-ahsap.png",
-     "etiket": "Mobilya & Dekorasyon",
-     "baslik": "Mobilyalarınızı internette nasıl sergiliyorsunuz?",
-     "alt": "Kod bilmeden, ajans beklemeden 3 dakikada yayına hazırlayın."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/olustur?tema=ahsap",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "bekle": 0.8,
-     "ust_yazi": "1. Ahşap temasını seçin",
-     "sure": 6.09,
-     "eylemler": [
-      {
-       "t": 1.1,
-       "tikla": "Bilgiler"
-      },
-      {
-       "t": 1.2,
-       "ust_yazi": "2. İşletmenizin adını yazın"
-      },
-      {
-       "t": 1.6,
-       "odak": "İşletme adı"
-      },
-      {
-       "t": 1.62,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.7000000000000002,
-       "tus": "T"
-      },
-      {
-       "t": 1.7700000000000002,
-       "tus": "e"
-      },
-      {
-       "t": 1.8400000000000003,
-       "tus": "m"
-      },
-      {
-       "t": 1.9100000000000001,
-       "tus": "e"
-      },
-      {
-       "t": 1.9800000000000002,
-       "tus": "l"
-      },
-      {
-       "t": 2.0500000000000003,
-       "tus": " "
-      },
-      {
-       "t": 2.12,
-       "tus": "Y"
-      },
-      {
-       "t": 2.1900000000000004,
-       "tus": "a"
-      },
-      {
-       "t": 2.2600000000000002,
-       "tus": "p"
-      },
-      {
-       "t": 2.33,
-       "tus": "ı"
-      },
-      {
-       "t": 2.4000000000000004,
-       "tus": " "
-      },
-      {
-       "t": 2.47,
-       "tus": "İ"
-      },
-      {
-       "t": 2.54,
-       "tus": "n"
-      },
-      {
-       "t": 2.6100000000000003,
-       "tus": "ş"
-      },
-      {
-       "t": 2.68,
-       "tus": "a"
-      },
-      {
-       "t": 2.75,
-       "tus": "a"
-      },
-      {
-       "t": 2.8200000000000003,
-       "tus": "t"
-      },
-      {
-       "t": 3.3900000000000006,
-       "tikla": "Önizleme"
-      },
-      {
-       "t": 3.4900000000000007,
-       "ust_yazi": "3. Siteniz anında açılsın"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "html_yol": "{{KLASOR}}/onizleme-ahsap.html",
-     "kaydir": true,
-     "sure": 7.5,
-     "kaydir_px": 3200,
-     "ust_yazi": "Ahşap teması canlı önizleme"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-ahsap.png",
-     "etiket": "Tek tıkla hazır",
-     "baslik": "Mobilya mağazanıza neler kazandırır?",
-     "maddeler": [
-      "Ürün koleksiyonu kartları",
-      "Geniş showroom galerisi",
-      "Net sipariş süreci adımları"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kendi sitenizi hemen ücretsiz oluşturun",
-     "alt": "Kaydedip 7 gün boyunca rahatça deneyin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-ahsap.png",
-    "etiket": "Mobilya ve Tasarım",
-    "baslik": "Atölyenize yakışır bir web sitesi nasıl kurulur?",
-    "alt": "3 dakikada hazırlanan Ahşap temasını hikâyede inceleyin."
-   },
-   "format": "sektor_demo",
-   "tam_maddeler": [
-    "Ürün koleksiyonu kartları",
-    "Showroom galerisi",
-    "Sipariş süreci"
-   ],
-   "tohum": "sitemucidi:2026-12-07",
-   "denenen_formatlar": [
-    "sektor_demo",
-    "tema_paket",
-    "ozellik",
-    "yz_arama"
-   ],
-   "editor": {
-    "puan": 7.4,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 6,
-     "kitle": 7,
-     "tek_mesaj": 8,
-     "deger": 7,
-     "cta": 8,
-     "hata": 9,
-     "ozgunluk": 7
-    },
-    "notlar": "Giriş sorusu ('Mobilyalarınızı internette nasıl sergiliyorsunuz?') çok jenerik ve pasif; izleyiciyi durdurma gücü zayıf. Kanca doğrudan mobilya ve dekorasyon esnafına hitap edecek şekilde güçlendirildi, vaat netleştirildi ve hikâye başlığı doğrudan faydaya odaklandı."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Mobilya ve dekorasyon web sitesi kurmak artık dakikalar alıyor.\n\nKatalog basmakla veya ajans aramakla vakit kaybetmeyin.\nAhşap temasıyla ürün koleksiyonunuzu ve showroom görsellerinizi şık bir vitrine dönüştürün.\nSitenizi kod bilmeden oluşturun, 7 gün boyunca ücretsiz test edin. 🪑\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #küçükişletme #hazırsite #mobilyatasarim #sakarya",
-  "anlatim": [
-   "Mobilya ve dekorasyon ürünlerinizi internette nasıl sergiliyorsunuz?",
-   "Ahşap temasını seçip dükkân adınızı yazın, siteniz anında açılsın.",
-   "Sıcak ahşap tonlarıyla ürünleriniz ekranda son derece zarif duruyor.",
-   "Showroom galerisi, koleksiyon kartları ve sipariş süreci hepsi hazır.",
-   "Profildeki linkten hemen ücretsiz oluşturup yedi gün boyunca deneyin!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-07-sitemucidi.jpg?v=0cc267f4",
-  "olusturma": "2026-11-30T02:19:46+03:00",
-  "ses": "0997a55970",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-08": {
   "id": "2026-12-08-sitemucidi",
   "gun": "2026-12-08",
@@ -1076,5 +858,115 @@
   "olusturma": "2026-12-07T02:28:48+03:00",
   "ses": "2933ab728d",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-15": {
+  "id": "2026-12-15-sitemucidi",
+  "gun": "2026-12-15",
+  "kod": "sitemucidi",
+  "format": "yz_arama",
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "anahtar": "yz:3",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "yz:3",
+   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+   "anahtar_kelime": "yapay zekâda görünmek",
+   "olgular": [
+    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
+    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
+    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
+    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
+    "Örnek soru: Yakınımda iyi bir kuaför hangisi?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
+     "etiket": "AI Aramaları",
+     "baslik": "ChatGPT'ye 'kuaför öner' denince dükkânınız çıkıyor mu?",
+     "alt": "Müşteriler artık işletme önerisini yapay zekâya soruyor."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.2,
+     "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
+     "etiket": "Yapay zekâ kaynağı",
+     "baslik": "Peki bu asistanlar bilgiyi nereden topluyor?",
+     "maddeler": [
+      "Web sitenizdeki net bilgilerden",
+      "Google İşletme profilinden ve yorumlardan",
+      "Adres, telefon ve SSS sayfalarından"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/tesisat-prestij/onizleme",
+     "kaydir": true,
+     "sure": 6.5,
+     "kaydir_px": 3000,
+     "ust_yazi": "Gelişmiş SEO ile SSS işaretlemesi eklenir"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Web sitesi olmayan işletme tavsiye edilmez",
+     "alt": "3 dakikada ücretsiz oluşturun, 7 gün deneyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
+    "etiket": "Dükkân sahipleri dikkat",
+    "baslik": "Müşteri artık dükkânı ChatGPT'ye soruyor",
+    "alt": "Yapay zekâda görünmek için sitenizi 3 dakikada kurun."
+   },
+   "format": "yz_arama",
+   "tam_maddeler": [
+    "İşletmenin web sitesi",
+    "Google İşletme profili ve yorumlar",
+    "Net yazılmış hizmet, adres ve telefon"
+   ],
+   "tohum": "sitemucidi:2026-12-15",
+   "denenen_formatlar": [
+    "yz_arama",
+    "sektor_demo",
+    "ozellik",
+    "tema_paket"
+   ],
+   "editor": {
+    "puan": 9.6,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.5,
+     "kitle": 9.5,
+     "tek_mesaj": 10.0,
+     "deger": 9.5,
+     "cta": 9.5,
+     "hata": 10.0,
+     "ozgunluk": 9.0
+    },
+    "notlar": "Taslak soru kalıbıyla başlayan kancası ve kuaför örneğiyle oldukça güçlü. Yapay zekâ asistanlarının bilgiyi nereden topladığını somut şekilde açıklayarak esnafa değer sunuyor ve verilen olgulara tam uyuyor."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yapay zekâda görünmek ve ChatGPT önerisi olmak ister misiniz? 🤖\n\nİnsanlar artık dükkân ararken ChatGPT ve Gemini gibi asistanlara soruyor.\nBu araçlar cevabı web sitenizdeki adres, hizmet ve SSS bilgilerinden topluyor.\nSite Mucidi ile verilerinizi yapay zekânın okuyacağı hale getirin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzeka #websitesi #esnaf #hazırsite #sakarya",
+  "anlatim": [
+   "Biri yapay zekâya yakındaki iyi kuaförü sorduğunda siz mi çıkıyorsunuz?",
+   "Bu asistanlar bilgileri doğrudan web sitenizden, profilinizden ve SSS sayfalarınızdan derler.",
+   "Gelişmiş SEO paketiyle işletmenize SSS işaretlemesi ekleyerek yapay zekâya net kaynak sunun.",
+   "Üç dakikada sitenizi kurmak için profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-15-sitemucidi.jpg?v=9620d2a4",
+  "olusturma": "2026-12-08T04:23:55+03:00"
  }
 }

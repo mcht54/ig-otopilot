@@ -25,5 +25,14 @@
    "kitle 6"
   ],
   "not": "Kanca ve başlıklar soru formatında yazılmıştı; hesap verilerine göre soru açılışları düşük izlenme aldığı için düz iddia kalıbına çevrildi. 'Yerel SEO' gibi esnafın uzak olduğu teknik jargon yerine 'Google Haritalar' ve "
+ },
+ {
+  "zaman": "2026-12-08T04:14+03:00",
+  "puan": 6.9,
+  "zayif": [
+   "hata 6",
+   "kanca 6"
+  ],
+  "not": "Kanca cümlesi etkileşimi artıracak iddialı bir tona çekildi. s3.baslik alanındaki 'görünürlüğünü görün' anlatım bozukluğu düzeltildi. Hesap ölçümlerine uygun olarak soru kalıpları yerine net iddia cümleleri yerleştirildi"
  }
 ]
