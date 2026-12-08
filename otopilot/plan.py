@@ -340,12 +340,24 @@ def ses_hazirla(kodlar: list[str] | None = None, en_cok: int = SES_EN_COK, saat_
         log("ses hazırlama: gündüz kotası canlı paylaşımlara ayrılı; gece çalıştırmasında yapılacak")
         return 0
     bugun, kodlar = simdi().date(), kodlar or marka_kodlari()
-    hazir, basarisiz = 0, 0
+    hazir, basarisiz, cesit_yazilan = 0, 0, 0
     for i in range(1, PLAN_GUN + 1):
         gun = (bugun + dt.timedelta(days=i)).isoformat()
         for kod in kodlar:
             p = oku(kod)
             oge = p.get(gun)
+            if oge and not oge.get("cesit_v1") and oge.get("anlatim") and cesit_yazilan < 4 and basarisiz < 2:
+                # 2026-12-09: plandaki günlerin anlatımı aynı açılış/kapanış kalıbındaysa (ses hazır olsa bile) yeniden yaz
+                m = beyin.guncel_marka(kod)
+                if ses.cesit_sorunu(oge["anlatim"], ses.son_anlatimlar(kod, haric=oge.get("id")), m):
+                    yeni, yk = ses.anlatim_yaz(oge["senaryo"], m, kod=kod, haric=oge.get("id")); cesit_yazilan += 1
+                    if yk != "kural":
+                        log(f"anlatım çeşitlendirildi ({kod} {gun}): {yeni[0][:70]}")
+                        oge["anlatim"], oge["anlatim_kaynagi"] = yeni, yk
+                        oge.pop("ses", None)
+                oge["cesit_v1"] = True
+                p[gun] = oge
+                yaz(kod, p)
             if not oge or ses_hazir_mi(oge):
                 continue
             if hazir >= en_cok or basarisiz >= 2:

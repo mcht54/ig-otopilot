@@ -22,6 +22,8 @@ etiketler: ["#websitesi", "#websitesikurma", "#esnaf", "#küçükişletme", "#di
 cta: Profildeki linkten ücretsiz dene
 kaydet_cta: "Kaydedin, esnaf bir dostunuza gönderin"
 yasak_ifadeler: [garanti, "%100", 1 numara, birinci sıra, en ucuz, bedava site]
+# 2026-12-09: her videoda tekrar eden açılışlar (anlatımın ilk satırında reddedilir)
+yasak_acilislar: ["sakın kaçırmayın", "hiç gördünüz mü", "\\bvar ama\\b.*\\bm[ıiuü](s[ıiuü]n[ıiuü]z)?\\b", "bu (üç )?dakikayı .*izleyin", "chatgpt'ye .* sor(duğunda|sa)"]
 saat: {reels: "12:30", hikaye: "09:30"}
 # format: başlangıç ağırlığı (ölçüm geldikçe otomatik güncellenir)
 formatlar: {sektor_demo: 4, ozellik: 2, yz_arama: 2, tema_paket: 1}
@@ -44,5 +46,5 @@ strateji:
     - Google İşletme bağlantısı, Instagram vitrini, ürün kataloğu, blog, İngilizce ikinci dil, gelişmiş SEO paketi
     - Özellikler sihirbazda tek tıkla açılıp kapanır; fiyat seçilen özelliklere göre anında görünür
   icerik_sutunlari: [sektör sektör 3 dakikada site demosu, esnafın gerçek derdi ve çözümü, yapay zekâ aramasında görünmek, tek özellik tek fayda, tema vitrini]
-  kanca_kaliplari: ["[Sektör] sahibiysen bu 3 dakikayı izle", "Müşterin seni Google'da arayınca ne görüyor?", "ChatGPT'ye '[şehir]de [sektör]' yazdık, bakın kimi önerdi", "Ajans 3 hafta dedi, biz 3 dakikada kurduk"]
+  kanca_kaliplari: ["Ajans üç hafta dedi, biz üç dakikada kurduk", "Telefonu çalmayan dükkânın sitesine baktık", "Bu siteye yalnız işletme adını yazdık; gerisi geldi", "Esnafın en çok sorduğu soru: 'Sonra kim değiştirecek?'", "Bu düğmeyi ekleyince telefon yerine WhatsApp konuşuyor"]
   kacinilacaklar: [rakip firma adı vermek, kesin Google sıralaması vaadi, gerçek olmayan müşteri hikâyesi, fiyatı yanlış söylemek]

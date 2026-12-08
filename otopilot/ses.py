@@ -118,6 +118,70 @@ def _rakamlar(metin: str) -> set[str]:
     return set(re.findall(r"\d+", metin.replace(".", "")))
 
 
+# 2026-12-09 kullanıcı: "Site Mucidi hep aynı şablon". Ölçüm: son 8 video + 7 günlük planın neredeyse hepsi "Müşteriniz … mı?"
+# sorusuyla açılıp "profildeki linkten ücretsiz / yedi gün" ile kapanıyordu. → Açılış ve kapanış TİPİ her videoda döner,
+# geçmişle aynı başlayan açılış/kapanış denetimde reddedilir.
+ACILIS_TIPLERI = {
+    "sonuc_once": "SONUÇ ÖNCE: ekrandaki bitmiş işi/sonucu ilk cümlede söyle, nasıl olduğunu sonra anlat.",
+    "sahne": "SOMUT SAHNE: hedef kitleden birinin gününden tek bir an (saat, yer, küçük bir sorun); soru değil, düz cümle.",
+    "tersine": "TERS KÖŞE: yaygın bir inancın tersini söyleyen kısa, iddialı ama doğru bir tespit; soru değil.",
+    "esnaf_cumlesi": "GERÇEK CÜMLE: hedef kitlenin ya da müşterisinin sık kurduğu gerçekçi bir cümleyle, tırnak içinde başla.",
+    "meydan_okuma": "MEYDAN OKUMA: izleyiciye küçük bir görev ver ('Sonuna kadar bakın, bir ayrıntı var'); o ayrıntıyı videoda mutlaka göster.",
+    "gozlem": "GÖZLEM: herkesin bildiği ama kimsenin söylemediği bir durum; rakam ve istatistik uydurma, soru değil.",
+    "soru": "SORU: tek, somut ve beklenmedik bir soru ('Müşteriniz/Müşterileriniz…' ile BAŞLAMA).",
+}
+KAPANIS_TIPLERI = {
+    "kaydet": "KAYDET: videoyu kaydetmeye değer kılan kısa bir neden + harekete çağrı.",
+    "gonder": "GÖNDER: bu videonun işine yarayacağı birine göndermeyi öner + harekete çağrı.",
+    "geri_donus": "GERİ DÖNÜŞ: ilk cümleye geri dönen kısa bir cevap/kapanış + harekete çağrı.",
+    "yorum": "YORUM: izleyiciden tek kelimelik yorum iste (ör. sektörünü yazsın) + harekete çağrı.",
+    "sade": "SADE: tek, kısa, net harekete çağrı; süslemesiz.",
+}
+_MUSTERI = re.compile(r"^\W*müşteri", re.I)
+
+
+def _kelimeler(s, n: int) -> str:
+    return " ".join(re.findall(r"\w+", str(s or "").lower())[:n])
+
+
+def son_anlatimlar(kod: str | None, haric: str | None = None) -> list[list[str]]:
+    """Geçmişteki son 8 reels anlatımı + plandaki diğer günlerin anlatımları (en yeni sonda)."""
+    if not kod:
+        return []
+    import json as _json
+    from .ortak import DURUM, gecmis
+    out = [k["anlatim"] for k in gecmis(kod)[-12:] if isinstance(k.get("anlatim"), list) and k["anlatim"]][-8:]
+    try:
+        plan = _json.loads((DURUM / kod / "plan.json").read_text(encoding="utf-8"))
+        out += [v["anlatim"] for g, v in sorted(plan.items()) if isinstance(v, dict) and isinstance(v.get("anlatim"), list)
+                and v["anlatim"] and v.get("id") != haric]
+    except (OSError, ValueError, AttributeError):
+        pass
+    return out
+
+
+def cesit_sorunu(satirlar, son: list[list[str]], marka: dict | None = None) -> list[str]:
+    """Açılış/kapanış geçmişle aynı kalıpta mı? (boş liste = temiz)"""
+    if not satirlar:
+        return []
+    hatalar, ilk, sonsatir = [], str(satirlar[0] or ""), str(satirlar[-1] or "")
+    ilkler, sonlar = [str(a[0]) for a in son if a], [str(a[-1]) for a in son if a]
+    if _kelimeler(ilk, 2) and _kelimeler(ilk, 2) in {_kelimeler(x, 2) for x in ilkler[-8:]}:
+        hatalar.append(f"0: açılış son videolardan biriyle aynı başlıyor ('{_kelimeler(ilk, 2)}'); başka bir açılış tipi kullan")
+    if _MUSTERI.search(ilk) and sum(bool(_MUSTERI.search(x)) for x in ilkler[-6:]) >= 2:
+        hatalar.append("0: açılış yine 'Müşteri…' ile başlıyor (son videoların çoğu böyleydi)")
+    if ilk.strip().endswith("?") and sum(x.strip().endswith("?") for x in ilkler[-4:]) >= 2:
+        hatalar.append("0: açılış yine soru; son videoların çoğu soruyla açıldı, düz cümleyle başla")
+    for y in (marka or {}).get("yasak_acilislar", []):
+        if re.search(y, ilk, re.I):
+            hatalar.append(f"0: tekrar eden açılış kalıbı ({y})"); break
+    if _kelimeler(sonsatir, 3) and _kelimeler(sonsatir, 3) in {_kelimeler(x, 3) for x in sonlar[-4:]}:
+        hatalar.append("son: kapanış son videolardan biriyle aynı başlıyor; farklı bir kapanış kur")
+    if re.search(r"yedi gün", sonsatir, re.I) and sum(bool(re.search(r"yedi gün", x, re.I)) for x in sonlar[-3:]) >= 2:
+        hatalar.append("son: 'yedi gün' son kapanışların çoğunda vardı; bu kez kullanma")
+    return hatalar
+
+
 def anlatim_denetle(satirlar, senaryo: dict, marka: dict) -> list[str]:
     from .beyin import GENEL_YASAK
     hatalar = []
@@ -145,8 +209,13 @@ def anlatim_denetle(satirlar, senaryo: dict, marka: dict) -> list[str]:
     return hatalar
 
 
-def anlatim_yaz(senaryo: dict, marka: dict, kod: str | None = None) -> tuple[list[str], str]:
+def anlatim_yaz(senaryo: dict, marka: dict, kod: str | None = None, haric: str | None = None) -> tuple[list[str], str]:
     """Sahne başına bir konuşma satırı. Gemini denetimden geçemezse kural metni."""
+    import random as _r
+    kod = kod or marka.get("kod")
+    son = son_anlatimlar(kod, haric)
+    acilis = _r.choice(list(ACILIS_TIPLERI) if not son else [k for k in ACILIS_TIPLERI if k != "soru"] + ["soru"] * (len(son) % 4 == 0))
+    kapanis = _r.choice(list(KAPANIS_TIPLERI))
     sahneler = []
     for i, sh in enumerate(senaryo["sahneler"]):
         kelime = max(4, min(13, round(sh.get("sure", 3) * 2.3)))  # Reels 15-30 sn: kısa, vurucu
@@ -163,18 +232,31 @@ def anlatim_yaz(senaryo: dict, marka: dict, kod: str | None = None) -> tuple[lis
         from . import strateji
         sistem += "\n" + strateji.baglam(kod or marka["kod"], marka)
     istem = ("OLGULAR:\n- " + "\n- ".join(map(str, senaryo.get("olgular", []))) + "\n\nSAHNELER:\n" + "\n".join(sahneler)
+             + f"\n\nBU VİDEONUN AÇILIŞ TİPİ: {ACILIS_TIPLERI[acilis]}\nBU VİDEONUN KAPANIŞ TİPİ: {KAPANIS_TIPLERI[kapanis]}"
+             + ("\nSON VİDEOLARIN AÇILIŞLARI (bunları ve kalıplarını TEKRARLAMA): " + " / ".join(str(a[0])[:90] for a in son[-8:]) if son else "")
+             + ("\nSON VİDEOLARIN KAPANIŞLARI (aynı cümleyi kurma): " + " / ".join(str(a[-1])[:80] for a in son[-5:]) if son else "")
              + f'\n\nÖnce en az 5 farklı tipte açılış kancası düşün, en güçlüsünü 1. satırda kullan; selamla/girişle başlama.'
              f'\nYalnız JSON döndür: {{"satirlar": [{len(sahneler)} satır], "kanca_adaylari": ["isteğe bağlı: 5 aday"]}}')
-    try:
-        veri = llm.json_sor(sistem, istem)
-        if veri:
-            satirlar = [konusma_metni(s, marka) for s in veri.get("satirlar", [])]
-            hatalar = anlatim_denetle(satirlar, senaryo, marka)
-            if not hatalar:
-                return satirlar, veri.get("_saglayici", "llm")
-            log(f"anlatım denetimden geçmedi: {hatalar}; kural metni")
-    except Exception as e:
-        log(f"anlatım yazılamadı: {e}")
+    ek = ""
+    for deneme in range(2):   # 2026-12-09: çeşitlilik sorunu geri bildirilerek bir kez daha
+        try:
+            veri = llm.json_sor(sistem, istem + ek)
+        except Exception as e:
+            log(f"anlatım yazılamadı: {e}"); break
+        if not veri:
+            break
+        satirlar = [konusma_metni(s, marka) for s in veri.get("satirlar", [])]
+        hatalar = anlatim_denetle(satirlar, senaryo, marka)
+        cesit = cesit_sorunu(satirlar, son, marka) if not hatalar else []
+        if not hatalar and (not cesit or deneme == 1):
+            if cesit:
+                log(f"anlatım çeşitlilik uyarısı (ikinci denemede de): {cesit}")
+            return satirlar, veri.get("_saglayici", "llm")
+        log(f"anlatım denetimden geçmedi: {hatalar or cesit}")
+        if hatalar:
+            break
+        ek = "\n\nÖNCEKİ DENEMEN REDDEDİLDİ, düzelt:\n- " + "\n- ".join(cesit)
+    log("anlatım: kural metni")
     return kural_anlatim(senaryo, marka), "kural"
 
 
