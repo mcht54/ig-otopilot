@@ -19,6 +19,9 @@ deger_onerisi:
 anahtar_kelimeler: [davetiye modelleri, düğün davetiyesi, nikah davetiyesi, kına davetiyesi, sünnet davetiyesi, dijital davetiye]
 etiketler: ["#davetiye", "#düğündavetiyesi", "#nikahdavetiyesi", "#kınadavetiyesi", "#sünnetdavetiyesi", "#dijitaldavetiye", "#gelinadayı", "#düğünhazırlığı", "#nişandavetiyesi", "#davetiyemodelleri"]
 cta: Tüm modeller profildeki linkte
+tema: davetiye   # sablon/kart.html "Kâğıt & Altın" teması (2026-12-10)
+slogan: "Türkiye'nin Davetiye Adresi"
+kaydet_cta: "Kaydedin, gelin adayına gönderin"
 yasak_ifadeler: [garanti, en ucuz, bedava, "%100"]
 saat: {reels: "20:00", hikaye: "10:30"}
 formatlar: {model_vitrin: 4, dijital_davetiye: 2, siparis_nasil: 1, kampanya: 1}

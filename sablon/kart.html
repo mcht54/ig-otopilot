@@ -66,6 +66,37 @@ p.alt { font-weight: 500; font-size: 16px; line-height: 1.4; opacity: .92; text-
 .url { align-self: center; background: #fff; color: var(--koyu); font-weight: 800; font-size: 17px; padding: 12px 18px; border-radius: 999px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
 .ok { align-self: center; font-size: 15px; font-weight: 700; opacity: .9; }
 .marka-alt { position: absolute; left: 0; right: 0; bottom: 120px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+.kaydet { align-self: center; font-size: 14px; font-weight: 700; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); padding: 9px 14px; border-radius: 999px; }
+
+/* ===== TEMA: davetiye — "Kâğıt & Altın" (2026-12-10). Krem kâğıt zemin, altın kıl çizgi, serif başlık,
+   ürün fotoğrafı tam ve kesilmeden. Instagram güvenli alanı: üst 86px, alt 158px, sağ ~64px (beğen/yorum sütunu). */
+@font-face { font-family: "C"; src: url("../fontlar/CormorantGaramond-SemiBold.ttf") format("truetype"); font-weight: 600; }
+@font-face { font-family: "GV"; src: url("../fontlar/GreatVibes-Regular.ttf") format("truetype"); }
+.tema-davetiye { --kagit: #FBF6EE; --murekkep: #3A2620; }
+.tema-davetiye body, body.tema-davetiye { background: var(--kagit); color: var(--murekkep); }
+.td .kagit { position: absolute; inset: 0; background: radial-gradient(130% 90% at 50% 0%, #fffdf9 0%, var(--kagit) 55%, #f1e6d3 100%); }
+.td .kagit::after { content: ""; position: absolute; inset: 0; opacity: .5;
+  background-image: radial-gradient(rgba(122,31,43,.035) 1px, transparent 1.2px); background-size: 5px 5px; }
+.td .cerceve { position: absolute; inset: 11px; border: 1px solid rgba(201,161,91,.6); border-radius: 3px; pointer-events: none; }
+.td .cerceve::after { content: ""; position: absolute; inset: 4px; border: 1px solid rgba(201,161,91,.25); border-radius: 2px; }
+.td .ust-etiket { font-family: "M"; font-weight: 700; font-size: 10.5px; letter-spacing: .3em; text-transform: uppercase; color: var(--vurgu); }
+.td .serif { font-family: "C", Georgia, serif; font-weight: 600; font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; letter-spacing: -.005em; text-wrap: balance; color: var(--murekkep); }
+.td .el { font-family: "GV", cursive; font-weight: 400; color: var(--vurgu); line-height: 1; }
+.td .cizgi { display: flex; align-items: center; gap: 8px; color: var(--vurgu); font-size: 8px; }
+.td .cizgi::before, .td .cizgi::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--vurgu)); }
+.td .cizgi::after { background: linear-gradient(90deg, var(--vurgu), transparent); }
+.td .alt2 { font-family: "M"; font-weight: 500; font-size: 14px; line-height: 1.45; color: #6b5a50; text-wrap: pretty; }
+.td .foto-ust { position: absolute; left: 0; right: 0; top: 0; height: 60%; overflow: hidden; -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%); mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%); }
+.td .foto-ust .zemin { inset: -9%; }  /* kaynak fotoğraflardaki beyaz kenar payı görünmesin */
+.td .paspartu { overflow: hidden; background: #fff; padding: 7px; box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 16px 34px rgba(92,58,30,.2); border-radius: 2px; }
+.td .paspartu img { display: block; width: 100%; height: 100%; object-fit: cover; background: #f7f2ea; animation: yavasyaklas var(--sure) linear both; }
+.td .yatir { animation: yatir .7s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes yatir { from { opacity: 0; transform: translateY(26px) rotate(-3deg) scale(.96); } to { opacity: 1; transform: rotate(var(--aci, 0deg)); } }
+@keyframes yavasyaklas { from { transform: scale(1.13); } to { transform: scale(1.19); } }  /* ürün fotoğraflarındaki beyaz kenar payı kırpılır */
+.td .no-daire { width: 34px; height: 34px; border-radius: 50%; background: var(--kagit); border: 1px solid var(--vurgu); color: var(--ana); display: grid; place-items: center; font-family: "C"; font-weight: 600; font-size: 21px; font-feature-settings: "lnum" 1; box-shadow: 0 4px 12px rgba(92,58,30,.18); }
+.td .site { align-self: flex-start; background: var(--ana); color: #fff; font-family: "M"; font-weight: 700; font-size: 14px; letter-spacing: .04em; padding: 10px 16px; border-radius: 999px; box-shadow: 0 10px 24px rgba(122,31,43,.25); }
+.td .imza { position: absolute; left: 0; right: 0; bottom: 124px; text-align: center; font-family: "GV"; font-size: 22px; color: var(--vurgu); opacity: .9; }
+.td.ilk .gir, .td.ilk .sol, .td.ilk .buyu, .td.ilk .yatir { animation: none !important; opacity: 1 !important; }
 </style>
 </head>
 <body>
@@ -172,8 +203,89 @@ const T = {
     alt.appendChild(gecik(yap(`<div class="url gir" style="align-self:flex-start;font-size:15px">${esc(M.site_kisa)}</div>`), 1.3));
   },
 };
-(T[S.tip] || T.kapak)();
-if (S.tip !== "cta" && S.tip !== "hikaye") sahne.appendChild(yap(`<div class="marka-alt">${esc(M.ad)}</div>`));
+// ===== TEMA: davetiye — kendi sahne çizimleri (aynı SAHNE alanları; eksik tip olursa genel şablona düşer)
+const kagit = () => { sahne.appendChild(yap('<div class="kagit"></div>')); };
+const cerceve = () => sahne.appendChild(yap('<div class="cerceve"></div>'));
+const TD = {
+  kapak() {
+    kagit();
+    const f = sahne.appendChild(yap('<div class="foto-ust"></div>'));
+    if (S.gorsel) f.appendChild(yap(`<div class="zemin" style="background-image:url('${S.gorsel}')"></div>`));
+    cerceve();
+    if (S.foto_not) sahne.appendChild(gecik(yap(`<div class="sol" style="position:absolute;left:24px;top:92px;background:rgba(251,246,238,.94);color:var(--murekkep);font-family:M;font-weight:700;font-size:11px;padding:7px 11px;max-width:300px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.12)">${esc(S.foto_not)}</div>`), .2));
+    const k = g(); k.style.justifyContent = "flex-end"; k.style.gap = "10px"; k.style.right = "60px";
+    if (S.etiket) k.appendChild(gecik(yap(`<div class="ust-etiket sol" style="align-self:flex-start;background:var(--kagit);padding:6px 10px;border-radius:999px;border:1px solid rgba(201,161,91,.5)">${esc(S.etiket)}</div>`), .1));
+    k.appendChild(gecik(yap(`<h1 class="serif gir" style="font-size:42px;line-height:.98">${esc(S.baslik)}</h1>`), .2));
+    k.appendChild(gecik(yap('<div class="cizgi gir" style="width:150px">◆</div>'), .4));
+    if (S.alt) k.appendChild(gecik(yap(`<p class="alt2 gir">${esc(S.alt)}</p>`), .55));
+  },
+  hikaye() { TD.kapak(); },
+  urun() {
+    kagit(); cerceve();
+    const k = g(); k.style.justifyContent = "flex-start"; k.style.gap = "12px"; k.style.top = "84px"; k.style.right = "56px";
+    const aci = ((S.no || 1) % 2 ? -1.2 : 1.2) + "deg";
+    const kart = k.appendChild(gecik(yap(`<div class="paspartu yatir" style="--aci:${aci};width:100%;aspect-ratio:1"><img src="${S.gorsel}"></div>`), .05));
+    const yazi = k.appendChild(yap('<div style="display:flex;flex-direction:column;gap:4px;margin-top:6px"></div>'));
+    if (S.etiket) yazi.appendChild(gecik(yap(`<div class="el sol" style="font-size:40px">${esc(S.etiket)}</div>`), .35));
+    yazi.appendChild(gecik(yap(`<h2 class="serif gir" style="font-size:27px;line-height:1.05">${esc(S.baslik)}</h2>`), .5));
+    if (S.alt) yazi.appendChild(gecik(yap(`<p class="alt2 gir" style="font-size:13px">${esc(S.alt)}</p>`), .7));
+  },
+  izgara() {
+    kagit(); cerceve();
+    const k = g(); k.style.justifyContent = "center"; k.style.gap = "14px"; k.style.right = "56px";
+    k.appendChild(gecik(yap(`<h2 class="serif gir" style="font-size:33px;text-align:center">${esc(S.baslik)}</h2>`), .1));
+    k.appendChild(gecik(yap('<div class="cizgi gir" style="width:140px;align-self:center">◆</div>'), .25));
+    const iz = k.appendChild(yap('<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"></div>'));
+    S.gorseller.slice(0, 4).forEach((u, i) => {
+      const a = [-2, 1.5, 1.2, -1.6][i] + "deg";
+      iz.appendChild(gecik(yap(`<div style="position:relative"><div class="paspartu yatir" style="--aci:${a};aspect-ratio:1;padding:5px"><img src="${u}"></div><div class="no-daire buyu" style="position:absolute;top:-8px;left:-6px">${i + 1}</div></div>`), .35 + i * .28));
+    });
+    if (S.alt) k.appendChild(gecik(yap(`<p class="alt2 gir" style="text-align:center;font-weight:700;color:var(--ana)">${esc(S.alt)}</p>`), 1.7));
+  },
+  liste() {
+    kagit(); cerceve();
+    const k = g(); k.style.justifyContent = "center"; k.style.gap = "10px"; k.style.right = "56px";
+    if (S.etiket) k.appendChild(gecik(yap(`<div class="ust-etiket sol">${esc(S.etiket)}</div>`), .1));
+    k.appendChild(gecik(yap(`<h2 class="serif gir" style="font-size:32px;line-height:1.02">${esc(S.baslik)}</h2>`), .2));
+    k.appendChild(gecik(yap('<div class="cizgi gir" style="width:150px;margin:4px 0 6px">◆</div>'), .35));
+    const n = S.maddeler.length, ara = Math.min(1.1, (sure - 1.6) / n);
+    S.maddeler.forEach((m, i) => k.appendChild(gecik(yap(`<div class="sol" style="display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(201,161,91,.35)"><span class="serif" style="font-size:30px;color:var(--vurgu);min-width:20px">${i + 1}</span><span style="font-family:M;font-weight:600;font-size:15.5px;line-height:1.32">${esc(m)}</span></div>`), .6 + i * ara)));
+  },
+  rakam() {
+    kagit(); cerceve();
+    const k = g(); k.style.justifyContent = "center"; k.style.gap = "8px"; k.style.right = "56px";
+    if (S.etiket) k.appendChild(gecik(yap(`<div class="ust-etiket sol">${esc(S.etiket)}</div>`), .1));
+    k.appendChild(gecik(yap(`<div class="serif buyu" style="font-size:132px;line-height:.9;color:var(--ana)">${esc(S.rakam)}</div>`), .2));
+    k.appendChild(gecik(yap('<div class="cizgi gir" style="width:150px">◆</div>'), .45));
+    k.appendChild(gecik(yap(`<h2 class="serif gir" style="font-size:30px">${esc(S.baslik)}</h2>`), .55));
+    if (S.alt) k.appendChild(gecik(yap(`<p class="alt2 gir">${esc(S.alt)}</p>`), .9));
+  },
+  telefon() {
+    kagit(); cerceve();
+    const k = g(); k.style.justifyContent = "center"; k.style.gap = "16px";
+    k.appendChild(gecik(yap(`<h2 class="serif gir" style="text-align:center;font-size:28px">${esc(S.baslik)}</h2>`), .1));
+    k.appendChild(gecik(yap(`<div class="telefon buyu"><div class="ekran"><img src="${S.gorsel}"></div></div>`), .3));
+  },
+  cta() {
+    kagit(); cerceve();
+    const k = g(); k.style.justifyContent = "center"; k.style.gap = "14px"; k.style.right = "56px";
+    k.appendChild(gecik(yap(`<div class="gir" style="display:flex;flex-direction:column;gap:2px"><div class="serif" style="font-size:24px;letter-spacing:.24em;color:var(--ana)">${esc((M.ad || "").replace(/\.TR$/i, "").toLocaleUpperCase("tr"))}</div><div class="ust-etiket" style="letter-spacing:.22em">${esc(M.slogan || M.site_kisa)}</div></div>`), .05));
+    k.appendChild(gecik(yap('<div class="cizgi gir" style="width:170px">◆</div>'), .2));
+    k.appendChild(gecik(yap(`<h2 class="serif gir" style="font-size:36px;line-height:1">${esc(S.baslik)}</h2>`), .35));
+    if (S.alt) k.appendChild(gecik(yap(`<p class="alt2 gir">${esc(S.alt)}</p>`), .6));
+    k.appendChild(gecik(yap(`<div class="site buyu">${esc(M.site_kisa)}</div>`), .85));
+    if (M.kaydet_cta) k.appendChild(gecik(yap(`<div class="el gir" style="font-size:27px;margin-top:6px;color:var(--ana)">${esc(M.kaydet_cta)}</div>`), 1.15));
+  },
+};
+if (M.tema === "davetiye") {
+  document.documentElement.classList.add("tema-davetiye"); document.body.classList.add("tema-davetiye"); sahne.classList.add("td");
+  (TD[S.tip] || T[S.tip] || TD.kapak)();
+  if (S.tip !== "cta" && S.tip !== "kapak" && S.tip !== "hikaye") sahne.appendChild(yap(`<div class="imza">${esc(M.ad)}</div>`));
+} else {
+  (T[S.tip] || T.kapak)();
+  if (S.tip !== "cta" && S.tip !== "hikaye") sahne.appendChild(yap(`<div class="marka-alt">${esc(M.ad)}</div>`));
+  if (S.tip === "cta" && M.kaydet_cta) sahne.querySelector(".guvenli").appendChild(gecik(yap(`<div class="kaydet gir">${esc(M.kaydet_cta)}</div>`), 1.6));
+}
 </script>
 </body>
 </html>

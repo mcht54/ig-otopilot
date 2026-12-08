@@ -18,6 +18,7 @@ deger_onerisi:
 anahtar_kelimeler: [sapanca bungalov, güvenilir bungalov, sapanca jakuzili bungalov, sapanca kiralık bungalov, bungalov dolandırıcılığı, belgeli bungalov]
 etiketler: ["#sapanca", "#sapancabungalov", "#bungalov", "#sapancagölü", "#bungalovtatili", "#jakuzilibungalov", "#haftasonu", "#balayı", "#sakarya", "#tinyhouse"]
 cta: Belgeli bungalovlar profildeki linkte
+kaydet_cta: "Kaydedin, tatil planlayan arkadaşınıza gönderin"
 yasak_ifadeler: [garanti, en ucuz, "%100", rezervasyon yap]
 saat: {reels: "18:00", hikaye: "11:30"}
 formatlar: {guvenlik_ipucu: 3, rehber: 3, belge_sorgula: 1, isletme_davet: 1}

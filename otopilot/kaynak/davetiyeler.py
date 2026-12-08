@@ -87,9 +87,12 @@ def model_vitrin(ctx) -> dict | None:
                     "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
                     "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."],
         "sahneler": [
-            {"tur": "kart", "tip": "kapak", "sure": 2.8, "gorsel": sec[0]["gorsel"], "etiket": tur, "baslik": f"{tur} seçemeyenlere 4 model", "alt": "Sonuna kadar izleyin, favorinizi yazın"},
-            {"tur": "kart", "tip": "urun", "sure": 2.6, "gorsel": sec[1]["gorsel"], "etiket": "Model 2", "baslik": kisa_ad(sec[1]["ad"], 40)},
-            {"tur": "kart", "tip": "urun", "sure": 2.6, "gorsel": sec[2]["gorsel"], "etiket": "Model 3", "baslik": kisa_ad(sec[2]["ad"], 40)},
+            # 2026-12-10: kapaktaki model "No. 1" olarak işaretli; 2-3-4 tam adlarıyla gelir → "4 model" vaadi karşılanır
+            {"tur": "kart", "tip": "kapak", "sure": 2.8, "gorsel": sec[0]["gorsel"], "foto_not": f"No. 1 · {kisa_ad(sec[0]['ad'], 46)}",
+             "etiket": tur, "baslik": f"{tur} seçemeyenlere 4 model", "alt": "Favorinizin numarasını yoruma yazın"},
+            {"tur": "kart", "tip": "urun", "sure": 2.4, "no": 2, "gorsel": sec[1]["gorsel"], "etiket": "No. 2", "baslik": kisa_ad(sec[1]["ad"], 62)},
+            {"tur": "kart", "tip": "urun", "sure": 2.4, "no": 3, "gorsel": sec[2]["gorsel"], "etiket": "No. 3", "baslik": kisa_ad(sec[2]["ad"], 62)},
+            {"tur": "kart", "tip": "urun", "sure": 2.4, "no": 4, "gorsel": sec[3]["gorsel"], "etiket": "No. 4", "baslik": kisa_ad(sec[3]["ad"], 62)},
             {"tur": "kart", "tip": "izgara", "sure": 4.0, "zemin": sec[3]["gorsel"], "gorseller": [u["gorsel"] for u in sec],
              "yazilar": [kisa_ad(u["ad"]) for u in sec], "baslik": "Hangisi sizin tarzınız?", "alt": "Yoruma numarasını yazın"},
             {"tur": "kart", "tip": "cta", "sure": 3.2, "baslik": f"{kat['count']} {tur.lower()} modeli", "alt": "Basılı davetiyeye dijital davetiye hediye"},

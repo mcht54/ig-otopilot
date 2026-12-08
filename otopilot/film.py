@@ -27,6 +27,9 @@ def _font_b64() -> str:
 def _marka_js(marka: dict) -> dict:
     alan = ("ad", "site_kisa", "cta", "renk")
     m = {k: marka[k] for k in alan}
+    for k in ("tema", "slogan", "kaydet_cta"):  # 2026-12-10: marka teması + sonda kaydet/gönder çağrısı
+        if marka.get(k):
+            m[k] = marka[k]
     m["logo_yol"] = Path(marka["logo_yol"]).as_uri()
     m["maskot_yol"] = Path(marka["maskot_yol"]).as_uri() if marka.get("maskot_yol") else ""
     return m
