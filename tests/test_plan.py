@@ -108,7 +108,7 @@ def test_buyume_ve_panel_ozeti(durum):
 def test_hafta_plani_once_yakin_gun_ve_sinir(durum, monkeypatch):
     kurulan = []
     monkeypatch.setattr(plan.beyin, "guncel_marka", lambda kod: ortak.marka(kod))
-    monkeypatch.setattr(plan, "_kur_otomatik", lambda kod, m, t, k, gun, ek, onceki: {"gun": gun, "kod": kod})
+    monkeypatch.setattr(plan, "_kur_otomatik", lambda kod, m, t, k, gun, ek, onceki, **kw: {"gun": gun, "kod": kod})
     def tamamla(kod, m, oge, gun, t, k):
         kurulan.append((gun.isoformat(), kod))
         return {**_oge(kod, gun.isoformat()), "anahtar": f"{kod}:{gun}"}
@@ -118,3 +118,24 @@ def test_hafta_plani_once_yakin_gun_ve_sinir(durum, monkeypatch):
     obur = (ortak.simdi().date() + dt.timedelta(days=2)).isoformat()
     assert kurulan == [(yarin, "sgb"), (yarin, "davetiyeler"), (obur, "sgb")], "önce tüm markaların yarını"
     assert plan.hafta_plani(None, ["sgb", "davetiyeler"], en_cok=50) == 11  # kalan: 14 - 3
+
+
+def test_hafta_plani_yedek_gunu_yeniden_kurar(durum, monkeypatch):
+    """2026-12-10: site erişilemezken kurulan ileri tarihli 'yedek' gün, gerçek format kurulabilince değişir; kurulamazsa kalır."""
+    monkeypatch.setattr(plan.beyin, "guncel_marka", lambda kod: ortak.marka(kod))
+    yarin = (ortak.simdi().date() + dt.timedelta(days=1)).isoformat()
+    tum = {(ortak.simdi().date() + dt.timedelta(days=i)).isoformat(): {**_oge("davetiyeler", (ortak.simdi().date() + dt.timedelta(days=i)).isoformat()), "format": "model_vitrin"}
+           for i in range(1, plan.PLAN_GUN + 1)}
+    tum[yarin] = {**tum[yarin], "format": "yedek", "anahtar": "yedek:x"}
+    plan.yaz("davetiyeler", tum)
+    cagri = []
+    def kur(kod, m, t, k, gun, ek, onceki, ilk_atla=None):
+        cagri.append(ilk_atla)
+        raise RuntimeError("hiçbir format kurulamadı")
+    monkeypatch.setattr(plan, "_kur_otomatik", kur)
+    assert plan.hafta_plani(None, ["davetiyeler"]) == 0
+    assert cagri == [{"yedek"}] and plan.oku("davetiyeler")[yarin]["format"] == "yedek", "kurulamazsa eskisi kalır"
+    monkeypatch.setattr(plan, "_kur_otomatik", lambda *a, **kw: {"x": 1})
+    monkeypatch.setattr(plan, "_tamamla", lambda kod, m, oge, gun, t, k: {**_oge(kod, gun.isoformat()), "format": "model_vitrin", "anahtar": "k"})
+    assert plan.hafta_plani(None, ["davetiyeler"]) == 1
+    assert plan.oku("davetiyeler")[yarin]["format"] == "model_vitrin"

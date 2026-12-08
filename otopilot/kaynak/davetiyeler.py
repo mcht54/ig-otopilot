@@ -3,10 +3,95 @@ from __future__ import annotations
 
 import re
 
-from . import getir, iddia_temizle, sitede_var, temiz
+import datetime as _dt
+import json
+import subprocess
+from pathlib import Path
+
+import requests
+
+from ..ortak import KOK, log
+from . import getir, iddia_temizle, temiz
 
 SITE = "https://www.davetiyeler.tr"
 API = f"{SITE}/wp-json/wc/store/v1"
+
+# ---- Site erişilemezken önbellek (2026-12-10) ----
+# davetiyeler.tr (Güzel Hosting) GitHub Actions adreslerinden çoğu gün "Network is unreachable" veriyor; o günler tüm
+# formatlar düşüp yalnız yazılı "yedek" video çıkıyordu (28.11–14.12 arası 11 gün). Site okunabildiği her çalışmada katalog
+# ve seçilen ürün görselleri durum/davetiyeler-katalog'a yazılır (iş akışları durum/'u commit'ler); okunamazsa oradan kurulur.
+# Görseller "yerel:<KOK'a göre yol>" olarak saklanır; film.kart_klip çizimde dosya adresine çevirir.
+ONB = KOK / "durum" / "davetiyeler-katalog"
+_KATALOG = ONB / "katalog.json"
+_durum = {"canli": None}   # None: henüz denenmedi, True: site okunuyor, False: bu çalışmada erişilemiyor
+ERISIM_HATASI = (requests.ConnectionError, requests.Timeout)
+
+
+def _onb_oku() -> dict:
+    try:
+        return json.loads(_KATALOG.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _onb_yaz(anahtar: str, deger) -> None:
+    d = _onb_oku()
+    d[anahtar] = deger
+    d["guncelleme"] = _dt.datetime.now().isoformat(timespec="seconds")
+    ONB.mkdir(parents=True, exist_ok=True)
+    _KATALOG.write_text(json.dumps(d, ensure_ascii=False, indent=0), encoding="utf-8")
+
+
+def _canli_al(anahtar: str, fn):
+    """Önce siteden okur (başarıda önbelleğe yazar); site erişilemiyorsa önbellekteki son değeri döndürür (yoksa None)."""
+    if _durum["canli"] is not False:
+        try:
+            v = fn()
+            _durum["canli"] = True
+            _onb_yaz(anahtar, v)
+            return v
+        except ERISIM_HATASI as e:
+            _durum["canli"] = False
+            log(f"davetiyeler: siteye erişilemiyor ({type(e).__name__}); önbellekten kuruluyor")
+    return _onb_oku().get(anahtar)
+
+
+def site_erisilebilir() -> bool:
+    return _durum["canli"] is not False
+
+
+def _yerel_yol(urun_id) -> Path:
+    return ONB / "img" / f"{urun_id}.jpg"
+
+
+def gorsel_hazirla(u: dict) -> str | None:
+    """Ürün görselini önbelleğe alır (900 px JPEG) ve 'yerel:' adresini döndürür; alınamıyorsa None."""
+    yol = _yerel_yol(u["id"])
+    if not yol.exists() and site_erisilebilir():
+        try:
+            veri = getir(u["gorsel"], timeout=(8, 30)).content
+            yol.parent.mkdir(parents=True, exist_ok=True)
+            ham = yol.with_suffix(".ham")
+            ham.write_bytes(veri)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ham), "-vf", "scale='min(900,iw)':-2", "-q:v", "4", str(yol)], check=True)
+            ham.unlink(missing_ok=True)
+        except ERISIM_HATASI:
+            _durum["canli"] = False
+        except Exception as e:  # noqa: BLE001 — bozuk görsel: bu ürün atlanır
+            log(f"davetiyeler: görsel alınamadı {u['id']}: {type(e).__name__}")
+    return f"yerel:{yol.relative_to(KOK).as_posix()}" if yol.exists() else None
+
+
+def gorselli(urunler_: list[dict], adet: int) -> list[dict]:
+    """Görseli hazır (önbellekte ya da indirilebilen) ilk `adet` ürünü, gorsel alanı yerel adresle döndürür."""
+    sec = []
+    for u in urunler_:
+        g = gorsel_hazirla(u)
+        if g:
+            sec.append({**u, "gorsel": g})
+        if len(sec) == adet:
+            break
+    return sec
 
 # Ay → öne çıkacak kategoriler (sezon mantığı: kış nişan/nikah planı, bahar-yaz düğün/kına, yaz sünnet)
 SEZON = {
@@ -34,11 +119,30 @@ KATEGORI_AD = {
 
 
 def kategoriler() -> dict[str, dict]:
-    return {c["slug"]: c for c in getir(f"{API}/products/categories", params={"per_page": 100}).json()}
+    def canli():
+        return {c["slug"]: {"id": c["id"], "name": c["name"], "count": c["count"], "slug": c["slug"]}
+                for c in getir(f"{API}/products/categories", params={"per_page": 100}, timeout=(8, 30)).json()}
+    v = _canli_al("kategoriler", canli)
+    if not v:
+        raise RuntimeError("davetiyeler: kategoriler okunamadı ve önbellek boş")
+    return v
 
 
 def urunler(kategori_id: int, adet: int = 40, sayfa: int = 1) -> list[dict]:
-    veri = getir(f"{API}/products", params={"category": kategori_id, "per_page": adet, "page": sayfa, "orderby": "date"}).json()
+    v = _canli_al(f"urunler:{kategori_id}:{adet}:{sayfa}", lambda: _urunler_canli(kategori_id, adet, sayfa))
+    if v is None:  # önbellekte bu sayfa yoksa aynı kategorinin önbellekteki tüm ürünleri
+        gorulen, v = set(), []
+        for k, liste in _onb_oku().items():
+            if k.startswith(f"urunler:{kategori_id}:"):
+                for u in liste:
+                    if u["id"] not in gorulen:
+                        gorulen.add(u["id"])
+                        v.append(u)
+    return v
+
+
+def _urunler_canli(kategori_id: int, adet: int, sayfa: int) -> list[dict]:
+    veri = getir(f"{API}/products", params={"category": kategori_id, "per_page": adet, "page": sayfa, "orderby": "date"}, timeout=(8, 30)).json()
     sonuc = []
     for p in veri:
         if not p.get("images"):
@@ -74,7 +178,7 @@ def model_vitrin(ctx) -> dict | None:
     havuz = urunler(kat["id"], 60, sayfa=ctx["rnd"].randint(1, max(1, min(5, kat["count"] // 60))))
     havuz = [u for u in havuz if f"urun:{u['id']}" not in ctx["kullanilan"]] or havuz
     ctx["rnd"].shuffle(havuz)
-    sec = havuz[:4]
+    sec = gorselli(havuz, 4)
     if len(sec) < 4:
         return None
     tur = KATEGORI_AD.get(slug, kat["name"])
@@ -108,6 +212,9 @@ def dijital_modeller() -> list[dict]:
 
 
 def dijital_davetiye(ctx) -> dict | None:
+    kategoriler()  # erişim yoklaması (önbelleği de tazeler)
+    if not site_erisilebilir():
+        return None  # bu format canlı davetiye sayfasını kaydeder; site erişilemezken kurulmaz
     modeller = dijital_modeller()
     kalan = [m for m in modeller if f"dijital:{m['slug']}" not in ctx["kullanilan"]] or modeller
     if not kalan:
@@ -143,9 +250,11 @@ def siparis_nasil(ctx) -> dict | None:
     kats = kategoriler()
     slug, kat = _kategori_sec(ctx)
     havuz = urunler(kat["id"], 30)
-    if not havuz:
+    ctx["rnd"].shuffle(havuz)
+    sec = gorselli(havuz, 1)
+    if not sec:
         return None
-    u = ctx["rnd"].choice(havuz)
+    u = sec[0]
     hafta = ctx["simdi"].isocalendar().week
     return {
         "anahtar": f"siparis:{hafta}",
@@ -157,7 +266,7 @@ def siparis_nasil(ctx) -> dict | None:
                     f"Örnek model: {u['ad']}"],
         "sahneler": [
             {"tur": "kart", "tip": "kapak", "sure": 2.8, "gorsel": u["gorsel"], "etiket": "Sipariş rehberi", "baslik": "Davetiye siparişi 3 adımda", "alt": "Kaç adet lazım? Videonun sonunda"},
-            {"tur": "sayfa", "url": u["url"], "sure": 6.0, "once_tikla": ["Kabul", "Tamam"], "kaydir": True, "kaydir_px": 650, "ust_yazi": "1. Modeli seçin, adedi belirleyin"},
+            {"tur": "kart", "tip": "urun", "sure": 3.0, "no": 1, "gorsel": u["gorsel"], "etiket": "1. adım", "baslik": "Modeli seçin, adedi belirleyin"},
             {"tur": "kart", "tip": "liste", "sure": 5.4, "gorsel": u["gorsel"], "etiket": "Adım adım", "baslik": "Sonrası çok kolay",
              "maddeler": ["İsim, tarih, saat ve mekânı yazın", "Teklifinizi alın", "Yazım kontrolü WhatsApp'tan, sonra baskı"]},
             {"tur": "kart", "tip": "rakam", "sure": 3.6, "gorsel": u["gorsel"], "etiket": "İpucu", "rakam": "+%10", "baslik": "Hane sayısına yedek ekleyin", "alt": "Son dakika davetlileri unutulmasın"},
@@ -168,8 +277,12 @@ def siparis_nasil(ctx) -> dict | None:
 
 
 def hediye_suruyor() -> bool:
-    """'Basılı davetiyeye ₺650 dijital davetiye hediye' kampanyası anasayfada hâlâ yazıyor mu?"""
-    return sitede_var(f"{SITE}/", r"650") and sitede_var(f"{SITE}/", r"hediye")
+    """'Basılı davetiyeye ₺650 dijital davetiye hediye' kampanyası anasayfada hâlâ yazıyor mu? Site erişilemezse son
+    okunan değer (önbellek) kullanılır; hiç okunmadıysa False (doğrulanamayan iddia videoya girmez)."""
+    def canli():
+        t = temiz(getir(f"{SITE}/", timeout=(8, 30)).text)
+        return bool(re.search(r"650", t) and re.search(r"hediye", t, re.I))
+    return bool(_canli_al("hediye", canli))
 
 
 def kampanya(ctx) -> dict | None:
@@ -182,7 +295,7 @@ def kampanya(ctx) -> dict | None:
     havuz = urunler(kat["id"], 30)
     havuz = [u for u in havuz if f"urun:{u['id']}" not in ctx["kullanilan"]] or havuz
     ctx["rnd"].shuffle(havuz)
-    sec = havuz[:4]
+    sec = gorselli(havuz, 4)
     if len(sec) < 3:
         return None
     hafta = ctx["simdi"].isocalendar().week

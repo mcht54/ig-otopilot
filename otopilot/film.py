@@ -37,7 +37,8 @@ def _marka_js(marka: dict) -> dict:
 
 def kart_klip(tarayici, sahne: dict, marka: dict, cikti: Path) -> Path:
     sablon = (SABLON / "kart.html").read_text(encoding="utf-8")
-    enjekte = f"<script>window.SAHNE={json.dumps(sahne, ensure_ascii=False)};window.MARKA={json.dumps(_marka_js(marka), ensure_ascii=False)};</script>"
+    sahne_js = json.dumps(sahne, ensure_ascii=False).replace('"yerel:', '"' + KOK.as_uri() + '/')  # önbellekteki yerel görseller
+    enjekte = f"<script>window.SAHNE={sahne_js};window.MARKA={json.dumps(_marka_js(marka), ensure_ascii=False)};</script>"
     html = sablon.replace('<div id="kok"></div>', '<div id="kok"></div>' + enjekte)
     gecici = SABLON / f".sahne-{cikti.stem}.html"  # göreli font yolu için şablon klasöründe
     gecici.write_text(html, encoding="utf-8")

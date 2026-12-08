@@ -139,8 +139,9 @@ def _paketle(klasor: Path, cikti: Path) -> Path:
 
 # ---------------- içerik kurma ----------------
 
-def _kur_otomatik(kod: str, m: dict, tarayici, klasor: Path, gun: dt.date, ek: set[str], onceki: str | None) -> dict:
-    atla: set[str] = set()
+def _kur_otomatik(kod: str, m: dict, tarayici, klasor: Path, gun: dt.date, ek: set[str], onceki: str | None,
+                  ilk_atla: set[str] | None = None) -> dict:
+    atla: set[str] = set(ilk_atla or ())
     for _ in range(len(m["formatlar"]) + 2):
         s = beyin.planla(kod, m, tarayici, klasor, atla=atla, gun=gun, ek_kullanilan=ek, onceki_format=onceki)
         s, aciklama, kaynak = beyin.parlat(s, m, kod, random.Random(s["tohum"]))
@@ -256,7 +257,11 @@ def hafta_plani(tarayici, kodlar: list[str] | None = None, en_cok: int | None = 
         gun = bugun + dt.timedelta(days=i)
         for kod in kodlar:
             p = planlar[kod]
-            if gun.isoformat() in p:
+            mevcut = p.get(gun.isoformat())
+            # 2026-12-10: ileri tarihli "yedek" (yalnız yazılı) gün, gerçek format kurulabiliyorsa yeniden kurulur
+            # (site erişilemediği gün kurulmuştu; önbellek/erişim düzelince ürünlü içerikle değişir, olmazsa eskisi kalır).
+            yeniden = bool(mevcut) and (mevcut.get("format") or (mevcut.get("senaryo") or {}).get("format")) == beyin.YEDEK
+            if mevcut and not yeniden:
                 continue
             if yeni >= sinir:
                 return yeni
@@ -265,11 +270,12 @@ def hafta_plani(tarayici, kodlar: list[str] | None = None, en_cok: int | None = 
             onceki = (p.get((gun - dt.timedelta(days=1)).isoformat()) or {}).get("format")
             try:
                 k = _klasor(kod, gun)
-                p[gun.isoformat()] = _tamamla(kod, m, _kur_otomatik(kod, m, tarayici, k, gun, ek, onceki), gun, tarayici, k)
+                p[gun.isoformat()] = _tamamla(kod, m, _kur_otomatik(kod, m, tarayici, k, gun, ek, onceki,
+                                                                 ilk_atla={beyin.YEDEK} if yeniden else None), gun, tarayici, k)
                 yeni += 1
                 log(f"plan: {kod} {gun} → {p[gun.isoformat()]['format']}: {p[gun.isoformat()]['konu']}")
             except Exception as e:
-                log(f"plan: {kod} {gun} kurulamadı: {e}")
+                log(f"plan: {kod} {gun} {'yedek yenilenemedi, eskisi kalıyor' if yeniden else 'kurulamadı'}: {e}")
             yaz(kod, p)
     return yeni
 

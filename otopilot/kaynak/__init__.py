@@ -16,8 +16,8 @@ _oturum = requests.Session()
 _oturum.headers.update({"User-Agent": UA, "Accept-Language": "tr-TR,tr;q=0.9"})
 
 
-def getir(url: str, **kw) -> requests.Response:
-    r = _oturum.get(url, timeout=30, **kw)
+def getir(url: str, timeout=30, **kw) -> requests.Response:
+    r = _oturum.get(url, timeout=timeout, **kw)
     r.raise_for_status()
     return r
 
