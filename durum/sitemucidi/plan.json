@@ -411,20 +411,21 @@
   },
   "aciklama": "Müşteri numaranızı kopyalamakla uğraşmasın\nTek dokunuşla WhatsApp'tan size yazsın\n\nWhatsApp butonu 3 adımda\n✔️ Temanızı seçin\n✔️ Özellikler sekmesinden açın\n✔️ Önizlemede hemen görün\n\nWeb sitesi özellikleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #yapayzeka #dijitalpazarlama #googledaçıkmak",
   "anlatim": [
-   "Müşteri sitenizde numaranızı kopyalayıp rehbere kaydetmekle uğraşmasın.",
-   "WhatsApp butonuyla tek dokunuşta size yazabilir.",
-   "Temanızı seçin, özellikler sekmesinden butonu açın, önizlemede hemen görün.",
-   "Site oluşturmak ücretsiz; profildeki linkten yedi gün deneyin."
+   "İnsanlar telefonda numara kopyalayıp kaydetmekten nefret ediyor.",
+   "Duyu temasıyla hazırladığınız sitede WhatsApp butonunu tek tıkla açabilirsiniz.",
+   "Sihirbazdaki özellikler sekmesinden butonu açın, önizlemede sabit duran düğmeyi hemen görün.",
+   "Bu çözümü dükkân sahibi arkadaşınıza gönderin, profildeki linkten yedi gün ücretsiz deneyin."
   ],
-  "anlatim_kaynagi": "claude",
+  "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-sitemucidi.jpg?v=000f78b6",
   "olusturma": "2026-12-04T04:07:54+03:00",
-  "ses": "ac50fe8ef2",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "ebafda28ec"
  },
  "2026-12-12": {
   "id": "2026-12-12-sitemucidi",

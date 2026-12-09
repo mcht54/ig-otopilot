@@ -292,20 +292,21 @@
   },
   "aciklama": "Sahte ilanlar arasında nasıl seçilirsiniz?\nBelgeniz ilanda görünür olsun\n\nMisafiri ikna eden 3 işaret\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #sakarya #balayı #jakuzilibungalov",
   "anlatim": [
-   "Sapanca'da Bakanlık belgeli üç yüz yetmiş dört tesis var; peki misafir sizinkini nasıl ayırt edecek?",
-   "Sahte ilanların arasında belgeniz görünmüyorsa fark edilmeniz zorlaşır.",
-   "Doğrulanmış belge, doğrulanmış numara ve komisyonsuz doğrudan iletişim: misafirin güvendiği üç işaret bu.",
-   "Tesisinizi ücretsiz ekleyin, başvuru profildeki linkte."
+   "\"Fotoğraflarınızı sahte bir hesapta gördüm, bu sayfa gerçekten sizin mi?\"",
+   "Tesisinize gelen bu endişeli sorulara son vermek ve sahte ilanlardan ayrışmak elinizde.",
+   "Bakanlık belgenizi doğrulayarak misafirlerin size komisyonsuz doğrudan ulaşmasını sağlayın.",
+   "Yorumlara 'bilgi' yazın, tesisinizi ücretsiz eklemek için profildeki linke tıklayın."
   ],
-  "anlatim_kaynagi": "claude",
+  "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-sgb.jpg?v=8e75f16b",
   "olusturma": "2026-12-04T04:07:38+03:00",
-  "ses": "ae512803cc",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "06f2f88eed"
  },
  "2026-12-12": {
   "id": "2026-12-12-sgb",
@@ -406,10 +407,10 @@
   },
   "aciklama": "Sapanca bungalov işletmesi için kaçırmayın: İlk katılanlar ücretsiz listeleniyor. Komisyon yok, misafir sizi doğrudan arar. Başvuru formu 5 dakika sürüyor. Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr #sapanca #sapancabungalov #bungalovişletmesi",
   "anlatim": [
-   "Bungalovunuz için aracı sitelere komisyon ödemekten yorulmadınız mı?",
-   "Artık misafir telefon ve WhatsApp ile doğrudan size ulaşıyor, aracı olmadan anlaşıyorsunuz.",
-   "Bakanlık belgenizle beş dakikada form doldurarak kurucu tesisler arasına katılabilirsiniz.",
-   "Tesisinizi ücretsiz ekleyin, başvuru profildeki linkte."
+   "Belgeli tesisiniz komisyonsuz olarak doğrudan misafire ulaşıyor.",
+   "Misafir doğrudan sizi arar, panelinizden günlük tıklamaları takip edersiniz.",
+   "Beş dakikalık başvuruyla kurucu tesisler arasına ücretsiz katılabilirsiniz.",
+   "Bungalov sahibi dostunuza gönderin, tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -418,8 +419,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-12-sgb.jpg?v=83a35fd2",
   "olusturma": "2026-12-05T04:12:26+03:00",
-  "ses": "e86872c143",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "8071f4e237"
  },
  "2026-12-13": {
   "id": "2026-12-13-sgb",

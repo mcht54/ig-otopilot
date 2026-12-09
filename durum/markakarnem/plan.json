@@ -316,7 +316,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-markakarnem.jpg?v=3cf033da",
   "olusturma": "2026-12-04T04:07:20+03:00",
   "ses": "71ecfc6f7d",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true
  },
  "2026-12-12": {
   "id": "2026-12-12-markakarnem",
@@ -423,10 +424,10 @@
   },
   "aciklama": "Web sitesi seo analizi için 20 dakika ayırıp temel eksikleri bulun.\n\nSitenizin Google dizinindeki yerini, mobil uyumunu ve açılış hızını ücretsiz araçlarla inceleyebilirsiniz.\nÖzellikle büyük görseller ve eksik sayfa başlıkları ziyaretçi kaybettirir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #webanalizi #yerelseo #küçükişletme #dijitalpazarlama",
   "anlatim": [
-   "Web sitenizin aramalarda çıkmamasının sebebi genellikle yirmi dakikada çözeceğiniz beş basit ayrıntıdır.",
-   "Google'da site araması yapıp dizine bakın, başlıkları inceleyin ve telefonunuzdan açılma hızını test edin.",
-   "Menüdeki tüm bağlantıları tıklayıp harita ve iletişim bilgilerinizin eksiksiz çalıştığından emin olun.",
-   "Ücretsiz karnenizi profildeki linkten çıkarın."
+   "İnternet sitenizin Google'da çıkmama sebebi çoğu zaman gözden kaçan küçücük teknik hatalardır.",
+   "Arama sonuçlarındaki başlıklarınızı kontrol edin ve mobil sitedeki butonların çalıştığından emin olun.",
+   "Hız testinde görsellerinizi inceleyin ve bozuk bağlantı kalmadığını iletişim sayfasından teyit edin.",
+   "Sektörünüzü yoruma yazın, profilimizdeki linkten elli iki kontrollü ücretsiz analiz raporunuzu hemen çıkarın."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -435,8 +436,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-12-markakarnem.jpg?v=b5fd5b21",
   "olusturma": "2026-12-05T04:10:38+03:00",
-  "ses": "09dd22a386",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "d559cd3186"
  },
  "2026-12-13": {
   "id": "2026-12-13-markakarnem",
