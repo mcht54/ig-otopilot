@@ -1,13 +1,4 @@
 {
- "dolu": {
-  "gemini-3.6-flash|76c082ce": "gunluk 2026-12-09T04:39:08Z",
-  "gemini-3.7-flash|76c082ce": "gunluk 2026-12-08T19:13:50Z",
-  "gemini-3.7-flash|d7b82828": "gunluk 2026-12-09T01:04:17Z",
-  "gemini-3.7-flash|d971d560": "gunluk 2026-12-09T01:05:30Z",
-  "gemini-3.8-flash-tts|76c082ce": "gunluk 2026-12-09T01:07:26Z",
-  "gemini-3.8-flash|76c082ce": "gunluk 2026-12-08T19:21:32Z",
-  "gemini-3.8-flash|d7b82828": "gunluk 2026-12-08T22:15:12Z",
-  "gemini-3.8-flash|d971d560": "gunluk 2026-12-09T01:04:16Z"
- },
- "gun": "2026-12-08"
+ "dolu": {},
+ "gun": "2026-12-09"
 }
