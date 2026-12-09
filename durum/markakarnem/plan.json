@@ -209,7 +209,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-markakarnem.jpg?v=4f7ebd14",
   "olusturma": "2026-12-03T04:11:56+03:00",
   "ses": "95475e47be",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true
  },
  "2026-12-11": {
   "id": "2026-12-11-markakarnem",

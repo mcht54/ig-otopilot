@@ -312,20 +312,21 @@
   },
   "aciklama": "Telefon başında randevu yazmaktan kurtulun\nMüşteri saatini sitenizden kendisi seçsin\n\nOnline randevu 3 adımda\n✔️ Temanızı seçin\n✔️ Özellikler sekmesinden açın\n✔️ Önizlemede hemen görün\n\nWeb sitesi özellikleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #yapayzeka #dijitalpazarlama #esnaf",
   "anlatim": [
-   "Gün boyu telefonla randevu yazmak yerine müşteri saatini sitenizden kendisi seçsin.",
-   "Site Mucidi'nde online randevu tek tıkla açılıyor.",
-   "Temanızı seçin, özellikler sekmesinden randevuyu açın, önizlemede hemen görün.",
-   "Site oluşturmak ücretsiz; profildeki linkten yedi gün deneyin."
+   "Bakalım randevu butonunu nereden açtığımı görebilecek misiniz?",
+   "Sihirbazda tek tıkla online randevuyu açıyorsunuz, tüm süreç kolayca aktifleşiyor.",
+   "Müşteriniz hizmet gününü ve saatini seçiyor, randevu talebi anında e-postanıza düşüyor.",
+   "Telefon başında randevu yazmaktan kurtulmak için kaydedin, profildeki linkten ücretsiz deneyin."
   ],
-  "anlatim_kaynagi": "claude",
+  "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-sitemucidi.jpg?v=00bfada3",
   "olusturma": "2026-12-03T04:12:21+03:00",
-  "ses": "b1e65dd1ad",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "80259d11dc"
  },
  "2026-12-11": {
   "id": "2026-12-11-sitemucidi",
@@ -858,5 +859,213 @@
   "olusturma": "2026-12-08T04:23:55+03:00",
   "ses": "787af3e7bc",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-16": {
+  "id": "2026-12-16-sitemucidi",
+  "gun": "2026-12-16",
+  "kod": "sitemucidi",
+  "format": "sektor_demo",
+  "konu": "Reklam ajansı için Reklamcı teması ile 3 dakikada site",
+  "anahtar": "tema:reklamci",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "tema:reklamci",
+   "konu": "Reklam ajansı için Reklamcı teması ile 3 dakikada site",
+   "anahtar_kelime": "reklam ajansı web sitesi",
+   "olgular": [
+    "Tema: Reklamcı — Reklam ajansları için pastel, altıgen fotoğraflı tasarım",
+    "Uygun sektörler: Reklam ajansı, Web tasarım, Matbaa ve tabela",
+    "Tema açıklaması: Profesyonel tasarım. Hap menü ve lacivert düğme, üç renkli dev başlık ve altıgen fotoğraf, soluk dev yazı bandı, pastel kartlar, uzmanlık çubukları, eğik lacivert referans şeridi, renkli sipariş adımları, degrade fiyat kutuları ve açık altbilgi.",
+    "Öne çıkanlar: Hap menü ve lacivert düğme, üç renkli dev başlık ve altıgen fotoğraf, soluk dev yazı bandı, pastel kartlar, uzmanlık çubukları, eğik lacivert referans şeridi, renkli sipariş adımları, degrade fiyat kutuları ve açık altbilgi.; Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar; Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu; Koyu teknoloji teması",
+    "Videoda örnek işletme adı: Usta Oto Servis (gerçek işletme değil)",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-reklamci.png",
+     "etiket": "Reklamcı Teması",
+     "baslik": "Reklam ajansı siteniz 3 dakikada biter mi?",
+     "alt": "Kod yazmadan, üç adımda tasarımınızı yayına hazırlayın."
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/olustur?tema=reklamci",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "bekle": 0.8,
+     "ust_yazi": "1. Reklamcı temasını seçin",
+     "sure": 5.95,
+     "eylemler": [
+      {
+       "t": 1.1,
+       "tikla": "Bilgiler"
+      },
+      {
+       "t": 1.2,
+       "ust_yazi": "2. İşletmenizin adını yazın"
+      },
+      {
+       "t": 1.6,
+       "odak": "İşletme adı"
+      },
+      {
+       "t": 1.62,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 1.7000000000000002,
+       "tus": "U"
+      },
+      {
+       "t": 1.7700000000000002,
+       "tus": "s"
+      },
+      {
+       "t": 1.8400000000000003,
+       "tus": "t"
+      },
+      {
+       "t": 1.9100000000000001,
+       "tus": "a"
+      },
+      {
+       "t": 1.9800000000000002,
+       "tus": " "
+      },
+      {
+       "t": 2.0500000000000003,
+       "tus": "O"
+      },
+      {
+       "t": 2.12,
+       "tus": "t"
+      },
+      {
+       "t": 2.1900000000000004,
+       "tus": "o"
+      },
+      {
+       "t": 2.2600000000000002,
+       "tus": " "
+      },
+      {
+       "t": 2.33,
+       "tus": "S"
+      },
+      {
+       "t": 2.4000000000000004,
+       "tus": "e"
+      },
+      {
+       "t": 2.47,
+       "tus": "r"
+      },
+      {
+       "t": 2.54,
+       "tus": "v"
+      },
+      {
+       "t": 2.6100000000000003,
+       "tus": "i"
+      },
+      {
+       "t": 2.68,
+       "tus": "s"
+      },
+      {
+       "t": 3.25,
+       "tikla": "Önizleme"
+      },
+      {
+       "t": 3.35,
+       "ust_yazi": "3. Sitenizi anında önizleyin"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "html_yol": "{{KLASOR}}/onizleme-reklamci.html",
+     "kaydir": true,
+     "sure": 7.5,
+     "kaydir_px": 3200,
+     "ust_yazi": "Altıgen fotoğraflı modern önizleme"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 4.6,
+     "gorsel": "file://{{KLASOR}}/kapak-reklamci.png",
+     "etiket": "Hazır Özellikler",
+     "baslik": "Tasarımda neler hazır geliyor?",
+     "maddeler": [
+      "Altıgen fotoğraf alanı ve pastel kartlar",
+      "Sayfalar arası animasyon ve sayaçlar",
+      "Kapak slaytı ve kaydırma ilerleme çubuğu"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sitenizi hemen ücretsiz oluşturun",
+     "alt": "Tasarlayın, 7 gün boyunca deneyip inceleyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-reklamci.png",
+    "etiket": "Tasarım Rehberi",
+    "baslik": "Ajansınız için site kurmak bu kadar kolay mı?",
+    "alt": "3 dakikada hazırlanan temayı görmek için dokunun."
+   },
+   "format": "sektor_demo",
+   "tam_maddeler": [
+    "Hap menü ve lacivert düğme, üç renkli dev başlık ve altıgen fotoğraf, soluk dev yazı bandı, pastel kartlar, uzmanlık çubukları, eğik lacivert referans şeridi, renkli sipariş adımları, degrade fiyat kutuları ve açık altbilgi.",
+    "Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar",
+    "Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu"
+   ],
+   "tohum": "sitemucidi:2026-12-16",
+   "denenen_formatlar": [
+    "sektor_demo",
+    "ozellik",
+    "tema_paket",
+    "yz_arama"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca son ölçümlerde en çok izlenen soru formatına tam uygun. 13. kural gereği son sahnedeki eylem çağrısı somut bir 'kaydet/gönder' aksiyonuyla güçlendirildi, olgulara ve karakter sınırlarına eksiksiz uyuldu."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Reklam ajansı web sitesi kurmak gerçekten 3 dakika sürer mi?\n\nMüşteri işlerinden kendi vitrininize vakit kalmıyorsa hazır çözümler var.\nAltıgen fotoğraflar, sayaçlar ve sayfa animasyonları hazır olarak sunulur.\nKodlama gerekmeden sitenizi hemen oluşturup inceleyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nİş ortağınıza gönderin, 7 gün boyunca ücretsiz deneyin.\n\n#websitesi #küçükişletme #hazırsite #dijitalpazarlama",
+  "anlatim": [
+   "Ajansların kendi web sitesi hep sona kalır.",
+   "Reklamcı temasını seçip işletme adınızı girin, siteniz anında hazırlansın.",
+   "Altıgen fotoğraflı ve pastel kartlı bu modern vitrin doğrudan açılır.",
+   "Sayfalar arası animasyonlar ve kaydırma çubuğu tek tıkla hazır geliyor.",
+   "Sektörünüzü yoruma yazın, profildeki linkten yedi gün ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-16-sitemucidi.jpg?v=7c9dbb44",
+  "olusturma": "2026-12-09T04:05:29+03:00"
  }
 }

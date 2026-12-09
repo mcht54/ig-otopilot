@@ -188,20 +188,21 @@
   },
   "aciklama": "Fotoğraflarınızla sahte hesap açılmış olabilir\nZararı misafir de siz de görürsünüz\n\nDoğrulanmış tesis olun\n✔️ Belgeniz Bakanlık kaydıyla eşleştirilir\n✔️ Sahiplik telefonla teyit edilir\n✔️ Doğrulanmış numaranız başka hesapta kullanılamaz\n\nSapanca bungalov işletmesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #jakuzilibungalov #balayı #sapancagölü",
   "anlatim": [
-   "Bungalovunuzun fotoğraflarıyla açılan sahte bir hesap, sizin adınıza misafirden kapora isteyebilir.",
-   "Doğrulanmış tesis olduğunuzda belgeniz Bakanlık kaydıyla eşleşir, sahipliğiniz telefonla teyit edilir.",
-   "Doğrulanan numaranız başka bir hesapta kullanılamaz; misafir gerçek tesise ulaşır.",
-   "Tesisinizi ücretsiz ekleyin, başvuru profildeki linkte."
+   "Gerçek fotoğraflarınızla açılan sahte hesaplar yüzünden emekleriniz ve müşterileriniz günden güne çalınıyor.",
+   "Bakanlık belgeniz doğrulanıp numaranız teyit edildiğinde başka hiçbir hesap bilgilerinizi kullanamaz.",
+   "Bu sıkı kontrol sayesinde hem itibarınızı hem de misafirlerinizi sahte ilanlara karşı korursunuz.",
+   "Sahte hesap uyarısını hatırlamak için kaydedin, tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
   ],
-  "anlatim_kaynagi": "claude",
+  "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: sahte_ilan_isletme formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-sgb.jpg?v=362587c8",
   "olusturma": "2026-12-03T04:12:08+03:00",
-  "ses": "75534e0d6d",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "d61620e012"
  },
  "2026-12-11": {
   "id": "2026-12-11-sgb",

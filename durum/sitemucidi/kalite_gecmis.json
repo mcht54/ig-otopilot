@@ -34,5 +34,14 @@
    "cta 9.5"
   ],
   "not": "Taslak soru kalıbıyla başlayan kancası ve kuaför örneğiyle oldukça güçlü. Yapay zekâ asistanlarının bilgiyi nereden topladığını somut şekilde açıklayarak esnafa değer sunuyor ve verilen olgulara tam uyuyor."
+ },
+ {
+  "zaman": "2026-12-09T04:04+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca son ölçümlerde en çok izlenen soru formatına tam uygun. 13. kural gereği son sahnedeki eylem çağrısı somut bir 'kaydet/gönder' aksiyonuyla güçlendirildi, olgulara ve karakter sınırlarına eksiksiz uyuldu."
  }
 ]

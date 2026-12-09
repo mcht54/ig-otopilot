@@ -203,10 +203,10 @@
   },
   "aciklama": "Kampanyalı davetiye ile iki ihtiyacı tek siparişte çözün.\n\nBasılı davetiye siparişinizde ₺650+KDV değerindeki dijital davetiye hediye.\nKodunuz sipariş onayınızla birlikte doğrudan e-postanıza gelir.\nKategorideki 19 farklı model arasından tarzınıza uyanı hemen seçin.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nDüğün hazırlığındaki arkadaşınıza gönderin ve kaydetmeyi unutmayın. 🤍\n\n#kampanyalıdavetiye #düğündavetiyesi #dijitaldavetiye #gelinadayı #davetiyemodelleri",
   "anlatim": [
-   "Dijital davetiyeye ayrıca bütçe ayırmayın; basılı siparişinizle altı yüz elli lira artı KDV değerinde hediye geliyor.",
-   "Oval kesimli ve dikdörtgen zarflı on dokuz farklı kampanyalı modeli hemen inceleyin.",
-   "Sipariş onayında hediye kodunuz e-postanıza gelsin, dijital davetiyenizi kolayca oluşturun.",
-   "Tüm modeller profildeki linkte; kaydedin ve hazırlık yapan arkadaşınıza gönderin."
+   "“İki ayrı davetiyeye bütçemiz hiç yetmez!”",
+   "Kampanyalı kategorideki on dokuz oval kesim modelden birini seçebilirsiniz.",
+   "Sipariş onayında e-postanıza gelen kodla altı yüz elli lira değerindeki dijital davetiyeniz hediye!",
+   "Düğün hazırlığındaki arkadaşınıza gönderin ve kaydedin, tüm modeller profildeki linkte!"
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -215,8 +215,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-davetiyeler.jpg?v=26467316",
   "olusturma": "2026-12-09T01:06:04+03:00",
-  "ses": "179b850869",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "907ca5bc47"
  },
  "2026-12-11": {
   "id": "2026-12-11-davetiyeler",
@@ -348,12 +349,12 @@
   },
   "aciklama": "Nişan davetiyesi modelleri arasından tarzınıza uygun olanı seçin.\n\nMühürlü zarflardan yaldızlı kartlara kadar 777 farklı seçenek Davetiyeler.TR'de sizi bekliyor.\n100 ile 1000 adet arası siparişlerde baskı öncesi taslak WhatsApp'tan onayınıza sunulur.\nÜstelik basılı davetiye alımında dijital davetiye hediye.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n#nişandavetiyesi #davetiyemodelleri #gelinadayı #düğünhazırlığı",
   "anlatim": [
-   "Mühürlü yeşil mi yoksa siyah gümüş mü?",
-   "İlk seçenekte altın yaldız yeşil kapak ve mühürle birleşiyor.",
-   "İkinci model beyaz kapaklı zarfıyla zamansız bir zarafet sunuyor.",
-   "Üçüncüde kare siyah zarf gümüş yaldız detayıyla dikkat çekiyor.",
-   "Beğendiğiniz modeli kaydetmeyi ve nişanlınıza göndermeyi unutmayın.",
-   "Basılı davetiyeye dijital davetiye hediye, tüm modeller profildeki linkte."
+   "Çiftler en çok zarf renginde kararsız kalıyor.",
+   "Doğal bir konsept için mühürlü yeşil zarf.",
+   "Klasik bir şıklık için mühürlü beyaz zarf.",
+   "Modern bir tarz için siyah gümüş yaldız.",
+   "Kararsız kalmamak için bu videoyu nişanlınıza gönderin.",
+   "Renginizi seçip kaydedin; yedi yüz yetmiş yedi nişan modeli ve hediye dijital davetiye profildeki linkte."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -362,8 +363,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-davetiyeler.jpg?v=c7f1687c",
   "olusturma": "2026-12-09T01:11:42+03:00",
-  "ses": "ab48205eb8",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "1b17c4217d"
  },
  "2026-12-12": {
   "id": "2026-12-12-davetiyeler",
