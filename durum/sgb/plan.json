@@ -522,10 +522,10 @@
   },
   "aciklama": "Sapanca bungalov işletmesi için komisyonsuz doğrudan misafir dönemi.\n\nBakanlık belgeniz Bakanlık kaydıyla doğrulanır, ilanınız güvenle yayınlanır.\nAracı olmadan misafir doğrudan telefon ve WhatsApp ile size ulaşır.\nKurucu tesisler ilk dönemde ücretsiz olarak platformda yerini alır.\n\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapancabungalov #sapanca #bungalovtatili #sakarya",
   "anlatim": [
-   "Misafirin her aramasında aracıya komisyon ödemekten yorulmadınız mı?",
-   "Telefon ve WhatsApp ile doğrudan misafirle görüşün, aracı olmadan gelirinizi koruyun.",
-   "Bakanlık belgenizle beş dakikada başvurun, kurucu tesis olarak ücretsiz yerinizi alın.",
-   "Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
+   "Bakanlık belgesi olan işletmeler bile aracı siteler yüzünden müşterisine komisyonsuz ulaşamıyor.",
+   "Sistemimizde aracı veya komisyon yok; misafirler telefon ya da WhatsApp ile doğrudan sizi arar.",
+   "Belgenizi kontrol edip onaylıyoruz; böylece numaranız sahte ilanlara karşı da korunuyor.",
+   "İleride kolayca başvurmak için bu videoyu kaydedin, tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -534,8 +534,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-13-sgb.jpg?v=b43d0df8",
   "olusturma": "2026-12-06T01:44:39+03:00",
-  "ses": "7a9676cf2e",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "6a50785d15"
  },
  "2026-12-14": {
   "id": "2026-12-14-sgb",

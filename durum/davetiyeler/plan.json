@@ -645,12 +645,12 @@
   },
   "aciklama": "Yeni sezon davetiye modelleri arasından tarzınızı seçin. ✨\n\nGold yaldız detayları ve modern şeffaf tasarımlar yeni sezon koleksiyonunda bir arada.\nBaskı öncesi WhatsApp taslak onayıyla hazırlanan basılı davetiyenizin yanında ₺650+KDV değerindeki dijital davetiyeniz hediye.\n100 ile 1000 adet arası seçeneklerle hazırlığınızı kolaylaştırın.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nKaydedin, karar vermek için nişanlınıza gönderin.\n\n#davetiye #düğündavetiyesi #nişandavetiyesi #davetiyemodelleri #dijitaldavetiye",
   "anlatim": [
-   "Yeni sezonda bu üç modeli gördünüz mü?",
-   "İlk sırada beyaz zarflı, gold yaldız ışıltılı asil bir tasarım var.",
-   "İkinci modelimiz siyah zarf ve şeffaf detaylarla modernliği sevenlere özel.",
-   "Üçüncü seçenekte gümüş yaldız ve beyaz zarfın kusursuz uyumu parlıyor.",
-   "Kaydedin, birlikte seçmek için hemen nişanlınıza gönderin.",
-   "Basılı davetiyelerde dijital davetiye hediyesiyle tüm modeller profildeki linkte."
+   "Bu üç modeldeki ortak detayı bulun!",
+   "İlk modelimiz beyaz zarflı gold yaldızlı tasarım.",
+   "İkincisi modern siyah zarflı şeffaf yaldızlı model.",
+   "Üçüncüsü ise gümüş kart yaldızlı zarif davetiye.",
+   "Fark ettiniz mi, hepsi göz alıcı yaldız işlemeli!",
+   "Kararsız nişanlınıza gönderin, tüm modeller profildeki linkte."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -659,8 +659,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-13-davetiyeler.jpg?v=8c8b4be9",
   "olusturma": "2026-12-09T01:18:58+03:00",
-  "ses": "5b1766e597",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "9e4e5dac55"
  },
  "2026-12-14": {
   "id": "2026-12-14-davetiyeler",

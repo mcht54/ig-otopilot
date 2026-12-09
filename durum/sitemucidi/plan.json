@@ -524,10 +524,10 @@
   },
   "aciklama": "Yapay zekâda görünmek için işletmenizin neye ihtiyacı var?\n\nMüşteriler artık ChatGPT ve Gemini gibi araçlara doğrudan esnaf ve usta soruyor.\nBu asistanlar bilgiyi açık adresi, hizmetleri ve soru-cevapları olan web sitelerinden topluyor.\nSitesi olmayan dükkân bu öneri listelerinde yer bulamıyor.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzeka #websitesi #küçükişletme #dijitalpazarlama #sakarya",
   "anlatim": [
-   "Müşteriniz ChatGPT'ye güvenilir bir oto servis sorduğunda sizin adınızı verebilir mi?",
-   "Bu asistanlar öneri yaparken açık adresinizi, telefonunuzu ve web sitenizdeki detaylı hizmetleri tarar.",
-   "Site Mucidi'nin Gelişmiş SEO paketiyle yerel yapılandırılmış veriniz hazır olur, yapay zekâ sizi okur.",
-   "Öneri listesinde yerinizi almak için profildeki linkten üç dakikada ücretsiz deneyin."
+   "Yapay zekânın aradığı kritik ayrıntıyı hemen yakalayın.",
+   "ChatGPT öneri yaparken açık hizmetleri, adresi ve Google İşletme profilinizi inceler.",
+   "Aradığınız o ayrıntı, yapay zekânın okuduğu net soru-cevap bölümüdür.",
+   "Bu detayı dükkânınıza kurmak için kaydedin, profildeki linkten ücretsiz deneyin."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -536,8 +536,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-12-sitemucidi.jpg?v=7b7c0948",
   "olusturma": "2026-12-05T04:15:03+03:00",
-  "ses": "db67d324d1",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "eb026607be"
  },
  "2026-12-13": {
   "id": "2026-12-13-sitemucidi",

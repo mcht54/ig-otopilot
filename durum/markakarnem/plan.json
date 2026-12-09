@@ -545,10 +545,10 @@
   },
   "aciklama": "Otomotiv işletmeleri internette nasıl görünüyor, birlikte bakalım.\n\nAraç almak isteyen müşteriler yorumlara, fotoğraflara ve hızlı iletişime dikkat eder. 🚗\nGoogle profili, web sitesi ve sosyal medyanın tutarlılığı güven oluşturur.\nDijital durumunuzu 52 kontrolle tek raporda inceleyin.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #yerelseo #küçükişletme #markaskoru",
   "anlatim": [
-   "Araç arayan müşteri kapınızı çalmadan önce internetteki yorumlarınıza ve araç fotoğraflarınıza bakıyor.",
-   "Google profilinizdeki WhatsApp bilgisi, teslimat paylaşımlarınız ve hızlı açılan siteniz güven oluşturur.",
-   "Google, Instagram ve sitenizi elli iki kontrolle tarayıp galerinizin dijital eksiklerini tek raporda gösteriyoruz.",
-   "Ücretsiz karnenizi profildeki linkten hemen çıkarın."
+   "Galerinizdeki o kritik eksik ayrıntıyı bulun.",
+   "Müşteriler araç almadan önce güncel fotoğraflara, yorumlara ve WhatsApp yönlendirmenize dikkatle bakıyor.",
+   "Dijitaldeki güven eksiklerinizi tek bir raporda gösteriyoruz.",
+   "Bu videoyu galerici ortağınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -557,8 +557,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-13-markakarnem.jpg?v=b756d944",
   "olusturma": "2026-12-06T01:43:53+03:00",
-  "ses": "3eadb7bba2",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "98e5320f32"
  },
  "2026-12-14": {
   "id": "2026-12-14-markakarnem",
