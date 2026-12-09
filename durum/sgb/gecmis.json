@@ -53,8 +53,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2029
   },
-  "olcum_zamani": "2026-12-08T17:36:00.111524+03:00",
-  "skor": 1.055
+  "olcum_zamani": "2026-12-09T17:36:34.802484+03:00",
+  "skor": 1.592
  },
  {
   "tarih": "2026-11-24",
@@ -99,8 +99,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3371
   },
-  "olcum_zamani": "2026-12-08T17:36:00.872207+03:00",
-  "skor": 2.17
+  "olcum_zamani": "2026-12-09T17:36:35.152170+03:00",
+  "skor": 3.84
  },
  {
   "tarih": "2026-11-25",
@@ -149,7 +149,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3650
   },
-  "olcum_zamani": "2026-12-08T17:36:01.250209+03:00",
+  "olcum_zamani": "2026-12-09T17:36:35.556750+03:00",
   "skor": 0.472
  },
  {
@@ -196,8 +196,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 9121
   },
-  "olcum_zamani": "2026-12-08T17:36:01.714129+03:00",
-  "skor": 1.057
+  "olcum_zamani": "2026-12-09T17:36:35.898286+03:00",
+  "skor": 1.557
  },
  {
   "tarih": "2026-11-27",
@@ -242,7 +242,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3508
   },
-  "olcum_zamani": "2026-12-08T17:36:02.069103+03:00",
+  "olcum_zamani": "2026-12-09T17:36:36.255313+03:00",
   "skor": 0.33
  },
  {
@@ -287,10 +287,10 @@
    "saved": 0,
    "shares": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 1821
+   "ig_reels_avg_watch_time": 1834
   },
-  "olcum_zamani": "2026-12-08T17:36:02.377245+03:00",
-  "skor": 2.124
+  "olcum_zamani": "2026-12-09T17:36:36.744800+03:00",
+  "skor": 3.064
  },
  {
   "tarih": "2026-11-29",
@@ -335,7 +335,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2236
   },
-  "olcum_zamani": "2026-12-08T17:36:02.763319+03:00",
+  "olcum_zamani": "2026-12-09T17:36:37.115016+03:00",
   "skor": 0.5
  },
  {
@@ -541,7 +541,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2253
   },
-  "olcum_zamani": "2026-12-08T17:36:03.218314+03:00",
+  "olcum_zamani": "2026-12-09T17:36:37.532518+03:00",
   "skor": 0.467
  },
  {
@@ -587,8 +587,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2810
   },
-  "olcum_zamani": "2026-12-08T17:36:03.705732+03:00",
-  "skor": 3.984
+  "olcum_zamani": "2026-12-09T17:36:37.872713+03:00",
+  "skor": 7.582
  },
  {
   "tarih": "2026-12-07",
@@ -622,7 +622,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgpqlW4B5iO/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 109,
+   "views": 113,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3536
+  },
+  "olcum_zamani": "2026-12-09T17:36:38.299249+03:00",
+  "skor": 0.514
  },
  {
   "tarih": "2026-12-08",
@@ -655,6 +667,40 @@
    "youtube": "https://youtube.com/shorts/Nt-37ZcpNRw",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgsPMriqYyi/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-09",
+  "tur": "reels",
+  "format": "belgeli_ayirt",
+  "anahtar": "ayirt:50",
+  "ek_anahtarlar": [],
+  "konu": "Belgeli tesisin misafire güven vermesi",
+  "baslik": "Belgeli tesislerden biri misiniz?",
+  "metin_kaynagi": "claude",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-09/sgb",
+  "anlatim": [
+   "Sapanca'daki üç yüz yetmiş dört belgeli işletmeden biri misiniz?",
+   "Fotoğraflarınız sahte ilanlarda harcanmasın, Bakanlık belgeniz doğrudan doğrulansın.",
+   "Komisyonsuz sistemle misafirler telefon ya da WhatsApp üzerinden doğrudan sizinle görüşsün.",
+   "Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Fotoğraflarınız başka ilanda olmasın.\nBelgeniz doğrulansın, misafir sizi tanısın.\n\nKomisyonsuz, doğrudan iletişim\n✔️ Bakanlık belgesi doğrulanmış\n✔️ Telefon numarası doğrulanmış\n✔️ Misafir sizinle doğrudan konuşur.\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: Başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #tinyhouse #bungalovtatili #balayı",
+  "video_yedek": "2026-12-09-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-sgb.jpg?v=y",
+  "medya_id": "18150910399602906",
+  "link": "https://www.instagram.com/reel/Dgu0Wr-QoGK/",
+  "yayin_zamani": "2026-12-09T17:42:23.229346+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1831764121394744",
+   "facebook_hikaye": "http-fb-hikaye:1727277895637508",
+   "youtube": "https://youtube.com/shorts/hGct-ulqYDM",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/Dgu0Wr-QoGK/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
