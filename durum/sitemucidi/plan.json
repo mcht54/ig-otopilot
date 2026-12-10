@@ -1,234 +1,4 @@
 {
- "2026-12-09": {
-  "id": "2026-12-09-sitemucidi",
-  "gun": "2026-12-09",
-  "kod": "sitemucidi",
-  "format": "sektor_demo",
-  "konu": "Ürün kataloğu için Vitrin teması ile 3 dakikada site",
-  "anahtar": "tema:vitrin",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "tema:vitrin",
-   "konu": "Ürün kataloğu için Vitrin teması ile 3 dakikada site",
-   "anahtar_kelime": "ürün kataloğu web sitesi",
-   "olgular": [
-    "Tema: Vitrin — Ürün kataloğu ve mağazalar için cesur, satış odaklı vitrin",
-    "Uygun sektörler: Ürün kataloğu, Mağaza, Toptan satış, E-ticaret vitrini",
-    "Tema açıklaması: Büyük ürün kartları, canlı renk geçişleri ve öne çıkan WhatsApp sipariş çağrısı. Online katalog isteyen mağazalar, toptancılar ve üreticiler için (sepet/ödeme içermez).",
-    "Öne çıkanlar: Büyük ürün kartları; WhatsApp'tan sipariş çağrısı; Mağaza galerisi; Sipariş SSS",
-    "Videoda örnek işletme adı: Vitrin Ürün kataloğu (gerçek işletme değil)",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-vitrin.png",
-     "etiket": "Ürün Kataloğu",
-     "baslik": "Müşteriniz ürün kataloğunuzu telefonda görebiliyor mu?",
-     "alt": "Vitrin temasıyla ürünlerinizi kolayca sergileyin."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/olustur?tema=vitrin",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "bekle": 0.8,
-     "ust_yazi": "1. Vitrin temasını seçin",
-     "sure": 6.3,
-     "eylemler": [
-      {
-       "t": 1.1,
-       "tikla": "Bilgiler"
-      },
-      {
-       "t": 1.2,
-       "ust_yazi": "2. İşletme adınızı yazın"
-      },
-      {
-       "t": 1.6,
-       "odak": "İşletme adı"
-      },
-      {
-       "t": 1.62,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.7000000000000002,
-       "tus": "V"
-      },
-      {
-       "t": 1.7700000000000002,
-       "tus": "i"
-      },
-      {
-       "t": 1.8400000000000003,
-       "tus": "t"
-      },
-      {
-       "t": 1.9100000000000001,
-       "tus": "r"
-      },
-      {
-       "t": 1.9800000000000002,
-       "tus": "i"
-      },
-      {
-       "t": 2.0500000000000003,
-       "tus": "n"
-      },
-      {
-       "t": 2.12,
-       "tus": " "
-      },
-      {
-       "t": 2.1900000000000004,
-       "tus": "Ü"
-      },
-      {
-       "t": 2.2600000000000002,
-       "tus": "r"
-      },
-      {
-       "t": 2.33,
-       "tus": "ü"
-      },
-      {
-       "t": 2.4000000000000004,
-       "tus": "n"
-      },
-      {
-       "t": 2.47,
-       "tus": " "
-      },
-      {
-       "t": 2.54,
-       "tus": "k"
-      },
-      {
-       "t": 2.6100000000000003,
-       "tus": "a"
-      },
-      {
-       "t": 2.68,
-       "tus": "t"
-      },
-      {
-       "t": 2.75,
-       "tus": "a"
-      },
-      {
-       "t": 2.8200000000000003,
-       "tus": "l"
-      },
-      {
-       "t": 2.8900000000000006,
-       "tus": "o"
-      },
-      {
-       "t": 2.9600000000000004,
-       "tus": "ğ"
-      },
-      {
-       "t": 3.0300000000000002,
-       "tus": "u"
-      },
-      {
-       "t": 3.6000000000000005,
-       "tikla": "Önizleme"
-      },
-      {
-       "t": 3.7000000000000006,
-       "ust_yazi": "3. Kataloğunuz anında hazır"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "html_yol": "{{KLASOR}}/onizleme-vitrin.html",
-     "kaydir": true,
-     "sure": 7.5,
-     "kaydir_px": 3200,
-     "ust_yazi": "Vitrin teması canlı önizleme"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-vitrin.png",
-     "etiket": "Öne Çıkanlar",
-     "baslik": "Vitrin temasında neler var?",
-     "maddeler": [
-      "Büyük ürün kartları",
-      "WhatsApp sipariş butonu",
-      "Mağaza galerisi ve SSS"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kataloğunuzu ücretsiz oluşturun",
-     "alt": "Sitenizi kaydedip 7 gün deneyebilirsiniz."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-vitrin.png",
-    "etiket": "Katalog Sitem",
-    "baslik": "Ürünlerinizi dijital vitrine nasıl taşırsınız?",
-    "alt": "Vitrin temasının detayları videoda."
-   },
-   "format": "sektor_demo",
-   "tam_maddeler": [
-    "Büyük ürün kartları",
-    "WhatsApp'tan sipariş çağrısı",
-    "Mağaza galerisi"
-   ],
-   "tohum": "sitemucidi:2026-12-09",
-   "denenen_formatlar": [
-    "sektor_demo",
-    "yz_arama",
-    "ozellik",
-    "tema_paket"
-   ],
-   "editor": {
-    "puan": 8.6,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 8,
-     "kitle": 8,
-     "tek_mesaj": 9,
-     "deger": 8,
-     "cta": 8,
-     "hata": 10,
-     "ozgunluk": 9
-    },
-    "notlar": "Soru kancası başarılı ve öğrenme verilerine uygun. Son derslerde somut sayı kullanımının (1., 2., 3. gibi) izlenmeyi düşürdüğü tespit edildiği için adım numaraları metinlerden kaldırıldı."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Müşteriniz ürün kataloğu web sitesi ile ürünleri görüyor mu? 🛍️\n\nMağazanız veya toptan satışınız için ürünlerinizi sergileyin.\nBüyük ürün kartları ve WhatsApp sipariş butonuyla kataloğunuz hazır. 📲\nSepet karmaşası olmadan kolay inceleme imkanı sunun.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr ✨\n\n#ürünkataloğu #websitesi #sakarya #esnaf #küçükişletme",
-  "anlatim": [
-   "Müşteriniz ürün kataloğunuzu telefonda kolayca görebiliyor mu?",
-   "Vitrin temasını seçip işletme adınızı yazın, kataloğunuz anında hazırlansın.",
-   "Büyük ve canlı renkli tasarımıyla ürünleriniz telefonda parıldasın.",
-   "Büyük ürün kartları, WhatsApp sipariş butonu, mağaza galerisi ve SSS hazır gelir.",
-   "Kataloğunuzu oluşturmak için profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-sitemucidi.jpg?v=80aca1c0",
-  "olusturma": "2026-12-02T04:13:16+03:00",
-  "ses": "46881ca909",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-10": {
   "id": "2026-12-10-sitemucidi",
   "gun": "2026-12-10",
@@ -637,10 +407,10 @@
   },
   "aciklama": "Yapay zekâda görünmek için işletmenizin bir web sitesi olmalı.\n\nİnsanlar artık tavsiyeyi doğrudan yapay zekâya soruyor.\nChatGPT ve Gemini, cevabı web sitelerindeki açık bilgilerden derler.\nHizmetleri, adresi ve SSS bölümü net siteler öneride öne çıkar.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzeka #websitesi #sakarya #dijitalpazarlama",
   "anlatim": [
-   "Müşteriniz ChatGPT'ye bölgenizdeki bir hizmeti sorduğunda kimi tavsiye ediyor?",
-   "Yapay zekâ işletmeleri kafasına göre değil; web sitelerinden, Google profillerinden ve müşteri yorumlarından okuyarak önerir.",
-   "Hizmetleri, adresi ve SSS alanı net olan işletmeler gelişmiş SEO ile hemen fark edilir.",
-   "Siz de üç dakikada sitenizi kurmak için profildeki linkten ücretsiz deneyin."
+   "\"Serdivan'da düğün salonu tavsiye eder misin?\"",
+   "Yapay zekâ bu cevabı web sitenizden, Google İşletme profilinizden ve müşteri yorumlarından derliyor.",
+   "Hizmetleri, adresi ve sık sorulan soruları net siteler doğrudan kaynak olarak öne çıkıyor.",
+   "Şehrinizi yoruma yazın, profildeki linkten üç dakikada ücretsiz deneyin."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -649,8 +419,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-13-sitemucidi.jpg?v=aa74f860",
   "olusturma": "2026-12-06T01:45:30+03:00",
-  "ses": "a758fd65ce",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "44998cb446"
  },
  "2026-12-14": {
   "id": "2026-12-14-sitemucidi",
@@ -1069,5 +840,213 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-16-sitemucidi.jpg?v=7c9dbb44",
   "olusturma": "2026-12-09T04:05:29+03:00"
+ },
+ "2026-12-17": {
+  "id": "2026-12-17-sitemucidi",
+  "gun": "2026-12-17",
+  "kod": "sitemucidi",
+  "format": "sektor_demo",
+  "konu": "Oto servis ve tamir için Ustabaşı teması ile 3 dakikada site",
+  "anahtar": "tema:yerel-hizmet-prestij",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "tema:yerel-hizmet-prestij",
+   "konu": "Oto servis ve tamir için Ustabaşı teması ile 3 dakikada site",
+   "anahtar_kelime": "oto servis ve tamir web sitesi",
+   "olgular": [
+    "Tema: Ustabaşı — Oto servis ve tamir için premium ve hareketli tasarım",
+    "Uygun sektörler: Oto servis ve tamir, Tesisat ve tadilat, Temizlik hizmetleri, Yerel hizmet işletmeleri",
+    "Tema açıklaması: Usta sektörüne özel. Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
+    "Öne çıkanlar: Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.; Kemerli fotoğraf ve saat kartı; Telefonla tek dokunuşta arama; Hizmet listesi",
+    "Videoda örnek işletme adı: Usta Oto Servis (gerçek işletme değil)",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
+     "etiket": "Oto Servis ve Tamir",
+     "baslik": "Oto servisiniz internette neden görünmüyor?",
+     "alt": "Ustabaşı temasıyla 3 dakikada sitenizi kurun."
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/olustur?tema=yerel-hizmet-prestij",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "bekle": 0.8,
+     "ust_yazi": "1. Ustabaşı temasını seçin",
+     "sure": 5.95,
+     "eylemler": [
+      {
+       "t": 1.1,
+       "tikla": "Bilgiler"
+      },
+      {
+       "t": 1.2,
+       "ust_yazi": "2. İşletme adınızı girin"
+      },
+      {
+       "t": 1.6,
+       "odak": "İşletme adı"
+      },
+      {
+       "t": 1.62,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 1.7000000000000002,
+       "tus": "U"
+      },
+      {
+       "t": 1.7700000000000002,
+       "tus": "s"
+      },
+      {
+       "t": 1.8400000000000003,
+       "tus": "t"
+      },
+      {
+       "t": 1.9100000000000001,
+       "tus": "a"
+      },
+      {
+       "t": 1.9800000000000002,
+       "tus": " "
+      },
+      {
+       "t": 2.0500000000000003,
+       "tus": "O"
+      },
+      {
+       "t": 2.12,
+       "tus": "t"
+      },
+      {
+       "t": 2.1900000000000004,
+       "tus": "o"
+      },
+      {
+       "t": 2.2600000000000002,
+       "tus": " "
+      },
+      {
+       "t": 2.33,
+       "tus": "S"
+      },
+      {
+       "t": 2.4000000000000004,
+       "tus": "e"
+      },
+      {
+       "t": 2.47,
+       "tus": "r"
+      },
+      {
+       "t": 2.54,
+       "tus": "v"
+      },
+      {
+       "t": 2.6100000000000003,
+       "tus": "i"
+      },
+      {
+       "t": 2.68,
+       "tus": "s"
+      },
+      {
+       "t": 3.25,
+       "tikla": "Önizleme"
+      },
+      {
+       "t": 3.35,
+       "ust_yazi": "3. Tasarımınız anında hazır"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "html_yol": "{{KLASOR}}/onizleme-yerel-hizmet-prestij.html",
+     "kaydir": true,
+     "sure": 7.5,
+     "kaydir_px": 3200,
+     "ust_yazi": "Ustabaşı teması — Canlı önizleme"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 4.6,
+     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
+     "etiket": "Temada Neler Var?",
+     "baslik": "Usta esnafına özel hazır modüller",
+     "maddeler": [
+      "Tam ekran fotoğraflı hareketli düzen",
+      "Tek dokunuşla telefonla arama butonu",
+      "Müşteri yorumları ve hizmet listesi"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "3 dakikada kurun, 7 gün deneyin",
+     "alt": "Kaydedin, oto tamirci dostunuza gönderin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
+    "etiket": "Oto Servis Sitesi",
+    "baslik": "Oto tamir dükkanına 3 dakikada web sitesi",
+    "alt": "Ustabaşı temasını profildeki linkten inceleyin."
+   },
+   "format": "sektor_demo",
+   "tam_maddeler": [
+    "Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
+    "Kemerli fotoğraf ve saat kartı",
+    "Telefonla tek dokunuşta arama"
+   ],
+   "tohum": "sitemucidi:2026-12-17",
+   "denenen_formatlar": [
+    "sektor_demo",
+    "tema_paket",
+    "yz_arama",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": 9.9,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 9.6
+    },
+    "notlar": "Kanca son izlenme derslerine uygun olarak soru kalıbıyla kurgulanmış ve 7 kelime sınırına uyuyor. Kapak başlığı 6 kelimelik güvenli alana sadık. Sanayi esnafının doğrudan ihtiyacına odaklanan sade ve net bir sektör demosu. Son sahne ve açıklama CTA'sı kural 13'teki somut kaydet/gönder şartını eksiks"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Oto servis ve tamir web sitesi 3 dakikada nasıl kurulur?\n\nSanayideki dükkanınızı dijitale taşımak için kodlama bilmenize gerek yok.\nUstabaşı temasıyla hizmetlerinizi sergileyin, tek dokunuşta arama butonuyla müşterilerinize anında ulaşın.\nSitenizi ücretsiz oluşturun, kaydedip 7 gün boyunca test edin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKaydedin, oto tamirci tanıdığınıza gönderin.\n\n#websitesi #websitesikurma #esnaf #küçükişletme #sakarya",
+  "anlatim": [
+   "İşte üç dakikada kurulan oto servis siteniz!",
+   "Ustabaşı temasını seçip işletme adınızı yazıyorsunuz, tasarım anında hazır.",
+   "Tam ekran hareketli düzenle dükkânınız dijitalde öne çıkıyor.",
+   "Hizmet listesi, müşteri yorumları ve tek dokunuşla arama hazır.",
+   "Sitenizi üç dakikada kurmak için kaydedin, profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-17-sitemucidi.jpg?v=f375fa67",
+  "olusturma": "2026-12-10T04:18:13+03:00"
  }
 }

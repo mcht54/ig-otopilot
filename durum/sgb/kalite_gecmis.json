@@ -43,5 +43,14 @@
    "deger 9"
   ],
   "not": "Kanca soru formatında ve işletme sahibinin sahte hesap endişesini doğrudan yakalıyor. Açıklamada tespit edilen art arda iki nokta kullanımı ve ifade pürüzü giderildi; CTA kuralına tam uyum sağlandı."
+ },
+ {
+  "zaman": "2026-12-10T04:12+03:00",
+  "puan": 9.7,
+  "zayif": [
+   "deger 9",
+   "ozgunluk 9"
+  ],
+  "not": "Kanca haftanın öğrenme kuralına uygun olarak soru formatında tutuldu ve 6 kelimeyle sınırlandı. Açıklamadaki 'Sapanca belgeli' anlatım pürüzü 'Sapanca'daki belgeli' olarak düzeltildi, art arda iki nokta kullanımı temizle"
  }
 ]

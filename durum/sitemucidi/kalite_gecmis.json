@@ -43,5 +43,14 @@
    "deger 10"
   ],
   "not": "Kanca son ölçümlerde en çok izlenen soru formatına tam uygun. 13. kural gereği son sahnedeki eylem çağrısı somut bir 'kaydet/gönder' aksiyonuyla güçlendirildi, olgulara ve karakter sınırlarına eksiksiz uyuldu."
+ },
+ {
+  "zaman": "2026-12-10T04:17+03:00",
+  "puan": 9.9,
+  "zayif": [
+   "ozgunluk 9.6",
+   "cta 10"
+  ],
+  "not": "Kanca son izlenme derslerine uygun olarak soru kalıbıyla kurgulanmış ve 7 kelime sınırına uyuyor. Kapak başlığı 6 kelimelik güvenli alana sadık. Sanayi esnafının doğrudan ihtiyacına odaklanan sade ve net bir sektör demos"
  }
 ]

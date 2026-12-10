@@ -1,110 +1,4 @@
 {
- "2026-12-09": {
-  "id": "2026-12-09-markakarnem",
-  "gun": "2026-12-09",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Google İşletme Profili Eksikleri Nasıl Bulunur?",
-  "anahtar": "soru:google-isletme-profili-eksikleri",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:google-isletme-profili-eksikleri",
-   "konu": "Google İşletme Profili Eksikleri Nasıl Bulunur?",
-   "anahtar_kelime": "google i̇şletme profili eksikleri nasıl bulunur",
-   "olgular": [
-    "Sayfa: Google İşletme Profili Eksikleri Nasıl Bulunur?",
-    "Özet: Google İşletme Profilinizde müşteri kaybettiren eksikleri bulun: kategori, çalışma saatleri, fotoğraf, yorum ve iletişim bilgileri adım adım kontrol.",
-    "Kısa cevap: Google İşletme Profili eksiklerini bulmak için profilinizi bir müşteri gözüyle açın ve beş alanı kontrol edin: doğru birincil kategori, güncel çalışma saatleri, gerçek ve güncel fotoğraflar, yorum sayısı ile yanıtlar, telefon ve web sitesi bilgisi. Google, eksiksiz ve doğru bilgilerin yerel sonuçlar",
-    "Kısa cevap: Google İşletme Profili eksiklerini bulmanın en kolay yolu, profilinizi bir müşteri gibi açıp beş alana bakmaktır: doğru birincil kategori, güncel çalışma saatleri, gerçek ve güncel fotoğraflar, yorumlar ile yanıtlar, telefon ve web sitesi bilgisi. Google, eksiksiz ve doğru bilgilerin yerel sonuçlard",
-    "Neden önemli?: Google'a göre yerel sonuçlar başlıca alaka, mesafe ve öne çıkma ölçütlerine göre belirlenir. Alaka, profilinizin kişinin aramasıyla ne kadar örtüştüğünü anlatır. Eksiksiz ve doğru bilgi bu eşleşmeye yardım eder. Mesafe ise sizin elinizde değildir; ama diğer iki ölçütte profilinizi düzenli tutmak siz",
-    "Başlamadan önce: Profilinize müşteri gözüyle bakın: Yönetim ekranı yerine, müşterinin gördüğü ekranı açın: Google'da ya da Haritalar'da işletmenizin adını ve bulunduğunuz semti yazarak arayın. Aynı aramayı telefonunuzdan da yapın; çoğu müşteri sizi telefonda görür. İşinizi anlatan genel bir arama da deneyin (örneğin kuaförse \"yakınımdaki kuaför\" gibi",
-    "Kategori: Birincil kategori, işletmenizin ne yaptığını Google'a söyleyen en önemli alandır. Neye bakın Birincil kategori işinizi gerçekten anlatıyor mu? Yalnızca \"Mağaza\" gibi geniş bir kategori mi seçili?",
-    "Çalışma saatleri: Saatleri eksik ya da güncel olmayan profil, müşteriyi kapalı kapıyla karşılaştırabilir. Bu, tek bir kötü deneyimle yorum puanınıza da yansıyabilir. Neye bakın Haftanın her günü için saat girilmiş mi? Gerçekten kapalı olduğunuz günler \"kapalı\" olarak işaretli mi?",
-    "Fotoğraflar: Fotoğraflar, müşterinin sizi tanımasını ve kapınızı bulmasını kolaylaştırır. Neye bakın Dış cephe fotoğrafı var mı? Sokakta sizi arayan biri için en işe yarar görsel çoğu zaman budur. İç mekân, ürün veya hizmet ve ekip fotoğrafları eklenmiş mi?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "İşletme Profili",
-     "baslik": "Müşteriyi haritada kaybettiren eksikler",
-     "alt": "Profilinize bir de müşteri gözüyle bakın"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Kontrol edin",
-     "baslik": "En sık görülen eksikler",
-     "maddeler": [
-      "Yanlış ya da eksik kategori",
-      "Güncel olmayan çalışma saatleri",
-      "Az ya da eski fotoğraf",
-      "Dükkânı müşteri gibi aratıp bakın"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/google-isletme-profili-eksikleri",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı tek ekranda, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizin profilinizde eksik var mı?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "İşletme Profili",
-    "baslik": "Haritada müşteri kaybettiren eksikler",
-    "alt": "Kontrol listesi videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Neden önemli?",
-    "Başlamadan önce: Profilinize müşteri gözüyle bakın",
-    "Kategori",
-    "Çalışma saatleri"
-   ],
-   "tohum": "markakarnem:2026-12-09",
-   "denenen_formatlar": [
-    "arac_demo",
-    "soru_cevap",
-    "sektor_ipucu",
-    "yerel_karne",
-    "ornek_rapor"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Müşteriyi haritada kaybettiren eksikler\nProfilinize bir de müşteri gözüyle bakın\n\nEn sık görülen eksikler\n✔️ Neden önemli?\n✔️ Başlamadan önce: Profilinize müşteri gözüyle bakın\n✔️ Kategori\n✔️ Çalışma saatleri\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #googleharitalar #dijitalpazarlama #instagramipuçları",
-  "anlatim": [
-   "Müşterilerinizi haritada kaybetmenizin ana sebebi profilinizdeki görünmeyen eksiklerdir.",
-   "Dükkânınızı müşteri gözüyle aratıp kategori, çalışma saati ve fotoğraf eksiklerini hemen kontrol edin.",
-   "Tüm bu kontrol noktalarını tek ekranda ve saniyeler içinde kolayca inceleyin.",
-   "Ücretsiz elli iki kontrol içeren dijital karnenizi profildeki linkten hemen çıkarın!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-markakarnem.jpg?v=e5ce6a21",
-  "olusturma": "2026-12-02T04:10:39+03:00",
-  "ses": "af103af7fd",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-10": {
   "id": "2026-12-10-markakarnem",
   "gun": "2026-12-10",
@@ -664,10 +558,10 @@
   },
   "aciklama": "Yerel SEO nedir ve işletmenizi haritada nasıl öne çıkarır?\n\n\"Yakınımdaki kuaför\" gibi yerel aramalarda Google; alaka düzeyi, mesafe ve işletmenizin öne çıkma gücüne göre sıralama yapar.\n\nFiziksel konumu olan işletmeler için haritada görünür olmak en doğrudan müşteri kaynağıdır.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#yerelseo #googleharitalar #googleişletmeprofili #küçükişletme #esnaf",
   "anlatim": [
-   "Dükkânınızın önünden geçen değil, haritada yakınınızda arama yapan müşteri size gerçek satışı yaptırır.",
-   "Google Haritalar; profilinizdeki alaka düzeyine, müşteriye olan mesafenize ve yorumlarınızın gücüne göre sıralama yapar.",
-   "İşletmenizin yerel aramalardaki durumunu tahminlerle değil, elli iki farklı kontrolle hemen ölçebilirsiniz.",
-   "Ücretsiz karnenizi profildeki linkten çıkarın."
+   "Kapınızın önünden geçen müşteri dükkanınızı haritada arıyor.",
+   "Google haritalarda öne çıkmak; doğru bilgileriniz, konumunuz ve güçlü yorumlarınızla başlar.",
+   "Müşterinin sizi bulup bulamadığını tahmin etmek yerine durumunuzu hemen ölçün.",
+   "Bu videoyu dükkan sahibi arkadaşınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -676,8 +570,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-14-markakarnem.jpg?v=e23379db",
   "olusturma": "2026-12-07T02:10:38+03:00",
-  "ses": "320c1d03e5",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true,
+  "ses": "7658dd5157"
  },
  "2026-12-15": {
   "id": "2026-12-15-markakarnem",
@@ -916,5 +811,123 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-16-markakarnem.jpg?v=a84d94dc",
   "olusturma": "2026-12-09T01:28:57+03:00"
+ },
+ "2026-12-17": {
+  "id": "2026-12-17-markakarnem",
+  "gun": "2026-12-17",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Google Olumsuz Yorum Silme: Hangi Yorumlar Kaldırılır?",
+  "anahtar": "soru:google-olumsuz-yorum-silme",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:google-olumsuz-yorum-silme",
+   "konu": "Google Olumsuz Yorum Silme: Hangi Yorumlar Kaldırılır?",
+   "anahtar_kelime": "google olumsuz yorum silme",
+   "olgular": [
+    "Sayfa: Google Olumsuz Yorum Silme: Hangi Yorumlar Kaldırılır?",
+    "Özet: Google'da olumsuz yorum nasıl silinir? Yalnızca politika ihlali olan yorumlar kaldırılır. Bildirme, itiraz ve doğru yanıt verme adımlarını görün.",
+    "Kısa cevap: İşletme sahibi Google'daki bir yorumu kendisi silemez. Google'a göre yalnızca politikalarını ihlal eden yorumlar kaldırılabilir; sırf olumsuz olduğu ya da katılmadığınız için bir yorum kaldırılmaz. İhlal içeren yorumu İşletme Profilinizden bildirebilir, sonuç olumsuzsa bir kez itiraz edebilirsiniz. ",
+    "Hangi yorumlar kaldırılabilir?: Google'ın yardım sayfasına göre her yorumu bildirebilirsiniz, ama yalnızca Google politikalarını ihlal eden yorumlar kaldırılır. Bu politikaların kapsamında şunlar vardır: Spam: Yorum alanına bırakılmış reklam ya da başka bir siteye yönlendiren içerik. Sahte etkileşim: Gerçek bir deneyime dayanmayan",
+    "Bildirmeden önce kendinize sorun: Her olumsuz yorum için rapor göndermek zaman kaybettirir. Bildirimden önce şu soruları düşünün: Yorum küfür, hakaret ya da reklam içeriyor mu? Yorumun işletmemin hizmetiyle bağlantısı var mı? Yorumu yazan kişi benim rakibim ya da bana bağlı biri olabilir mi?",
+    "Yorum nasıl bildirilir?: İşletme Profilinizde \"Yorumları oku\" bölümünü açın. İlgili yorumun yanındaki bildir simgesine tıklayın. Spam ya da küfür gibi duruma uygun nedeni seçin. Raporu gönderin.",
+    "Bildirimin durumu nasıl izlenir?: Google'ın yorum yönetimi aracında bildirdiğiniz yorumların durumunu görürsünüz: İtiraz hakkı tek seferliktir. Aynı anda en fazla 10 yorum için itiraz edilebilir. Bu yüzden itiraz hakkınızı, gerçekten politika ihlali olduğunu düşündüğünüz yorumlar için kullanın. İtiraz sonucu da olumsuz çıkabilir. Bu",
+    "Kaldırılmayan olumsuz yoruma nasıl yanıt verilir?: Yanıtınız yorumun altında herkese açık yayınlanır ve işletme adına görünür. Yanıtı yalnızca şikâyet eden kişi değil, sizi araştıran her yeni müşteri okur. Yani yanıtınızın asıl okuyucusu çoğu zaman yorumu yazan kişi değildir. Kısa ve sakin yazın. Tartışmaya girmeyin, savunmaya geçmeyin. Sorunu kabul",
+    "Yapılmaması gerekenler: Sahte olumlu yorum yazdırmak, yorum satın almak ya da yorum karşılığında indirim vermek Google politikalarına aykırıdır. Tespit edildiğinde yorumlar silinebilir ve profil kısıtlanabilir. Kısa vadede puanı yükseltmek cazip görünebilir, ama profilinizi riske atar. Benzer şekilde, olumsuz yorum yazan m"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "İşletme Profili",
+     "baslik": "Google'daki olumsuz yorumu doğrudan silemezsiniz",
+     "alt": "Sadece Google politikasını ihlal eden içerikler kaldırılır"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kritik Adımlar",
+     "baslik": "Yorum kaldırma sürecinde bilinmesi gerekenler",
+     "maddeler": [
+      "Spam ve sahte deneyim içeren yorumlar bildirilir",
+      "İtiraz hakkı tek seferliktir dikkatli kullanılmalı",
+      "Kaldırılmayan yoruma yeni müşteriler için yanıt verin",
+      "Yorum satın almak işletme profilinizi riske atar"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/google-olumsuz-yorum-silme",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Detaylı rehber sitede sizi bekliyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "İşletmenizin dijital eksiklerini hemen görün",
+     "alt": "52 kontrollü ücretsiz karnenizi siteden çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Google İpuçları",
+    "baslik": "Google'da olumsuz yorumları kaldırmanın tek yolu",
+    "alt": "İşletmenizi koruyacak resmi adımlar profildeki videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Hangi yorumlar kaldırılabilir?",
+    "Bildirmeden önce kendinize sorun",
+    "Yorum nasıl bildirilir?",
+    "Bildirimin durumu nasıl izlenir?"
+   ],
+   "tohum": "markakarnem:2026-12-17",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "soru_cevap",
+    "arac_demo",
+    "sektor_ipucu",
+    "yerel_karne"
+   ],
+   "editor": {
+    "puan": 9.5,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.6,
+     "kitle": 9.5,
+     "tek_mesaj": 9.5,
+     "deger": 9.5,
+     "cta": 9.4,
+     "hata": 9.8,
+     "ozgunluk": 9.4
+    },
+    "notlar": "Hesap öğrenmelerine uygun olarak düz iddia kancası korundu. Öğrenme kurallarında belirtilen 'somut sayılardan kaçınma' ve 'son sahnede net kaydet/gönder çağrısı' kurallarına göre s3 ve açıklama düzenlendi. Akıcılığı bozan ifadeler giderildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Google olumsuz yorum silme adımlarında kritik kurallar var.\n\nİşletme sahibi olarak panelden her yorumu doğrudan silemezsiniz.\nYalnızca spam, sahte etkileşim veya hakaret gibi ihlaller kaldırılır.\nKaldırılmayan yorumlara sakin yanıt vermek yeni müşterilerin güvenini kazanır.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #googleharitalar #yerelseo #küçükişletme",
+  "anlatim": [
+   "Kasada gördüğünüz olumsuz yorumu doğrudan silemezsiniz.",
+   "Sadece sahte ve spam içerikleri bildirebilir, silinmeyen yorumlara yeni müşterileriniz için sakin yanıt verebilirsiniz.",
+   "Doğru itiraz adımlarını sitemizdeki detaylı rehberde tek tek anlattık.",
+   "Sektörünüzü yoruma yazın, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-17-markakarnem.jpg?v=9702d102",
+  "olusturma": "2026-12-10T04:10:32+03:00"
  }
 }

@@ -1,38 +1,34 @@
 {
  "trendler": [
-  "Düğün hazırlığı sürecindeki komik ve relatable aile dinamikleri (anne-baba baskısı, davetiye dağıtım krizleri)",
-  "Dijital davetiye oluşturma ve Canva gibi araçlarla interaktif tasarım yapım süreçleri",
-  "Mühürlü ve şeffaf davetiye modellerinin estetik detaylarını gösteren kısa tanıtım videoları",
-  "Davetiyedeki saat dilimi ve geleneksel düğün klişeleri üzerine iyimser espriler"
+  "Davetiye dağıtım sürecindeki aile ve akraba diyaloglarını ele alan mizahi durum videoları",
+  "Geleneksel davetiye gecikmelerine ve dağıtım çilesine alternatif olarak dijital davetiye çözümleri",
+  "Düğün hazırlık krizleri ve davetli listesi hesaplamalarını konu alan kısa durum skeçleri"
  ],
  "kancalar": [
-  "Davetiye götürdüğün evlerde kaç dilim börek yedin?",
-  "Düğünden 3 gün sonraya kalmış davetiyeler ve komik sonuçları",
-  "Canva'dan interaktif dijital davetiye yapımının saniyeler içinde gösterimi",
-  "19.30 yazıyorsa salonda kimlerin olacağına dair mizahi sorgulama",
-  "Telefonda davetiyle boğuşan anne ile 'aile grubuna at' diyen baba arasındaki çatışma"
+  "Davetiye dağıtmaya çıkıp her evde ikram geri çeviremeyenler burada mı?",
+  "Düğünden günler sonra akrabaya ulaşan davetiye çilesine son veren yöntem:",
+  "Davetiye adedi yetmeyince ailelerin bulduğu pratik ama komik çözümler",
+  "Davetiye seçerken detaylarda kaybolan anne ile 'gruba yaz geç' diyen baba çatışması"
  ],
  "rakip_dersleri": [
-  "Sadece ürün fotoğrafı yerine, kullanım senaryosu ve duygusal bağ (komedi/empati) içeren içerikler daha yüksek etkileşim ve izlenme alır.",
-  "Dijital davetiye konusunda 'nasıl yapılır' odaklı eğitici (how-to) içerikler, sadece estetik sunumdan daha fazla değer taşır.",
-  "Görsel olarak farklılaşan ürün detayları (mühürlü, şeffaf) kısa ve net video formatında sunulduğunda hedef kitlenin dikkatini çeker.",
-  "Aile içi iletişim zorluklarını mizahi bir dille işleyerek, hedef kitledeki stresi paylaşım kültürüne dönüştürmek etkili bir stratejidir."
+  "Yalnızca ürün görseli paylaşıp 'mutluluklar dileriz' yazan şablon içerikler neredeyse hiç izlenmiyor ve sıfır etkileşimde kalıyor.",
+  "Davetiye sürecindeki gerçek hayat durumları ve kültürel mizah (geciken davetiyeler, akraba ikramları, aile içi tartışmalar) binlerce izlenme getiriyor.",
+  "Dijital davetiye kavramı, fiziksel dağıtım zorluklarıyla kıyaslandığında dikkat çekiyor."
  ],
  "sorular": [],
  "mevsim": [],
  "kacinilacak": [
-  "Yorum ve etkileşim oranı düşük, sadece 'mutluluklar dileriz' ibaresi içeren statik ürün tanıtım videoları",
-  "Tekrarlayan ve yaratıcılıktan yoksun, sadece hashtag geçişi odaklı metinler",
-  "Dijital davetiye süreçlerinde teknik detayları atlayıp sadece sonuca odaklanan, kullanıcıyı 'nasıl yapacağım' sorusuyla baş başa bırakan içerikler"
+  "Kancasız ve hikayesiz, sadece çift adı ve tebrik metni içeren vitrin paylaşımları yapmak",
+  "Hedef kitlenin en çok merak ettiği fiyat, teslim süresi ve sipariş yöntemini tamamen yanıtsız bırakmak",
+  "Etkileşimi ve yorumu tetiklemeyen tek taraflı katalog sunumları"
  ],
  "farklilasma": [
-  "Fiyat, teslim süresi ve sipariş sürecini şeffaf, adım adım ve sakin bir dille anlatan 'rehber' videoları (rakiplerin çoğu sadece estetik veya komediye odaklanıyor)",
-  "Dijital davetiye tasarımında kişiselleştirme seçeneklerini (müzik, video, konum) interaktif olarak gösteren ve 'tek tıkla' kullanım kolaylığını vurgulayan içerikler",
-  "20-45 yaş arası gelin/damat adaylarının bütçe ve zaman yönetimi endişelerini gideren, 'stres olmadan davetiye' konseptli pratik ipuçları",
-  "Anne ve damat/gelin adayları arasındaki beklenti farklarını çözen, aile içi uyumu destekleyen ve davetiye seçiminde uzlaşma sağlayan içerikler"
+  "Rakiplerin sadece mizahla bıraktığı noktada, mizahi kancayı 'teslim süresi', 'fiyat aralıkları' ve 'nasıl sipariş verilir' adımlarıyla birleştirmek",
+  "Şeffaf ve mühürlü modellerin fiziksel kalitesini gösterirken, acil durumlar için dijital davetiye alternatifini paket halinde sunmak",
+  "Hazırlık sürecindeki gelin ve annelerin teslimat kaygısını gideren net üretim-kargo takvimi içerikleri üretmek"
  ],
- "tarih": "2026-12-03",
- "son_deneme": "2026-12-03T04:02:00.416767+03:00",
+ "tarih": "2026-12-10",
+ "son_deneme": "2026-12-10T04:02:27.723003+03:00",
  "durum": "basarili",
  "kaynaklar": [
   "instagram.com/davetiyeci",

@@ -1,89 +1,4 @@
 {
- "2026-12-09": {
-  "id": "2026-12-09-davetiyeler",
-  "gun": "2026-12-09",
-  "kod": "davetiyeler",
-  "format": "yedek",
-  "konu": "Neden Davetiyeler.TR?",
-  "anahtar": "yedek:2026-12-09",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "format": "yedek",
-   "anahtar": "yedek:2026-12-09",
-   "konu": "Neden Davetiyeler.TR?",
-   "anahtar_kelime": "nikah davetiyesi",
-   "olgular": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
-    "Basılı davetiyede siparişten önce tasarım taslağı…",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "etiket": "Baskıdan önce",
-     "baslik": "Son halini görmeden davetiye bastırmayın",
-     "alt": "Taslak önce onayınıza gelir, sonra baskı"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.6,
-     "etiket": "Nasıl çalışır?",
-     "baslik": "Davetiyeler.TR'de sipariş",
-     "maddeler": [
-      "1.700+ model arasından seçin",
-      "Tasarım taslağı onayınıza gelir",
-      "İsterseniz animasyonlu dijital davetiye",
-      "Sakarya'dan Türkiye'nin her yerine gönderim"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Modeller profildeki linkte"
-    }
-   ],
-   "hikaye": {
-    "etiket": "Davetiyeler.TR",
-    "baslik": "Son halini görmeden bastırmayın",
-    "alt": "Taslak onayınıza gelir"
-   },
-   "tam_maddeler": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
-    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
-   ],
-   "tohum": "davetiyeler:2026-12-09",
-   "denenen_formatlar": [
-    "model_vitrin",
-    "siparis_nasil",
-    "dijital_davetiye",
-    "kampanya",
-    "yedek"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Son halini görmeden davetiye bastırmayın\nTaslak önce onayınıza gelir, sonra baskı\n\nDavetiyeler.TR'de sipariş\n✔️ Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli\n✔️ Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir\n✔️ Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır\n✔️ Sakarya'dan Türkiye'nin her yerine gönderim\n\nNikah davetiyesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #gelinadayı #nikahdavetiyesi #sünnetdavetiyesi",
-  "anlatim": [
-   "Davetiyenizi bastırmadan önce son halini birebir kontrol etmek istemez miydiniz?",
-   "Düğün ve nişan için bin yedi yüzden fazla model sunuyor, basılıda sipariş öncesi taslağınızı iletiyoruz. Animasyonlu dijital davetiye veya Sakarya'dan tüm Türkiye'ye teslimatla hazır olun.",
-   "Tüm modeller profildeki linkte!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-09-davetiyeler.jpg?v=57b4805f",
-  "olusturma": "2026-12-02T04:09:13+03:00",
-  "ses": "b149c81c93",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-10": {
   "id": "2026-12-10-davetiyeler",
   "gun": "2026-12-10",
@@ -793,12 +708,12 @@
   },
   "aciklama": "Nişan davetiyesi modelleri arasında tarzınızı yansıtın.\n\nOval kesim gofreliden şeffaf gold yaldıza 777 model seçeneği sunuyoruz.\n100 ile 1000 adet arası siparişlerde baskı öncesi onay WhatsApp üzerinden alınır.\nBasılı davetiye tercihinizde ₺650+KDV değerindeki dijital davetiye hediye.\n\nTüm modeller profildeki linkte: davetiyeler.tr\nKaydedin, nişanlınıza hemen gönderin.\n\n#nişandavetiyesi #davetiyemodelleri #düğünhazırlığı #davetiye",
   "anlatim": [
-   "Nişanınız için bu üç modelden hangisi?",
-   "Oval kesimli gofre detaylar siyah yaldızla buluşuyor.",
-   "Gold yaldız işlemeli şeffaf tasarım modern bir hava katıyor.",
-   "Krem zarf ve oval gold yaldız ise zamansız zarafet sunuyor.",
-   "Karar vermek için kaydedin, nişanlınıza hemen gönderin.",
-   "yedi yüz yetmiş yedi model ve hediye dijital davetiye profildeki linkte."
+   "Şık davetiye için yüksek bütçe gerekmez.",
+   "Oval kesimli gofreli siyah yaldız, modern bir duruş sergiliyor.",
+   "Şeffaf zeminli gold yaldızlı tasarım, ışıltısıyla göz alıyor.",
+   "Krem zarfla buluşan oval gold detaylar, asil bir zarafet katıyor.",
+   "Basılı davetiye tercihinizde dijital davetiyeniz de hediye geliyor.",
+   "Favorinizi yoruma yazın, tüm modeller profildeki linkte."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
@@ -806,7 +721,10 @@
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-14-davetiyeler.jpg?v=efca4ea8",
-  "olusturma": "2026-12-09T01:22:01+03:00"
+  "olusturma": "2026-12-09T01:22:01+03:00",
+  "cesit_v1": true,
+  "ses": "1992b4bd66",
+  "ses_kaynagi": "gemini"
  },
  "2026-12-15": {
   "id": "2026-12-15-davetiyeler",
@@ -1079,5 +997,150 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-16-davetiyeler.jpg?v=5601cec3",
   "olusturma": "2026-12-09T01:26:33+03:00"
+ },
+ "2026-12-17": {
+  "id": "2026-12-17-davetiyeler",
+  "gun": "2026-12-17",
+  "kod": "davetiyeler",
+  "format": "model_vitrin",
+  "konu": "Nikah davetiyesi modelleri",
+  "anahtar": "kategori:nikah-davetiyeleri:2026-12-17",
+  "ek_anahtarlar": [
+   "urun:23848",
+   "urun:29390",
+   "urun:29373",
+   "urun:29268"
+  ],
+  "senaryo": {
+   "anahtar": "kategori:nikah-davetiyeleri:2026-12-17",
+   "ek_anahtarlar": [
+    "urun:23848",
+    "urun:29390",
+    "urun:29373",
+    "urun:29268"
+   ],
+   "konu": "Nikah davetiyesi modelleri",
+   "anahtar_kelime": "nikah davetiyesi modelleri",
+   "olgular": [
+    "Kategori: Nikah Davetiyeleri (875 model)",
+    "Model 1: Şeffaf Kare Düğün Davetiyesi – Model 7188 — Şeffaf Kare Düğün Davetiyesi – Model 7188 — şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
+    "Model 2: Dikdörtgen Siyah Zarflı Şeffaf Düğün Davetiyesi-240 — Dikdörtgen Siyah Zarflı Şeffaf Düğün Davetiyesi-240 — dikdörtgen, siyah zarf, şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fi",
+    "Model 3: Kapaklı Gri Zarflı Şeffaf Düğün Davetiyesi Modeli-236 — Kapaklı Gri Zarflı Şeffaf Düğün Davetiyesi Modeli-236 — gri zarf, şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyat teklifi ",
+    "Model 4: Şeffaf Düğün Davetiyesi Modeli-207 — Şeffaf Düğün Davetiyesi Modeli-207 — şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
+    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/23848.jpg",
+     "foto_not": "No. 1 · Şeffaf Kare Düğün – Model 7188",
+     "etiket": "Nikah Davetiyesi",
+     "baslik": "Nikahınız için hangi şeffaf davetiye?",
+     "alt": "3 şeffaf modeli yan yana getirdik"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 2,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29390.jpg",
+     "etiket": "Model 240",
+     "baslik": "Dikdörtgen Siyah Zarflı Şeffaf"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 3,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
+     "etiket": "Model 236",
+     "baslik": "Kapaklı Gri Zarflı Şeffaf Model"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29268.jpg",
+     "etiket": "Model 207",
+     "baslik": "Minimal Şeffaf Nikah Davetiyesi"
+    },
+    {
+     "tur": "kart",
+     "tip": "izgara",
+     "sure": 4.0,
+     "zemin": "yerel:durum/davetiyeler-katalog/img/29268.jpg",
+     "gorseller": [
+      "yerel:durum/davetiyeler-katalog/img/23848.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29390.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29373.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29268.jpg"
+     ],
+     "yazilar": [
+      "Şeffaf Kare Düğün – Model…",
+      "Dikdörtgen Siyah Zarflı…",
+      "Kapaklı Gri Zarflı Şeffaf…",
+      "Şeffaf Düğün Modeli"
+     ],
+     "baslik": "Siyah zarf mı yoksa gri mi?",
+     "alt": "100-1000 adet arası teklif alın"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "875 nikah davetiyesi modeli",
+     "alt": "Basılı alana dijital davetiye hediye"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/23848.jpg",
+    "etiket": "Şeffaf Seri",
+    "baslik": "Nikah davetiyeniz şeffaf olsun mu?",
+    "alt": "Siyah zarf mı, gri zarf mı?"
+   },
+   "format": "model_vitrin",
+   "tohum": "davetiyeler:2026-12-17",
+   "denenen_formatlar": [
+    "model_vitrin",
+    "dijital_davetiye",
+    "kampanya",
+    "siparis_nasil"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Taslak olgulara ve kitle içgörüsüne tam sadık. Kural 10'a uygun 5 kelimelik kanca ikilemi doğrudan kuruyor. Kural 13 gereğince son sahneye net ve somut kaydet/gönder çağrısı eklendi, açıklama metninin son satırıyla birebir eşitlendi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Nikah davetiyesi modelleri arayanlara özel şeffaf seri ✨\n\nZarif dokusuyla fark yaratan şeffaf nikah davetiyelerini inceleyin.\n100 ile 1000 adet arası siparişte baskı öncesi onay verin.\nBasılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye.\n\nTüm modeller profildeki linkte: davetiyeler.tr\nKaydedin, nikah hazırlığındaki arkadaşınıza gönderin.\n\n#nikahdavetiyesi #davetiyemodelleri #dijitaldavetiye #gelinadayı #düğünhazırlığı",
+  "anlatim": [
+   "En beğenilen şeffaf nikah davetiyeleri hazırlandı.",
+   "İlk model, siyah zarflı şeffaf dikdörtgen tasarım.",
+   "İkinci sırada, kapaklı gri zarflı şeffaf modelimiz.",
+   "Üçüncüsü ise tamamen sade, minimal şeffaf davetiye.",
+   "Yüz ile bin adet arası özel fiyat teklifinizi hemen alın.",
+   "Hazırlanan şeffaf modelleri kaydedip eşinize gönderin; tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-17-davetiyeler.jpg?v=acb32c36",
+  "olusturma": "2026-12-10T04:08:26+03:00"
  }
 }

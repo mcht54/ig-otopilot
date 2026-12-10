@@ -43,5 +43,14 @@
    "ozgunluk 8.5"
   ],
   "not": "Taslak genel olarak kurallara ve kitle içgörüsüne uygun. Hesap öğrenmelerine göre kapaktaki soru yapısı düz iddiaya çevrildi, giriş alt metni daha somut ve ikna edici hale getirildi."
+ },
+ {
+  "zaman": "2026-12-10T04:09+03:00",
+  "puan": 9.5,
+  "zayif": [
+   "cta 9.4",
+   "ozgunluk 9.4"
+  ],
+  "not": "Hesap öğrenmelerine uygun olarak düz iddia kancası korundu. Öğrenme kurallarında belirtilen 'somut sayılardan kaçınma' ve 'son sahnede net kaydet/gönder çağrısı' kurallarına göre s3 ve açıklama düzenlendi. Akıcılığı boza"
  }
 ]

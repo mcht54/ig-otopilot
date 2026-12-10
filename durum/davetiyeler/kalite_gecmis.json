@@ -88,5 +88,14 @@
    "deger 10"
   ],
   "not": "Taslak tüm kurallara ve kitle içgörüsüne eksiksiz uyuyor. Kanca 6 kelimeyle (Kural 10) güçlü bir ikilem kurarak merak uyandırıyor, kapak başlığı 6 kelimeyle sınırda ve güvenli alanda (Kural 14). Sahnelerdeki modeller olg"
+ },
+ {
+  "zaman": "2026-12-10T04:07+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Taslak olgulara ve kitle içgörüsüne tam sadık. Kural 10'a uygun 5 kelimelik kanca ikilemi doğrudan kuruyor. Kural 13 gereğince son sahneye net ve somut kaydet/gönder çağrısı eklendi, açıklama metninin son satırıyla bireb"
  }
 ]
