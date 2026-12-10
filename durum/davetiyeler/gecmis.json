@@ -61,8 +61,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2950
   },
-  "olcum_zamani": "2026-12-09T19:36:19.159722+03:00",
-  "skor": 1.424
+  "olcum_zamani": "2026-12-10T19:36:14.024173+03:00",
+  "skor": 1.467
  },
  {
   "tarih": "2026-11-24",
@@ -112,8 +112,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2542
   },
-  "olcum_zamani": "2026-12-09T19:36:19.447035+03:00",
-  "skor": 0.961
+  "olcum_zamani": "2026-12-10T19:36:14.551654+03:00",
+  "skor": 0.984
  },
  {
   "tarih": "2026-11-25",
@@ -158,8 +158,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1499
   },
-  "olcum_zamani": "2026-12-09T19:36:19.757897+03:00",
-  "skor": 1.539
+  "olcum_zamani": "2026-12-10T19:36:15.055256+03:00",
+  "skor": 1.569
  },
  {
   "tarih": "2026-11-26",
@@ -210,8 +210,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2088
   },
-  "olcum_zamani": "2026-12-09T19:36:20.016317+03:00",
-  "skor": 0.963
+  "olcum_zamani": "2026-12-10T19:36:15.538673+03:00",
+  "skor": 0.984
  },
  {
   "tarih": "2026-11-27",
@@ -257,7 +257,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2774
   },
-  "olcum_zamani": "2026-12-09T19:36:20.290928+03:00",
+  "olcum_zamani": "2026-12-10T19:36:16.001617+03:00",
   "skor": 0.463
  },
  {
@@ -302,8 +302,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2321
   },
-  "olcum_zamani": "2026-12-09T19:36:20.665961+03:00",
-  "skor": 0.731
+  "olcum_zamani": "2026-12-10T19:36:16.465434+03:00",
+  "skor": 0.742
  },
  {
   "tarih": "2026-11-29",
@@ -347,8 +347,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 1593
   },
-  "olcum_zamani": "2026-12-09T19:36:20.966023+03:00",
-  "skor": 0.965
+  "olcum_zamani": "2026-12-10T19:36:16.980402+03:00",
+  "skor": 0.989
  },
  {
   "tarih": "2026-11-30",
@@ -455,16 +455,16 @@
   },
   "olcum": {
    "reach": 118,
-   "views": 125,
+   "views": 126,
    "likes": 1,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 1390
+   "ig_reels_avg_watch_time": 1387
   },
-  "olcum_zamani": "2026-12-09T19:36:21.270039+03:00",
-  "skor": 1.439
+  "olcum_zamani": "2026-12-10T19:36:17.497374+03:00",
+  "skor": 1.484
  },
  {
   "tarih": "2026-12-03",
@@ -509,16 +509,16 @@
   },
   "olcum": {
    "reach": 126,
-   "views": 140,
+   "views": 141,
    "likes": 1,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 2627
+   "ig_reels_avg_watch_time": 2613
   },
-  "olcum_zamani": "2026-12-09T19:36:21.582084+03:00",
-  "skor": 1.411
+  "olcum_zamani": "2026-12-10T19:36:18.020150+03:00",
+  "skor": 1.453
  },
  {
   "tarih": "2026-12-05",
@@ -562,8 +562,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2443
   },
-  "olcum_zamani": "2026-12-09T19:36:21.927116+03:00",
-  "skor": 0.736
+  "olcum_zamani": "2026-12-10T19:36:18.486495+03:00",
+  "skor": 0.746
  },
  {
   "tarih": "2026-12-06",
@@ -607,7 +607,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 1453
   },
-  "olcum_zamani": "2026-12-09T19:36:22.209314+03:00",
+  "olcum_zamani": "2026-12-10T19:36:18.975933+03:00",
   "skor": 0.529
  },
  {
@@ -652,8 +652,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1915
   },
-  "olcum_zamani": "2026-12-09T19:36:22.523392+03:00",
-  "skor": 2.222
+  "olcum_zamani": "2026-12-10T19:36:19.522470+03:00",
+  "skor": 2.323
  },
  {
   "tarih": "2026-12-08",
@@ -686,7 +686,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgsvtiAP6eP/",
    "instagram_hikaye": "http-ig-hikaye:18136233385837248"
-  }
+  },
+  "olcum": {
+   "reach": 187,
+   "views": 198,
+   "likes": 0,
+   "comments": 0,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 2629
+  },
+  "olcum_zamani": "2026-12-10T19:36:20.016908+03:00",
+  "skor": 1.24
  },
  {
   "tarih": "2026-12-09",
@@ -719,6 +731,45 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgvBtnnJ6sV/",
    "instagram_hikaye": "http-ig-hikaye:18112398182572504"
+  }
+ },
+ {
+  "tarih": "2026-12-10",
+  "tur": "reels",
+  "format": "kampanya",
+  "anahtar": "kampanya:50",
+  "ek_anahtarlar": [
+   "urun:29054",
+   "urun:29176",
+   "urun:29136",
+   "urun:29748"
+  ],
+  "konu": "Kampanyalı davetiyeler + dijital davetiye hediye",
+  "baslik": "Dijital davetiyeye ayrıca bütçe ayırmayın",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-10/davetiyeler",
+  "anlatim": [
+   "“İki ayrı davetiyeye bütçemiz hiç yetmez!”",
+   "Kampanyalı kategorideki on dokuz oval kesim modelden birini seçebilirsiniz.",
+   "Sipariş onayında e-postanıza gelen kodla altı yüz elli lira değerindeki dijital davetiyeniz hediye!",
+   "Düğün hazırlığındaki arkadaşınıza gönderin ve kaydedin, tüm modeller profildeki linkte!"
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Kampanyalı davetiye ile iki ihtiyacı tek siparişte çözün.\n\nBasılı davetiye siparişinizde ₺650 + KDV değerindeki dijital davetiye hediye.\nKodunuz sipariş onayınızla birlikte doğrudan e-postanıza gelir.\nKategorideki 19 farklı model arasından tarzınıza uyanı hemen seçin.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nDüğün hazırlığındaki arkadaşınıza gönderin ve kaydetmeyi unutmayın. 🤍\n\n#kampanyalıdavetiye #düğündavetiyesi #dijitaldavetiye #gelinadayı #davetiyemodelleri",
+  "video_yedek": "2026-12-10-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-davetiyeler.jpg?v=y",
+  "medya_id": "17995806306116668",
+  "link": "https://www.instagram.com/reel/Dgxm8mahF-W/",
+  "yayin_zamani": "2026-12-10T19:42:55.384276+03:00",
+  "hikaye_id": "18133120411884404",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/3654062834761233",
+   "facebook_hikaye": "http-fb-hikaye:2151095288837447",
+   "youtube": "https://youtube.com/shorts/0OEzfwu-xA8",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/Dgxm8mahF-W/",
+   "instagram_hikaye": "http-ig-hikaye:18133120411884404"
   }
  }
 ]
