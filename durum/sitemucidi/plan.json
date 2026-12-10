@@ -519,7 +519,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-14-sitemucidi.jpg?v=3eb6d48b",
   "olusturma": "2026-12-07T02:28:48+03:00",
   "ses": "2933ab728d",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true
  },
  "2026-12-15": {
   "id": "2026-12-15-sitemucidi",
@@ -631,7 +632,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-15-sitemucidi.jpg?v=9620d2a4",
   "olusturma": "2026-12-08T04:23:55+03:00",
   "ses": "787af3e7bc",
-  "ses_kaynagi": "gemini"
+  "ses_kaynagi": "gemini",
+  "cesit_v1": true
  },
  "2026-12-16": {
   "id": "2026-12-16-sitemucidi",
@@ -839,7 +841,10 @@
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-16-sitemucidi.jpg?v=7c9dbb44",
-  "olusturma": "2026-12-09T04:05:29+03:00"
+  "olusturma": "2026-12-09T04:05:29+03:00",
+  "cesit_v1": true,
+  "ses": "34eaaa3239",
+  "ses_kaynagi": "gemini"
  },
  "2026-12-17": {
   "id": "2026-12-17-sitemucidi",
