@@ -1,23 +1,22 @@
 # Öğrenme dersleri (otomatik — hesabın kendi ölçümünden; senaryo yazarı bu dosyayı okur)
 
-## Ne tutuyor (otomatik, son güncelleme 2026-12-07) — @markakarnem.com.tr
-Öğrenme döngüsü (Pzt/Per) bu bölümü hesabın kendi ölçümünden yeniden yazar — elle düzenleme. Veri: son 60 günün 16 olgun Reels'i (24 saati geçmiş), ölçüt: görüntülenme. Marka kurallarıyla çelişirse marka kuralları geçerli; örnek cümleleri KOPYALAMA, işe yarayan mekanizmayı kullan.
+## Ne tutuyor (otomatik, son güncelleme 2026-12-10) — @markakarnem.com.tr
+Öğrenme döngüsü (Pzt/Per) bu bölümü hesabın kendi ölçümünden yeniden yazar — elle düzenleme. Veri: son 60 günün 19 olgun Reels'i (24 saati geçmiş), ölçüt: görüntülenme. Marka kurallarıyla çelişirse marka kuralları geçerli; örnek cümleleri KOPYALAMA, işe yarayan mekanizmayı kullan.
 
-**En iyiler:** “Marka Karnem ile markanızın dijitaldeki potansiyelini birlikte ortaya çıkaralım.” (1.065) · “📞 Telefon çaldı…” (242) · “Temizlik şirketleri internette nasıl görünüyor?” (207) · “Markanız dijital dünyada gerçekten ne kadar güçlü?” (176)
-**En zayıflar:** “2.000 takipçi tek başına müşteri getirmez” (4) · “Sakarya'da güzellik & kuaför işletmelerini ölçtük” (11) · “Sakarya'daki otellerin %82'sinde bu kritik eksik var” (12) · “İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz…” (14)
+**En iyiler:** “Marka Karnem ile markanızın dijitaldeki potansiyelini birlikte ortaya çıkaralım.” (1.065) · “📞 Telefon çaldı…” (242) · “Temizlik şirketleri internette nasıl görünüyor?” (207) · “Markanız dijital dünyada gerçekten ne kadar güçlü?” (176) · “Hukuk büroları internette nasıl görünüyor?” (120)
+**En zayıflar:** “2.000 takipçi tek başına müşteri getirmez” (4) · “Dijitaldeki gizli eksiklerinizi gösteren rapor tam olarak bu” (7) · “Sakarya'da güzellik & kuaför işletmelerini ölçtük” (11) · “Sakarya'daki otellerin %82'sinde bu kritik eksik var” (12) · “İnternetten Nasıl Müşteri Bulurum? Bugün Başlayabileceğiniz…” (14)
 
 **Ne tutuyor:**
-- Düz bilgi veya iddia içeren 7 videonun ortalaması 195 görüntülenmeye ulaştı.
-- Sektör ipucu formatındaki 4 videonun ortalaması 116 görüntülenme aldı.
-- Öğle saat diliminde yayınlanan 13 video ortalama 132 görüntülenme elde etti.
+- Düz bilgi veya iddia ile başlayan 9 video ortalama 163 izlenmeye ulaşarak soruyla açılanlara göre belirgin fark yarattı.
+- 'Sektör ipucu' formatındaki 5 video ortalama 115 izlenme alarak hesabın en istikrarlı serisi oldu.
+- En iyi grupta ortalama 4.2 paylaşım görülürken, genel tanıtım odaklı tek bir video 1065 izlenme ve 18 paylaşımla zirveye çıktı.
 **Ne tutmuyor:**
-- Somut sayı içeren 2 video ortalama 8 görüntülenmede kaldı.
-- Yerel karne formatındaki 4 video ortalama 15 görüntülenme aldı.
-- Soruyla başlayan 9 video ortalama 86 görüntülenmeyle düşük performans gösterdi.
+- İlk cümlesinde somut sayı geçen 3 video ortalama 36 izlenmede kalarak sayı içermeyenlerin (ort. 140) çok gerisinde kaldı.
+- 'Örnek rapor' formatındaki 2 video ortalama 12 izlenme alarak zayıf bir performans eğilimi gösterdi.
+- Yerel karneler ve araç tanıtımları ilgi görmedi; özellikle tek 'araç demo' videosu yalnızca 4 izlenmede kaldı.
 **Bu haftanın kuralları (uy):**
-1. Açılışta soru kullanmak yerine düz bilgi veya iddia tercih edin çünkü bu formattaki 7 video 195 ortalama görüntülenmeye ulaştı.
-2. İçeriklerde sektör ipucu formatına odaklanın, çünkü bu gruptaki 4 video 116 ortalama görüntülenme elde etti.
-3. Metinlerde somut sayılara yer vermeyin, çünkü sayı barındıran 2 video ortalama yalnızca 8 görüntülenme aldı.
-**Zamanlama notu (bilgi; paylaşım saatini plan belirler):** saat dilimi: “öğle (12-16)” olan 13 video ort. 132, “akşam (16-21)” olan 2 video ort. 90
-**Seri önerisi (kod değiştirilmez, plan kullanıcı onayıyla):** “sektor_ipucu” (4 video, ort. 116) en iyi; “yerel_karne” (4 video, ort. 15) en zayıf → “sektor_ipucu” serisine daha çok gün verilebilir.
-_(çözümleme: gemini:gemini-flash-lite-latest)_
+1. Videoyu soruyla değil, net bir iddia veya bilgiyle aç; soru içeren 10 videonun 88 ortalaması yerine, düz iddiayla başlayan 9 videodaki 163 ortalama izlenmeyi hedefle.
+2. Kancada rakam veya oran verme; somut sayı içermeyen 16 videoda yakalanan 140 ortalama izlenmeyi korumak için doğrudan duruma veya soruna odaklan.
+3. İçeriği 'sektör ipucu' formatında yaz; bu serideki 5 videonun ulaştığı ortalama 115 izlenme başarısını sürdürmek için ilk cümlede belirli bir meslek grubuna seslen.
+**Seri önerisi (kod değiştirilmez, plan kullanıcı onayıyla):** “sektor_ipucu” (5 video, ort. 115) en iyi; “ornek_rapor” (2 video, ort. 12) en zayıf → “sektor_ipucu” serisine daha çok gün verilebilir.
+_(çözümleme: gemini:gemini-flash-latest)_
