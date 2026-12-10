@@ -1146,6 +1146,8 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-17-davetiyeler.jpg?v=acb32c36",
   "olusturma": "2026-12-10T04:08:26+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "ses": "92ea8589a7",
+  "ses_kaynagi": "gemini"
  }
 }
