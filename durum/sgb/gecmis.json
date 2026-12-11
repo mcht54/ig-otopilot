@@ -53,8 +53,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2029
   },
-  "olcum_zamani": "2026-12-10T17:36:31.342092+03:00",
-  "skor": 4545.973
+  "olcum_zamani": "2026-12-11T17:36:26.329872+03:00",
+  "skor": 4545.989
  },
  {
   "tarih": "2026-11-24",
@@ -99,8 +99,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3371
   },
-  "olcum_zamani": "2026-12-10T17:36:32.704142+03:00",
-  "skor": 14151.443
+  "olcum_zamani": "2026-12-11T17:36:26.713667+03:00",
+  "skor": 14151.458
  },
  {
   "tarih": "2026-11-25",
@@ -149,8 +149,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3650
   },
-  "olcum_zamani": "2026-12-10T17:36:33.144756+03:00",
-  "skor": 0.472
+  "olcum_zamani": "2026-12-11T17:36:27.148686+03:00",
+  "skor": 0.485
  },
  {
   "tarih": "2026-11-26",
@@ -196,8 +196,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 9121
   },
-  "olcum_zamani": "2026-12-10T17:36:33.550548+03:00",
-  "skor": 4237.845
+  "olcum_zamani": "2026-12-11T17:36:27.561760+03:00",
+  "skor": 4237.861
  },
  {
   "tarih": "2026-11-27",
@@ -242,8 +242,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3508
   },
-  "olcum_zamani": "2026-12-10T17:36:34.216295+03:00",
-  "skor": 0.33
+  "olcum_zamani": "2026-12-11T17:36:27.939765+03:00",
+  "skor": 0.34
  },
  {
   "tarih": "2026-11-28",
@@ -289,8 +289,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2377
   },
-  "olcum_zamani": "2026-12-10T17:36:34.808450+03:00",
-  "skor": 7969.311
+  "olcum_zamani": "2026-12-11T17:36:28.251480+03:00",
+  "skor": 7969.346
  },
  {
   "tarih": "2026-11-29",
@@ -335,8 +335,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2236
   },
-  "olcum_zamani": "2026-12-10T17:36:35.320785+03:00",
-  "skor": 0.5
+  "olcum_zamani": "2026-12-11T17:36:28.687630+03:00",
+  "skor": 0.515
  },
  {
   "tarih": "2026-11-30",
@@ -541,8 +541,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2253
   },
-  "olcum_zamani": "2026-12-10T17:36:35.733988+03:00",
-  "skor": 0.467
+  "olcum_zamani": "2026-12-11T17:36:29.153303+03:00",
+  "skor": 0.481
  },
  {
   "tarih": "2026-12-06",
@@ -578,17 +578,17 @@
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
   "olcum": {
-   "reach": 82,
-   "views": 93,
+   "reach": 83,
+   "views": 94,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 2810
+   "ig_reels_avg_watch_time": 2795
   },
-  "olcum_zamani": "2026-12-10T17:36:36.884771+03:00",
-  "skor": 30488.192
+  "olcum_zamani": "2026-12-11T17:36:29.532970+03:00",
+  "skor": 30120.885
  },
  {
   "tarih": "2026-12-07",
@@ -624,17 +624,17 @@
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
   "olcum": {
-   "reach": 109,
-   "views": 113,
+   "reach": 110,
+   "views": 114,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3536
+   "ig_reels_avg_watch_time": 3573
   },
-  "olcum_zamani": "2026-12-10T17:36:37.480567+03:00",
-  "skor": 0.514
+  "olcum_zamani": "2026-12-11T17:36:29.907699+03:00",
+  "skor": 0.534
  },
  {
   "tarih": "2026-12-08",
@@ -679,8 +679,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3861
   },
-  "olcum_zamani": "2026-12-10T17:36:37.935333+03:00",
-  "skor": 0.255
+  "olcum_zamani": "2026-12-11T17:36:30.273739+03:00",
+  "skor": 0.262
  },
  {
   "tarih": "2026-12-09",
@@ -714,7 +714,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/Dgu0Wr-QoGK/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 98,
+   "views": 109,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2094
+  },
+  "olcum_zamani": "2026-12-11T17:36:31.636500+03:00",
+  "skor": 0.476
  },
  {
   "tarih": "2026-12-10",
@@ -747,6 +759,40 @@
    "youtube": "https://youtube.com/shorts/-aOyPaz6LZw",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DgxY6pEIIyb/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-11",
+  "tur": "reels",
+  "format": "belgeli_ayirt",
+  "anahtar": "ayirt:50",
+  "ek_anahtarlar": [],
+  "konu": "Belgeli tesisin misafire güven vermesi",
+  "baslik": "Sapanca'da kaç belgeli tesis var?",
+  "metin_kaynagi": "claude",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-11/sgb",
+  "anlatim": [
+   "\"Fotoğraflarınızı sahte bir hesapta gördüm, bu sayfa gerçekten sizin mi?\"",
+   "Tesisinize gelen bu endişeli sorulara son vermek ve sahte ilanlardan ayrışmak elinizde.",
+   "Bakanlık belgenizi doğrulayarak misafirlerin size komisyonsuz doğrudan ulaşmasını sağlayın.",
+   "Yorumlara 'bilgi' yazın, tesisinizi ücretsiz eklemek için profildeki linke tıklayın."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Sahte ilanlar arasında nasıl seçilirsiniz?\nBelgeniz ilanda görünür olsun.\n\nMisafiri ikna eden 3 işaret:\n✔️ Bakanlık belgesi doğrulanmış.\n✔️ Telefon numarası doğrulanmış.\n✔️ Misafir sizinle doğrudan konuşur.\n\nSapanca belgeli bungalov arıyorsanız bu videoyu kaydedin, lâzım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: Başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #sakarya #balayı #jakuzilibungalov",
+  "video_yedek": "2026-12-11-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-sgb.jpg?v=y",
+  "medya_id": "18117215105175374",
+  "link": "https://www.instagram.com/reel/Dgz-R5gsHQS/",
+  "yayin_zamani": "2026-12-11T17:45:16.627374+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/1203658518900277",
+   "facebook_hikaye": "http-fb-hikaye:1203131798726714",
+   "youtube": "https://youtube.com/shorts/oaqdYGA1Mhk",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/Dgz-R5gsHQS/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
