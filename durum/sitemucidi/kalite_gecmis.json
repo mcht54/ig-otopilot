@@ -52,5 +52,14 @@
    "cta 10"
   ],
   "not": "Kanca son izlenme derslerine uygun olarak soru kalıbıyla kurgulanmış ve 7 kelime sınırına uyuyor. Kapak başlığı 6 kelimelik güvenli alana sadık. Sanayi esnafının doğrudan ihtiyacına odaklanan sade ve net bir sektör demos"
+ },
+ {
+  "zaman": "2026-12-11T04:12+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca son izlenme derslerindeki soru kalıbına ve 7 kelime sınırına tam uygun. Kapak başlığı (h.baslik) kural 14 gereği en çok 6 kelime sınırına uyacak şekilde revize edildi. Olgulara sadık kalındı, kaydet/gönder çağrısı "
  }
 ]

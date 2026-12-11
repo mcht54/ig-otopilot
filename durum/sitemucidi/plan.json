@@ -1,103 +1,4 @@
 {
- "2026-12-10": {
-  "id": "2026-12-10-sitemucidi",
-  "gun": "2026-12-10",
-  "kod": "sitemucidi",
-  "format": "ozellik",
-  "konu": "Site Mucidi özelliği: Online randevu",
-  "anahtar": "ozellik:appointment",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "ozellik:appointment",
-   "konu": "Site Mucidi özelliği: Online randevu",
-   "anahtar_kelime": "web sitesi özellikleri",
-   "olgular": [
-    "Özellik: Online randevu — Ziyaretçi hizmet, gün ve saat seçip randevu talebi bırakır; talep e-postanıza düşer",
-    "Esnafın derdi: Telefon başında randevu yazmaktan kurtulun",
-    "Örnek tema: Kervan (Evden eve nakliyat, Ofis taşıma)",
-    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-kervan.png",
-     "etiket": "Online randevu",
-     "baslik": "Telefon başında randevu yazmaktan kurtulun",
-     "alt": "Müşteri saatini sitenizden kendisi seçsin"
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/kervan/onizleme",
-     "kaydir": true,
-     "sure": 7,
-     "kaydir_px": 3600,
-     "ust_yazi": "Online randevu tek tıkla açılır"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-kervan.png",
-     "etiket": "Nasıl açılır?",
-     "baslik": "Online randevu 3 adımda",
-     "maddeler": [
-      "Temanızı seçin",
-      "Özellikler sekmesinden açın",
-      "Önizlemede hemen görün"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Siz de deneyin",
-     "alt": "Site oluşturmak ücretsiz, 7 gün deneme."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-kervan.png",
-    "etiket": "İpucu",
-    "baslik": "Randevuyu müşteri kendisi alsın",
-    "alt": "Çözüm: Online randevu"
-   },
-   "format": "ozellik",
-   "tam_maddeler": [
-    "Temanızı seçin",
-    "Özellikler sekmesinden açın",
-    "Önizlemede hemen görün"
-   ],
-   "tohum": "sitemucidi:2026-12-10",
-   "denenen_formatlar": [
-    "ozellik",
-    "sektor_demo",
-    "yz_arama",
-    "tema_paket"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Telefon başında randevu yazmaktan kurtulun\nMüşteri saatini sitenizden kendisi seçsin\n\nOnline randevu 3 adımda\n✔️ Temanızı seçin\n✔️ Özellikler sekmesinden açın\n✔️ Önizlemede hemen görün\n\nWeb sitesi özellikleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #yapayzeka #dijitalpazarlama #esnaf",
-  "anlatim": [
-   "Bakalım randevu butonunu nereden açtığımı görebilecek misiniz?",
-   "Sihirbazda tek tıkla online randevuyu açıyorsunuz, tüm süreç kolayca aktifleşiyor.",
-   "Müşteriniz hizmet gününü ve saatini seçiyor, randevu talebi anında e-postanıza düşüyor.",
-   "Telefon başında randevu yazmaktan kurtulmak için kaydedin, profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-sitemucidi.jpg?v=00bfada3",
-  "olusturma": "2026-12-03T04:12:21+03:00",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true,
-  "ses": "80259d11dc"
- },
  "2026-12-11": {
   "id": "2026-12-11-sitemucidi",
   "gun": "2026-12-11",
@@ -1055,6 +956,225 @@
   "olusturma": "2026-12-10T04:18:13+03:00",
   "cesit_v1": true,
   "ses": "f63130a0ba",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-18": {
+  "id": "2026-12-18-sitemucidi",
+  "gun": "2026-12-18",
+  "kod": "sitemucidi",
+  "format": "sektor_demo",
+  "konu": "Diş kliniği için Derman teması ile 3 dakikada site",
+  "anahtar": "tema:derman",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "tema:derman",
+   "konu": "Diş kliniği için Derman teması ile 3 dakikada site",
+   "anahtar_kelime": "diş kliniği web sitesi",
+   "olgular": [
+    "Tema: Derman — Diş ve sağlık klinikleri için tam ekran slaytlı tasarım",
+    "Uygun sektörler: Diş kliniği, Poliklinik, Muayenehane, Sağlık ve klinik",
+    "Tema açıklaması: Profesyonel tasarım. Tam ekran fotoğraf slaytı, yuvarlak bölüm panelleri, koyu süreç alanı ve kayan sayfa geçişi.",
+    "Öne çıkanlar: Tam ekran fotoğraf slaytı, yuvarlak bölüm panelleri, koyu süreç alanı ve kayan sayfa geçişi.; Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar; Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu; Tedavi kartları",
+    "Videoda örnek işletme adı: Gülüş Diş Kliniği (gerçek işletme değil)",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-derman.png",
+     "etiket": "Derman Teması",
+     "baslik": "Diş kliniğinize kaç dakikada site kurulur?",
+     "alt": "Sadece işletme adını yazın, 3 dakikada hazır."
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/olustur?tema=derman",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "bekle": 0.8,
+     "ust_yazi": "1. Derman temasını seçin",
+     "sure": 6.09,
+     "eylemler": [
+      {
+       "t": 1.1,
+       "tikla": "Bilgiler"
+      },
+      {
+       "t": 1.2,
+       "ust_yazi": "2. Gülüş Diş Kliniği yazın"
+      },
+      {
+       "t": 1.6,
+       "odak": "İşletme adı"
+      },
+      {
+       "t": 1.62,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 1.7000000000000002,
+       "tus": "G"
+      },
+      {
+       "t": 1.7700000000000002,
+       "tus": "ü"
+      },
+      {
+       "t": 1.8400000000000003,
+       "tus": "l"
+      },
+      {
+       "t": 1.9100000000000001,
+       "tus": "ü"
+      },
+      {
+       "t": 1.9800000000000002,
+       "tus": "ş"
+      },
+      {
+       "t": 2.0500000000000003,
+       "tus": " "
+      },
+      {
+       "t": 2.12,
+       "tus": "D"
+      },
+      {
+       "t": 2.1900000000000004,
+       "tus": "i"
+      },
+      {
+       "t": 2.2600000000000002,
+       "tus": "ş"
+      },
+      {
+       "t": 2.33,
+       "tus": " "
+      },
+      {
+       "t": 2.4000000000000004,
+       "tus": "K"
+      },
+      {
+       "t": 2.47,
+       "tus": "l"
+      },
+      {
+       "t": 2.54,
+       "tus": "i"
+      },
+      {
+       "t": 2.6100000000000003,
+       "tus": "n"
+      },
+      {
+       "t": 2.68,
+       "tus": "i"
+      },
+      {
+       "t": 2.75,
+       "tus": "ğ"
+      },
+      {
+       "t": 2.8200000000000003,
+       "tus": "i"
+      },
+      {
+       "t": 3.3900000000000006,
+       "tikla": "Önizleme"
+      },
+      {
+       "t": 3.4900000000000007,
+       "ust_yazi": "3. Siteniz 3 dakikada hazır"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "html_yol": "{{KLASOR}}/onizleme-derman.html",
+     "kaydir": true,
+     "sure": 7.5,
+     "kaydir_px": 3200,
+     "ust_yazi": "Derman teması canlı önizleme"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 4.6,
+     "gorsel": "file://{{KLASOR}}/kapak-derman.png",
+     "etiket": "Hazır Özellikler",
+     "baslik": "Kliniğiniz için neler hazır geliyor?",
+     "maddeler": [
+      "Tam ekran fotoğraf slaytı ve yuvarlak paneller",
+      "Kayan sayfa geçişi ve sayaçlar",
+      "Tedavi kartları ve ilerleme çubuğu"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Ücretsiz oluşturun ve 7 gün deneyin",
+     "alt": "Diş hekimi tanıdığınıza gönderin, hemen kaydedin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-derman.png",
+    "etiket": "Klinik Sahiplerine",
+    "baslik": "Diş kliniğiniz için site kurmak bu kadar kolay mı?",
+    "alt": "Derman temasını 3 dakikada test ettik, profil linkinde."
+   },
+   "format": "sektor_demo",
+   "tam_maddeler": [
+    "Tam ekran fotoğraf slaytı, yuvarlak bölüm panelleri, koyu süreç alanı ve kayan sayfa geçişi.",
+    "Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar",
+    "Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu"
+   ],
+   "tohum": "sitemucidi:2026-12-18",
+   "denenen_formatlar": [
+    "sektor_demo",
+    "yz_arama",
+    "tema_paket",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca son izlenme derslerindeki soru kalıbına ve 7 kelime sınırına tam uygun. Kapak başlığı (h.baslik) kural 14 gereği en çok 6 kelime sınırına uyacak şekilde revize edildi. Olgulara sadık kalındı, kaydet/gönder çağrısı net."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Diş kliniği web sitesi kurmak için haftalarca beklemeyin.\n\nDerman temasıyla kliniğinizin adı yazıldığı an tasarım hazır.\nTam ekran slayt, tedavi kartları ve animasyonlu geçişler tek tıkla gelir.\nOluşturması tamamen ücretsiz, 7 gün boyunca rahatça deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKaydedin, diş hekimi tanıdığınıza gönderin. 🦷✨\n\n#websitesi #küçükişletme #hazırsite #sakarya #girişimcilik",
+  "anlatim": [
+   "Hastalar randevu almadan önce kliniği inceliyor.",
+   "Derman temasını seçip klinik adınızı yazmanız yetiyor.",
+   "Tam ekran slayt ve tedavi kartları anında yükleniyor.",
+   "Kayan sayfa geçişleriyle tüm süreçler hazır geliyor.",
+   "Kliniğiniz için kaydedin, profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-18-sitemucidi.jpg?v=c8c91c15",
+  "olusturma": "2026-12-11T04:13:59+03:00",
+  "cesit_v1": true,
+  "ses": "71442269fd",
   "ses_kaynagi": "gemini"
  }
 }

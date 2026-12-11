@@ -1,111 +1,4 @@
 {
- "2026-12-10": {
-  "id": "2026-12-10-markakarnem",
-  "gun": "2026-12-10",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Diş klinikleri internette nasıl görünüyor?",
-  "anahtar": "sektor:dis-klinigi",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:dis-klinigi",
-   "konu": "Diş klinikleri internette nasıl görünüyor?",
-   "anahtar_kelime": "diş klinikleri internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Diş klinikleri internette nasıl görünüyor?",
-    "Özet: Diş kliniğinizin Google İşletme Profili, web sitesi ve Instagram görünürlüğünü analiz edin; randevu, adres ve iletişim yollarındaki eksikleri görün.",
-    "Müşteri sizi nasıl buluyor?: Diş Kliniği için tipik dijital karar süreci. Diş tedavisi arayan kişi genellikle yakın, ulaşılabilir ve güven veren bir klinik arar; bazen ağrı nedeniyle hızlı randevu ister, bazen de estetik tedaviler için uzun süre araştırma yapar. Sağlık hizmetlerinde tanıtıma ilişkin mevzuat sınırlamaları bulund",
-    "Üç kanal, tek görünüm: Diş klinikleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Haritada doğru kategori (diş kliniği, diş hekimi), adres, telefon, çalışma saatleri ve kliniğin fotoğrafları hastanın ilk baktığı bilgilerdir; güncel yorumlar deneyim hakkında fikir verir. Randevu için arayın · Pazartesi–Cumartesi",
-    "Instagram Sosyal vitrin: Instagram kullanılıyorsa klinik ortamı ve bilgilendirici paylaşımlar öne çıkar; profilde telefon ve web sitesi bağlantısı ile tutarlı bir görünüm önemlidir. Tanıtım içeriklerinin mevzuata uygunluğu ayrıca değerlendirilmelidir.",
-    "Web sitesi Dijital merkez: Web sitesi; tedavi alanlarını, hekim bilgilerini, adresi ve randevu yolunu bilgilendirici bir dille sunmak için uygundur. Mobil uyumluluk, hız ve yapılandırılmış yerel işletme verisi bu sektörde önemlidir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan ko",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Diş klinikleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Diş klinikleri",
-     "baslik": "Hasta kliniğinizi aramadan önce ne görüyor?",
-     "alt": "Cevabı 15 saniyede"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Hastanın gözünden",
-     "baslik": "Üç kanal, tek izlenim",
-     "maddeler": [
-      "Google profili: yorumlar ve saatler",
-      "Web sitesi: hizmetler ve randevu",
-      "Instagram: klinikten gerçek kareler",
-      "Üçü aynı bilgiyi vermeli"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/dis-klinigi",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kliniğiniz ne durumda?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Diş klinikleri",
-    "baslik": "Hasta kliniğinizi önce nerede görüyor?",
-    "alt": "Cevap profildeki videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-10",
-   "denenen_formatlar": [
-    "yerel_karne",
-    "sektor_ipucu",
-    "arac_demo",
-    "ornek_rapor",
-    "soru_cevap"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Hasta kliniğinizi aramadan önce ne görüyor?\nCevabı 15 saniyede\n\nÜç kanal, tek izlenim\n✔️ Müşteri sizi nasıl buluyor?\n✔️ Üç kanal, tek görünüm\n✔️ Google görünürlüğü Google İşletme Profili\n✔️ Instagram Sosyal vitrin\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #dijitalpazarlama #yerelseo #instagramipuçları",
-  "anlatim": [
-   "Diş kliniği arayan biri sizi daha aramadan Google'da, sitenizde ve Instagram'da görüyor.",
-   "Haritada yorumlar ve çalışma saatleri, sitede hizmetler ve randevu, Instagram'da kliniğinizden gerçek kareler olmalı.",
-   "Bu üç kanalın aynı bilgiyi verip vermediğini tek ekranda görebilirsiniz.",
-   "Elli iki kontrollü ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "claude",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-markakarnem.jpg?v=4f7ebd14",
-  "olusturma": "2026-12-03T04:11:56+03:00",
-  "ses": "95475e47be",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true
- },
  "2026-12-11": {
   "id": "2026-12-11-markakarnem",
   "gun": "2026-12-11",
@@ -935,6 +828,127 @@
   "olusturma": "2026-12-10T04:10:32+03:00",
   "cesit_v1": true,
   "ses": "bb6e81755d",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-18": {
+  "id": "2026-12-18-markakarnem",
+  "gun": "2026-12-18",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Google Yorumları Nasıl Artırılır? Kurallara Uygun Yöntemler",
+  "anahtar": "soru:google-yorumlari-nasil-artirilir",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:google-yorumlari-nasil-artirilir",
+   "konu": "Google Yorumları Nasıl Artırılır? Kurallara Uygun Yöntemler",
+   "anahtar_kelime": "google yorumları nasıl artırılır",
+   "olgular": [
+    "Sayfa: Google Yorumları Nasıl Artırılır? Kurallara Uygun Yöntemler",
+    "Özet: Google yorumlarını artırmanın doğru yolu memnun müşteriye bağlantı ya da QR kod ile hatırlatmaktır. Ödül karşılığı yorum neden yasak, nasıl yanıt verilir?",
+    "Kısa cevap: Google yorumlarını artırmanın kurallara uygun yolu, hizmet sonrası memnun müşteriye Google yorum bağlantınızı ya da QR kodunuzu iletip yorum yazmasını hatırlatmaktır. Google, indirim, hediye ya da ücretsiz hizmet karşılığında yorum istemeyi, yorum değiştirtmeyi ya da kaldırtmayı sahte ve yanıltıcı i",
+    "Kısa cevap: Google yorumlarını artırmanın kurallara uygun yolu, hizmet sonrası memnun müşteriye Google yorum bağlantınızı ya da QR kodunuzu iletip yorum yazmasını hatırlatmaktır. Yorumlar gerçek bir deneyimi yansıtmalıdır. Google, indirim, hediye ya da ücretsiz hizmet karşılığında yorum istemeyi, yorum değiştir",
+    "Yorumlar neden önemli?: Yorumların iki ayrı işlevi vardır. Sıralamaya katkı: Google'ın yerel sıralama açıklamasına göre bilinirlik (prominence), yerel sıralamayı belirleyen üç etkenden biridir. Yorum sayısı ve puan bu bilinirliğin parçasıdır. Karar verme etkisi: Müşteri bir işletmeyi seçmeden önce yorumları okur. Yani yoru",
+    "Google'ın önerdiği yöntem: Google, müşterilerden yorum istemek için bir Google bağlantısı paylaşmayı ya da QR kod okutmayı önerir. Bağlantıyı İşletme Profili yönetim ekranındaki \"Yorum isteyin\" ya da \"Profili paylaş\" bölümünden alabilirsiniz. Bağlantıyı bir kez alıp kısa mesaj şablonlarınıza, çıktılarınıza ve dijital imzanıza",
+    "Doğru anı seçin: Yorum isteği, müşterinin deneyimi taze olduğu ve memnuniyetini dile getirdiği anda en doğal karşılığı bulur. Örneğin: Bir kuaför, işlem bittikten ve müşteri aynaya bakıp memnun kaldığını söyledikten sonra nazikçe hatırlatma yapabilir. Bir tesisatçı, arıza giderildikten sonra müşteriye teşekkür mesaj",
+    "Hatırlatmayı doğal kılın: Hizmet tamamlandığında kısa bir teşekkür mesajıyla birlikte bağlantıyı gönderin. Kasada, masada ya da teslim fişinde QR kod bulundurun. E-posta imzanıza ve faturanıza bağlantıyı ekleyin.",
+    "Örnek mesaj: Mesajın kısa, samimi ve baskısız olması yeterlidir: > \"Bizi tercih ettiğiniz için teşekkür ederiz. Deneyiminizi paylaşmak isterseniz görüşleriniz hem bizim hem de diğer müşterilerimiz için çok değerli: [bağlantı]\" Bu mesajda ne indirim vaadi ne de olumlu yorum talebi var. Müşteriden yalnızca kendi d"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Pratik rehber",
+     "baslik": "Müşteriden yorum istemenin kurallara uygun yolu",
+     "alt": "Hediye teklif etmeden gerçek yorumları artırın."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Temel kural",
+     "baslik": "Haritada güven veren yorum artırma yöntemi",
+     "maddeler": [
+      "Ödül veya indirim karşılığı yorum istemeyin",
+      "İşlem bittiğinde memnun anı yakalayın",
+      "Kasaya ve masalara profil QR kodunu ekleyin",
+      "Hizmet sonrası samimi bir teşekkür iletin"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/google-yorumlari-nasil-artirilir",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Ücretsiz kontrol sitede"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "İşletmenizin harita eksiklerini görün",
+     "alt": "Kaydedin, 52 kontrollü ücretsiz karnenizi çıkarın."
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "İşletme notu",
+    "baslik": "Yorum toplarken ceza almayın",
+    "alt": "Doğru yöntemi izlemek için profildeki videoya bakın."
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Yorumlar neden önemli?",
+    "Doğru anı seçin",
+    "Hatırlatmayı doğal kılın",
+    "Örnek mesaj"
+   ],
+   "tohum": "markakarnem:2026-12-18",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "soru_cevap",
+    "sektor_ipucu",
+    "arac_demo",
+    "yerel_karne"
+   ],
+   "editor": {
+    "puan": 9.8,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.8,
+     "kitle": 9.8,
+     "tek_mesaj": 10.0,
+     "deger": 9.7,
+     "cta": 9.8,
+     "hata": 10.0,
+     "ozgunluk": 9.7
+    },
+    "notlar": "Hesap öğrenmelerine uygun olarak soru kalıbı yerine iddia kancası kullanıldı, somut sayı içermeyen doğrudan durum odaklı bir başlık seçildi. Esnaf diline uygun net adımlar ve somut kaydetme çağrısı yerleştirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Google yorumları nasıl artırılır diyenler için doğru yöntem.\n\nİndirim ya da hediye teklif ederek yorum istemek Google kurallarına aykırıdır.\nYorum sayısını artırmanın en sağlıklı yolu, hizmet bittiğinde memnun müşteriye profil bağlantınızı veya QR kodunuzu iletmektir.\nDoğru anda paylaşılan samimi bir teşekkür mesajı doğal yorumları beraberinde getirir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, işletmenizde hemen uygulayın.\n\n#googleişletmeprofili #googleharitalar #küçükişletme #yerelseo #markaskoru",
+  "anlatim": [
+   "Dükkanınızda yorum toplarken yapılan o büyük hatayı sonuna kadar izleyip yakalayın.",
+   "Yorum karşılığı asla hediye veya indirim teklif etmeyin; aradığınız o hata tam olarak bu.",
+   "Doğru yöntem kasaya profil QR kodunu ekleyip memnuniyet anında nazikçe teşekkür etmektir.",
+   "Yoruma dükkanınızı yazın, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-18-markakarnem.jpg?v=31f2b7e8",
+  "olusturma": "2026-12-11T04:08:51+03:00",
+  "cesit_v1": true,
+  "ses": "764d9b7bbf",
   "ses_kaynagi": "gemini"
  }
 }

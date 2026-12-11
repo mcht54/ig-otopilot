@@ -1,106 +1,4 @@
 {
- "2026-12-10": {
-  "id": "2026-12-10-sgb",
-  "gun": "2026-12-10",
-  "kod": "sgb",
-  "format": "sahte_ilan_isletme",
-  "konu": "İşletmenin fotoğraflarıyla açılan sahte hesaplar",
-  "anahtar": "sahte-isletme:50",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sahte-isletme:50",
-   "konu": "İşletmenin fotoğraflarıyla açılan sahte hesaplar",
-   "anahtar_kelime": "sapanca bungalov işletmesi",
-   "olgular": [
-    "Bakanlık belgeli Sapanca bungalov tesisinizi komisyonsuz listeleyin. Misafir sizi doğrudan arar. Kurucu tesisler ücretsiz.",
-    "Nasıl çalışır?: Komisyon yok, rezervasyon aracılığı yok. Misafir sizi telefon ya da WhatsApp ile doğrudan arar; anlaşma sizinle misafir arasındadır. Kurucu tesisler ücretsiz. İlk dönemde katılan tesisler ücretsiz listelenir ve sonraki dönem için indirimli fiyat garantisi alır. Panelinizde gerçek istatistik. İlanınızın görüntülenmesi, telefon ve WhatsApp tıklamaları günlük olarak görünür.",
-    "Kimler başvurabilir?: Kültür ve Turizm Bakanlığı'ndan alınmış Turizm İşletmesi Belgesi, Geçici Turizm İşletmesi Belgesi, Basit Konaklama Turizm İşletmesi Belgesi ya da Turizm Amaçlı Konut İzin Belgesi olan tesisler. Mevzuat gereği belgesiz tesislerin internette tanıtımı yapılamaz; bu nedenle belgesiz başvuruları kabul edemiyoruz.",
-    "Başvuru adımları: Başvuru formunu doldurun: tesis bilgileri, belge türü ve numarası, iletişim bilgileriniz. Belgenin fotoğrafını eklemeniz kontrolü hızlandırır. Ekibimiz belgeyi Kültür ve Turizm Bakanlığı kaydıyla eşleştirir ve sahiplik ya da yetkinizi teyit etmek için sizi arar. Onaylanınca e-postanıza parola belirleme bağlantısı gelir; panelinizden fotoğraflarınızı, birimlerinizi ve fiyatlarınızı eklersiniz. Tele",
-    "Neden bu kadar kontrol?: Sapanca'da gerçek işletmelerin fotoğraflarıyla açılan sahte hesaplar hem misafirlere hem işletmelere zarar veriyor. Sıkı doğrulama, sizin adınıza açılabilecek sahte ilanlara karşı da koruma sağlar: doğrulanmış numaranız ve belgeniz başka bir hesapta kullanılamaz.",
-    "Tesisinizi ekleyin: Başvuru 5 dakika sürer. Hesabınız varsa panelinize giriş yapın. Başvuru formunu doldurun İşletme girişi"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/somineli-bungalov-salon.jpg",
-     "etiket": "Tesis sahiplerine",
-     "baslik": "Fotoğraflarınızla sahte hesap açılmış olabilir",
-     "alt": "Zararı misafir de siz de görürsünüz"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
-     "etiket": "Nasıl korunursunuz?",
-     "baslik": "Doğrulanmış tesis olun",
-     "maddeler": [
-      "Belgeniz Bakanlık kaydıyla eşleştirilir",
-      "Sahiplik telefonla teyit edilir",
-      "Doğrulanmış numaranız başka hesapta kullanılamaz"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://sapancaguvenilirbungalov.com.tr/isletmeler-icin/",
-     "sure": 5.5,
-     "kaydir": true,
-     "kaydir_px": 2200,
-     "kaydir_bas": 0.3,
-     "ust_yazi": "Bu kontroller sizi korumak için"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Tesisinizi ücretsiz ekleyin",
-     "alt": "Başvuru 5 dakika, link profilde"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/ahsap-verandali-bungalov.jpg",
-    "etiket": "Tesis sahipleri",
-    "baslik": "Sahte ilana karşı doğrulanmış tesis olun",
-    "alt": "Başvuru profildeki linkte"
-   },
-   "format": "sahte_ilan_isletme",
-   "tam_maddeler": [
-    "Belgeniz Bakanlık kaydıyla eşleştirilir",
-    "Sahiplik telefonla teyit edilir",
-    "Doğrulanmış numaranız başka hesapta kullanılamaz"
-   ],
-   "tohum": "sgb:2026-12-10",
-   "denenen_formatlar": [
-    "sahte_ilan_isletme",
-    "belge_sorgula",
-    "basvuru_adimlari",
-    "guvenlik_ipucu",
-    "belgeli_ayirt",
-    "isletme_davet",
-    "kurucu_tesis"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Fotoğraflarınızla sahte hesap açılmış olabilir\nZararı misafir de siz de görürsünüz\n\nDoğrulanmış tesis olun\n✔️ Belgeniz Bakanlık kaydıyla eşleştirilir\n✔️ Sahiplik telefonla teyit edilir\n✔️ Doğrulanmış numaranız başka hesapta kullanılamaz\n\nSapanca bungalov işletmesi arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #jakuzilibungalov #balayı #sapancagölü",
-  "anlatim": [
-   "Gerçek fotoğraflarınızla açılan sahte hesaplar yüzünden emekleriniz ve müşterileriniz günden güne çalınıyor.",
-   "Bakanlık belgeniz doğrulanıp numaranız teyit edildiğinde başka hiçbir hesap bilgilerinizi kullanamaz.",
-   "Bu sıkı kontrol sayesinde hem itibarınızı hem de misafirlerinizi sahte ilanlara karşı korursunuz.",
-   "Sahte hesap uyarısını hatırlamak için kaydedin, tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sahte_ilan_isletme formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-10-sgb.jpg?v=362587c8",
-  "olusturma": "2026-12-03T04:12:08+03:00",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true,
-  "ses": "d61620e012"
- },
  "2026-12-11": {
   "id": "2026-12-11-sgb",
   "gun": "2026-12-11",
@@ -903,6 +801,121 @@
   "olusturma": "2026-12-10T04:14:48+03:00",
   "cesit_v1": true,
   "ses": "51a0cbf234",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-18": {
+  "id": "2026-12-18-sgb",
+  "gun": "2026-12-18",
+  "kod": "sgb",
+  "format": "kurucu_tesis",
+  "konu": "Kurucu tesis avantajı",
+  "anahtar": "kurucu:51",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "kurucu:51",
+   "konu": "Kurucu tesis avantajı",
+   "anahtar_kelime": "sapanca bungalov işletmesi",
+   "olgular": [
+    "Bakanlık belgeli Sapanca bungalov tesisinizi komisyonsuz listeleyin. Misafir sizi doğrudan arar. Kurucu tesisler ücretsiz.",
+    "Nasıl çalışır?: Komisyon yok, rezervasyon aracılığı yok. Misafir sizi telefon ya da WhatsApp ile doğrudan arar; anlaşma sizinle misafir arasındadır. Kurucu tesisler ücretsiz. İlk dönemde katılan tesisler ücretsiz listelenir ve sonraki dönem için indirimli fiyat garantisi alır. Panelinizde gerçek istatistik. İlanınızın görüntülenmesi, telefon ve WhatsApp tıklamaları günlük olarak görünür.",
+    "Kimler başvurabilir?: Kültür ve Turizm Bakanlığı'ndan alınmış Turizm İşletmesi Belgesi, Geçici Turizm İşletmesi Belgesi, Basit Konaklama Turizm İşletmesi Belgesi ya da Turizm Amaçlı Konut İzin Belgesi olan tesisler. Mevzuat gereği belgesiz tesislerin internette tanıtımı yapılamaz; bu nedenle belgesiz başvuruları kabul edemiyoruz.",
+    "Başvuru adımları: Başvuru formunu doldurun: tesis bilgileri, belge türü ve numarası, iletişim bilgileriniz. Belgenin fotoğrafını eklemeniz kontrolü hızlandırır. Ekibimiz belgeyi Kültür ve Turizm Bakanlığı kaydıyla eşleştirir ve sahiplik ya da yetkinizi teyit etmek için sizi arar. Onaylanınca e-postanıza parola belirleme bağlantısı gelir; panelinizden fotoğraflarınızı, birimlerinizi ve fiyatlarınızı eklersiniz. Tele",
+    "Neden bu kadar kontrol?: Sapanca'da gerçek işletmelerin fotoğraflarıyla açılan sahte hesaplar hem misafirlere hem işletmelere zarar veriyor. Sıkı doğrulama, sizin adınıza açılabilecek sahte ilanlara karşı da koruma sağlar: doğrulanmış numaranız ve belgeniz başka bir hesapta kullanılamaz.",
+    "Tesisinizi ekleyin: Başvuru 5 dakika sürer. Hesabınız varsa panelinize giriş yapın. Başvuru formunu doldurun İşletme girişi"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/ahsap-verandali-bungalov.jpg",
+     "etiket": "Kurucu Tesis",
+     "baslik": "Komisyonsuz doğrudan misafir ister misiniz?",
+     "alt": "Belgeli tesisler için ilk dönem ücretsiz listeleme"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/bungalov-ic-mekan-sicak-havuz.jpg",
+     "etiket": "Neler Kazanırsınız?",
+     "baslik": "Kurucu tesis olmanın ayrıcalığı",
+     "maddeler": [
+      "İlk dönem tamamen ücretsiz listeleme",
+      "Misafir doğrudan arar, komisyon ödenmez",
+      "Tıklama ve aramalar panelinizde görünür"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://sapancaguvenilirbungalov.com.tr/tesis-ekle/",
+     "sure": 5.0,
+     "kaydir": true,
+     "kaydir_px": 1400,
+     "ust_yazi": "Başvuru formu yalnızca 5 dakika"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Tesisinizi hemen ücretsiz ekleyin",
+     "alt": "Profildeki bağlantıdan formu doldurun"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
+    "etiket": "Kurucu Tesis",
+    "baslik": "Komisyonsuz misafir iletişimi nasıl sağlanır?",
+    "alt": "Detaylar profildeki bağlantıda"
+   },
+   "format": "kurucu_tesis",
+   "tam_maddeler": [
+    "İlk dönem ücretsiz listeleme",
+    "Misafir sizi doğrudan arar, komisyon yok",
+    "Görüntülenme ve tıklamalar panelde"
+   ],
+   "tohum": "sgb:2026-12-18",
+   "denenen_formatlar": [
+    "kurucu_tesis",
+    "guvenlik_ipucu",
+    "sahte_ilan_isletme",
+    "belgeli_ayirt",
+    "belge_sorgula",
+    "basvuru_adimlari",
+    "isletme_davet"
+   ],
+   "editor": {
+    "puan": 9.7,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 8,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca soru formatında ve hedef kitleye doğrudan hitap ediyor. Açıklamada geçmiş geri bildirimlerde belirtilen 'Sapanca bungalov işletmesi için...' anlatım bozukluğu ve art arda iki nokta (:) kullanımı tespit edildi. Açıklama akıcı, hatasız ve kurallara tam uyumlu hale getirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Sapanca bungalov işletmesi için komisyonsuz misafir dönemi başlıyor.\n\nBakanlık belgeli tesisinizi kurucu üye olarak ekleyin.\nİlk dönem ücretsiz yerinizi alın, sonraki dönem için indirim hakkı kazanın.\nRezervasyon aracılığı yok; misafir doğrudan telefon ve WhatsApp ile size ulaşır.\n\nİleride kullanmak için kaydedin ve işletme ortağınıza gönderin.\n\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapancabungalov #sapanca #bungalovtatili #tinyhouse",
+  "anlatim": [
+   "\"Komisyonsuz doğrudan misafir ister misiniz?\"",
+   "Bakanlık belgeli işletmenizde aracı olmadan misafirler doğrudan sizi arar.",
+   "Kurucu tesis olarak ilk dönem ücretsiz listelenir, aramaları panelinizden görürsünüz.",
+   "Başvuru adımlarını kaçırmamak için kaydedin; tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: kurucu_tesis formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-18-sgb.jpg?v=04cc4752",
+  "olusturma": "2026-12-11T04:11:31+03:00",
+  "cesit_v1": true,
+  "ses": "910f623372",
   "ses_kaynagi": "gemini"
  }
 }

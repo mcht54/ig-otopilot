@@ -52,5 +52,14 @@
    "ozgunluk 9.4"
   ],
   "not": "Hesap öğrenmelerine uygun olarak düz iddia kancası korundu. Öğrenme kurallarında belirtilen 'somut sayılardan kaçınma' ve 'son sahnede net kaydet/gönder çağrısı' kurallarına göre s3 ve açıklama düzenlendi. Akıcılığı boza"
+ },
+ {
+  "zaman": "2026-12-11T04:07+03:00",
+  "puan": 9.8,
+  "zayif": [
+   "deger 9.7",
+   "ozgunluk 9.7"
+  ],
+  "not": "Hesap öğrenmelerine uygun olarak soru kalıbı yerine iddia kancası kullanıldı, somut sayı içermeyen doğrudan durum odaklı bir başlık seçildi. Esnaf diline uygun net adımlar ve somut kaydetme çağrısı yerleştirildi."
  }
 ]

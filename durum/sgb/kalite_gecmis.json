@@ -52,5 +52,14 @@
    "ozgunluk 9"
   ],
   "not": "Kanca haftanın öğrenme kuralına uygun olarak soru formatında tutuldu ve 6 kelimeyle sınırlandı. Açıklamadaki 'Sapanca belgeli' anlatım pürüzü 'Sapanca'daki belgeli' olarak düzeltildi, art arda iki nokta kullanımı temizle"
+ },
+ {
+  "zaman": "2026-12-11T04:09+03:00",
+  "puan": 9.7,
+  "zayif": [
+   "hata 8",
+   "cta 10"
+  ],
+  "not": "Kanca soru formatında ve hedef kitleye doğrudan hitap ediyor. Açıklamada geçmiş geri bildirimlerde belirtilen 'Sapanca bungalov işletmesi için...' anlatım bozukluğu ve art arda iki nokta (:) kullanımı tespit edildi. Açık"
  }
 ]
