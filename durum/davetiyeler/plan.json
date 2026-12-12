@@ -1,152 +1,4 @@
 {
- "2026-12-11": {
-  "id": "2026-12-11-davetiyeler",
-  "gun": "2026-12-11",
-  "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Nişan davetiyesi modelleri",
-  "anahtar": "kategori:nisan-davetiyeleri:2026-12-11",
-  "ek_anahtarlar": [
-   "urun:29891",
-   "urun:29627",
-   "urun:29618",
-   "urun:29567"
-  ],
-  "senaryo": {
-   "anahtar": "kategori:nisan-davetiyeleri:2026-12-11",
-   "ek_anahtarlar": [
-    "urun:29891",
-    "urun:29627",
-    "urun:29618",
-    "urun:29567"
-   ],
-   "konu": "Nişan davetiyesi modelleri",
-   "anahtar_kelime": "nişan davetiyesi modelleri",
-   "olgular": [
-    "Kategori: Nişan Davetiyeleri (777 model)",
-    "Model 1: Yatay Dikdörtgen Krem Zarf Gold İç Kart Yaldızlı Davetiye – 9 — Yatay Dikdörtgen Krem Zarf Gold İç Kart Yaldızlı Davetiye – 9 — yatay dikdörtgen, krem zarf, gold yaldız. Düğün ve nişan için isim ve tarih ",
-    "Model 2: Kapaklı Yeşil Zarf Altın Yaldızlı Mühürlü Davetiye -417 — Kapaklı Yeşil Zarf Altın Yaldızlı Mühürlü Davetiye -417 — yeşil zarf, gold yaldız, mühürlü. Düğün, nişan ve kına gecesi için isim ve tarih b",
-    "Model 3: Kapaklı Beyaz Zarf Gold Yaldızlı Mühürlü Davetiye -415 — Kapaklı Beyaz Zarf Gold Yaldızlı Mühürlü Davetiye -415 — beyaz zarf, gold yaldız, mühürlü. Düğün ve nişan için isim ve tarih baskılı davetiy",
-    "Model 4: Kare Kapaklı Siyah Zarf Gümüş Yaldızlı Davetiye 3 — Kare Kapaklı Siyah Zarf Gümüş Yaldızlı Davetiye 3 — kare, siyah zarf, gümüş yaldız. Düğün ve nişan için isim ve tarih baskılı davetiye; fiya",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
-     "foto_not": "No. 1 · Yatay Dikdörtgen Krem Zarf Gold İç Kart…",
-     "etiket": "Nişan Davetiyesi",
-     "baslik": "Mühürlü yeşil mi yoksa siyah gümüş mü?",
-     "alt": "Tarzınıza uyan modeli kaydedip inceleyin"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 2,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29627.jpg",
-     "etiket": "Model 1",
-     "baslik": "Kapaklı yeşil zarf altın yaldızlı mühürlü"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 3,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29618.jpg",
-     "etiket": "Model 2",
-     "baslik": "Kapaklı beyaz zarf gold yaldızlı mühürlü"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29567.jpg",
-     "etiket": "Model 3",
-     "baslik": "Kare kapaklı siyah zarf gümüş yaldızlı"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "yerel:durum/davetiyeler-katalog/img/29567.jpg",
-     "gorseller": [
-      "yerel:durum/davetiyeler-katalog/img/29891.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29627.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29618.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29567.jpg"
-     ],
-     "yazilar": [
-      "Yatay Dikdörtgen Krem Zarf…",
-      "Kapaklı Yeşil Zarf Altın…",
-      "Kapaklı Beyaz Zarf Gold…",
-      "Kare Kapaklı Siyah Zarf…"
-     ],
-     "baslik": "Sizin nişan konseptiniz hangisi?",
-     "alt": "Kararsız kaldıysanız nişanlınıza gönderin"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "777 nişan davetiyesi modeli",
-     "alt": "Basılı davetiyeye dijital davetiye hediye"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
-    "etiket": "Nişan Hazırlığı",
-    "baslik": "Nişanınız için hangi zarf rengi?",
-    "alt": "Yeni modelleri incelemek için tıklayın"
-   },
-   "format": "model_vitrin",
-   "tohum": "davetiyeler:2026-12-11",
-   "denenen_formatlar": [
-    "dijital_davetiye",
-    "model_vitrin",
-    "siparis_nasil",
-    "kampanya"
-   ],
-   "editor": {
-    "puan": 9.6,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.5,
-     "kitle": 9.6,
-     "tek_mesaj": 9.5,
-     "deger": 9.4,
-     "cta": 9.6,
-     "hata": 10.0,
-     "ozgunluk": 9.4
-    },
-    "notlar": "Kanca 6 kelimeye indirilip karşıtlık ve merak hissi güçlendirildi. Kural 13 gereğince video sonundaki 'nişanlına gönder' çağrısı açıklama metninin son satırına da birebir taşındı. Baskı öncesi WhatsApp onayı ve hediye dijital davetiye avantajı netleştirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Nişan davetiyesi modelleri arasından tarzınıza uygun olanı seçin.\n\nMühürlü zarflardan yaldızlı kartlara kadar 777 farklı seçenek Davetiyeler.TR'de sizi bekliyor.\n100 ile 1000 adet arası siparişlerde baskı öncesi taslak WhatsApp'tan onayınıza sunulur.\nÜstelik basılı davetiye alımında dijital davetiye hediye.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n#nişandavetiyesi #davetiyemodelleri #gelinadayı #düğünhazırlığı",
-  "anlatim": [
-   "Çiftler en çok zarf renginde kararsız kalıyor.",
-   "Doğal bir konsept için mühürlü yeşil zarf.",
-   "Klasik bir şıklık için mühürlü beyaz zarf.",
-   "Modern bir tarz için siyah gümüş yaldız.",
-   "Kararsız kalmamak için bu videoyu nişanlınıza gönderin.",
-   "Renginizi seçip kaydedin; yedi yüz yetmiş yedi nişan modeli ve hediye dijital davetiye profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-davetiyeler.jpg?v=c7f1687c",
-  "olusturma": "2026-12-09T01:11:42+03:00",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true,
-  "ses": "1b17c4217d"
- },
  "2026-12-12": {
   "id": "2026-12-12-davetiyeler",
   "gun": "2026-12-12",
@@ -1161,6 +1013,129 @@
   "olusturma": "2026-12-11T04:06:26+03:00",
   "cesit_v1": true,
   "ses": "d81a524d8f",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-19": {
+  "id": "2026-12-19-davetiyeler",
+  "gun": "2026-12-19",
+  "kod": "davetiyeler",
+  "format": "siparis_nasil",
+  "konu": "Basılı davetiye nasıl sipariş edilir",
+  "anahtar": "siparis:51",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "siparis:51",
+   "konu": "Basılı davetiye nasıl sipariş edilir",
+   "anahtar_kelime": "davetiye siparişi",
+   "olgular": [
+    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
+    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
+    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
+    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye; kod sipariş onayında e-postaya gelir.",
+    "Örnek model: Yatay Dikdörtgen Yeşil Zarf İç Kart Şeffaf Gümüş Yaldız Baskılı Mühürlü Davetiye – 104"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
+     "etiket": "Sipariş süreci",
+     "baslik": "Basılı davetiye siparişi nasıl verilir?",
+     "alt": "Model seçiminden baskı onayına tüm adımlar"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 3.0,
+     "no": 1,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
+     "etiket": "Model seçimi",
+     "baslik": "Modeli ve adedi belirleyin"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
+     "etiket": "Onay süreci",
+     "baslik": "Formu doldurup teklifinizi alın",
+     "maddeler": [
+      "İsim, tarih, saat ve mekânı yazın",
+      "Fiyat için teklifinizi isteyin",
+      "Yazım kontrolü WhatsApp'tan yapılır"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "rakam",
+     "sure": 3.6,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
+     "etiket": "Adet ipucu",
+     "rakam": "+%10",
+     "baslik": "Hane sayısına birkaç yedek ekleyin",
+     "alt": "100 ile 1000 adet arası seçim yapabilirsiniz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "₺650+KDV değerinde dijital davetiye hediye",
+     "alt": "Kaydedin, düğün hazırlığındaki nişanlınıza gönderin"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
+    "etiket": "Davetiye rehberi",
+    "baslik": "Davetiye siparişinde nelere dikkat edilmeli?",
+    "alt": "Hane hesabı ve baskı onayının püf noktaları"
+   },
+   "format": "siparis_nasil",
+   "tam_maddeler": [
+    "İsim, tarih, saat ve mekânı yazın",
+    "Teklifinizi alın",
+    "Yazım kontrolü WhatsApp'tan, sonra baskı"
+   ],
+   "tohum": "davetiyeler:2026-12-19",
+   "denenen_formatlar": [
+    "kampanya",
+    "dijital_davetiye",
+    "siparis_nasil",
+    "model_vitrin"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Taslak olgulara ve kitle içgörüsüne tam sadık. Kural 10 uyarınca kanca 5 kelimelik net süreç sorusuyla açılıyor (öğrenme verisinde en çok izlenen formül). Adet hesabı, WhatsApp onay süreci ve hediye dijital davetiye bilgileri kusursuz aktarılmış. Kural 13 gereğince son sahnedeki somut kaydet/gönder "
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Basılı davetiye siparişi nasıl verilir? 💍\n\nModelinizi seçip 100 ile 1000 adet arasında karar verin.\nForm üzerinden bilgilerinizi ileterek teklif isteyin.\nBaskı öncesi yazım kontrolü WhatsApp üzerinden onayınıza gelsin.\nÜstelik basılı siparişinize ₺650+KDV değerinde dijital davetiye hediye. ✨\n\nTüm modeller profildeki linkte: davetiyeler.tr\nKaydedin, düğün hazırlığındaki nişanlınıza gönderin.\n\n#davetiye #davetiyesiparişi #düğündavetiyesi #dijitaldavetiye #gelinadayı",
+  "anlatim": [
+   "Bu dört adımda gizli hediyeyi bulun!",
+   "Yeşil mühürlü şeffaf modeli seçip adedinizi belirleyin.",
+   "Bilgilerinizi girip teklif alın, WhatsApp'tan yazımı onaylayın.",
+   "Hane sayısına birkaç yedek ekleyerek adedi netleştirin.",
+   "Hediyeniz altı yüz elli liralık dijital davetiye; yoruma düğün yazın, tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-19-davetiyeler.jpg?v=2c5e8d22",
+  "olusturma": "2026-12-12T04:05:30+03:00",
+  "cesit_v1": true,
+  "ses": "80a58a9eda",
   "ses_kaynagi": "gemini"
  }
 }

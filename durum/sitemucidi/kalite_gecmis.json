@@ -61,5 +61,14 @@
    "deger 10"
   ],
   "not": "Kanca son izlenme derslerindeki soru kalıbına ve 7 kelime sınırına tam uygun. Kapak başlığı (h.baslik) kural 14 gereği en çok 6 kelime sınırına uyacak şekilde revize edildi. Olgulara sadık kalındı, kaydet/gönder çağrısı "
+ },
+ {
+  "zaman": "2026-12-12T04:12+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca son ölçüm kurallarına uygun olarak 6 kelimelik merak uyandıran net bir soruyla başlıyor. 14. kural gereği kapak başlığı (h.baslik) 6 kelime sınırında ve güvenli alana uygun. Olgulardaki 'Adapazarı çocuk diş hekimi'"
  }
 ]

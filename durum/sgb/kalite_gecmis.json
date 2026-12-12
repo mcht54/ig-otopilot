@@ -61,5 +61,14 @@
    "cta 10"
   ],
   "not": "Kanca soru formatında ve hedef kitleye doğrudan hitap ediyor. Açıklamada geçmiş geri bildirimlerde belirtilen 'Sapanca bungalov işletmesi için...' anlatım bozukluğu ve art arda iki nokta (:) kullanımı tespit edildi. Açık"
+ },
+ {
+  "zaman": "2026-12-12T04:09+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca haftanın öğrenme kuralına uygun olarak somut sayı içermeyen soru formatında tutuldu (5 kelime). Açıklamadaki art arda iki nokta (:) kullanımı temizlendi ve ilk cümledeki anlatım akıcı hale getirildi. CTA kuralına t"
  }
 ]

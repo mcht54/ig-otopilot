@@ -1,103 +1,4 @@
 {
- "2026-12-11": {
-  "id": "2026-12-11-sitemucidi",
-  "gun": "2026-12-11",
-  "kod": "sitemucidi",
-  "format": "ozellik",
-  "konu": "Site Mucidi özelliği: WhatsApp butonu",
-  "anahtar": "ozellik:whatsapp",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "ozellik:whatsapp",
-   "konu": "Site Mucidi özelliği: WhatsApp butonu",
-   "anahtar_kelime": "web sitesi özellikleri",
-   "olgular": [
-    "Özellik: WhatsApp butonu — Sitenizin köşesinde sabit duran tek dokunuşla WhatsApp'tan yazma düğmesi",
-    "Esnafın derdi: Müşteri numaranızı kopyalamakla uğraşmasın",
-    "Örnek tema: Duyu (İşitme cihazı merkezi, Odyoloji)",
-    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-isitme-merkezi-prestij.png",
-     "etiket": "WhatsApp butonu",
-     "baslik": "Müşteri numaranızı kopyalamakla uğraşmasın",
-     "alt": "Tek dokunuşla WhatsApp'tan size yazsın"
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/isitme-merkezi-prestij/onizleme",
-     "kaydir": true,
-     "sure": 7,
-     "kaydir_px": 3600,
-     "ust_yazi": "WhatsApp butonu tek tıkla açılır"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-isitme-merkezi-prestij.png",
-     "etiket": "Nasıl açılır?",
-     "baslik": "WhatsApp butonu 3 adımda",
-     "maddeler": [
-      "Temanızı seçin",
-      "Özellikler sekmesinden açın",
-      "Önizlemede hemen görün"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Siz de deneyin",
-     "alt": "Site oluşturmak ücretsiz, 7 gün deneme."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-isitme-merkezi-prestij.png",
-    "etiket": "İpucu",
-    "baslik": "Müşteri size tek dokunuşla yazsın",
-    "alt": "Çözüm: WhatsApp butonu"
-   },
-   "format": "ozellik",
-   "tam_maddeler": [
-    "Temanızı seçin",
-    "Özellikler sekmesinden açın",
-    "Önizlemede hemen görün"
-   ],
-   "tohum": "sitemucidi:2026-12-11",
-   "denenen_formatlar": [
-    "ozellik",
-    "yz_arama",
-    "sektor_demo",
-    "tema_paket"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Müşteri numaranızı kopyalamakla uğraşmasın\nTek dokunuşla WhatsApp'tan size yazsın\n\nWhatsApp butonu 3 adımda\n✔️ Temanızı seçin\n✔️ Özellikler sekmesinden açın\n✔️ Önizlemede hemen görün\n\nWeb sitesi özellikleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #yapayzeka #dijitalpazarlama #googledaçıkmak",
-  "anlatim": [
-   "İnsanlar telefonda numara kopyalayıp kaydetmekten nefret ediyor.",
-   "Duyu temasıyla hazırladığınız sitede WhatsApp butonunu tek tıkla açabilirsiniz.",
-   "Sihirbazdaki özellikler sekmesinden butonu açın, önizlemede sabit duran düğmeyi hemen görün.",
-   "Bu çözümü dükkân sahibi arkadaşınıza gönderin, profildeki linkten yedi gün ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-sitemucidi.jpg?v=000f78b6",
-  "olusturma": "2026-12-04T04:07:54+03:00",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true,
-  "ses": "ebafda28ec"
- },
  "2026-12-12": {
   "id": "2026-12-12-sitemucidi",
   "gun": "2026-12-12",
@@ -1175,6 +1076,119 @@
   "olusturma": "2026-12-11T04:13:59+03:00",
   "cesit_v1": true,
   "ses": "71442269fd",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-19": {
+  "id": "2026-12-19-sitemucidi",
+  "gun": "2026-12-19",
+  "kod": "sitemucidi",
+  "format": "yz_arama",
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "anahtar": "yz:1",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "yz:1",
+   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+   "anahtar_kelime": "yapay zekâda görünmek",
+   "olgular": [
+    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
+    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
+    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
+    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
+    "Örnek soru: Adapazarı'nda çocuk diş hekimi var mı?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-kampus.png",
+     "etiket": "Yapay Zekâ Araması",
+     "baslik": "ChatGPT bu diş hekimini nasıl buldu?",
+     "alt": "Adapazarı'nda çocuk diş hekimi arayan biri ne görür?"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.2,
+     "gorsel": "file://{{KLASOR}}/kapak-kampus.png",
+     "etiket": "Öneri Kaynağı",
+     "baslik": "Yapay zekâ cevabı buralardan toplar",
+     "maddeler": [
+      "Bilgileri net yazılmış web sitesi",
+      "Google İşletme profili ve yorumlar",
+      "Açık adres, hizmet listesi ve SSS alanı"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/kampus/onizleme",
+     "kaydir": true,
+     "sure": 6.5,
+     "kaydir_px": 3000,
+     "ust_yazi": "Gelişmiş SEO ile aramalara hazır olun"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sitesi olmayan yapay zekâda önerilmez",
+     "alt": "3 dakikada kurup 7 gün deneyin. Esnaf arkadaşınıza gönderin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-kampus.png",
+    "etiket": "Yeni Nesil Arama",
+    "baslik": "Yapay zekâda nasıl önerilirsiniz?",
+    "alt": "Siteniz yoksa yapay zekâ dükkânınızı öneremez."
+   },
+   "format": "yz_arama",
+   "tam_maddeler": [
+    "İşletmenin web sitesi",
+    "Google İşletme profili ve yorumlar",
+    "Net yazılmış hizmet, adres ve telefon"
+   ],
+   "tohum": "sitemucidi:2026-12-19",
+   "denenen_formatlar": [
+    "yz_arama",
+    "tema_paket",
+    "sektor_demo",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca son ölçüm kurallarına uygun olarak 6 kelimelik merak uyandıran net bir soruyla başlıyor. 14. kural gereği kapak başlığı (h.baslik) 6 kelime sınırında ve güvenli alana uygun. Olgulardaki 'Adapazarı çocuk diş hekimi' örneği ve yapay zekânın veri toplama kaynakları somut şekilde aktarılmış. Kural"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yapay zekâda görünmek için siteniz hazır mı?\n\nİnsanlar artık doğrudan ChatGPT veya Gemini'ye soruyor.\nYapay zekâ cevabı web sitelerinden ve profillerden derler.\nNet yazılmış hizmetler ve SSS yoksa öneride adınız geçmez.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nBu bilgiyi kaydetmeyi ve esnaf dostunuza göndermeyi unutmayın.\n\n#yapayzeka #websitesi #sakarya #dijitalpazarlama #küçükişletme",
+  "anlatim": [
+   "Artık herkes işletme tavsiyesini yapay zekâya soruyor.",
+   "Çünkü bu asistanlar cevabı bilgileri net web sitelerinden derliyor.",
+   "Gelişmiş SEO paketimiz dükkânınızı bu aramalara hemen hazır hâle getiriyor.",
+   "Yapay zekâda önerilmek için kaydedin, profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-19-sitemucidi.jpg?v=08dd116c",
+  "olusturma": "2026-12-12T04:12:54+03:00",
+  "cesit_v1": true,
+  "ses": "a844d009ff",
   "ses_kaynagi": "gemini"
  }
 }

@@ -1,111 +1,4 @@
 {
- "2026-12-11": {
-  "id": "2026-12-11-markakarnem",
-  "gun": "2026-12-11",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Google İşletme Profili Açma: Haritalara İşletme Ekleme",
-  "anahtar": "soru:google-isletme-profili-nasil-acilir",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:google-isletme-profili-nasil-acilir",
-   "konu": "Google İşletme Profili Açma: Haritalara İşletme Ekleme",
-   "anahtar_kelime": "google i̇şletme profili açma",
-   "olgular": [
-    "Sayfa: Google İşletme Profili Açma: Haritalara İşletme Ekleme",
-    "Özet: Google Haritalara işletme ekleme ücretsizdir. Google İşletme Profili açma, haritada görünen işletmeyi sahiplenme ve doğrulama adımlarını görün.",
-    "Kısa cevap: Google Haritalara işletme eklemek için ücretsiz bir Google İşletme Profili açarsınız. business.google.com/add adresinden işletme adını, kategorisini, adresini ya da hizmet bölgesini ve iletişim bilgilerini girersiniz, ardından Google'ın sunduğu yöntemle doğrularsınız. İşletmeniz Google Haritalar'da ",
-    "Kısaca ne yapacaksınız?: Google İşletme Profili, işletmenizin Google Haritalar ve Google Arama'da görünmesini sağlayan ücretsiz bir kayıttır. Profili business.google.com/add adresinden açarsınız. İşletme adını, kategorisini, adresini ya da hizmet bölgesini ve iletişim bilgilerini girersiniz. Ardından Google'ın size sunduğu ",
-    "Önce kontrol edin: profiliniz zaten var mı?: Profil açmadan önce Google Haritalar'da işletmenizin adını arayın. Sonuçlarda işletmeniz çıkıyorsa ve \"Bu işletmenin sahibi misiniz?\" bağlantısı görünüyorsa profil zaten vardır, yalnızca doğrulanmamıştır. Bu durumda yeni profil açmayın, mevcut profili sahiplenin. Örneğin bir kuaför salonunu devraldı",
-    "Kimler profil açabilir?: Yalnızca uygun işletmeler profil açabilir. Google, adresin doğru olmasını ve kendi yönergelerine uymasını açıkça şart koşar. Müşterinizle yüz yüze görüşen ya da müşterinizin yanına giden gerçek bir işletmeniz varsa genellikle bu çerçeveye girersiniz. Yönergelere uyup uymadığınızdan emin değilseniz p",
-    "Profili açarken girilen bilgiler: Aşağıdaki bilgiler profilin temelidir. Burada yapılan hatalar sonradan düzeltilebilir ama doğrulamayı geciktirebilir. İlk girişte doğru yapmak işinizi kolaylaştırır.",
-    "Alanları doldururken pratik ipuçları: İşletme adı: Tabelanızda \"Güneş Kafe\" yazıyorsa profilde de aynen böyle yazın. \"Güneş Kafe - En İyi Kahve Kadıköy\" gibi bir ad yönergelere aykırıdır. Kategori: Geniş bir kategori yerine işinizi en iyi anlatan kategoriyi seçin. Pastane işletiyorsanız genel bir yeme içme kategorisi yerine pastaneyi ta",
-    "Doğrulama yöntemleri: Google'ın yardım sayfasına göre yöntemler aşağıdaki gibidir. Hangisinin sunulacağını Google belirler, siz seçemezsiniz. Telefon ya da SMS: İşletme numaranıza gelen kodu girersiniz. Sesli yanıt sistemine (IVR) bağlı hatlarda çalışmaz. E-posta: Belirtilen adrese gelen adımları izlersiniz. Canlı video "
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Google Haritalar",
-     "baslik": "Haritada yoksanız müşteri sizi bulamaz",
-     "alt": "Google İşletme Profili ücretsiz açılır"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Adım adım",
-     "baslik": "Profil açmadan önce",
-     "maddeler": [
-      "Profiliniz zaten var mı, önce kontrol edin",
-      "Kimlerin açabileceğini öğrenin",
-      "Ad, adres, kategori ve telefonu hazırlayın",
-      "Bilgileri sitenizle aynı yazın"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/google-isletme-profili-nasil-acilir",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Rehberin tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Profiliniz hazır mı?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Google Haritalar",
-    "baslik": "Haritada yoksanız müşteri sizi bulamaz",
-    "alt": "Adımlar profildeki videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Kısaca ne yapacaksınız?",
-    "Önce kontrol edin: profiliniz zaten var mı?",
-    "Kimler profil açabilir?",
-    "Profili açarken girilen bilgiler"
-   ],
-   "tohum": "markakarnem:2026-12-11",
-   "denenen_formatlar": [
-    "soru_cevap",
-    "sektor_ipucu",
-    "arac_demo",
-    "yerel_karne",
-    "ornek_rapor"
-   ],
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Haritada yoksanız müşteri sizi bulamaz\nGoogle İşletme Profili ücretsiz açılır\n\nProfil açmadan önce\n✔️ Kısaca ne yapacaksınız?\n✔️ Önce kontrol edin: profiliniz zaten var mı?\n✔️ Kimler profil açabilir?\n✔️ Profili açarken girilen bilgiler\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #dijitalpazarlama #esnaf",
-  "anlatim": [
-   "Google Haritalar'da işletmeniz yoksa, sizi arayan müşteri karşısında rakibinizi buluyor.",
-   "Önce profiliniz zaten açılmış mı bakın; sonra adınızı, adresinizi, kategorinizi ve telefonunuzu sitenizle aynı yazın.",
-   "Adım adım rehberin tamamı sitemizde, ücretsiz.",
-   "Elli iki kontrollü ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "claude",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim) | 2026-12-04 Claude: kalıp ekran metni yeniden yazıldı (yayın anında yapay zekâya gerek kalmasın)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-11-markakarnem.jpg?v=3cf033da",
-  "olusturma": "2026-12-04T04:07:20+03:00",
-  "ses": "71ecfc6f7d",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true
- },
  "2026-12-12": {
   "id": "2026-12-12-markakarnem",
   "gun": "2026-12-12",
@@ -949,6 +842,127 @@
   "olusturma": "2026-12-11T04:08:51+03:00",
   "cesit_v1": true,
   "ses": "764d9b7bbf",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-19": {
+  "id": "2026-12-19-markakarnem",
+  "gun": "2026-12-19",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Yerel işletmeler internette nasıl görünüyor?",
+  "anahtar": "sektor:diger-yerel-isletmeler",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:diger-yerel-isletmeler",
+   "konu": "Yerel işletmeler internette nasıl görünüyor?",
+   "anahtar_kelime": "yerel işletmeler internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Yerel işletmeler internette nasıl görünüyor?",
+    "Özet: Yerel müşteriye hizmet veren işletmenizin Google Haritalar, web sitesi ve Instagram görünürlüğünü ücretsiz analiz edin; öncelikli eksiklerinizi görün.",
+    "Müşteri sizi nasıl buluyor?: Diğer Yerel İşletmeler için tipik dijital karar süreci. Çiçekçiden terziye, kırtasiyeden butik mağazalara kadar yerel müşteriye hizmet veren işletmelerin çoğu için ilk temas noktası harita aramalarıdır. Müşteri işletmenin açık olup olmadığını, nerede olduğunu ve nasıl ulaşılacağını bilmek ister. Web",
+    "Üç kanal, tek görünüm: Yerel işletmeler için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Doğru kategori, adres, telefon, çalışma saatleri, fotoğraflar ve yorumlar; yerel aramalarda işletmenin nasıl göründüğünü belirleyen temel bilgilerdir. Adres ve saatler için profili ziyaret edin",
+    "Instagram Sosyal vitrin: Instagram ürünleri, hizmetleri ve işletmenin güncel hâlini göstermek için kullanılabilir. Profilde adres ve iletişim bilgisi bulunması, takipçinin işletmeye ulaşmasını kolaylaştırır.",
+    "Web sitesi Dijital merkez: Web sitesi basit de olsa işletmeyi, hizmetleri ve iletişim yollarını anlatmalıdır. Mobil uyum, güvenli bağlantı (HTTPS) ve tıkla-ara bağlantısı temel kontrollerdir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontroller skoru düşürmez; raporda açıkça b",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Yerel işletmeler için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Sektörünüze özel",
+     "baslik": "Yerel işletmeler internette nasıl görünüyor?",
+     "alt": "Cevabı 15 saniyede"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kısaca",
+     "baslik": "Bilmeniz gerekenler",
+     "maddeler": [
+      "Müşteri sizi nasıl buluyor?",
+      "Üç kanal, tek görünüm",
+      "Google görünürlüğü",
+      "Instagram Sosyal vitrin"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/diger-yerel-isletmeler",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Tamamı sitede, ücretsiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sizin durumunuz ne?",
+     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Sektörünüze özel",
+    "baslik": "Yerel işletmeler internette nasıl görünüyor?",
+    "alt": "Detaylar profildeki videoda"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-19",
+   "denenen_formatlar": [
+    "arac_demo",
+    "sektor_ipucu",
+    "soru_cevap",
+    "ornek_rapor",
+    "yerel_karne"
+   ],
+   "editor": {
+    "puan": 6.9,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 6,
+     "kitle": 7,
+     "tek_mesaj": 7,
+     "deger": 7,
+     "cta": 6,
+     "hata": 9,
+     "ozgunluk": 6
+    },
+    "notlar": "Taslakta defalarca tekrarlanan '... nasıl görünüyor?' soru kalıbı kullanılmıştı; hesap öğrenmelerine göre soru kancaları düşük izlenme getirdiği için başlık net bir iddia kancasına dönüştürüldü. Kancadaki soru ve sayı kaldırıldı, doğrudan yerel işletmenin dükkanına müşteri çekme sorununa odaklanıldı"
+   },
+   "metin_kaynagi": "groq"
+  },
+  "aciklama": "Yerel işletmeler internette nasıl görünüyor? 📍\nGoogle Haritalar, web sitesi ve Instagram üçlüsü birbiriyle tutarlı değilse müşteri sizi kaybeder.\n52 kontrolde eksiklerinizi görün, Marka Skoru'nuzu hesaplayın.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#yerelseo #küçükişletme #sakarya #esnaf #googleişletmeprofili",
+  "anlatim": [
+   "Dükkanınızın açık olması müşteri bulmaya yetmiyor.",
+   "Çiçekçiden terziye herkes için ilk durak artık Haritalar ve Instagram vitrini.",
+   "Harita, site ve sosyal medya tutarlılığını tek raporda ücretsiz inceliyoruz.",
+   "Yoruma 'harita' yazın, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-19-markakarnem.jpg?v=244c35c3",
+  "olusturma": "2026-12-12T04:07:27+03:00",
+  "cesit_v1": true,
+  "ses": "9cd8fb116f",
   "ses_kaynagi": "gemini"
  }
 }

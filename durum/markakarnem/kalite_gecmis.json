@@ -61,5 +61,14 @@
    "ozgunluk 9.7"
   ],
   "not": "Hesap öğrenmelerine uygun olarak soru kalıbı yerine iddia kancası kullanıldı, somut sayı içermeyen doğrudan durum odaklı bir başlık seçildi. Esnaf diline uygun net adımlar ve somut kaydetme çağrısı yerleştirildi."
+ },
+ {
+  "zaman": "2026-12-12T04:06+03:00",
+  "puan": 6.9,
+  "zayif": [
+   "cta 6",
+   "kanca 6"
+  ],
+  "not": "Taslakta defalarca tekrarlanan '... nasıl görünüyor?' soru kalıbı kullanılmıştı; hesap öğrenmelerine göre soru kancaları düşük izlenme getirdiği için başlık net bir iddia kancasına dönüştürüldü. Kancadaki soru ve sayı ka"
  }
 ]
