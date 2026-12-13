@@ -70,5 +70,14 @@
    "deger 10"
   ],
   "not": "Kanca haftanın öğrenme kuralına uygun olarak somut sayı içermeyen soru formatında tutuldu (5 kelime). Açıklamadaki art arda iki nokta (:) kullanımı temizlendi ve ilk cümledeki anlatım akıcı hale getirildi. CTA kuralına t"
+ },
+ {
+  "zaman": "2026-12-13T04:04+03:00",
+  "puan": 9.7,
+  "zayif": [
+   "hata 8",
+   "cta 10"
+  ],
+  "not": "Kanca soru formatında ve hedef kitleye doğrudan hitap ediyor. Açıklamada tespit edilen art arda iki nokta (:) kullanımı temizlendi ve akıcı bir anlatım sağlandı. CTA ve kayıt/gönder çağrıları kurallara tam uyumlu hale ge"
  }
 ]

@@ -1,125 +1,4 @@
 {
- "2026-12-12": {
-  "id": "2026-12-12-markakarnem",
-  "gun": "2026-12-12",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Web Sitesi SEO Analizi: Kendi Sitenizi 20 Dakikada Kontrol Edin",
-  "anahtar": "soru:web-sitesi-seo-analizi",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:web-sitesi-seo-analizi",
-   "konu": "Web Sitesi SEO Analizi: Kendi Sitenizi 20 Dakikada Kontrol Edin",
-   "anahtar_kelime": "web sitesi seo analizi",
-   "olgular": [
-    "Sayfa: Web Sitesi SEO Analizi: Kendi Sitenizi 20 Dakikada Kontrol Edin",
-    "Özet: Tarayıcınız ve ücretsiz Google araçlarıyla web sitenizin SEO durumunu kendiniz kontrol edin: dizin, başlıklar, mobil, hız, bağlantılar ve yerel bilgiler.",
-    "Kısa cevap: Web sitenizin SEO durumunu kendiniz kontrol etmek için beş şeye bakın: sitenin Google dizininde olup olmadığı (`site:` araması ve Search Console), her sayfanın başlık ve açıklaması, mobilde kullanılabilirlik, yüklenme hızı ve kırık bağlantılar. Bu kontroller ücretsiz araçlarla yaklaşık yirmi dakikad",
-    "İhtiyacınız olanlar: Bir tarayıcı (bilgisayarda) Google Search Console erişimi (yoksa kurulum 10 dakika sürer) Sitenizin sayfa listesi",
-    "1. Dizin kontrolü (3 dakika): Google'da site:alanadiniz.com yazın. Çıkan sonuç sayısı ve sayfalar, sitenizin dizindeki görünümü hakkında fikir verir. Search Console'da Sayfalar raporu hangi sayfaların neden dizinde olmadığını listeler.",
-    "2. Başlık ve açıklama (5 dakika): Arama sonucunda sitenizin nasıl göründüğüne bakın. Tüm sayfalarda aynı başlık varsa ya da açıklama anlamsız bir metinden oluşuyorsa, sayfa başlıklarını (title) ve meta açıklamaları sayfa bazında düzenleyin. Tarayıcıda sayfaya sağ tıklayıp Sayfa kaynağını görüntüle diyerek <title> ve meta name=\"descr",
-    "3. Mobil kontrol (4 dakika): Sitenizi telefonunuzda açın: yazılar yakınlaştırmadan okunuyor mu, butonlar parmakla rahat tıklanıyor mu, telefon numarasına dokununca arama başlıyor mu?",
-    "4. Hız (4 dakika): Google PageSpeed Insights'a adresinizi girin. Rapordaki Core Web Vitals değerleri (LCP, INP, CLS) ve \"Fırsatlar\" bölümü en sık yavaşlık nedenlerini gösterir. Çoğu küçük sitede ilk sorun büyük görsellerdir.",
-    "5. Bağlantılar ve iletişim (4 dakika): Menüdeki her bağlantıya tıklayın; hata sayfasına düşen var mı? İletişim sayfasında adres ve telefon metin olarak yazılı mı? Google Haritalar bağlantısı çalışıyor mu?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "SEO Rehberi",
-     "baslik": "Sitenizi 20 dakikada ücretsiz araçlarla test edin",
-     "alt": "Dizin, başlık, mobil uyum, hız ve linkleri kendiniz kontrol edebilirsiniz."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "5 Adım",
-     "baslik": "20 dakikalık kontrol listesi",
-     "maddeler": [
-      "Google dizin kontrolü: site: araması yapın",
-      "Sayfa başlıkları ve açıklamaları kontrol edin",
-      "Mobil butonları ve telefon bağlantısını deneyin",
-      "PageSpeed ile yüklenme hızına ve görsellere bakın"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/web-sitesi-seo-analizi",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Kırık link ve iletişim sayfası kontrolü"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sitenizin durumu nasıl?",
-     "alt": "52 kontrollü ücretsiz analiz raporunuzu görün"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Pratik SEO",
-    "baslik": "Web sitenizi 20 dakikada test edin",
-    "alt": "Adım adım kontrol listesi videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "İhtiyacınız olanlar",
-    "1. Dizin kontrolü (3 dakika)",
-    "2. Başlık ve açıklama (5 dakika)",
-    "3. Mobil kontrol (4 dakika)"
-   ],
-   "tohum": "markakarnem:2026-12-12",
-   "denenen_formatlar": [
-    "soru_cevap",
-    "yerel_karne",
-    "sektor_ipucu",
-    "ornek_rapor",
-    "arac_demo"
-   ],
-   "editor": {
-    "puan": 7.1,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 6,
-     "kitle": 7,
-     "tek_mesaj": 8,
-     "deger": 8,
-     "cta": 6,
-     "hata": 8,
-     "ozgunluk": 7
-    },
-    "notlar": "Kanca zayıf ve genel bir rehber başlığı gibi kalmış; izleyiciyi durduracak iddia tonu eksik. Kapanıştaki soru (s3.baslik) hesaptaki 'soru yerine net iddia/yönlendirme' kuralına uymuyor. Açıklamadaki yazım hatası ('seo') ve resmiyet esnaf diline göre düzenlendi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Web sitesi seo analizi için 20 dakika ayırıp temel eksikleri bulun.\n\nSitenizin Google dizinindeki yerini, mobil uyumunu ve açılış hızını ücretsiz araçlarla inceleyebilirsiniz.\nÖzellikle büyük görseller ve eksik sayfa başlıkları ziyaretçi kaybettirir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #webanalizi #yerelseo #küçükişletme #dijitalpazarlama",
-  "anlatim": [
-   "İnternet sitenizin Google'da çıkmama sebebi çoğu zaman gözden kaçan küçücük teknik hatalardır.",
-   "Arama sonuçlarındaki başlıklarınızı kontrol edin ve mobil sitedeki butonların çalıştığından emin olun.",
-   "Hız testinde görsellerinizi inceleyin ve bozuk bağlantı kalmadığını iletişim sayfasından teyit edin.",
-   "Sektörünüzü yoruma yazın, profilimizdeki linkten elli iki kontrollü ücretsiz analiz raporunuzu hemen çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-12-markakarnem.jpg?v=b5fd5b21",
-  "olusturma": "2026-12-05T04:10:38+03:00",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true,
-  "ses": "d559cd3186"
- },
  "2026-12-13": {
   "id": "2026-12-13-markakarnem",
   "gun": "2026-12-13",
@@ -963,6 +842,127 @@
   "olusturma": "2026-12-12T04:07:27+03:00",
   "cesit_v1": true,
   "ses": "9cd8fb116f",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-20": {
+  "id": "2026-12-20-markakarnem",
+  "gun": "2026-12-20",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Google İşletme Doğrulama Sorunları ve Çözümleri",
+  "anahtar": "soru:google-isletme-dogrulama-sorunlari",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:google-isletme-dogrulama-sorunlari",
+   "konu": "Google İşletme Doğrulama Sorunları ve Çözümleri",
+   "anahtar_kelime": "google i̇şletme doğrulama sorunları ve çözümleri",
+   "olgular": [
+    "Sayfa: Google İşletme Doğrulama Sorunları ve Çözümleri",
+    "Özet: Google İşletme doğrulama kodu gelmiyor ya da video reddedildi mi? Doğrulama videosu nasıl çekilir, inceleme ne kadar sürer, adım adım görün.",
+    "Kısa cevap: Google İşletme Profili doğrulama yöntemini Google belirler; size sunulmayan bir yöntemi seçemezsiniz. Video doğrulamada kayıt mobil cihazda, İşletme Profili üzerinden canlı yapılmalı, en az 30 saniye sürmeli ve kesintisiz olmalıdır. Posta kartı kodlarının çoğu 14 gün içinde gelir. İnceleme 5 iş günü",
+    "Kısaca: Ne yapmalısınız?: Google İşletme Profili doğrulama yöntemini Google belirler; size sunulmayan bir yöntemi seçemezsiniz. Video doğrulamada kayıt mobil cihazda, İşletme Profili üzerinden canlı yapılmalı, en az 30 saniye sürmeli ve kesintisiz olmalıdır. Posta kartı kodlarının çoğu 14 gün içinde gelir. İnceleme 5 iş günü",
+    "Hangi doğrulama yöntemleri var?: Google'ın yardım sayfasına göre yöntemler telefon ya da SMS, e-posta, video kaydı, canlı video görüşmesi ve posta kartıdır. Hangisinin sunulacağına Google karar verir. Aynı sektörden iki işletmeye farklı yöntemler gösterilebilir. Bu yüzden bir tanıdığınızın kullandığı yöntemin size de çıkmasını bekl",
+    "Doğrulama videosu nasıl çekilir?: Google'ın video doğrulama sayfasına göre kayıt şu koşulları taşımalıdır: Mobil cihazda, İşletme Profiliniz üzerinden kaydedilip yüklenir. Bilgisayardan ya da galeriden video seçmek bu yöntemin parçası değildir. Canlı çekilir. Önceden kaydedilmiş videolara izin verilmez. Düzenlenmemiş, kesintisiz ve ",
+    "Videoda neleri göstermelisiniz?: Videoda şu unsurların yer alması beklenir: Konum: Sokak tabelası, bina numarası ya da yakındaki işletmeler. Adres profilinizdeki adresle eşleşmelidir. Örneğin cadde tabelasını çekip kamerayı yavaşça işletmenin girişine doğru getirebilirsiniz. İşletmenin varlığı: Tabela, vitrin ya da iç mekân. Tabela",
+    "Çekimden önce kısa bir hazırlık: Profildeki işletme adı ile tabelanın birebir uyuştuğunu kontrol edin. Telefonun hafızasında ve bataryada yer olduğundan emin olun; kayıt yarıda kesilirse baştan başlamanız gerekir. Kamerayı yavaş hareket ettirin. Bulanık ya da çok hızlı geçişler tabelayı okunmaz hâle getirebilir. Müşteri ya da çalış",
+    "Kod gelmiyorsa: Posta kartı beklerken yeni kod istemeyin. Yeni istek önceki kodu geçersiz kılar ve süreci uzatır. Kod beklenirken işletme adını, adresini ya da kategorisini düzenlemeyin; aksi hâlde gelen kod çalışmaz. Telefon yönteminde hattınızın bir santral menüsüne bağlı olup olmadığını kontrol edin. Arayanı \"sa"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Google Haritalar",
+     "baslik": "Galeriden yüklenen doğrulama videosu kabul edilmez",
+     "alt": "Google İşletme Profili video kaydının canlı ve kesintisiz olmasını ister."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kritik Kurallar",
+     "baslik": "Onay almak için gereken adımlar",
+     "maddeler": [
+      "Kayıt mobil profilden canlı çekilmelidir",
+      "Sokak tabelası ve bina numarası görünmelidir",
+      "Tabela profildeki adla birebir uyuşmalıdır",
+      "Kod beklerken adres ya da isim değiştirmeyin"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/google-isletme-dogrulama-sorunlari",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Detaylar sitede, ücretsiz analiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Doğrulama yaparken takılmamak için kaydedin",
+     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "İşletme Rehberi",
+    "baslik": "Doğrulama videosu neden reddedilir?",
+    "alt": "Onay alma adımlarını profildeki yeni videoda görün"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Kısaca: Ne yapmalısınız?",
+    "Doğrulama videosu nasıl çekilir?",
+    "Videoda neleri göstermelisiniz?",
+    "Çekimden önce kısa bir hazırlık"
+   ],
+   "tohum": "markakarnem:2026-12-20",
+   "denenen_formatlar": [
+    "sektor_ipucu",
+    "ornek_rapor",
+    "soru_cevap",
+    "yerel_karne",
+    "arac_demo"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Hesap öğrenmelerine uygun olarak soru kalıplarından kaçınıldı; hikaye başlığındaki soru yapısı düz iddiaya çevrildi. Kancada sayı kullanılmadan doğrudan esnafın takıldığı kritik video doğrulama hatasına odaklanıldı ve net bir kaydet çağrısı korundu."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Google işletme doğrulama sorunları ve çözümleri burada 📍\n\nGoogle doğrulama videosunun galeriden yüklenmesine izin vermez.\nKayıt İşletme Profili üzerinden kesintisiz ve canlı yapılmalıdır.\nSokak tabelası ve kapı numarası mutlaka kayıtta görünmelidir.\nKod beklerken bilgileri düzenlemek ise süreci sıfırlar.\n\nİşletmenizi haritaya eklerken takılmamak için bu rehberi kaydedin.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #googleharitalar #yerelseo #esnaf #küçükişletme",
+  "anlatim": [
+   "Doğrulama videosundaki o kritik hatayı yakalayın.",
+   "Kayıt galeriden seçilemez; sokak tabelasını ve dükkan girişini canlı çekmelisiniz.",
+   "Onay beklerken profildeki adresi değiştirmemek sürecin en can alıcı detayıdır.",
+   "İleride takılmamak için bu rehberi kaydedin, ücretsiz karnenizi profilden alın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-20-markakarnem.jpg?v=91c03a59",
+  "olusturma": "2026-12-13T04:03:51+03:00",
+  "cesit_v1": true,
+  "ses": "6f589b46cf",
   "ses_kaynagi": "gemini"
  }
 }

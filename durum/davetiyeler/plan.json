@@ -1,152 +1,4 @@
 {
- "2026-12-12": {
-  "id": "2026-12-12-davetiyeler",
-  "gun": "2026-12-12",
-  "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Yeni sezon davetiye modelleri",
-  "anahtar": "kategori:yeni-sezon-davetiyeler:2026-12-12",
-  "ek_anahtarlar": [
-   "urun:29083",
-   "urun:29441",
-   "urun:29761",
-   "urun:29778"
-  ],
-  "senaryo": {
-   "anahtar": "kategori:yeni-sezon-davetiyeler:2026-12-12",
-   "ek_anahtarlar": [
-    "urun:29083",
-    "urun:29441",
-    "urun:29761",
-    "urun:29778"
-   ],
-   "konu": "Yeni sezon davetiye modelleri",
-   "anahtar_kelime": "yeni sezon davetiye modelleri",
-   "olgular": [
-    "Kategori: Yeni Sezon Davetiyeler (34 model)",
-    "Model 1: Yatay Dikdörtgen Yeşil Zarf Gümüş Yaldızlı Davetiye – 145 — Yatay Dikdörtgen Yeşil Zarf Gümüş Yaldızlı Davetiye – 145 — yatay dikdörtgen, yeşil zarf, gümüş yaldız. Düğün, nişan ve kına gecesi için isi",
-    "Model 2: Özel Kesim Siyah Zarf Kuşaklı Şeffaf Gold Gümüş Yaldız Baskılı Davetiye 2 — Özel Kesim Siyah Zarf Kuşaklı Şeffaf Gold Gümüş Yaldız Baskılı Davetiye 2 — siyah zarf, şeffaf, gold yaldız. Düğün, nişan ve nikah için isim",
-    "Model 3: Yatay Dikdörtgen Yeşil Zarf Gümüş Yaldızlı Şeffaf Davetiye – 60 — Yatay Dikdörtgen Yeşil Zarf Gümüş Yaldızlı Şeffaf Davetiye – 60 — yatay dikdörtgen, yeşil zarf, şeffaf, gümüş yaldız. Düğün, nişan, nikah ve",
-    "Model 4: Yatay Dikdörtgen Lacivert Zarf Gold İç Kart Yaldızlı Davetiye – 65 — Yatay Dikdörtgen Lacivert Zarf Gold İç Kart Yaldızlı Davetiye – 65 — yatay dikdörtgen, lacivert zarf, gold yaldız. Düğün ve nişan için isim ",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29083.jpg",
-     "foto_not": "No. 1 · Yatay Dikdörtgen Yeşil Zarf Gümüş Yaldızlı",
-     "etiket": "Yeni Sezon",
-     "baslik": "Davetiyeni seçmeden bu 3 modeli gör",
-     "alt": "Yeni sezonun öne çıkan zarf ve yaldız detayları."
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 2,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29441.jpg",
-     "etiket": "Özel Kesim & Şeffaf",
-     "baslik": "Siyah zarf kuşaklı ve şeffaf gold yaldız"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 3,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29761.jpg",
-     "etiket": "Doğal & Şeffaf",
-     "baslik": "Yeşil zarf gümüş yaldızlı şeffaf kart"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29778.jpg",
-     "etiket": "Klasik & Gold",
-     "baslik": "Lacivert zarf gold yaldızlı iç kart"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "yerel:durum/davetiyeler-katalog/img/29778.jpg",
-     "gorseller": [
-      "yerel:durum/davetiyeler-katalog/img/29083.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29441.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29761.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29778.jpg"
-     ],
-     "yazilar": [
-      "Yatay Dikdörtgen Yeşil…",
-      "Özel Kesim Siyah Zarf…",
-      "Yatay Dikdörtgen Yeşil…",
-      "Yatay Dikdörtgen Lacivert…"
-     ],
-     "baslik": "Siz olsaydınız hangisini seçerdiniz?",
-     "alt": "Tarzınıza en yakın tasarımı yoruma yazın."
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "34 yeni sezon modeli davetiyeler.tr'de",
-     "alt": "Basılı alana dijital hediye. Kaydedin, nişanlınıza gönderin."
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/29083.jpg",
-    "etiket": "Yeni Sezon",
-    "baslik": "Düğününüz için bu 3 tasarımı gördünüz mü?",
-    "alt": "Yeni sezon modelleri inceleyin, hemen fikir alın."
-   },
-   "format": "model_vitrin",
-   "tohum": "davetiyeler:2026-12-12",
-   "denenen_formatlar": [
-    "kampanya",
-    "dijital_davetiye",
-    "model_vitrin",
-    "siparis_nasil"
-   ],
-   "editor": {
-    "puan": 7.4,
-    "uygulandi": true,
-    "puanlar": {
-     "kanca": 7,
-     "kitle": 8,
-     "tek_mesaj": 7,
-     "deger": 8,
-     "cta": 8,
-     "hata": 6,
-     "ozgunluk": 8
-    },
-    "notlar": "Kancada '4 model' vaat edilmesine rağmen sahnelerde (s1, s2, s3) yalnızca 3 model tanıtılmıştı; bu tutarsızlık giderilerek sayı 3 olarak eşitlendi. Kanca 6 kelimeye çekilerek Kural 10'a tam uyumlu ve daha vurucu hale getirildi. CTA son satırda Kural 13'e uygun şekilde pekiştirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Yeni sezon davetiyelerinde şeffaf kartlar, gold ve gümüş yaldız detaylar öne çıkıyor. ✨\n\nSiyah kuşaklı şeffaf model mi, yeşil zarflı şeffaf zarafet mi, yoksa lacivert gold asaleti mi? Tarzınızı yansıtan tasarımı seçin.\n\n100 ile 1000 adet arası basılı davetiyelerde baskı öncesi WhatsApp onayı alırsınız.\nÜstelik basılı davetiye siparişinize ₺650+KDV değerinde dijital davetiye hediye!\n\n34 yeni sezon modelinin tamamı davetiyeler.tr'de.\nKaydedin, nişanlınıza gönderin.\n\n#davetiye #düğündavetiyesi #davetiyemodelleri #nişandavetiyesi #şeffafdavetiye",
-  "anlatim": [
-   "Davetiyenizi seçmeden bu üç modeli görün.",
-   "Kuşaklı siyah zarf ve şeffaf gold yaldızın asaleti.",
-   "Doğal yeşil zarf ile şeffaf gümüş yaldız uyumu.",
-   "Ya da klasik lacivert zarfta parlayan gold detaylar.",
-   "Siz olsaydınız düğününüz için hangisini seçerdiniz?",
-   "Kaydedin, nişanlınıza gönderin; tüm modeller profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-12-davetiyeler.jpg?v=1cfe4f56",
-  "olusturma": "2026-12-09T01:15:12+03:00",
-  "ses": "185ffe2671",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true
- },
  "2026-12-13": {
   "id": "2026-12-13-davetiyeler",
   "gun": "2026-12-13",
@@ -1136,6 +988,134 @@
   "olusturma": "2026-12-12T04:05:30+03:00",
   "cesit_v1": true,
   "ses": "80a58a9eda",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-20": {
+  "id": "2026-12-20-davetiyeler",
+  "gun": "2026-12-20",
+  "kod": "davetiyeler",
+  "format": "dijital_davetiye",
+  "konu": "Dijital davetiye modeli: Kir Cicekleri",
+  "anahtar": "dijital:ornek-kir-cicekleri",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "dijital:ornek-kir-cicekleri",
+   "konu": "Dijital davetiye modeli: Kir Cicekleri",
+   "anahtar_kelime": "dijital davetiye",
+   "olgular": [
+    "Model: Kir Cicekleri (düğün/nişan/kına)",
+    "Ürün açıklaması: Animasyonlu açılışlı, LCV’li, geri sayımlı ve haritalı dijital davetiye. Tek link ile WhatsApp’tan paylaşılır.",
+    "Fiyat: ₺650 (sitedeki fiyat)",
+    "Oluşturma 4 adım: model seç, bilgiler, müzik ve fotoğraf, katılım (LCV) ve kaydet.",
+    "Davetiye tek bağlantıyla WhatsApp'tan paylaşılır; misafir LCV ile katılımını bildirir.",
+    "Canlı örnek: https://www.davetiyeler.tr/d/ornek-kir-cicekleri/"
+   ],
+   "sahneler": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.davetiyeler.tr/d/ornek-kir-cicekleri/",
+     "sure": 8.5,
+     "ust_yazi": "Davetiyeniz böyle açılır",
+     "eylemler": [
+      {
+       "t": 1.6,
+       "tikla": "davetiyeyi aç"
+      },
+      {
+       "t": 4.8,
+       "ust_yazi": "Animasyonlu açılış + müzik"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.davetiyeler.tr/d/ornek-kir-cicekleri/",
+     "sure": 6.5,
+     "once_tikla": [
+      "atla"
+     ],
+     "once_js": [
+      "document.querySelectorAll('.__ust').forEach(e=>e.remove())"
+     ],
+     "kaydir": true,
+     "kaydir_px": 2400,
+     "kaydir_bas": 0.4,
+     "ust_yazi": "Geri sayım, harita ve LCV tek linkte"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.0,
+     "etiket": "4 adımda hazırla",
+     "baslik": "Dijital davetiyeniz nasıl hazır olur?",
+     "maddeler": [
+      "Kır Çiçekleri modelini seçin",
+      "İsim, tarih ve mekânı yazın",
+      "Müzik ve fotoğraf ekleyin",
+      "Linki WhatsApp'tan gönderin"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kâğıt yok, kargo yok",
+     "alt": "Dijital davetiyeniz ₺650"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "kayit_url": "https://www.davetiyeler.tr/d/ornek-kir-cicekleri/",
+    "etiket": "Dijital davetiye",
+    "baslik": "Model: Kır Çiçekleri",
+    "alt": "Modeli profildeki linkte"
+   },
+   "format": "dijital_davetiye",
+   "tam_maddeler": [
+    "Modelinizi seçin",
+    "İsim, tarih ve mekânı yazın",
+    "Müzik ve fotoğraf ekleyin",
+    "Linki WhatsApp'tan gönderin"
+   ],
+   "tohum": "davetiyeler:2026-12-20",
+   "denenen_formatlar": [
+    "dijital_davetiye",
+    "model_vitrin",
+    "kampanya",
+    "siparis_nasil"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kural 10 ve bu haftanın öğrenme dersi uyarınca kanca doğrudan süreç sorusuna çevrildi ('Dijital davetiye telefonda nasıl açılır?'). 4. adım olgulara tam sadık kılınarak LCV ve kayıt adımına uyarlandı. Kural 13 gereğince son sahneye ve açıklamanın son satırına birebir eşleşen somut kaydet/gönder çağr"
+   },
+   "metin_kaynagi": "groq"
+  },
+  "aciklama": "Kır Çiçekleri modeliyle davetiyeniz hayal gibi açılır. \nLCV ile kimin katılacağını görün.\nHarita ve geri sayım misafirleri yönlendirir.\n\nTüm modeller profildeki linkte: davetiyeler.tr\nDüğün hazırlığı yapan birine gönderin.\n\n#davetiye #düğündavetiyesi #dijitaldavetiye #düğünhazırlığı #nişandavetiyesi",
+  "anlatim": [
+   "Davetiyeniz böyle açılır; animasyonlu zarf ve zarif müzik misafirlerinizi karşılar.",
+   "Geri sayım, salon haritası ve misafir katılım bildirimi tek bir bağlantıda toplanır.",
+   "Kır Çiçekleri modelini seçip bilgilerinizi ekleyerek dört adımda kolayca hazırlarsınız.",
+   "Bu modeli kaydedin, eşinize gönderin; tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-20-davetiyeler.jpg?v=84011d9c",
+  "olusturma": "2026-12-13T04:02:12+03:00",
+  "cesit_v1": true,
+  "ses": "c0d9361dd6",
   "ses_kaynagi": "gemini"
  }
 }

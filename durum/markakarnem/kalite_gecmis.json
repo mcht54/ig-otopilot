@@ -70,5 +70,23 @@
    "kanca 6"
   ],
   "not": "Taslakta defalarca tekrarlanan '... nasıl görünüyor?' soru kalıbı kullanılmıştı; hesap öğrenmelerine göre soru kancaları düşük izlenme getirdiği için başlık net bir iddia kancasına dönüştürüldü. Kancadaki soru ve sayı ka"
+ },
+ {
+  "zaman": "2026-12-13T04:02+03:00",
+  "puan": 9.6,
+  "zayif": [
+   "cta 9.5",
+   "deger 9.5"
+  ],
+  "not": "Hesap öğrenmelerine uygun olarak düz iddia kancası ve rakamsız sektör ipucu formatı korundu. s1 başlığı soru hissi yerine doğrudan bilgi aktaran net bir iddiaya çekildi, s2 üst yazısı ücretsiz değer vurgusuyla güçlendiri"
+ },
+ {
+  "zaman": "2026-12-13T04:03+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Hesap öğrenmelerine uygun olarak soru kalıplarından kaçınıldı; hikaye başlığındaki soru yapısı düz iddiaya çevrildi. Kancada sayı kullanılmadan doğrudan esnafın takıldığı kritik video doğrulama hatasına odaklanıldı ve ne"
  }
 ]
