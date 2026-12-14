@@ -1,125 +1,4 @@
 {
- "2026-12-13": {
-  "id": "2026-12-13-markakarnem",
-  "gun": "2026-12-13",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Otomotiv işletmeleri internette nasıl görünüyor?",
-  "anahtar": "sektor:otomotiv",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:otomotiv",
-   "konu": "Otomotiv işletmeleri internette nasıl görünüyor?",
-   "anahtar_kelime": "otomotiv işletmeleri internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Otomotiv işletmeleri internette nasıl görünüyor?",
-    "Özet: Oto galeri ve otomotiv işletmenizin Google profili, web sitesi ve Instagram görünürlüğünü analiz edin; iletişim ve güven unsurlarını kontrol edin.",
-    "Müşteri sizi nasıl buluyor?: Otomotiv için tipik dijital karar süreci. Araç almak ya da satmak isteyen kişi, birden fazla galeriyi ya da bayiyi karşılaştırır; işletmenin ne kadar süredir faaliyette olduğunu, yorumlarını ve iletişim kolaylığını değerlendirir. Galeri ve bayilerde güven unsurları öne çıkar; araç bilgisini hızlıca ",
-    "Üç kanal, tek görünüm: Otomotiv işletmeleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori, konum, çalışma saatleri ve telefon; galeriyi ve araçları gösteren güncel fotoğraflar ve yorumlar karşılaştırma sırasında belirleyici olabilir. Araç bilgisi için WhatsApp",
-    "Instagram Sosyal vitrin: Instagram; yeni gelen araçları, teslimatları ve galeriyi göstermek için uygundur. Paylaşım sıklığı ve profildeki iletişim yönlendirmesi, ilgiyi görüşmeye çevirmede rol oynar.",
-    "Web sitesi Dijital merkez: Web sitesi işletmeyi tanıtmak, iletişim yollarını ve adresi göstermek için kullanılır. Güven unsurlarının (işletme bilgisi, adres, iletişim) görünür olması ve sayfanın mobilde hızlı açılması önemlidir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontro",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Otomotiv işletmeleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Dijital Görünürlük",
-     "baslik": "Otomotiv işletmeleri internette nasıl görünüyor?",
-     "alt": "Araç arayan müşteriler yorumlara ve fotoğraflara bakar"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Öne Çıkanlar",
-     "baslik": "Güven Veren Dijital Vitrin",
-     "maddeler": [
-      "Güncel araç fotoğrafları ve yorumlar",
-      "Profilde doğru konum ve WhatsApp bilgisi",
-      "Instagram'da teslimat paylaşımları",
-      "Mobilde hızlı açılan web sitesi"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/otomotiv",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "52 kontrolle ücretsiz karne"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Galerinizi dijitalde güvenle öne çıkarın",
-     "alt": "Profilinizdeki eksikleri ücretsiz karnenizle görün"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Galeri ve Otomotiv",
-    "baslik": "Araç satarken dijital vitrininiz ne kadar hazır?",
-    "alt": "Eksikleri görmek için detaylar videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-13",
-   "denenen_formatlar": [
-    "yerel_karne",
-    "ornek_rapor",
-    "sektor_ipucu",
-    "soru_cevap",
-    "arac_demo"
-   ],
-   "editor": {
-    "puan": 8.7,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 8.5,
-     "kitle": 8.5,
-     "tek_mesaj": 9.0,
-     "deger": 8.5,
-     "cta": 8.5,
-     "hata": 9.5,
-     "ozgunluk": 8.5
-    },
-    "notlar": "Önceki içeriklerde defalarca tekrarlanan '... nasıl görünüyor?' soru kalıbı kaldırıldı; hesap verilerine göre en yüksek izlenmeyi getiren 'düz iddia' kancasına geçildi. Otomotiv/galeri esnafının en çok ihtiyaç duyduğu güven unsurları ve hızlı iletişim ön plana çıkarıldı, CTA netleştirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Otomotiv işletmeleri internette nasıl görünüyor, birlikte bakalım.\n\nAraç almak isteyen müşteriler yorumlara, fotoğraflara ve hızlı iletişime dikkat eder. 🚗\nGoogle profili, web sitesi ve sosyal medyanın tutarlılığı güven oluşturur.\nDijital durumunuzu 52 kontrolle tek raporda inceleyin.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #yerelseo #küçükişletme #markaskoru",
-  "anlatim": [
-   "Galerinizdeki o kritik eksik ayrıntıyı bulun.",
-   "Müşteriler araç almadan önce güncel fotoğraflara, yorumlara ve WhatsApp yönlendirmenize dikkatle bakıyor.",
-   "Dijitaldeki güven eksiklerinizi tek bir raporda gösteriyoruz.",
-   "Bu videoyu galerici ortağınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-13-markakarnem.jpg?v=b756d944",
-  "olusturma": "2026-12-06T01:43:53+03:00",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true,
-  "ses": "98e5320f32"
- },
  "2026-12-14": {
   "id": "2026-12-14-markakarnem",
   "gun": "2026-12-14",
@@ -963,6 +842,127 @@
   "olusturma": "2026-12-13T04:03:51+03:00",
   "cesit_v1": true,
   "ses": "6f589b46cf",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-21": {
+  "id": "2026-12-21-markakarnem",
+  "gun": "2026-12-21",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Restoran ve kafeler internette nasıl görünüyor?",
+  "anahtar": "sektor:restoran-cafe",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:restoran-cafe",
+   "konu": "Restoran ve kafeler internette nasıl görünüyor?",
+   "anahtar_kelime": "restoran ve kafeler internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Restoran ve kafeler internette nasıl görünüyor?",
+    "Özet: Restoran ve kafenizin Google Haritalar, menü sayfası, yorumlar ve Instagram görünürlüğünü ücretsiz analiz edin; öncelikli eksiklerinizi görün.",
+    "Müşteri sizi nasıl buluyor?: Restoran & Cafe için tipik dijital karar süreci. Yemek kararı genellikle hızlı ve konuma bağlıdır: insanlar “yakınımdaki kafe” gibi bir arama yapar, haritada birkaç seçeneğe bakar, fotoğraflara, puana ve açık olup olmadığına göre karar verir. Bu süreçte web sitesinden çok Google İşletme Profili ve I",
+    "Üç kanal, tek görünüm: Restoran ve kafeler için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Haritada doğru kategori (ör. restoran, kafe, kahvaltı salonu), güncel çalışma saatleri, telefon ve yol tarifi için doğru adres temel ihtiyaçtır. Yorumların güncelliği ve işletmenin yorumlara verdiği yanıtlar, karar veren kişiye mekân hakkında fikir verir. Her gün 09:00–23:00 · Rezervasyon için arayı",
+    "Instagram Sosyal vitrin: Instagram, mekânın atmosferini ve menüdeki ürünleri gösterdiği vitrindir. Biyografide adres, çalışma saatleri ve rezervasyon ya da iletişim bağlantısı bulunması, profilden mekâna geçişi kolaylaştırır.",
+    "Web sitesi Dijital merkez: Web sitesinin görevi çoğu zaman kısadır: okunabilir bir menü, rezervasyon ya da sipariş yolu, adres ve iletişim. Mobilde hızlı açılması ve menünün metin olarak yer alması, hem kullanıcı hem arama motorları için önemlidir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. D",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Restoran ve kafeler için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Restoran ve Kafeler",
+     "baslik": "Restoran ve kafeler internette müşteriyi buradan topluyor",
+     "alt": "Acıkan müşteri sitenizden önce haritaya ve güncel fotoğraflara bakar"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Dijital Adımlar",
+     "baslik": "Müşteriyi içeri çeken kritik noktalar",
+     "maddeler": [
+      "Haritada doğru kategori ve güncel çalışma saati",
+      "Mobilde metin olarak kolay okunan menü",
+      "Yorumlara düzenli ve samimi yanıtlar vermek",
+      "Instagram biyografisinde net adres ve rezervasyon"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/restoran-cafe",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Tamamı 52 kontrolle incelenir"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Masalarınız dolmadan eksikleri görün",
+     "alt": "Bu rehberi kaydedin ve ücretsiz dijital karnenizi siteden çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Restoran ve Kafeler",
+    "baslik": "Acıkan müşteri haritanızda bunu arıyor",
+    "alt": "Masa doluluğunu artıran adımlar profildeki yeni videoda"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-21",
+   "denenen_formatlar": [
+    "sektor_ipucu",
+    "yerel_karne",
+    "ornek_rapor",
+    "soru_cevap",
+    "arac_demo"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Öğrenme kurallarına uygun olarak soru kalıbı ve kancada sayı kullanılmadı, doğrudan sektöre seslenen net bir iddia kancası korundu. s3.baslik'taki anlam bulanıklığı ('dolmadan' ifadesi) giderildi. s2.ust_yazi ücretsiz analiz değeriyle güçlendirildi. Açıklamadaki pasif ve kural dışı 'birlikte bakalım"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Restoran ve kafeler internette nasıl görünüyor birlikte bakalım.\n\nYemek kararı hızlı verilir: İnsanlar haritada yakındaki işletmelere bakar, güncel fotoğraflara, puana ve menüye göre karar verir.\nWeb sitesi, Google Haritalar ve Instagram vitrininiz senkronize değilse müşteri kapıdan dönebilir.\n52 kontrolle mekânınızın dijital görünürlüğünü analiz edin, öncelikli eksiklerinizi görün.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, işletme ortağınıza gönderin.\n\n#restoran #googleharitalar #yerelseo #markaskoru #küçükişletme",
+  "anlatim": [
+   "Acıkan müşteri sitenizden önce haritadaki güncel fotoğraflara bakar.",
+   "Haritada doğru kategori, kolay okunan menü ve yorum yanıtları müşteriyi içeri çeker.",
+   "Mekânınızın tüm dijital vitrini elli iki kontrolle ayrıntılı incelenir.",
+   "Eksiklerinizi kapatmak için bu videoyu kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-21-markakarnem.jpg?v=074e84ac",
+  "olusturma": "2026-12-14T04:04:38+03:00",
+  "cesit_v1": true,
+  "ses": "152742308e",
   "ses_kaynagi": "gemini"
  }
 }

@@ -1,152 +1,4 @@
 {
- "2026-12-13": {
-  "id": "2026-12-13-davetiyeler",
-  "gun": "2026-12-13",
-  "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Yeni sezon davetiye modelleri",
-  "anahtar": "kategori:yeni-sezon-davetiyeler:2026-12-13",
-  "ek_anahtarlar": [
-   "urun:28866",
-   "urun:29898",
-   "urun:29731",
-   "urun:29797"
-  ],
-  "senaryo": {
-   "anahtar": "kategori:yeni-sezon-davetiyeler:2026-12-13",
-   "ek_anahtarlar": [
-    "urun:28866",
-    "urun:29898",
-    "urun:29731",
-    "urun:29797"
-   ],
-   "konu": "Yeni sezon davetiye modelleri",
-   "anahtar_kelime": "yeni sezon davetiye modelleri",
-   "olgular": [
-    "Kategori: Yeni Sezon Davetiyeler (34 model)",
-    "Model 1: Yatay Dikdörtgen Gri Zarf Gümüş Yaldızlı Şeffaf Davetiye – 120 — Yatay Dikdörtgen Gri Zarf Gümüş Yaldızlı Şeffaf Davetiye – 120 — yatay dikdörtgen, gri zarf, şeffaf, gümüş yaldız. Düğün, nişan ve nikah içi",
-    "Model 2: Yatay Dikdörtgen Beyaz Zarf Gold İç Kart Yaldızlı Davetiye – 95 — Yatay Dikdörtgen Beyaz Zarf Gold İç Kart Yaldızlı Davetiye – 95 — yatay dikdörtgen, beyaz zarf, gold yaldız. Düğün ve nişan için isim ve tar",
-    "Model 3: Yatay Dikdörtgen Siyah Zarf Gold Yaldızlı Şeffaf Davetiye – 55 — Yatay Dikdörtgen Siyah Zarf Gold Yaldızlı Şeffaf Davetiye – 55 — yatay dikdörtgen, siyah zarf, şeffaf, gold yaldız. Düğün, nişan ve nikah iç",
-    "Model 4: Yatay Dikdörtgen Beyaz Zarf Gümüş İç Kart Yaldızlı Davetiye – 70 — Yatay Dikdörtgen Beyaz Zarf Gümüş İç Kart Yaldızlı Davetiye – 70 — yatay dikdörtgen, beyaz zarf, gümüş yaldız. Düğün ve nişan için isim ve t",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/28866.jpg",
-     "foto_not": "No. 1 · Yatay Dikdörtgen Gri Zarf Gümüş Yaldızlı…",
-     "etiket": "Yeni Sezon Koleksiyonu",
-     "baslik": "Yeni sezonda bu 3 modeli gördünüz mü?",
-     "alt": "Gold yaldız zarafeti mi yoksa şeffaf modernlik mi?"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 2,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29898.jpg",
-     "etiket": "1. Model",
-     "baslik": "Beyaz Zarf Gold Kart Yaldızlı Davetiye"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 3,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29731.jpg",
-     "etiket": "2. Model",
-     "baslik": "Siyah Zarf Gold Yaldızlı Şeffaf Model"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29797.jpg",
-     "etiket": "3. Model",
-     "baslik": "Beyaz Zarf Gümüş Kart Yaldızlı Model"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "yerel:durum/davetiyeler-katalog/img/29797.jpg",
-     "gorseller": [
-      "yerel:durum/davetiyeler-katalog/img/28866.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29898.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29731.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29797.jpg"
-     ],
-     "yazilar": [
-      "Yatay Dikdörtgen Gri Zarf…",
-      "Yatay Dikdörtgen Beyaz…",
-      "Yatay Dikdörtgen Siyah…",
-      "Yatay Dikdörtgen Beyaz…"
-     ],
-     "baslik": "Hangisi sizin düğün konseptinize uygun?",
-     "alt": "Kaydedin, karar vermek için nişanlınıza gönderin."
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "34 yeni sezon modelini hemen keşfedin",
-     "alt": "Basılı davetiyeye dijital davetiye hediye."
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/28866.jpg",
-    "etiket": "Yeni Sezon",
-    "baslik": "Tarzınıza uygun davetiyeyi seçtiniz mi?",
-    "alt": "3 zarif modeli incelemek için profildeki linke göz atın."
-   },
-   "format": "model_vitrin",
-   "tohum": "davetiyeler:2026-12-13",
-   "denenen_formatlar": [
-    "dijital_davetiye",
-    "model_vitrin",
-    "siparis_nasil",
-    "kampanya"
-   ],
-   "editor": {
-    "puan": 9.2,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 8.8,
-     "kitle": 9.2,
-     "tek_mesaj": 9.5,
-     "deger": 9.0,
-     "cta": 9.6,
-     "hata": 9.8,
-     "ozgunluk": 8.8
-    },
-    "notlar": "Taslak kitle içgörüsüne, kurallara ve olgulara son derece sadık. Kural 10 gereği kanca 7 kelime sınırındaydı ancak izleyiciyi durduracak ikilem ve merak hissini artırmak için 'Düğününüz için gold mu, şeffaf mı?' (6 kelime) şeklinde daha vurucu hale getirildi. Kural 13 gereğince video sonundaki CTA i"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Yeni sezon davetiye modelleri arasından tarzınızı seçin. ✨\n\nGold yaldız detayları ve modern şeffaf tasarımlar yeni sezon koleksiyonunda bir arada.\nBaskı öncesi WhatsApp taslak onayıyla hazırlanan basılı davetiyenizin yanında ₺650+KDV değerindeki dijital davetiyeniz hediye.\n100 ile 1000 adet arası seçeneklerle hazırlığınızı kolaylaştırın.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nKaydedin, karar vermek için nişanlınıza gönderin.\n\n#davetiye #düğündavetiyesi #nişandavetiyesi #davetiyemodelleri #dijitaldavetiye",
-  "anlatim": [
-   "Bu üç modeldeki ortak detayı bulun!",
-   "İlk modelimiz beyaz zarflı gold yaldızlı tasarım.",
-   "İkincisi modern siyah zarflı şeffaf yaldızlı model.",
-   "Üçüncüsü ise gümüş kart yaldızlı zarif davetiye.",
-   "Fark ettiniz mi, hepsi göz alıcı yaldız işlemeli!",
-   "Kararsız nişanlınıza gönderin, tüm modeller profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-13-davetiyeler.jpg?v=8c8b4be9",
-  "olusturma": "2026-12-09T01:18:58+03:00",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true,
-  "ses": "9e4e5dac55"
- },
  "2026-12-14": {
   "id": "2026-12-14-davetiyeler",
   "gun": "2026-12-14",
@@ -1116,6 +968,154 @@
   "olusturma": "2026-12-13T04:02:12+03:00",
   "cesit_v1": true,
   "ses": "c0d9361dd6",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-21": {
+  "id": "2026-12-21-davetiyeler",
+  "gun": "2026-12-21",
+  "kod": "davetiyeler",
+  "format": "model_vitrin",
+  "konu": "Nişan davetiyesi modelleri",
+  "anahtar": "kategori:nisan-davetiyeleri:2026-12-21",
+  "ek_anahtarlar": [
+   "urun:28741",
+   "urun:28823",
+   "urun:28694",
+   "urun:28687"
+  ],
+  "senaryo": {
+   "anahtar": "kategori:nisan-davetiyeleri:2026-12-21",
+   "ek_anahtarlar": [
+    "urun:28741",
+    "urun:28823",
+    "urun:28694",
+    "urun:28687"
+   ],
+   "konu": "Nişan davetiyesi modelleri",
+   "anahtar_kelime": "nişan davetiyesi modelleri",
+   "olgular": [
+    "Kategori: Nişan Davetiyeleri (777 model)",
+    "Model 1: Kare Krem Zarf Gold Yaldızlı Davetiye 111 — Kare Krem Zarf Gold Yaldızlı Davetiye 111 — kare, krem zarf, gold yaldız. Düğün ve nişan için isim ve tarih baskılı davetiye; fiyat teklifi ",
+    "Model 2: Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 11 — Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 11 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye",
+    "Model 3: Kare Gri Zarf Siyah Yaldızlı Davetiye 107 — Kare Gri Zarf Siyah Yaldızlı Davetiye 107 — kare, siyah zarf, siyah yaldız. Düğün ve nişan için isim ve tarih baskılı davetiye; fiyat teklif",
+    "Model 4: Dikdörtgen Siyah Zarf Gümüş Yaldızlı Davetiye 106 — Dikdörtgen Siyah Zarf Gümüş Yaldızlı Davetiye 106 — dikdörtgen, siyah zarf, gümüş yaldız. Düğün ve nişan için isim ve tarih baskılı davetiye",
+    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
+    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/28741.jpg",
+     "foto_not": "No. 1 · Kare Krem Zarf Gold Yaldızlı 111",
+     "etiket": "Nişan Davetiyesi",
+     "baslik": "Nişan davetiyeniz bu 4 modelden hangisi?",
+     "alt": "Tarzınıza uyan modeli seçin ve kaydedin"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 2,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/28823.jpg",
+     "etiket": "Oval Kesim",
+     "baslik": "Kampanyalı Dikdörtgen Zarf Oval Model"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 3,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/28694.jpg",
+     "etiket": "Kare Gri Zarf",
+     "baslik": "Kare Gri Zarf Siyah Yaldızlı 107"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/28687.jpg",
+     "etiket": "Siyah ve Gümüş",
+     "baslik": "Dikdörtgen Siyah Zarf Gümüş Yaldızlı 106"
+    },
+    {
+     "tur": "kart",
+     "tip": "izgara",
+     "sure": 4.0,
+     "zemin": "yerel:durum/davetiyeler-katalog/img/28687.jpg",
+     "gorseller": [
+      "yerel:durum/davetiyeler-katalog/img/28741.jpg",
+      "yerel:durum/davetiyeler-katalog/img/28823.jpg",
+      "yerel:durum/davetiyeler-katalog/img/28694.jpg",
+      "yerel:durum/davetiyeler-katalog/img/28687.jpg"
+     ],
+     "yazilar": [
+      "Kare Krem Zarf Gold…",
+      "Kampanyalı Dikdörtgen Zarf…",
+      "Kare Gri Zarf Siyah…",
+      "Dikdörtgen Siyah Zarf…"
+     ],
+     "baslik": "Hangisi sizin nişan tarzınız?",
+     "alt": "Kaydedin, nişanlınıza hemen gönderin"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "777 nişan davetiyesi modeli",
+     "alt": "Basılı siparişe dijital davetiye hediye"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/28741.jpg",
+    "etiket": "Nişan Hazırlığı",
+    "baslik": "Nişan davetiyeniz için 4 farklı tarz",
+    "alt": "Sizce hangisi daha şık?"
+   },
+   "format": "model_vitrin",
+   "tohum": "davetiyeler:2026-12-21",
+   "denenen_formatlar": [
+    "model_vitrin",
+    "siparis_nasil",
+    "dijital_davetiye",
+    "kampanya"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Taslak olgulara ve kitle içgörüsüne tam sadık. Kanca 6 kelimeyle (Kural 10) doğrudan karşılaştırma sorusu kurarak merak uyandırıyor. Kapak başlığı 6 kelime sınırında ve güvenli alana uygun (Kural 14). Basılı siparişe dijital davetiye hediyesi ve adet bilgisi doğru aktarılmış. Kural 13 uyarınca son s"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Zarif ve modern nişan davetiyesi modelleri arayanlara 4 öneri.\n\nKare, oval kesim ve yaldız detaylı zarf alternatifleri tek koleksiyonda.\nBasılı davetiyelerde 100 ile 1000 adet arası teklif alabilirsiniz.\nÜstelik basılı siparişinize ₺650+KDV değerindeki dijital davetiye hediye.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nFikir olması için kaydedin, nişanlınıza hemen gönderin.\n\n#nişandavetiyesi #davetiyemodelleri #düğünhazırlığı #dijitaldavetiye",
+  "anlatim": [
+   "Nişan davetiyeniz bu dört modelden biridir.",
+   "Modern oval kesim ve kampanyalı dikdörtgen zarf.",
+   "Gri zarf üstünde asil siyah yaldız zarafeti.",
+   "Siyah zarf ile gümüş yaldızın kusursuz uyumu.",
+   "Beğendiğiniz modeli kaydedin, nişanlınıza hemen gönderin.",
+   "Favorinizi yoruma yazın, tüm modeller profildeki linkte!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-21-davetiyeler.jpg?v=f2ab07de",
+  "olusturma": "2026-12-14T04:03:13+03:00",
+  "cesit_v1": true,
+  "ses": "2b694ef393",
   "ses_kaynagi": "gemini"
  }
 }

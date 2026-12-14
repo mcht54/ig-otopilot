@@ -88,5 +88,14 @@
    "deger 10"
   ],
   "not": "Hesap öğrenmelerine uygun olarak soru kalıplarından kaçınıldı; hikaye başlığındaki soru yapısı düz iddiaya çevrildi. Kancada sayı kullanılmadan doğrudan esnafın takıldığı kritik video doğrulama hatasına odaklanıldı ve ne"
+ },
+ {
+  "zaman": "2026-12-14T04:04+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Öğrenme kurallarına uygun olarak soru kalıbı ve kancada sayı kullanılmadı, doğrudan sektöre seslenen net bir iddia kancası korundu. s3.baslik'taki anlam bulanıklığı ('dolmadan' ifadesi) giderildi. s2.ust_yazi ücretsiz an"
  }
 ]

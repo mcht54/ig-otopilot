@@ -79,5 +79,14 @@
    "cta 10"
   ],
   "not": "Kanca soru formatında ve hedef kitleye doğrudan hitap ediyor. Açıklamada tespit edilen art arda iki nokta (:) kullanımı temizlendi ve akıcı bir anlatım sağlandı. CTA ve kayıt/gönder çağrıları kurallara tam uyumlu hale ge"
+ },
+ {
+  "zaman": "2026-12-14T04:05+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca haftanın kuralına tam uyumlu olarak somut sayı içermeyen doğrudan soru formatında tutuldu. Açıklamadaki 'Sapanca belgeli' ifadesi 'Sapanca'daki belgeli' olarak düzeltildi ve art arda iki nokta kullanımı temizlendi."
  }
 ]

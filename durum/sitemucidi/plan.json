@@ -1,117 +1,4 @@
 {
- "2026-12-13": {
-  "id": "2026-12-13-sitemucidi",
-  "gun": "2026-12-13",
-  "kod": "sitemucidi",
-  "format": "yz_arama",
-  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-  "anahtar": "yz:2",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "yz:2",
-   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-   "anahtar_kelime": "yapay zekâda görünmek",
-   "olgular": [
-    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
-    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
-    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
-    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
-    "Örnek soru: Serdivan'da düğün salonu tavsiye eder misin?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-atilim.png",
-     "etiket": "Yapay zekâ araması",
-     "baslik": "ChatGPT müşterinizi kime yönlendiriyor?",
-     "alt": "“Serdivan'da düğün salonu tavsiye eder misin?”"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.2,
-     "gorsel": "file://{{KLASOR}}/kapak-atilim.png",
-     "etiket": "Yapay zekâ nereden bakar?",
-     "baslik": "Önerileri bu kaynaklardan toplar",
-     "maddeler": [
-      "İşletmenin düzenli web sitesi",
-      "Google İşletme profili ve yorumlar",
-      "Net yazılmış hizmetler, adres ve telefon"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/atilim/onizleme",
-     "kaydir": true,
-     "sure": 6.5,
-     "kaydir_px": 3000,
-     "ust_yazi": "Hizmet, adres ve SSS net olmalı"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Web sitesi olmayan işletme önerilmez",
-     "alt": "3 dakikada ücretsiz oluşturun, 7 gün deneyin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-atilim.png",
-    "etiket": "Yeni arama dönemi",
-    "baslik": "ChatGPT'ye sorulunca adınız çıkıyor mu?",
-    "alt": "Siteniz yoksa yapay zekâ sizi göremez."
-   },
-   "format": "yz_arama",
-   "tam_maddeler": [
-    "İşletmenin web sitesi",
-    "Google İşletme profili ve yorumlar",
-    "Net yazılmış hizmet, adres ve telefon"
-   ],
-   "tohum": "sitemucidi:2026-12-13",
-   "denenen_formatlar": [
-    "yz_arama",
-    "ozellik",
-    "tema_paket",
-    "sektor_demo"
-   ],
-   "editor": {
-    "puan": 9.6,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.5,
-     "kitle": 9.5,
-     "tek_mesaj": 10.0,
-     "deger": 9.5,
-     "cta": 9.5,
-     "hata": 10.0,
-     "ozgunluk": 9.5
-    },
-    "notlar": "Kanca güçlü ve son ölçüm kurallarına (soru kalıbı ve yapay zekâ konusu) tam uyuyor. Son paylaşılan 'Yapay zekâya sorulan soruda adınız geçiyor mu?' içeriğiyle birebir tekrara düşmemek için kapak/hareketli başlık daha özgün hale getirildi. Sonuç vaadi olgulara tam sadık kalarak netleştirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Yapay zekâda görünmek için işletmenizin bir web sitesi olmalı.\n\nİnsanlar artık tavsiyeyi doğrudan yapay zekâya soruyor.\nChatGPT ve Gemini, cevabı web sitelerindeki açık bilgilerden derler.\nHizmetleri, adresi ve SSS bölümü net siteler öneride öne çıkar.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzeka #websitesi #sakarya #dijitalpazarlama",
-  "anlatim": [
-   "\"Serdivan'da düğün salonu tavsiye eder misin?\"",
-   "Yapay zekâ bu cevabı web sitenizden, Google İşletme profilinizden ve müşteri yorumlarından derliyor.",
-   "Hizmetleri, adresi ve sık sorulan soruları net siteler doğrudan kaynak olarak öne çıkıyor.",
-   "Şehrinizi yoruma yazın, profildeki linkten üç dakikada ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-13-sitemucidi.jpg?v=aa74f860",
-  "olusturma": "2026-12-06T01:45:30+03:00",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true,
-  "ses": "44998cb446"
- },
  "2026-12-14": {
   "id": "2026-12-14-sitemucidi",
   "gun": "2026-12-14",
@@ -1189,6 +1076,113 @@
   "olusturma": "2026-12-13T04:08:07+03:00",
   "cesit_v1": true,
   "ses": "f270ae000a",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-21": {
+  "id": "2026-12-21-sitemucidi",
+  "gun": "2026-12-21",
+  "kod": "sitemucidi",
+  "format": "tema_paket",
+  "konu": "Uygulama teması üç pakette",
+  "anahtar": "paket:uygulama",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "paket:uygulama",
+   "konu": "Uygulama teması üç pakette",
+   "anahtar_kelime": "hazır web sitesi",
+   "olgular": [
+    "Uygulama temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
+    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-uygulama.png",
+     "etiket": "Uygulama Teması",
+     "baslik": "İşletmeniz için hangi paket yeterli?",
+     "alt": "3 farklı pakette gerçek tema önizlemesi"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-uygulama-yalin.png",
+     "baslik": "Yalın: Sade ve net görünüm"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-uygulama-vizyon.png",
+     "baslik": "Vizyon: Daha çok hareket ve bölüm"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-uygulama.png",
+     "baslik": "Premium: En kapsamlı yerleşim"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kaydedin, işletmenize uygun olanı seçin",
+     "alt": "Ücretsiz oluşturup 7 gün deneyin"
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/paket-uygulama-yalin.png",
+    "etiket": "Paket Seçimi",
+    "baslik": "Hangi tema paketi size uygun?",
+    "alt": "Yalın, Vizyon ve Premium farkını görün"
+   },
+   "format": "tema_paket",
+   "tohum": "sitemucidi:2026-12-21",
+   "denenen_formatlar": [
+    "tema_paket",
+    "sektor_demo",
+    "yz_arama",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca 5 kelimelik net ve merak uyandıran bir soruyla açılıyor; izlenme derslerindeki soru kuralına tam uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırına sadık. Olgulara birebir uyulmuş, son sahne ve açıklamadaki kaydet/gönder çağrısı somut bir eylem tanımlıyor."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "İşletmeniz için doğru hazır web sitesi paketi hangisi?\n\nUygulama temasını üç farklı pakette inceledik.\nPaket yükseldikçe hareket ve ek bölümler artar.\nSitenizi ücretsiz oluşturup 7 gün boyunca deneyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nİşletme ortağınıza gönderin, pakete birlikte karar verin.\n\n#hazırwebsitesi #websitesi #küçükişletme #sakarya",
+  "anlatim": [
+   "Uygulama temanız üç farklı pakette hazır!",
+   "Yalın paket sade ve net bir başlangıç sunar.",
+   "Vizyon paketi hareketli bölümlerle dikkat çeker.",
+   "Premium paket ise en kapsamlı yerleşimi sağlar.",
+   "Paketinizi yoruma yazıp kaydedin, profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-21-sitemucidi.jpg?v=c8f4e7a9",
+  "olusturma": "2026-12-14T04:09:07+03:00",
+  "cesit_v1": true,
+  "ses": "34777bb2b2",
   "ses_kaynagi": "gemini"
  }
 }
