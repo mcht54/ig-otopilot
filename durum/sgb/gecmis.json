@@ -99,7 +99,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3371
   },
-  "olcum_zamani": "2026-12-14T17:36:25.366134+03:00",
+  "olcum_zamani": "2026-12-15T17:32:49.884873+03:00",
   "skor": 14151.468
  },
  {
@@ -149,7 +149,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3650
   },
-  "olcum_zamani": "2026-12-14T17:36:25.620636+03:00",
+  "olcum_zamani": "2026-12-15T17:32:50.192883+03:00",
   "skor": 0.495
  },
  {
@@ -196,7 +196,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 9121
   },
-  "olcum_zamani": "2026-12-14T17:36:26.025867+03:00",
+  "olcum_zamani": "2026-12-15T17:32:50.485873+03:00",
   "skor": 4237.872
  },
  {
@@ -242,7 +242,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3508
   },
-  "olcum_zamani": "2026-12-14T17:36:26.602147+03:00",
+  "olcum_zamani": "2026-12-15T17:32:50.762952+03:00",
   "skor": 0.347
  },
  {
@@ -289,7 +289,7 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2377
   },
-  "olcum_zamani": "2026-12-14T17:36:26.886330+03:00",
+  "olcum_zamani": "2026-12-15T17:32:51.206100+03:00",
   "skor": 7969.37
  },
  {
@@ -335,7 +335,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2236
   },
-  "olcum_zamani": "2026-12-14T17:36:27.279461+03:00",
+  "olcum_zamani": "2026-12-15T17:32:51.601345+03:00",
   "skor": 0.525
  },
  {
@@ -541,7 +541,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2253
   },
-  "olcum_zamani": "2026-12-14T17:36:27.648010+03:00",
+  "olcum_zamani": "2026-12-15T17:32:52.119341+03:00",
   "skor": 0.49
  },
  {
@@ -587,7 +587,7 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2795
   },
-  "olcum_zamani": "2026-12-14T17:36:27.911532+03:00",
+  "olcum_zamani": "2026-12-15T17:32:52.392287+03:00",
   "skor": 30120.893
  },
  {
@@ -624,17 +624,17 @@
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   },
   "olcum": {
-   "reach": 111,
-   "views": 117,
+   "reach": 112,
+   "views": 118,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3607
+   "ig_reels_avg_watch_time": 3589
   },
-  "olcum_zamani": "2026-12-14T17:36:28.241807+03:00",
-  "skor": 0.55
+  "olcum_zamani": "2026-12-15T17:32:52.657409+03:00",
+  "skor": 0.554
  },
  {
   "tarih": "2026-12-08",
@@ -679,7 +679,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3861
   },
-  "olcum_zamani": "2026-12-14T17:36:28.647837+03:00",
+  "olcum_zamani": "2026-12-15T17:32:53.026364+03:00",
   "skor": 0.267
  },
  {
@@ -725,7 +725,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2094
   },
-  "olcum_zamani": "2026-12-14T17:36:28.952303+03:00",
+  "olcum_zamani": "2026-12-15T17:32:53.301155+03:00",
   "skor": 0.485
  },
  {
@@ -771,7 +771,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3535
   },
-  "olcum_zamani": "2026-12-14T17:36:29.261330+03:00",
+  "olcum_zamani": "2026-12-15T17:32:53.690117+03:00",
   "skor": 0.446
  },
  {
@@ -817,7 +817,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2949
   },
-  "olcum_zamani": "2026-12-14T17:36:29.584667+03:00",
+  "olcum_zamani": "2026-12-15T17:32:54.074169+03:00",
   "skor": 0.5
  },
  {
@@ -863,7 +863,7 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2688
   },
-  "olcum_zamani": "2026-12-14T17:36:29.953892+03:00",
+  "olcum_zamani": "2026-12-15T17:32:54.385005+03:00",
   "skor": 0.5
  },
  {
@@ -898,7 +898,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/Dg5HYBQoX6t/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
-  }
+  },
+  "olcum": {
+   "reach": 389,
+   "views": 446,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2645
+  },
+  "olcum_zamani": "2026-12-15T17:32:54.676683+03:00",
+  "skor": 1.926
  },
  {
   "tarih": "2026-12-14",
@@ -931,6 +943,40 @@
    "youtube": "https://youtube.com/shorts/4xlN9jBQ0Bk",
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/Dg7skxVAD3Q/",
+   "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
+  }
+ },
+ {
+  "tarih": "2026-12-15",
+  "tur": "reels",
+  "format": "guvenlik_ipucu",
+  "anahtar": "rehber:bakanlik-belgesi-nasil-sorgulanir",
+  "ek_anahtarlar": [],
+  "konu": "Bungalovun Bakanlık belgesi nasıl sorgulanır?",
+  "baslik": "Tuttuğunuz bungalovun Bakanlık belgesi gerçek mi?",
+  "metin_kaynagi": "gemini",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-15/sgb",
+  "anlatim": [
+   "Tuttuğunuz bungalovun Bakanlık belgesi gerçekten var mı?",
+   "Bakanlık sorgu sayfasından ilçe ve tesis adıyla resmi kaydı saniyeler içinde doğrulayabilirsiniz.",
+   "Belge türleri ve detaylı doğrulama rehberinin tamamı platformumuzda sizi bekliyor.",
+   "Sahte ilanlardan korunmak ve rehberi incelemek için profildeki linke tıklayın."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Sapanca’da bungalov kiralamadan önce Bakanlık belgesi nasıl sorgulanır? 🔍\n\nKapora göndermeden önce tesisin kültür ve Turizm Bakanlığı kaydını mutlaka kontrol edin.\nSorgu sayfasından Sakarya ve Sapanca seçimlerini yapıp tesis adını aratarak eşleştirmeyi doğrulayabilirsiniz.\nBelge türü ve resmî kaydı teyit ederek kaporanızı riske atmadan güvenle iletişime geçin.\n\nDetaylı belge doğrulama rehberi profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapancabungalov #sapanca #bungalovtatili #sakarya #güvenilirtatil",
+  "video_yedek": "2026-12-15-sgb-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-15-sgb.jpg?v=y",
+  "medya_id": "18057493088815843",
+  "link": "https://www.instagram.com/reel/Dg-QpifuboU/",
+  "yayin_zamani": "2026-12-15T17:38:11.398477+03:00",
+  "hikaye_robot": true,
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/4133072507002687",
+   "facebook_hikaye": "http-fb-hikaye:2808208582929969",
+   "youtube": "https://youtube.com/shorts/VUEefbSy_EA",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/Dg-QpifuboU/",
    "instagram_hikaye": "robot: Hikâye Robotu paylaşır"
   }
  }
