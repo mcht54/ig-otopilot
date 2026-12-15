@@ -1,103 +1,4 @@
 {
- "2026-12-14": {
-  "id": "2026-12-14-sitemucidi",
-  "gun": "2026-12-14",
-  "kod": "sitemucidi",
-  "format": "tema_paket",
-  "konu": "Dis-Klinigi teması üç pakette",
-  "anahtar": "paket:dis-klinigi",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "paket:dis-klinigi",
-   "konu": "Dis-Klinigi teması üç pakette",
-   "anahtar_kelime": "hazır web sitesi",
-   "olgular": [
-    "Dis-Klinigi temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
-    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-dis-klinigi-vizyon.png",
-     "etiket": "Diş Kliniği Teması",
-     "baslik": "Kliniğiniz için hangi paket daha doğru?",
-     "alt": "Paket yükseldikçe hareket ve ek bölümler artar"
-    },
-    {
-     "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-dis-klinigi-yalin.png",
-     "baslik": "Yalın: Sade ve temel görünüm"
-    },
-    {
-     "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-dis-klinigi-vizyon.png",
-     "baslik": "Vizyon ve Premium: Zengin bölümler"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizce kliniğinize hangi paket uyar?",
-     "alt": "Sitede ücretsiz oluşturun, 7 gün deneyin"
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/paket-dis-klinigi-yalin.png",
-    "etiket": "Klinik Tasarımları",
-    "baslik": "Diş kliniğiniz için hangi paket uygun?",
-    "alt": "Yalın, Vizyon ve Premium paket farklarını izleyin"
-   },
-   "format": "tema_paket",
-   "tohum": "sitemucidi:2026-12-14",
-   "denenen_formatlar": [
-    "tema_paket",
-    "yz_arama",
-    "sektor_demo",
-    "ozellik"
-   ],
-   "editor": {
-    "puan": 9.6,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.5,
-     "kitle": 9.6,
-     "tek_mesaj": 9.8,
-     "deger": 9.5,
-     "cta": 9.6,
-     "hata": 10.0,
-     "ozgunluk": 9.5
-    },
-    "notlar": "Taslak net, soru kalıbıyla başlayan kanca ölçüm verilerine uygun ve sektör odaklı. Paket hiyerarşisi ve 7 günlük ücretsiz deneme vaadi somut olarak aktarılmış, olgulara sadık kalınmış."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Diş kliniğiniz için hazır web sitesi paketlerini karşılaştırdık.\n\nDiş Kliniği temasında Yalın, Vizyon ve Premium seçenekleri yer alıyor.\nPaket yükseldikçe sitenizdeki hareket ve ek bölümler genişliyor.\nGerçek tema önizlemelerini hemen inceleyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#hazırwebsitesi #küçükişletme #sakarya #dijitalpazarlama",
-  "anlatim": [
-   "Diş kliniğiniz için hangi web sitesi paketi daha uygun?",
-   "Yalın paketle sade, temiz ve temel bir görünüme kavuşun.",
-   "Vizyon ve Premium paketlerle hareketli, zengin bölümleri kliniğinize taşıyın.",
-   "Sitenizi oluşturup yedi gün deneyin; profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-14-sitemucidi.jpg?v=3eb6d48b",
-  "olusturma": "2026-12-07T02:28:48+03:00",
-  "ses": "2933ab728d",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true
- },
  "2026-12-15": {
   "id": "2026-12-15-sitemucidi",
   "gun": "2026-12-15",
@@ -1183,6 +1084,105 @@
   "olusturma": "2026-12-14T04:09:07+03:00",
   "cesit_v1": true,
   "ses": "34777bb2b2",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-22": {
+  "id": "2026-12-22-sitemucidi",
+  "gun": "2026-12-22",
+  "kod": "sitemucidi",
+  "format": "tema_paket",
+  "konu": "Danismanlik teması üç pakette",
+  "anahtar": "paket:danismanlik",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "paket:danismanlik",
+   "konu": "Danismanlik teması üç pakette",
+   "anahtar_kelime": "hazır web sitesi",
+   "olgular": [
+    "Danismanlik temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
+    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-danismanlik-vizyon.png",
+     "etiket": "Danışmanlık Teması",
+     "baslik": "Danışmanlık işinize 3 paketten hangisi uyar?",
+     "alt": "Yalın, Vizyon ve Premium paketleri karşılaştırdık."
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-danismanlik-yalin.png",
+     "baslik": "Yalın paket: Sade başlangıç için"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-danismanlik-vizyon.png",
+     "baslik": "Vizyon ve Premium: Ek bölümler ve hareket"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kıyaslamak için kaydedin, ortağınıza gönderin",
+     "alt": "Ücretsiz oluşturun, 7 gün boyunca deneyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/paket-danismanlik-yalin.png",
+    "etiket": "Paket Karşılaştırma",
+    "baslik": "Danışmanlık için 3 farklı paket",
+    "alt": "Yalın, Vizyon ve Premium paket farkları videoda."
+   },
+   "format": "tema_paket",
+   "tohum": "sitemucidi:2026-12-22",
+   "denenen_formatlar": [
+    "tema_paket",
+    "sektor_demo",
+    "ozellik",
+    "yz_arama"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca 6 kelimelik net bir soruyla ve somut sayıyla ('3 paket') açılıyor, izlenme derslerine tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında ve güvenli alana uygun. 13. kural gereğince açıklamanın son satırındaki eylem çağrısı video son sahnesindeki 'ortağınıza gönderin' çağrısıyla birebir e"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Danışmanlık için hazır web sitesi hangi paketle kurulur? 📊\n\nDanışmanlık temasında Yalın, Vizyon ve Premium seçeneklerini inceledik.\nPaket yükseldikçe hareketli alanlar ve ek bölümler genişliyor.\nTüm ekranlar sistemdeki gerçek tema önizlemesidir.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKıyaslamak için kaydedin, danışman arkadaşınıza gönderin.\n\n#hazırwebsitesi #websitesi #küçükişletme #sakarya #girişimcilik",
+  "anlatim": [
+   "Danışmanlık işinde güveni doğrudan web sitesi verir.",
+   "Sade ve hızlı bir başlangıç için Yalın paket ideal.",
+   "Ek bölümler ve hareketli alanlar için Vizyon ile Premium hazır.",
+   "Favorinizi yoruma yazın, kıyaslamak için kaydedip profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-22-sitemucidi.jpg?v=95fc1803",
+  "olusturma": "2026-12-15T04:09:47+03:00",
+  "cesit_v1": true,
+  "ses": "dcd7ccc8a9",
   "ses_kaynagi": "gemini"
  }
 }

@@ -133,5 +133,14 @@
    "deger 10"
   ],
   "not": "Taslak olgulara ve kitle içgörüsüne tam sadık. Kanca 6 kelimeyle (Kural 10) doğrudan karşılaştırma sorusu kurarak merak uyandırıyor. Kapak başlığı 6 kelime sınırında ve güvenli alana uygun (Kural 14). Basılı siparişe dij"
+ },
+ {
+  "zaman": "2026-12-15T04:03+03:00",
+  "puan": 7.6,
+  "zayif": [
+   "cta 7",
+   "hata 7"
+  ],
+  "not": "Kanca öğrenme kurallarındaki 'somut sayı' ve 'çözüm odaklı soru' ilkesine uymuyordu, güçlendirildi. Açıklamadaki yazım hatalı hashtagler temizlendi, Kural 13'e uygun somut kaydet/gönder çağrısı eklendi."
  }
 ]

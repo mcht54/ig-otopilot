@@ -97,5 +97,14 @@
    "deger 10"
   ],
   "not": "Öğrenme kurallarına uygun olarak soru kalıbı ve kancada sayı kullanılmadı, doğrudan sektöre seslenen net bir iddia kancası korundu. s3.baslik'taki anlam bulanıklığı ('dolmadan' ifadesi) giderildi. s2.ust_yazi ücretsiz an"
+ },
+ {
+  "zaman": "2026-12-15T04:06+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Öğrenme kurallarına uygun olarak soru kalıbı ve kancada sayı kullanılmadı, doğrudan esnaf yanılgısını hedefleyen net bir iddia kancası korundu. s3.alt metnindeki pasif 'unutmayın' ifadesi kaldırılarak kural 13'e tam uyum"
  }
 ]

@@ -88,5 +88,14 @@
    "deger 10"
   ],
   "not": "Kanca haftanın kuralına tam uyumlu olarak somut sayı içermeyen doğrudan soru formatında tutuldu. Açıklamadaki 'Sapanca belgeli' ifadesi 'Sapanca'daki belgeli' olarak düzeltildi ve art arda iki nokta kullanımı temizlendi."
+ },
+ {
+  "zaman": "2026-12-15T04:07+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca haftanın kuralına tam uyumlu olarak 5 kelimelik doğrudan soru formatında korundu. Açıklamada tespit edilen art arda iki nokta (:) kullanımı temizlendi ve 'Sapanca bungalov işletmesi' ifadesi 'Sapanca'daki işletmeni"
  }
 ]

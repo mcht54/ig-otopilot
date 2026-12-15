@@ -88,5 +88,14 @@
    "deger 10"
   ],
   "not": "Kanca 5 kelimelik net ve merak uyandıran bir soruyla açılıyor; izlenme derslerindeki soru kuralına tam uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırına sadık. Olgulara birebir uyulmuş, son sahne ve açıklamadaki kaydet"
+ },
+ {
+  "zaman": "2026-12-15T04:09+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca 6 kelimelik net bir soruyla ve somut sayıyla ('3 paket') açılıyor, izlenme derslerine tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında ve güvenli alana uygun. 13. kural gereğince açıklamanın son satırındaki"
  }
 ]
