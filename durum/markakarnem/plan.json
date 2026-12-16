@@ -1,125 +1,4 @@
 {
- "2026-12-15": {
-  "id": "2026-12-15-markakarnem",
-  "gun": "2026-12-15",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor?",
-  "anahtar": "sektor:fotograf-organizasyon",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:fotograf-organizasyon",
-   "konu": "Fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor?",
-   "anahtar_kelime": "fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor?",
-    "Özet: Düğün fotoğrafçısı, stüdyo ve organizasyon firmanızın Instagram, web sitesi ve Google görünürlüğünü analiz edin; portfolyo ve iletişim eksiklerini görün.",
-    "Müşteri sizi nasıl buluyor?: Fotoğraf & Organizasyon için tipik dijital karar süreci. Fotoğraf ve organizasyon hizmetlerinde müşteri önce tarza bakar: portfolyoyu inceler, beğendiği işlerin sahibine ulaşmak ister. Düğün, nişan ya da kurumsal etkinlik gibi tarihe bağlı işlerde müsaitliği hızlıca sorabilmek önemlidir. Instagram ç",
-    "Üç kanal, tek görünüm: Fotoğrafçılar ve organizasyon firmaları için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Stüdyosu olan işletmeler için Google profili konum, çalışma saatleri ve iletişim bilgisini gösterir. Web sitesi bağlantısı ve güncel fotoğraflar, profili inceleyen kişiyi portfolyoya yönlendirir. Tarih sormak için DM · Stüdyo randevulu",
-    "Instagram Sosyal vitrin: Instagram bu sektörde ana vitrindir. Marka tutarlılığı, düzenli paylaşım, biyografide hizmet türü ve iletişim yolu, işleri beğenen kişinin talep oluşturmasını kolaylaştırır.",
-    "Web sitesi Dijital merkez: Web sitesi; kategorilere ayrılmış portfolyo, hizmet paketleri ve iletişim formu için uygundur. Görsellerin optimize edilmesi ve alternatif metinlerinin bulunması hem hız hem de arama motorlarının içeriği anlaması açısından önemlidir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından h",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Fotoğrafçılar ve organizasyon firmaları için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Fotoğraf & Organizasyon",
-     "baslik": "Müşteri teklif almadan önce portfolyo ve iletişime bakar",
-     "alt": "İşte dijital kanallarda dikkat edilen temel detaylar"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Öncelikli Detaylar",
-     "baslik": "Müşterinin kararını etkileyen ana noktalar",
-     "maddeler": [
-      "Instagram ana vitrindir, biyografide iletişim olmalı",
-      "Google İşletme Profili adres ve saatleri göstermeli",
-      "Web sitesi kategorili portfolyo sunmalı",
-      "Görseller optimize edilip hızlı açılmalı"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/fotograf-organizasyon",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Raporun tamamı sitede, inceleyebilirsiniz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kendi işletmenizin dijital görünürlüğünü görün",
-     "alt": "Ücretsiz karnenizi profildeki linkten çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Fotoğraf & Organizasyon",
-    "baslik": "Müşteri teklif almadan önce dijital vitrininize bakar",
-    "alt": "Detayları görmek için videoyu izleyin"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-15",
-   "denenen_formatlar": [
-    "ornek_rapor",
-    "sektor_ipucu",
-    "soru_cevap",
-    "yerel_karne",
-    "arac_demo"
-   ],
-   "editor": {
-    "puan": 6.9,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 6,
-     "kitle": 7,
-     "tek_mesaj": 8,
-     "deger": 7,
-     "cta": 7,
-     "hata": 6,
-     "ozgunluk": 7
-    },
-    "notlar": "Kanca cümlesi etkileşimi artıracak iddialı bir tona çekildi. s3.baslik alanındaki 'görünürlüğünü görün' anlatım bozukluğu düzeltildi. Hesap ölçümlerine uygun olarak soru kalıpları yerine net iddia cümleleri yerleştirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Fotoğrafçılar ve organizasyon firmaları internette nasıl görünüyor 📸\n\nFotoğraf ve organizasyon sektöründe müşteri önce tarza ve portfolyoya bakar 📍\nInstagram ana vitrinken, Google profili konum ve iletişim bilgisini sunar.\nWeb sitesi ise kategorilere ayrılmış portfolyo ile talebi kolaylaştırır 📊\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #sakarya #dijitalpazarlama #esnaf",
-  "anlatim": [
-   "Düğün ve organizasyon müşterisi fiyat sormadan önce portfolyonuza ve iletişim kolaylığınıza bakar.",
-   "Instagram ana vitrininizken Google konumu, web sitesi ise hızlı açılan kategorili portfolyonuzu göstermelidir.",
-   "Tüm dijital kanallarınızın birbiriyle uyumunu gösteren raporun tamamını sitemizde inceleyebilirsiniz.",
-   "Ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-15-markakarnem.jpg?v=17165186",
-  "olusturma": "2026-12-08T04:15:21+03:00",
-  "ses": "9c51c715e4",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true
- },
  "2026-12-16": {
   "id": "2026-12-16-markakarnem",
   "gun": "2026-12-16",
@@ -965,6 +844,127 @@
   "olusturma": "2026-12-15T04:06:48+03:00",
   "cesit_v1": true,
   "ses": "d6a7cdf2b3",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-23": {
+  "id": "2026-12-23-markakarnem",
+  "gun": "2026-12-23",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "İnşaat ve yapı firmaları internette nasıl görünüyor?",
+  "anahtar": "sektor:insaat-yapi",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:insaat-yapi",
+   "konu": "İnşaat ve yapı firmaları internette nasıl görünüyor?",
+   "anahtar_kelime": "i̇nşaat ve yapı firmaları internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: İnşaat ve yapı firmaları internette nasıl görünüyor?",
+    "Özet: İnşaat, tadilat ve yapı firmanızın web sitesi, Google profili ve Instagram görünürlüğünü analiz edin; referans ve iletişim eksiklerini görün.",
+    "Müşteri sizi nasıl buluyor?: İnşaat & Yapı için tipik dijital karar süreci. İnşaat, tadilat ve yapı hizmetlerinde karar süreci uzundur ve bütçe yüksektir. Müşteri; firmanın tamamladığı işleri, kurumsal bilgilerini ve iletişim kolaylığını inceler, çoğu zaman birden fazla firmadan teklif ister. Bu sektörde web sitesi, projeleri v",
+    "Üç kanal, tek görünüm: İnşaat ve yapı firmaları için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Google profili firmanın ofis konumunu, telefonunu ve çalışma saatlerini gösterir; proje fotoğrafları ve yorumlar ek güven sağlayabilir. Web sitesi bağlantısının doğru olması, profilden projelere geçişi kolaylaştırır. Keşif ve teklif için iletişime geçin",
+    "Instagram Sosyal vitrin: Instagram, devam eden ve tamamlanan işlerin süreç görüntülerini paylaşmak için uygundur. Profilde web sitesine ve iletişime giden yolun açık olması önemlidir.",
+    "Web sitesi Dijital merkez: Web sitesi; hizmetleri, referans projeleri, firma bilgilerini ve teklif yolunu anlatmak için merkezdir. Açık başlık yapısı, yeterli içerik ve görsellerin alternatif metinleri, hem ziyaretçi hem arama motorları için sitenin anlaşılmasını kolaylaştırır. 5252kontrolle ölçülür Marka Skoru, bu kontroller",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: İnşaat ve yapı firmaları için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "İnşaat ve Yapı Sektörü",
+     "baslik": "İnşaat müşterisi tekliften önce referans projeyi arar",
+     "alt": "Yüksek bütçeli işlerde güven sağlayan adımları inceleyin"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Dijital Süreç",
+     "baslik": "Müşteri teklif vermeden önce üç yere bakar",
+     "maddeler": [
+      "Web sitesi: Tamamlanan referans projeler",
+      "Google profili: Konum, saatler ve gerçek yorumlar",
+      "Instagram: Şantiye süreci ve güncel işler",
+      "Doğru iletişim: Kolayca teklif isteme yolu"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/insaat-yapi",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "52 kontrolle firmanızı ücretsiz test edin"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Firmanızın dijital karnesini çıkarın",
+     "alt": "Bu rehberi kaydedin, firmanızın eksiklerini hemen görün"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "İnşaat ve Yapı",
+    "baslik": "İnşaat firmalarında dijital güveni kuran adımlar",
+    "alt": "Teklif kaçırmamak için videodaki adımları inceleyin"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-23",
+   "denenen_formatlar": [
+    "yerel_karne",
+    "sektor_ipucu",
+    "arac_demo",
+    "soru_cevap",
+    "ornek_rapor"
+   ],
+   "editor": {
+    "puan": 9.8,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.8,
+     "kitle": 10.0,
+     "tek_mesaj": 10.0,
+     "deger": 9.9,
+     "cta": 9.8,
+     "hata": 9.4,
+     "ozgunluk": 9.9
+    },
+    "notlar": "s1.baslik'taki 'müşteri teklif vermeden önce' ifadesi mantık hatası içeriyordu (müşteri teklif vermez, inşaat firmasından teklif ister). Ayrıca öğrenme kurallarına göre sayı ('üç') kaldırıldı. s3.alt çağrısı açıklama metniyle birebir tutarlı olacak şekilde netleştirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "İnşaat ve yapı firmaları internette nasıl görünüyor inceledik 🏗️\n\nİnşaat ve tadilatta karar süreci uzundur, bütçe yüksektir. Müşteri teklif istemeden önce referansları, Google yorumlarını ve iş süreçlerini dikkatle inceler. Web sitesi, Google profili ve Instagram uyumu güveni belirler 📌\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\nBu rehberi kaydedin, sektördeki iş ortağınıza gönderin.\n\n#googleharitalar #dijitalpazarlama #esnaf #küçükişletme #yerelseo",
+  "anlatim": [
+   "İnşaat müşterisi teklif istemeden referans arar.",
+   "Web sitenizdeki tamamlanan işler, haritadaki gerçek yorumlar ve şantiye fotoğrafları firmanıza güven kazandırır.",
+   "Elli iki kontrolle firmanızın dijital görünürlüğünü ücretsiz analiz ediyoruz.",
+   "Bu videoyu kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-23-markakarnem.jpg?v=1d2cbf89",
+  "olusturma": "2026-12-16T03:16:29+03:00",
+  "cesit_v1": true,
+  "ses": "6e5023e91a",
   "ses_kaynagi": "gemini"
  }
 }

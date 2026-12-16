@@ -1,117 +1,4 @@
 {
- "2026-12-15": {
-  "id": "2026-12-15-sitemucidi",
-  "gun": "2026-12-15",
-  "kod": "sitemucidi",
-  "format": "yz_arama",
-  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-  "anahtar": "yz:3",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "yz:3",
-   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-   "anahtar_kelime": "yapay zekâda görünmek",
-   "olgular": [
-    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
-    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
-    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
-    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
-    "Örnek soru: Yakınımda iyi bir kuaför hangisi?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
-     "etiket": "AI Aramaları",
-     "baslik": "ChatGPT'ye 'kuaför öner' denince dükkânınız çıkıyor mu?",
-     "alt": "Müşteriler artık işletme önerisini yapay zekâya soruyor."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.2,
-     "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
-     "etiket": "Yapay zekâ kaynağı",
-     "baslik": "Peki bu asistanlar bilgiyi nereden topluyor?",
-     "maddeler": [
-      "Web sitenizdeki net bilgilerden",
-      "Google İşletme profilinden ve yorumlardan",
-      "Adres, telefon ve SSS sayfalarından"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/tesisat-prestij/onizleme",
-     "kaydir": true,
-     "sure": 6.5,
-     "kaydir_px": 3000,
-     "ust_yazi": "Gelişmiş SEO ile SSS işaretlemesi eklenir"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Web sitesi olmayan işletme tavsiye edilmez",
-     "alt": "3 dakikada ücretsiz oluşturun, 7 gün deneyin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
-    "etiket": "Dükkân sahipleri dikkat",
-    "baslik": "Müşteri artık dükkânı ChatGPT'ye soruyor",
-    "alt": "Yapay zekâda görünmek için sitenizi 3 dakikada kurun."
-   },
-   "format": "yz_arama",
-   "tam_maddeler": [
-    "İşletmenin web sitesi",
-    "Google İşletme profili ve yorumlar",
-    "Net yazılmış hizmet, adres ve telefon"
-   ],
-   "tohum": "sitemucidi:2026-12-15",
-   "denenen_formatlar": [
-    "yz_arama",
-    "sektor_demo",
-    "ozellik",
-    "tema_paket"
-   ],
-   "editor": {
-    "puan": 9.6,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.5,
-     "kitle": 9.5,
-     "tek_mesaj": 10.0,
-     "deger": 9.5,
-     "cta": 9.5,
-     "hata": 10.0,
-     "ozgunluk": 9.0
-    },
-    "notlar": "Taslak soru kalıbıyla başlayan kancası ve kuaför örneğiyle oldukça güçlü. Yapay zekâ asistanlarının bilgiyi nereden topladığını somut şekilde açıklayarak esnafa değer sunuyor ve verilen olgulara tam uyuyor."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Yapay zekâda görünmek ve ChatGPT önerisi olmak ister misiniz? 🤖\n\nİnsanlar artık dükkân ararken ChatGPT ve Gemini gibi asistanlara soruyor.\nBu araçlar cevabı web sitenizdeki adres, hizmet ve SSS bilgilerinden topluyor.\nSite Mucidi ile verilerinizi yapay zekânın okuyacağı hale getirin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzeka #websitesi #esnaf #hazırsite #sakarya",
-  "anlatim": [
-   "Biri yapay zekâya yakındaki iyi kuaförü sorduğunda siz mi çıkıyorsunuz?",
-   "Bu asistanlar bilgileri doğrudan web sitenizden, profilinizden ve SSS sayfalarınızdan derler.",
-   "Gelişmiş SEO paketiyle işletmenize SSS işaretlemesi ekleyerek yapay zekâya net kaynak sunun.",
-   "Üç dakikada sitenizi kurmak için profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-15-sitemucidi.jpg?v=9620d2a4",
-  "olusturma": "2026-12-08T04:23:55+03:00",
-  "ses": "787af3e7bc",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true
- },
  "2026-12-16": {
   "id": "2026-12-16-sitemucidi",
   "gun": "2026-12-16",
@@ -1183,6 +1070,119 @@
   "olusturma": "2026-12-15T04:09:47+03:00",
   "cesit_v1": true,
   "ses": "dcd7ccc8a9",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-23": {
+  "id": "2026-12-23-sitemucidi",
+  "gun": "2026-12-23",
+  "kod": "sitemucidi",
+  "format": "ozellik",
+  "konu": "Site Mucidi özelliği: Google İşletme bağlantısı",
+  "anahtar": "ozellik:google_business",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "ozellik:google_business",
+   "konu": "Site Mucidi özelliği: Google İşletme bağlantısı",
+   "anahtar_kelime": "web sitesi özellikleri",
+   "olgular": [
+    "Özellik: Google İşletme bağlantısı — 'Yol tarifi al' ve 'Google'da yorum yazın' düğmeleri",
+    "Esnafın derdi: Yorum toplamak bir dokunuşa iner",
+    "Örnek tema: Transit (Lojistik, Nakliye ve taşımacılık)",
+    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-transit.png",
+     "etiket": "Google İşletme",
+     "baslik": "Müşteriden Google yorumu istemek zor mu?",
+     "alt": "Sitenize tek tıkla yorum yazma ve yol tarifi düğmesi ekleyin."
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/transit/onizleme",
+     "kaydir": true,
+     "sure": 7,
+     "kaydir_px": 3600,
+     "ust_yazi": "Sihirbazda tek tıkla anında açılır"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 4.6,
+     "gorsel": "file://{{KLASOR}}/kapak-transit.png",
+     "etiket": "3 kolay adım",
+     "baslik": "Google bağlantısını hemen açın",
+     "maddeler": [
+      "Sektörünüze uygun temanızı seçin",
+      "Özellikler sekmesinden tek tıkla açın",
+      "Önizlemede anında görüp inceleyin"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Daha çok yorum toplayın",
+     "alt": "Bu rehberi kaydedin, esnaf dostunuza gönderin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-transit.png",
+    "etiket": "Esnafa özel ipucu",
+    "baslik": "Tek dokunuşla Google yorumu toplayın",
+    "alt": "Google İşletme bağlantısıyla yol tarifi ve yorum düğmesi nasıl eklenir görün."
+   },
+   "format": "ozellik",
+   "tam_maddeler": [
+    "Temanızı seçin",
+    "Özellikler sekmesinden açın",
+    "Önizlemede hemen görün"
+   ],
+   "tohum": "sitemucidi:2026-12-23",
+   "denenen_formatlar": [
+    "ozellik",
+    "sektor_demo",
+    "yz_arama",
+    "tema_paket"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca 6 kelimelik net ve merak uyandıran bir soruyla açılıyor; izlenme derslerindeki soru kuralına tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında tutuldu. Olgularda belirtilen Transit teması senaryoya dahil edilerek içerik somutlaştırıldı. Son sahne ile açıklamadaki kaydet/gönder çağrısı b"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Müşteriden Google yorumu toplayan web sitesi özellikleri burada.\n\nGoogle İşletme bağlantısıyla 'Google'da yorum yazın' ve 'Yol tarifi al' düğmeleri sitenizde anında yer alır.\nÖzellikler sihirbaz içinden tek tıkla açılıp kapanır.\nSite oluşturmak ücretsizdir; kaydedince 7 gün boyunca deneyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nRehberi kaydedin, yorum toplamak isteyen esnaf dostunuza gönderin.\n\n#websitesi #küçükişletme #hazırsite #esnaf #dijitalpazarlama",
+  "anlatim": [
+   "Sonuna kadar bakın, yorum butonunu yakalayabilecek misiniz?",
+   "Transit temanızda Google yorum ve yol tarifi düğmesini sihirbazdan tek tıkla açıyorsunuz.",
+   "Sektörünüzü seçip özellikleri tek tıkla açın, sitenizi anında canlıda inceleyin.",
+   "İşte o yorum butonuyla müşteri toplamak bu kadar kolay; kaydedip profildeki linkten ücretsiz deneyin!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-23-sitemucidi.jpg?v=9d5ddeea",
+  "olusturma": "2026-12-16T03:21:17+03:00",
+  "cesit_v1": true,
+  "ses": "58b7005227",
   "ses_kaynagi": "gemini"
  }
 }

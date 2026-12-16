@@ -106,5 +106,14 @@
    "deger 10"
   ],
   "not": "Öğrenme kurallarına uygun olarak soru kalıbı ve kancada sayı kullanılmadı, doğrudan esnaf yanılgısını hedefleyen net bir iddia kancası korundu. s3.alt metnindeki pasif 'unutmayın' ifadesi kaldırılarak kural 13'e tam uyum"
+ },
+ {
+  "zaman": "2026-12-16T03:16+03:00",
+  "puan": 9.8,
+  "zayif": [
+   "hata 9.4",
+   "cta 9.8"
+  ],
+  "not": "s1.baslik'taki 'müşteri teklif vermeden önce' ifadesi mantık hatası içeriyordu (müşteri teklif vermez, inşaat firmasından teklif ister). Ayrıca öğrenme kurallarına göre sayı ('üç') kaldırıldı. s3.alt çağrısı açıklama met"
  }
 ]

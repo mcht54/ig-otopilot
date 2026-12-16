@@ -1,132 +1,4 @@
 {
- "2026-12-15": {
-  "id": "2026-12-15-davetiyeler",
-  "gun": "2026-12-15",
-  "kod": "davetiyeler",
-  "format": "dijital_davetiye",
-  "konu": "Dijital davetiye modeli: Cam Sampanya",
-  "anahtar": "dijital:ornek-k-cam-sampanya",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "dijital:ornek-k-cam-sampanya",
-   "konu": "Dijital davetiye modeli: Cam Sampanya",
-   "anahtar_kelime": "dijital davetiye",
-   "olgular": [
-    "Model: Cam Sampanya (düğün/nişan/kına)",
-    "Ürün açıklaması: Animasyonlu açılışlı, LCV’li, geri sayımlı ve haritalı dijital davetiye. Tek link ile WhatsApp’tan paylaşılır.",
-    "Fiyat: ₺650 (sitedeki fiyat)",
-    "Oluşturma 4 adım: model seç, bilgiler, müzik ve fotoğraf, katılım (LCV) ve kaydet.",
-    "Davetiye tek bağlantıyla WhatsApp'tan paylaşılır; misafir LCV ile katılımını bildirir.",
-    "Canlı örnek: https://www.davetiyeler.tr/d/ornek-k-cam-sampanya/"
-   ],
-   "sahneler": [
-    {
-     "tur": "sayfa",
-     "url": "https://www.davetiyeler.tr/d/ornek-k-cam-sampanya/",
-     "sure": 8.5,
-     "ust_yazi": "Cam Sampanya böyle açılır",
-     "eylemler": [
-      {
-       "t": 1.6,
-       "tikla": "davetiyeyi aç"
-      },
-      {
-       "t": 4.8,
-       "ust_yazi": "Animasyonlu açılış + müzik"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.davetiyeler.tr/d/ornek-k-cam-sampanya/",
-     "sure": 6.5,
-     "once_tikla": [
-      "atla"
-     ],
-     "once_js": [
-      "document.querySelectorAll('.__ust').forEach(e=>e.remove())"
-     ],
-     "kaydir": true,
-     "kaydir_px": 2400,
-     "kaydir_bas": 0.4,
-     "ust_yazi": "Geri sayım, harita, LCV tek linkte"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.0,
-     "etiket": "4 adımda hazır",
-     "baslik": "Cam Sampanya nasıl hazırlanır?",
-     "maddeler": [
-      "Modelinizi seçin",
-      "İsim, tarih ve mekânı girin",
-      "Müzik ve fotoğraf ekleyin",
-      "Linki WhatsApp'tan gönderin"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kâğıt yok, kargo yok, bekleme yok",
-     "alt": "Dijital davetiye ₺650"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "kayit_url": "https://www.davetiyeler.tr/d/ornek-k-cam-sampanya/",
-    "etiket": "Dijital davetiye",
-    "baslik": "Cam Sampanya modelini görün",
-    "alt": "Modeli profildeki linkte"
-   },
-   "format": "dijital_davetiye",
-   "tam_maddeler": [
-    "Modelinizi seçin",
-    "İsim, tarih ve mekânı yazın",
-    "Müzik ve fotoğraf ekleyin",
-    "Linki WhatsApp'tan gönderin"
-   ],
-   "tohum": "davetiyeler:2026-12-15",
-   "denenen_formatlar": [
-    "dijital_davetiye",
-    "siparis_nasil",
-    "model_vitrin",
-    "kampanya"
-   ],
-   "editor": {
-    "puan": 7.4,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 7,
-     "kitle": 8,
-     "tek_mesaj": 9,
-     "deger": 8,
-     "cta": 7,
-     "hata": 6,
-     "ozgunluk": 7
-    },
-    "notlar": "Açılış kancası daha merak uyandırıcı hale getirildi. Olgularda yer almayan lokasyon bilgisi açıklamadan temizlendi ve CTA güçlendirildi."
-   },
-   "metin_kaynagi": "groq"
-  },
-  "aciklama": "Cam Sampanya dijital davetiyesi böyle açılır. Animasyonlu giriş, LCV ve geri sayım tek linke sığar. Sakarya'dan Türkiye'nin her yerinde çalışır. Tüm modeller profildeki linkte: davetiyeler.tr\n#dijitaldavetiye #düğündavetiyesi #davetiye #düğünhazırlığı",
-  "anlatim": [
-   "Tek bir linkle düğün davetiyenizi tüm misafirlerinize ulaştırmak ister misiniz?",
-   "Cam Sampanya modeli animasyonla açılıyor; içinde haritası, müziği ve katılım bildirimi hazır geliyor.",
-   "Modelinizi seçip bilgilerinizi girin, fotoğrafınızı ekleyip sadece dört adımda hemen oluşturun.",
-   "Altı yüz elli liraya kendi dijital davetiyenizi hazırlamak için tüm modeller profildeki linkte!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-15-davetiyeler.jpg?v=056ad5e3",
-  "olusturma": "2026-12-08T04:12:33+03:00",
-  "ses": "ffcdf3ec44",
-  "ses_kaynagi": "gemini",
-  "cesit_v1": true
- },
  "2026-12-16": {
   "id": "2026-12-16-davetiyeler",
   "gun": "2026-12-16",
@@ -1091,6 +963,129 @@
   "olusturma": "2026-12-15T04:04:44+03:00",
   "cesit_v1": true,
   "ses": "fafbfdaa30",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-23": {
+  "id": "2026-12-23-davetiyeler",
+  "gun": "2026-12-23",
+  "kod": "davetiyeler",
+  "format": "siparis_nasil",
+  "konu": "Basılı davetiye nasıl sipariş edilir",
+  "anahtar": "siparis:52",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "siparis:52",
+   "konu": "Basılı davetiye nasıl sipariş edilir",
+   "anahtar_kelime": "davetiye siparişi",
+   "olgular": [
+    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
+    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
+    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
+    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye; kod sipariş onayında e-postaya gelir.",
+    "Örnek model: Yatay Dikdörtgen Beyaz Zarf Gümüş Yaldızlı Şeffaf Davetiye – 30"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29472.jpg",
+     "etiket": "Sipariş rehberi",
+     "baslik": "Davetiye siparişinde bu 1 kuralı bilin",
+     "alt": "Adet seçiminden WhatsApp onayına tüm süreç burada"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 3.0,
+     "no": 1,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29472.jpg",
+     "etiket": "Adet belirleme",
+     "baslik": "100 ile 1000 arası adedinizi seçin"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29472.jpg",
+     "etiket": "Form ve onay",
+     "baslik": "WhatsApp üzerinden taslak onayı",
+     "maddeler": [
+      "İsim, tarih, saat ve mekânı forma yazın",
+      "Modele göre fiyat teklifinizi alın",
+      "Yazım kontrolü WhatsApp'tan yapılır"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "rakam",
+     "sure": 3.6,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29472.jpg",
+     "etiket": "Adet tavsiyesi",
+     "rakam": "+%10",
+     "baslik": "Hane başına bir davetiye hesaplayın",
+     "alt": "Son dakika davetlileri için birkaç yedek eklemeyi unutmayın"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "₺650+KDV dijital davetiye hediye",
+     "alt": "Basılı sipariş onayında kodunuz e-postanıza gelir"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/29472.jpg",
+    "etiket": "Davetiye tüyosu",
+    "baslik": "Kaç davetiye bastırmalısınız?",
+    "alt": "Hane sayısı kadar adet ve birkaç yedek yeterlidir"
+   },
+   "format": "siparis_nasil",
+   "tam_maddeler": [
+    "İsim, tarih, saat ve mekânı yazın",
+    "Teklifinizi alın",
+    "Yazım kontrolü WhatsApp'tan, sonra baskı"
+   ],
+   "tohum": "davetiyeler:2026-12-23",
+   "denenen_formatlar": [
+    "dijital_davetiye",
+    "model_vitrin",
+    "kampanya",
+    "siparis_nasil"
+   ],
+   "editor": {
+    "puan": 9.6,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 9,
+     "hata": 10,
+     "ozgunluk": 9
+    },
+    "notlar": "Taslak olgulara tam sadık ve kitle içgörüsüyle uyumlu. Kural 10 uyarınca 6 kelimelik kanca somut sayı içeriyor. Kural 13 gereğince son sahnede somut kaydet/gönder çağrısı eksikti; s4.alt alanına net eylem çağrısı eklendi ve açıklamanın son satırıyla birebir eşitlendi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Davetiye siparişi verirken nelere dikkat etmeli? İşte tüm adımlar.\n\nAdedinizi 100 ile 1000 arasında seçin, hane sayısına göre birkaç yedek ekleyin.\nBilgilerinizi ilettikten sonra taslak yazım kontrolü WhatsApp'tan onayınıza sunulur.\nBasılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye verilir.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nEvlilik hazırlığındaki arkadaşınıza gönderin ve kaydedin ✨\n\n#davetiye #davetiyemodelleri #düğünhazırlığı #dijitaldavetiye",
+  "anlatim": [
+   "Davetiye adedinde bu bir detay hep unutuluyor.",
+   "Yüzden bine kadar adedinizi kişi değil hane sayısına göre belirleyin.",
+   "Bilgilerinizi girip teklif alın, WhatsApp üzerinden yazım kontrolünüzü onaylayın.",
+   "Son dakika davetlileri için siparişinize birkaç yedek eklemeyi unutmayın.",
+   "Rehberi kaydedip gelin adayına gönderin; tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-23-davetiyeler.jpg?v=18b3f7ac",
+  "olusturma": "2026-12-16T03:15:32+03:00",
+  "cesit_v1": true,
+  "ses": "1d3c52127e",
   "ses_kaynagi": "gemini"
  }
 }

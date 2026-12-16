@@ -97,5 +97,14 @@
    "deger 10"
   ],
   "not": "Kanca haftanın kuralına tam uyumlu olarak 5 kelimelik doğrudan soru formatında korundu. Açıklamada tespit edilen art arda iki nokta (:) kullanımı temizlendi ve 'Sapanca bungalov işletmesi' ifadesi 'Sapanca'daki işletmeni"
+ },
+ {
+  "zaman": "2026-12-16T03:17+03:00",
+  "puan": 9.7,
+  "zayif": [
+   "cta 9",
+   "hata 9"
+  ],
+  "not": "Kanca haftanın öğrenme kuralına tam uyumlu olarak 5 kelimelik doğrudan soru şeklinde kurgulanmıştır. s4 ve h slotlarındaki CTA, 13. kural gereğince somut kaydet/gönder eylemine dönüştürülmüştür. Açıklamadaki iki nokta ku"
  }
 ]

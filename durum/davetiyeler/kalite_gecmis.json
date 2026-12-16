@@ -142,5 +142,14 @@
    "hata 7"
   ],
   "not": "Kanca öğrenme kurallarındaki 'somut sayı' ve 'çözüm odaklı soru' ilkesine uymuyordu, güçlendirildi. Açıklamadaki yazım hatalı hashtagler temizlendi, Kural 13'e uygun somut kaydet/gönder çağrısı eklendi."
+ },
+ {
+  "zaman": "2026-12-16T03:14+03:00",
+  "puan": 9.6,
+  "zayif": [
+   "cta 9",
+   "kanca 9"
+  ],
+  "not": "Taslak olgulara tam sadık ve kitle içgörüsüyle uyumlu. Kural 10 uyarınca 6 kelimelik kanca somut sayı içeriyor. Kural 13 gereğince son sahnede somut kaydet/gönder çağrısı eksikti; s4.alt alanına net eylem çağrısı eklendi"
  }
 ]
