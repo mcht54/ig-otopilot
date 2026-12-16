@@ -151,5 +151,14 @@
    "kanca 9"
   ],
   "not": "Taslak olgulara tam sadık ve kitle içgörüsüyle uyumlu. Kural 10 uyarınca 6 kelimelik kanca somut sayı içeriyor. Kural 13 gereğince son sahnede somut kaydet/gönder çağrısı eksikti; s4.alt alanına net eylem çağrısı eklendi"
+ },
+ {
+  "zaman": "2026-12-17T02:09+03:00",
+  "puan": 8.0,
+  "zayif": [
+   "cta 7",
+   "kanca 7"
+  ],
+  "not": "Taslakta kanca somut sayı ve merak unsuru içermiyordu (haftanın öğrenme derslerine göre somut sayı ve 'nasıl oluşturulur' kancası en iyi performansı veriyor). 4. adım olgudaki 'katılım (LCV) ve kaydet' sürecini yansıtmıy"
  }
 ]

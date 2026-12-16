@@ -1,34 +1,36 @@
 {
  "trendler": [
-  "İşletme sahiplerinin kendi ağzından anlatılan başarı ve dönüşüm hikayeleri (röportaj/vaka analizi formatı)",
-  "Haritalar üzerinden sitesi olmayan yerel işletmeleri tespit edip yapay zekâ ile anında site tasarlama formatı",
-  "Geleneksel dükkan mantığı ile 7/24 dijitalde görünür olma arasındaki zıtlığı vurgulayan kısa videolar"
+  "Gerçek işletme sahiplerinin ağzından başarı hikayeleri ve 'dükkan kapalıyken bile müşteri/satış alma' temalı vaka anlatımları",
+  "Google Haritalar üzerinde sitesi olmayan yerel işletmeleri tespit edip yapay zekayla anında site kurma ekran kayıtları",
+  "'1 günde dükkanını internete taşı' temalı hızlı kurulum ve dönüşüm içerikleri",
+  "İşletmeye hediye/ekipman sağlayan yüksek etkileşimli soru-cevap ve çekiliş kurguları"
  ],
  "kancalar": [
-  "Eskiden ticaret sadece dükkan açıkken yapılırdı; şimdi dükkan kapalıyken bile müşteri geliyor.",
-  "Haritalarda sitesi olmayan işletmeleri bulup yapay zekâ ile tek günde site hazırladık.",
-  "Burası karmaşık bir panel değil, doğrudan senin dükkanının dijital vitrini.",
-  "Google'da arayan müşteriler neden seni değil de rakibini buluyor?"
+  "Eskiden dükkân kapanınca kazanç biterdi; peki gece siz uyurken müşteriniz nereden geliyor?",
+  "Haritalarda dükkanınızı arattığınızda web siteniz çıkmıyorsa her gün kaç müşteri kaçırıyorsunuz?",
+  "Sitesi olmayan yerel işletmeleri haritadan bulup 15 dakikada yayına aldık!",
+  "Pahalı ajanslara ve aylarca beklemeye gerek kalmadan esnaf sitesi kurmanın en kolay yolu",
+  "Google'da 'en yakın usta' aramasında ilk sırada çıkmak için teknik bilginizin olmasına gerek yok!"
  ],
  "rakip_dersleri": [
-  "En yüksek etkileşimi (17.6 kat) geleneksel işletme sahibinin 'dükkan kapalıyken de kazanma' sonucunu bizzat anlattığı gerçek esnaf deneyimi aldı; samimi esnaf dili kurumsal tanıtımlardan çok daha güçlü güven oluşturuyor.",
-  "Milyonluk izlenmelere ulaşan içerikler, harita verisi ile yapay zekâyı birleştirerek pratik ve hızlı web sitesi üretme sürecini görsel olarak gösteren uygulamalı demolar oldu.",
-  "Soyut yazılım özellikleri yerine '1 günde kurulur', 'gece bile iş yapar' gibi hız ve pratik faydaya odaklanan vaatler kitleyi daha hızlı harekete geçiriyor."
+  "Soyut ürün anlatımları yerine gerçek bir işletmecinin 'eskiden sadece dükkanda satardık, şimdi her saat kazanıyoruz' minvalindeki samimi deneyimi en yüksek organik çarpanı (19x+) getiriyor.",
+  "Yapay zekâ ve harita araçlarıyla pratik site inşasını gösteren canlı ekran demoları milyonluk kitlelere ulaşıyor; somut çözüm göstermek teoriden çok daha fazla izleniyor.",
+  "Kuru kuruya indirim veya yazılım özellikleri listelemek düşük etkileşim alırken, işletmenin kazancını ve iş yükünü hafifleten fayda odaklı hikayeler tutuyor."
  ],
  "sorular": [],
  "mevsim": [],
  "kacinilacak": [
-  "Teknik altyapı, yazılım jargonu ve karmaşık kod terimleriyle esnafın kafasını karıştırmak.",
-  "Sadece büyük indirim oranlarına odaklanıp esnafın 'pahalı ajans ve karmaşık süreç' endişesini görmezden gelmek.",
-  "Yerel hizmet esnafına (kuaför, usta, servis) uymayan standart ve karmaşık e-ticaret/kargo süreçlerini merkeze almak."
+  "Kodlama, domain yönlendirme, hosting ve teknik SEO gibi esnafı ürküten karmaşık yazılım jargonu kullanmak",
+  "İçeriği yalnızca e-ticaret ve kargolu ürün satışına sıkıştırıp hizmet esnafını (kuaför, usta, servis, klinik) yok saymak",
+  "Sadece kampanya afişi veya durağan sistem paneli gösteren sıkıcı kurumsal videolar üretmek"
  ],
  "farklilasma": [
-  "Rakipler ağırlıkla ürün satan e-ticaret sitelerine odaklanırken; randevu, telefon araması ve yerel adres odaklı hizmet esnafına (oto servis, diş hekimi, kuaför vb.) özel çözümleri öne çıkarmak.",
-  "Pahalı ajans ve bitmeyen revizyon korkusunu yıkmak için yapay zekâ gücüyle sitenin saatler içinde hazır hale geldiğini ve sıfır teknik bilgiyle yönetilebildiğini canlı göstermek.",
-  "Sadece klasik web sitesi kurmakla kalmayıp, yeni nesil yapay zekâ aramalarında ve haritalarda esnafın nasıl ilk sıralara çıkacağını somut yerel örneklerle anlatmak."
+  "Rakipler ağırlıklı olarak fiziksel ürün satan e-ticaret işletmelerine odaklanmışken, hizmet esnafının (kuaför, tesisatçı, oto servis, klinik) 'telefonla arama alma', 'konum buldurma' ve 'randevu alma' ihtiyaçlarına odakl",
+  "Teknikten anlamayan küçük esnafın en büyük korkusu olan 'pahalı ajans masrafı ve aylar süren gecikme' kaygısını 24 saatte hazır, şeffaf ve ekonomik çözümlerle doğrudan yıkmak",
+  "Yapay zekâ arama motorları ve yerel Google aramalarında mahalledeki esnafın nasıl doğrudan tavsiye edilen işletme haline geleceğini basit adımlarla anlatmak"
  ],
- "tarih": "2026-12-10",
- "son_deneme": "2026-12-10T04:05:38.904278+03:00",
+ "tarih": "2026-12-17",
+ "son_deneme": "2026-12-17T02:08:18.739157+03:00",
  "durum": "basarili",
  "kaynaklar": [
   "instagram.com/syncoretr",

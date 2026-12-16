@@ -106,5 +106,14 @@
    "hata 9"
   ],
   "not": "Kanca haftanın öğrenme kuralına tam uyumlu olarak 5 kelimelik doğrudan soru şeklinde kurgulanmıştır. s4 ve h slotlarındaki CTA, 13. kural gereğince somut kaydet/gönder eylemine dönüştürülmüştür. Açıklamadaki iki nokta ku"
+ },
+ {
+  "zaman": "2026-12-17T02:15+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Haftanın öğrenme kurallarına uygun olarak korku odaklı sahte hesap teması terk edilmiş; doğrudan soru kalıbıyla açılan belge doğrulama adımları öne çıkarılmıştır. Açıklamada geçmiş geri bildirimlerde yer alan anlatım boz"
  }
 ]

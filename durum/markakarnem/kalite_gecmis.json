@@ -115,5 +115,14 @@
    "cta 9.8"
   ],
   "not": "s1.baslik'taki 'müşteri teklif vermeden önce' ifadesi mantık hatası içeriyordu (müşteri teklif vermez, inşaat firmasından teklif ister). Ayrıca öğrenme kurallarına göre sayı ('üç') kaldırıldı. s3.alt çağrısı açıklama met"
+ },
+ {
+  "zaman": "2026-12-17T02:10+03:00",
+  "puan": 9.8,
+  "zayif": [
+   "hata 9.5",
+   "cta 9.7"
+  ],
+  "not": "Taslak genel olarak güçlü ve yanılgıyı hedefleyen iddia kancasıyla açılıyor. Ancak öğrenme kurallarına göre kapanış ve hikaye başlığındaki soru/kesik ifadeler düzeltildi; açıklamanın ilk satırı merak uyandıran doğrudan i"
  }
 ]

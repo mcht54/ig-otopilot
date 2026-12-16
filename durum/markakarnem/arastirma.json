@@ -1,36 +1,34 @@
 {
  "trendler": [
-  "Saha, fuar veya fiziksel mekandan dinamik anlar gösteren yüksek tempolu reels videoları",
-  "Tüketici psikolojisi ve perakende satış taktiklerini merak unsuruyla anlatan hap hikaye formatları",
-  "Fiziksel işletmeyi dijital caddeye taşımayı konu alan dükkan ve esnaf odaklı metaforik anlatımlar"
+  "Kısa süreli, can alıcı bir tespitle başlayan ve sonra çözümü gösteren video kurgusu (Örn: 'Müşteri kaybediyorsunuz')",
+  "Somut, görsel ve mizahi analogiler içeren içerikler (Örn: Kasadaki çikolata metaforu)",
+  "Bizzat sahada, fuar veya işletme ortamında çekilen 'gerçekten yapıyoruz' kanıtı videoları"
  ],
  "kancalar": [
-  "Dükkanınızı taşımadan şehrin en işlek caddesine nasıl taşırsınız?",
-  "Müşterilerinizin her gün sizi bulamadan kapınızdan dönmesinin sebebi ne?",
-  "Kasanın önündeki o detay tesadüfen orada durmuyor...",
-  "Her gün farkında olmadan onlarca potansiyel müşteriyi kaçırıyorsunuz."
+  "Kasanın önündeki [ürün/şey] oraya tesadüfen konmadı...",
+  "Her gün farkında olmadan müşteri kaybediyorsunuz.",
+  "'Biz ikinciyiz' diye yazsanız da kazandınız...",
+  "Dükkanınızı taşımadan daha işlek bir sokağa taşıyın."
  ],
  "rakip_dersleri": [
-  "Masa başı hizmet tanıtımları yerine sahada, fiziki ortamda çekilen dinamik videolar 20 katın üzerinde etkileşim çarpanı yakalıyor.",
-  "Merak uyandıran tüketici davranışı hikayeleri ve alışveriş psikolojisi videoları en yüksek izlenme hacimlerine ulaşıyor.",
-  "Jenerik ajans hizmet listeleri (sosyal medya yönetimi, web tasarım vb.) içeren paylaşımlar takipçiler tarafından tamamen görmezden geliniyor (1 kat altı etkileşim).",
-  "Açıklayıcı ve merak ettirici bir kanca içermeyen soyut uyarılar ('reklamda para kaybetmeyin') neredeyse sıfır izlenmede kalıyor."
+  "Hedef kitlenin (esnaf) anlayacağı basit dil ve görsel metaforlar, teknik jargondan çok daha yüksek etkileşim sağlıyor (en yüksek kat: 24.6 olan video sahada çekilmiş ve markalarla doğrudan bağlantı kuruyor).",
+  "Sadece hizmet listeleme (feed postları) düşük performans gösteriyor; aksiyona iten, acı noktasını (pain point) canlandıran kısa videolar öne çıkıyor.",
+  "Etkileşimi yüksek olan içerikler, soyut dijital kavramları (SEO, reklam) somut günlük durumlarla (kasada ürün, fuar stoğu) ilişkilendiriyor."
  ],
  "sorular": [],
  "mevsim": [],
  "kacinilacak": [
-  "Hizmetlerimiz başlığı altında kurumsal liste metinleri ve jenerik ajans tanıtımları yayınlamak",
-  "Esnafın ve yerel işletmecinin yabancı olduğu teknik pazarlama jargonu (360 derece pazarlama, konsept strateji vb.) kullanmak",
-  "Aynı görsel ve açıklama şablonunu tekrar tekrar paylaşarak kurumsal broşür gibi davranmak",
-  "Merak unsuru veya pratik çözüm sunmayan kuru negatif uyarı videoları yapmak"
+  "Teknik terimlerle dolu, 'hizmetlerimiz şunlardır' cümleleriyle başlayan uzun metinli feed paylaşımları",
+  "Sadece ajansın veya danışmanın kendini öne çıkaran, esnafın sorununu çözmeden 'biz iyiyiz' mesajı veren içerikler",
+  "Google ve Meta reklam yönetimi gibi genel kavramları somut bir vaka veya görsel destek olmadan anlatmak"
  ],
  "farklilasma": [
-  "Rakipler sadece hizmet satmaya çalışırken, 'Google Haritalar'da dükkanım neden çıkmıyor?' sorusuna doğrudan ekran kaydıyla pratik ve teknik olmayan esnaf dilinde adım adım yanıt vermek",
-  "Soyut ajans portföyü yerine kuaför, kafe, klinik gibi yerel işletmelerin Haritalar profilindeki en kritik 3 hatayı örneklerle analiz etmek",
-  "Teknik SEO yerine 'dijital tabela ve dükkan konumu' benzetmelerini kullanarak yerel görünürlüğün işletme kasasına etkisini doğrudan göstermek"
+  "Rakipler genelde ajans pazarlamasına odaklanırken, biz doğrudan 'Google'da neden çıkmıyorum?' sorusunu çözen, teknik bilginin sıfır olduğu basit 'Yap-Bırak' rehberleri sunabiliriz.",
+  "Rakiplerin kullanmadığı 'Arka Plan Etkisi'ni kullanarak, Google Haritalar skorunun restoran/kuaför kazancına olan somut etkisini grafiklerle göstermek.",
+  "Sadece dijital değil, 'Sokaktaki İnsan + Dijital' hibrit stratejisiyle, Instagram'ı bir vitrin değil, yerel müşteri yakalama aleti olarak konumlandırmak."
  ],
- "tarih": "2026-12-10",
- "son_deneme": "2026-12-10T04:03:42.984119+03:00",
+ "tarih": "2026-12-17",
+ "son_deneme": "2026-12-17T02:05:34.366264+03:00",
  "durum": "basarili",
  "kaynaklar": [
   "instagram.com/eleganzaajans",

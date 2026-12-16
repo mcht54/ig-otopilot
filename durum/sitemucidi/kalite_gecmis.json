@@ -106,5 +106,14 @@
    "deger 10"
   ],
   "not": "Kanca 6 kelimelik net ve merak uyandıran bir soruyla açılıyor; izlenme derslerindeki soru kuralına tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında tutuldu. Olgularda belirtilen Transit teması senaryoya dahil edi"
+ },
+ {
+  "zaman": "2026-12-17T02:23+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca 6 kelimelik net bir soruyla ve '3 paket' somut sayısıyla açılıyor, izlenme derslerine tam uyumlu. Kapak başlığı 4 kelimeyle güvenli alana ve 6 kelime sınırına sadık. Olgulara harfiyen uyuldu. Açıklamanın çağrı satı"
  }
 ]

@@ -1,215 +1,4 @@
 {
- "2026-12-16": {
-  "id": "2026-12-16-sitemucidi",
-  "gun": "2026-12-16",
-  "kod": "sitemucidi",
-  "format": "sektor_demo",
-  "konu": "Reklam ajansı için Reklamcı teması ile 3 dakikada site",
-  "anahtar": "tema:reklamci",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "tema:reklamci",
-   "konu": "Reklam ajansı için Reklamcı teması ile 3 dakikada site",
-   "anahtar_kelime": "reklam ajansı web sitesi",
-   "olgular": [
-    "Tema: Reklamcı — Reklam ajansları için pastel, altıgen fotoğraflı tasarım",
-    "Uygun sektörler: Reklam ajansı, Web tasarım, Matbaa ve tabela",
-    "Tema açıklaması: Profesyonel tasarım. Hap menü ve lacivert düğme, üç renkli dev başlık ve altıgen fotoğraf, soluk dev yazı bandı, pastel kartlar, uzmanlık çubukları, eğik lacivert referans şeridi, renkli sipariş adımları, degrade fiyat kutuları ve açık altbilgi.",
-    "Öne çıkanlar: Hap menü ve lacivert düğme, üç renkli dev başlık ve altıgen fotoğraf, soluk dev yazı bandı, pastel kartlar, uzmanlık çubukları, eğik lacivert referans şeridi, renkli sipariş adımları, degrade fiyat kutuları ve açık altbilgi.; Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar; Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu; Koyu teknoloji teması",
-    "Videoda örnek işletme adı: Usta Oto Servis (gerçek işletme değil)",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-reklamci.png",
-     "etiket": "Reklamcı Teması",
-     "baslik": "Reklam ajansı siteniz 3 dakikada biter mi?",
-     "alt": "Kod yazmadan, üç adımda tasarımınızı yayına hazırlayın."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/olustur?tema=reklamci",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "bekle": 0.8,
-     "ust_yazi": "1. Reklamcı temasını seçin",
-     "sure": 5.95,
-     "eylemler": [
-      {
-       "t": 1.1,
-       "tikla": "Bilgiler"
-      },
-      {
-       "t": 1.2,
-       "ust_yazi": "2. İşletmenizin adını yazın"
-      },
-      {
-       "t": 1.6,
-       "odak": "İşletme adı"
-      },
-      {
-       "t": 1.62,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.7000000000000002,
-       "tus": "U"
-      },
-      {
-       "t": 1.7700000000000002,
-       "tus": "s"
-      },
-      {
-       "t": 1.8400000000000003,
-       "tus": "t"
-      },
-      {
-       "t": 1.9100000000000001,
-       "tus": "a"
-      },
-      {
-       "t": 1.9800000000000002,
-       "tus": " "
-      },
-      {
-       "t": 2.0500000000000003,
-       "tus": "O"
-      },
-      {
-       "t": 2.12,
-       "tus": "t"
-      },
-      {
-       "t": 2.1900000000000004,
-       "tus": "o"
-      },
-      {
-       "t": 2.2600000000000002,
-       "tus": " "
-      },
-      {
-       "t": 2.33,
-       "tus": "S"
-      },
-      {
-       "t": 2.4000000000000004,
-       "tus": "e"
-      },
-      {
-       "t": 2.47,
-       "tus": "r"
-      },
-      {
-       "t": 2.54,
-       "tus": "v"
-      },
-      {
-       "t": 2.6100000000000003,
-       "tus": "i"
-      },
-      {
-       "t": 2.68,
-       "tus": "s"
-      },
-      {
-       "t": 3.25,
-       "tikla": "Önizleme"
-      },
-      {
-       "t": 3.35,
-       "ust_yazi": "3. Sitenizi anında önizleyin"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "html_yol": "{{KLASOR}}/onizleme-reklamci.html",
-     "kaydir": true,
-     "sure": 7.5,
-     "kaydir_px": 3200,
-     "ust_yazi": "Altıgen fotoğraflı modern önizleme"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-reklamci.png",
-     "etiket": "Hazır Özellikler",
-     "baslik": "Tasarımda neler hazır geliyor?",
-     "maddeler": [
-      "Altıgen fotoğraf alanı ve pastel kartlar",
-      "Sayfalar arası animasyon ve sayaçlar",
-      "Kapak slaytı ve kaydırma ilerleme çubuğu"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sitenizi hemen ücretsiz oluşturun",
-     "alt": "Tasarlayın, 7 gün boyunca deneyip inceleyin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-reklamci.png",
-    "etiket": "Tasarım Rehberi",
-    "baslik": "Ajansınız için site kurmak bu kadar kolay mı?",
-    "alt": "3 dakikada hazırlanan temayı görmek için dokunun."
-   },
-   "format": "sektor_demo",
-   "tam_maddeler": [
-    "Hap menü ve lacivert düğme, üç renkli dev başlık ve altıgen fotoğraf, soluk dev yazı bandı, pastel kartlar, uzmanlık çubukları, eğik lacivert referans şeridi, renkli sipariş adımları, degrade fiyat kutuları ve açık altbilgi.",
-    "Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar",
-    "Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu"
-   ],
-   "tohum": "sitemucidi:2026-12-16",
-   "denenen_formatlar": [
-    "sektor_demo",
-    "ozellik",
-    "tema_paket",
-    "yz_arama"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca son ölçümlerde en çok izlenen soru formatına tam uygun. 13. kural gereği son sahnedeki eylem çağrısı somut bir 'kaydet/gönder' aksiyonuyla güçlendirildi, olgulara ve karakter sınırlarına eksiksiz uyuldu."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Reklam ajansı web sitesi kurmak gerçekten 3 dakika sürer mi?\n\nMüşteri işlerinden kendi vitrininize vakit kalmıyorsa hazır çözümler var.\nAltıgen fotoğraflar, sayaçlar ve sayfa animasyonları hazır olarak sunulur.\nKodlama gerekmeden sitenizi hemen oluşturup inceleyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nİş ortağınıza gönderin, 7 gün boyunca ücretsiz deneyin.\n\n#websitesi #küçükişletme #hazırsite #dijitalpazarlama",
-  "anlatim": [
-   "Ajansların kendi web sitesi hep sona kalır.",
-   "Reklamcı temasını seçip işletme adınızı girin, siteniz anında hazırlansın.",
-   "Altıgen fotoğraflı ve pastel kartlı bu modern vitrin doğrudan açılır.",
-   "Sayfalar arası animasyonlar ve kaydırma çubuğu tek tıkla hazır geliyor.",
-   "Sektörünüzü yoruma yazın, profildeki linkten yedi gün ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-16-sitemucidi.jpg?v=7c9dbb44",
-  "olusturma": "2026-12-09T04:05:29+03:00",
-  "cesit_v1": true,
-  "ses": "34eaaa3239",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-17": {
   "id": "2026-12-17-sitemucidi",
   "gun": "2026-12-17",
@@ -1183,6 +972,105 @@
   "olusturma": "2026-12-16T03:21:17+03:00",
   "cesit_v1": true,
   "ses": "58b7005227",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-24": {
+  "id": "2026-12-24-sitemucidi",
+  "gun": "2026-12-24",
+  "kod": "sitemucidi",
+  "format": "tema_paket",
+  "konu": "Saglik-Klinik teması üç pakette",
+  "anahtar": "paket:saglik-klinik",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "paket:saglik-klinik",
+   "konu": "Saglik-Klinik teması üç pakette",
+   "anahtar_kelime": "hazır web sitesi",
+   "olgular": [
+    "Saglik-Klinik temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
+    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-saglik-klinik-vizyon.png",
+     "etiket": "Sağlık ve klinik teması",
+     "baslik": "Kliniğinize 3 paketten hangisi lazım?",
+     "alt": "Yalın, Vizyon ve Premium paket karşılaştırması"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-saglik-klinik-yalin.png",
+     "baslik": "Yalın paket: Sade ve net görünüm"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-saglik-klinik-vizyon.png",
+     "baslik": "Vizyon ve Premium: Hareket ve ek bölümler"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Seçiminizi kaydedin veya hekim arkadaşınıza gönderin",
+     "alt": "Ücretsiz oluşturup 7 gün boyunca deneyin"
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/paket-saglik-klinik-yalin.png",
+    "etiket": "Klinik paketleri",
+    "baslik": "3 Klinik Paketi Karşılaştırması",
+    "alt": "İhtiyacınıza uygun olanı hemen keşfedin"
+   },
+   "format": "tema_paket",
+   "tohum": "sitemucidi:2026-12-24",
+   "denenen_formatlar": [
+    "tema_paket",
+    "sektor_demo",
+    "ozellik",
+    "yz_arama"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca 6 kelimelik net bir soruyla ve '3 paket' somut sayısıyla açılıyor, izlenme derslerine tam uyumlu. Kapak başlığı 4 kelimeyle güvenli alana ve 6 kelime sınırına sadık. Olgulara harfiyen uyuldu. Açıklamanın çağrı satırı 13. kural gereğince son sahnedeki somut kaydet/gönder aksiyonuyla birebir ört"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Kliniğiniz için hazır web sitesi seçerken 3 paketten hangisi lazım?\n\nSaglik-Klinik temasında Yalın, Vizyon ve Premium seçeneklerini karşılaştırdık.\nPaket yükseldikçe hareketli alanlar ve ek bölümler artar.\nSitenizi ücretsiz oluşturup 7 gün boyunca rahatça deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nKliniği olan hekim tanıdıklarınıza gönderin, fikir verin.\n\n#hazırwebsitesi #sakarya #küçükişletme #dijitalpazarlama",
+  "anlatim": [
+   "Kliniğinize üç paketten hangisi lazım?",
+   "Yalın paket, kliniğinizin bilgilerini sade ve net biçimde sunar.",
+   "Vizyon ve Premium paketler ise hareketli yapıyla ek bölümler kazandırır.",
+   "Kliniğinize uyan paketi hekim arkadaşınıza gönderin, profildeki linkten yedi gün ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-24-sitemucidi.jpg?v=fb9efb50",
+  "olusturma": "2026-12-17T02:24:33+03:00",
+  "cesit_v1": true,
+  "ses": "7e9c3241ea",
   "ses_kaynagi": "gemini"
  }
 }
