@@ -1,215 +1,4 @@
 {
- "2026-12-17": {
-  "id": "2026-12-17-sitemucidi",
-  "gun": "2026-12-17",
-  "kod": "sitemucidi",
-  "format": "sektor_demo",
-  "konu": "Oto servis ve tamir için Ustabaşı teması ile 3 dakikada site",
-  "anahtar": "tema:yerel-hizmet-prestij",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "tema:yerel-hizmet-prestij",
-   "konu": "Oto servis ve tamir için Ustabaşı teması ile 3 dakikada site",
-   "anahtar_kelime": "oto servis ve tamir web sitesi",
-   "olgular": [
-    "Tema: Ustabaşı — Oto servis ve tamir için premium ve hareketli tasarım",
-    "Uygun sektörler: Oto servis ve tamir, Tesisat ve tadilat, Temizlik hizmetleri, Yerel hizmet işletmeleri",
-    "Tema açıklaması: Usta sektörüne özel. Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
-    "Öne çıkanlar: Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.; Kemerli fotoğraf ve saat kartı; Telefonla tek dokunuşta arama; Hizmet listesi",
-    "Videoda örnek işletme adı: Usta Oto Servis (gerçek işletme değil)",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-     "etiket": "Oto Servis ve Tamir",
-     "baslik": "Oto servisiniz internette neden görünmüyor?",
-     "alt": "Ustabaşı temasıyla 3 dakikada sitenizi kurun."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/olustur?tema=yerel-hizmet-prestij",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "bekle": 0.8,
-     "ust_yazi": "1. Ustabaşı temasını seçin",
-     "sure": 5.95,
-     "eylemler": [
-      {
-       "t": 1.1,
-       "tikla": "Bilgiler"
-      },
-      {
-       "t": 1.2,
-       "ust_yazi": "2. İşletme adınızı girin"
-      },
-      {
-       "t": 1.6,
-       "odak": "İşletme adı"
-      },
-      {
-       "t": 1.62,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.7000000000000002,
-       "tus": "U"
-      },
-      {
-       "t": 1.7700000000000002,
-       "tus": "s"
-      },
-      {
-       "t": 1.8400000000000003,
-       "tus": "t"
-      },
-      {
-       "t": 1.9100000000000001,
-       "tus": "a"
-      },
-      {
-       "t": 1.9800000000000002,
-       "tus": " "
-      },
-      {
-       "t": 2.0500000000000003,
-       "tus": "O"
-      },
-      {
-       "t": 2.12,
-       "tus": "t"
-      },
-      {
-       "t": 2.1900000000000004,
-       "tus": "o"
-      },
-      {
-       "t": 2.2600000000000002,
-       "tus": " "
-      },
-      {
-       "t": 2.33,
-       "tus": "S"
-      },
-      {
-       "t": 2.4000000000000004,
-       "tus": "e"
-      },
-      {
-       "t": 2.47,
-       "tus": "r"
-      },
-      {
-       "t": 2.54,
-       "tus": "v"
-      },
-      {
-       "t": 2.6100000000000003,
-       "tus": "i"
-      },
-      {
-       "t": 2.68,
-       "tus": "s"
-      },
-      {
-       "t": 3.25,
-       "tikla": "Önizleme"
-      },
-      {
-       "t": 3.35,
-       "ust_yazi": "3. Tasarımınız anında hazır"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "html_yol": "{{KLASOR}}/onizleme-yerel-hizmet-prestij.html",
-     "kaydir": true,
-     "sure": 7.5,
-     "kaydir_px": 3200,
-     "ust_yazi": "Ustabaşı teması — Canlı önizleme"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-     "etiket": "Temada Neler Var?",
-     "baslik": "Usta esnafına özel hazır modüller",
-     "maddeler": [
-      "Tam ekran fotoğraflı hareketli düzen",
-      "Tek dokunuşla telefonla arama butonu",
-      "Müşteri yorumları ve hizmet listesi"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "3 dakikada kurun, 7 gün deneyin",
-     "alt": "Kaydedin, oto tamirci dostunuza gönderin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-    "etiket": "Oto Servis Sitesi",
-    "baslik": "Oto tamir dükkanına 3 dakikada web sitesi",
-    "alt": "Ustabaşı temasını profildeki linkten inceleyin."
-   },
-   "format": "sektor_demo",
-   "tam_maddeler": [
-    "Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
-    "Kemerli fotoğraf ve saat kartı",
-    "Telefonla tek dokunuşta arama"
-   ],
-   "tohum": "sitemucidi:2026-12-17",
-   "denenen_formatlar": [
-    "sektor_demo",
-    "tema_paket",
-    "yz_arama",
-    "ozellik"
-   ],
-   "editor": {
-    "puan": 9.9,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 9.6
-    },
-    "notlar": "Kanca son izlenme derslerine uygun olarak soru kalıbıyla kurgulanmış ve 7 kelime sınırına uyuyor. Kapak başlığı 6 kelimelik güvenli alana sadık. Sanayi esnafının doğrudan ihtiyacına odaklanan sade ve net bir sektör demosu. Son sahne ve açıklama CTA'sı kural 13'teki somut kaydet/gönder şartını eksiks"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Oto servis ve tamir web sitesi 3 dakikada nasıl kurulur?\n\nSanayideki dükkanınızı dijitale taşımak için kodlama bilmenize gerek yok.\nUstabaşı temasıyla hizmetlerinizi sergileyin, tek dokunuşta arama butonuyla müşterilerinize anında ulaşın.\nSitenizi ücretsiz oluşturun, kaydedip 7 gün boyunca test edin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKaydedin, oto tamirci tanıdığınıza gönderin.\n\n#websitesi #websitesikurma #esnaf #küçükişletme #sakarya",
-  "anlatim": [
-   "İşte üç dakikada kurulan oto servis siteniz!",
-   "Ustabaşı temasını seçip işletme adınızı yazıyorsunuz, tasarım anında hazır.",
-   "Tam ekran hareketli düzenle dükkânınız dijitalde öne çıkıyor.",
-   "Hizmet listesi, müşteri yorumları ve tek dokunuşla arama hazır.",
-   "Sitenizi üç dakikada kurmak için kaydedin, profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-17-sitemucidi.jpg?v=f375fa67",
-  "olusturma": "2026-12-10T04:18:13+03:00",
-  "cesit_v1": true,
-  "ses": "f63130a0ba",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-18": {
   "id": "2026-12-18-sitemucidi",
   "gun": "2026-12-18",
@@ -1071,6 +860,119 @@
   "olusturma": "2026-12-17T02:24:33+03:00",
   "cesit_v1": true,
   "ses": "7e9c3241ea",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-25": {
+  "id": "2026-12-25-sitemucidi",
+  "gun": "2026-12-25",
+  "kod": "sitemucidi",
+  "format": "ozellik",
+  "konu": "Site Mucidi özelliği: Ürün kataloğu",
+  "anahtar": "ozellik:product_catalog",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "ozellik:product_catalog",
+   "konu": "Site Mucidi özelliği: Ürün kataloğu",
+   "anahtar_kelime": "web sitesi özellikleri",
+   "olgular": [
+    "Özellik: Ürün kataloğu — Ad, fiyat etiketi, açıklama ve görselli ürün kartları",
+    "Esnafın derdi: Ürünlerinizi katalog gibi gösterin",
+    "Örnek tema: Ustabaşı (Oto servis ve tamir, Tesisat ve tadilat)",
+    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
+     "etiket": "Ürün kataloğu",
+     "baslik": "Ürün fiyatlarını tek tek anlatmaktan yoruldunuz mu?",
+     "alt": "Ustabaşı temasında ürün kataloğunu tek tıkla açın."
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/yerel-hizmet-prestij/onizleme",
+     "kaydir": true,
+     "sure": 7,
+     "kaydir_px": 3600,
+     "ust_yazi": "Görselli ve fiyatlı ürün kartları"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 4.6,
+     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
+     "etiket": "Nasıl açılır?",
+     "baslik": "Sihirbazda 3 kolay adım",
+     "maddeler": [
+      "Ustabaşı temanızı seçin",
+      "Ürün kataloğunu tek tıkla açın",
+      "Fiyat ve açıklamaları anında ekleyin"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Esnaf arkadaşınıza gönderin",
+     "alt": "Oluşturmak ücretsiz, 7 gün deneyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
+    "etiket": "Esnaf ipucu",
+    "baslik": "Ürünlerinizi tek tıkla katalog yapın",
+    "alt": "Sihirbazla ücretsiz oluşturun, 7 gün deneyin."
+   },
+   "format": "ozellik",
+   "tam_maddeler": [
+    "Temanızı seçin",
+    "Özellikler sekmesinden açın",
+    "Önizlemede hemen görün"
+   ],
+   "tohum": "sitemucidi:2026-12-25",
+   "denenen_formatlar": [
+    "ozellik",
+    "sektor_demo",
+    "yz_arama",
+    "tema_paket"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca 7 kelimelik net ve merak uyandıran bir soruyla açılıyor; izlenme derslerindeki soru kuralına tam uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırına sadık. Olgulara (Ustabaşı teması, ürün kataloğu, 7 gün deneme) harfiyen uyulmuş. 13. kural gereğince son sahnedeki ve açıklamadaki paylaşım çağrı"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "İşletmeniz için web sitesi özellikleri seçerken bunu ekleyin:\n\nOto servis, tesisat ve tadilat işinde fiyatları tek tek anlatmak zor.\nUstabaşı temasıyla ad, fiyat ve görselli ürün kartlarını tek tıkla açın.\nSihirbazda sitenizi hemen oluşturup 7 gün boyunca deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nKataloğunu internete taşımak isteyen bir esnafa gönderin.\n\n#websitesi #webözellikleri #esnaf #küçükişletme #sakarya",
+  "anlatim": [
+   "\"Ürün fiyatlarını tek tek anlatmaktan yoruldunuz mu?\"",
+   "Ustabaşı temasında görselli ve fiyatlı ürün kartlarıyla tüm listenizi kolayca sergileyin.",
+   "Sihirbazda üç kolay adımda temanızı seçin, ürün kataloğunu tek tıkla hemen açın.",
+   "Sektörünüzü yoruma yazıp esnaf arkadaşınıza gönderin, profildeki linkten yedi gün ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-25-sitemucidi.jpg?v=f2aeb45e",
+  "olusturma": "2026-12-18T02:46:02+03:00",
+  "cesit_v1": true,
+  "ses": "eb674253b3",
   "ses_kaynagi": "gemini"
  }
 }

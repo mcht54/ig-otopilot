@@ -115,5 +115,14 @@
    "deger 10"
   ],
   "not": "Haftanın öğrenme kurallarına uygun olarak korku odaklı sahte hesap teması terk edilmiş; doğrudan soru kalıbıyla açılan belge doğrulama adımları öne çıkarılmıştır. Açıklamada geçmiş geri bildirimlerde yer alan anlatım boz"
+ },
+ {
+  "zaman": "2026-12-18T02:43+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Haftalık öğrenme kuralına uygun olarak soru açılışı korundu ve somut sayı kullanılmadı. Geçmiş kalite notlarındaki art arda iki nokta (:) kullanımı temizlendi, 'Sapanca bungalov işletmesi' anlatım pürüzü 'Sapanca'daki iş"
  }
 ]

@@ -1,125 +1,4 @@
 {
- "2026-12-17": {
-  "id": "2026-12-17-markakarnem",
-  "gun": "2026-12-17",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Google Olumsuz Yorum Silme: Hangi Yorumlar Kaldırılır?",
-  "anahtar": "soru:google-olumsuz-yorum-silme",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:google-olumsuz-yorum-silme",
-   "konu": "Google Olumsuz Yorum Silme: Hangi Yorumlar Kaldırılır?",
-   "anahtar_kelime": "google olumsuz yorum silme",
-   "olgular": [
-    "Sayfa: Google Olumsuz Yorum Silme: Hangi Yorumlar Kaldırılır?",
-    "Özet: Google'da olumsuz yorum nasıl silinir? Yalnızca politika ihlali olan yorumlar kaldırılır. Bildirme, itiraz ve doğru yanıt verme adımlarını görün.",
-    "Kısa cevap: İşletme sahibi Google'daki bir yorumu kendisi silemez. Google'a göre yalnızca politikalarını ihlal eden yorumlar kaldırılabilir; sırf olumsuz olduğu ya da katılmadığınız için bir yorum kaldırılmaz. İhlal içeren yorumu İşletme Profilinizden bildirebilir, sonuç olumsuzsa bir kez itiraz edebilirsiniz. ",
-    "Hangi yorumlar kaldırılabilir?: Google'ın yardım sayfasına göre her yorumu bildirebilirsiniz, ama yalnızca Google politikalarını ihlal eden yorumlar kaldırılır. Bu politikaların kapsamında şunlar vardır: Spam: Yorum alanına bırakılmış reklam ya da başka bir siteye yönlendiren içerik. Sahte etkileşim: Gerçek bir deneyime dayanmayan",
-    "Bildirmeden önce kendinize sorun: Her olumsuz yorum için rapor göndermek zaman kaybettirir. Bildirimden önce şu soruları düşünün: Yorum küfür, hakaret ya da reklam içeriyor mu? Yorumun işletmemin hizmetiyle bağlantısı var mı? Yorumu yazan kişi benim rakibim ya da bana bağlı biri olabilir mi?",
-    "Yorum nasıl bildirilir?: İşletme Profilinizde \"Yorumları oku\" bölümünü açın. İlgili yorumun yanındaki bildir simgesine tıklayın. Spam ya da küfür gibi duruma uygun nedeni seçin. Raporu gönderin.",
-    "Bildirimin durumu nasıl izlenir?: Google'ın yorum yönetimi aracında bildirdiğiniz yorumların durumunu görürsünüz: İtiraz hakkı tek seferliktir. Aynı anda en fazla 10 yorum için itiraz edilebilir. Bu yüzden itiraz hakkınızı, gerçekten politika ihlali olduğunu düşündüğünüz yorumlar için kullanın. İtiraz sonucu da olumsuz çıkabilir. Bu",
-    "Kaldırılmayan olumsuz yoruma nasıl yanıt verilir?: Yanıtınız yorumun altında herkese açık yayınlanır ve işletme adına görünür. Yanıtı yalnızca şikâyet eden kişi değil, sizi araştıran her yeni müşteri okur. Yani yanıtınızın asıl okuyucusu çoğu zaman yorumu yazan kişi değildir. Kısa ve sakin yazın. Tartışmaya girmeyin, savunmaya geçmeyin. Sorunu kabul",
-    "Yapılmaması gerekenler: Sahte olumlu yorum yazdırmak, yorum satın almak ya da yorum karşılığında indirim vermek Google politikalarına aykırıdır. Tespit edildiğinde yorumlar silinebilir ve profil kısıtlanabilir. Kısa vadede puanı yükseltmek cazip görünebilir, ama profilinizi riske atar. Benzer şekilde, olumsuz yorum yazan m"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "İşletme Profili",
-     "baslik": "Google'daki olumsuz yorumu doğrudan silemezsiniz",
-     "alt": "Sadece Google politikasını ihlal eden içerikler kaldırılır"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Kritik Adımlar",
-     "baslik": "Yorum kaldırma sürecinde bilinmesi gerekenler",
-     "maddeler": [
-      "Spam ve sahte deneyim içeren yorumlar bildirilir",
-      "İtiraz hakkı tek seferliktir dikkatli kullanılmalı",
-      "Kaldırılmayan yoruma yeni müşteriler için yanıt verin",
-      "Yorum satın almak işletme profilinizi riske atar"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/google-olumsuz-yorum-silme",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Detaylı rehber sitede sizi bekliyor"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "İşletmenizin dijital eksiklerini hemen görün",
-     "alt": "52 kontrollü ücretsiz karnenizi siteden çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Google İpuçları",
-    "baslik": "Google'da olumsuz yorumları kaldırmanın tek yolu",
-    "alt": "İşletmenizi koruyacak resmi adımlar profildeki videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Hangi yorumlar kaldırılabilir?",
-    "Bildirmeden önce kendinize sorun",
-    "Yorum nasıl bildirilir?",
-    "Bildirimin durumu nasıl izlenir?"
-   ],
-   "tohum": "markakarnem:2026-12-17",
-   "denenen_formatlar": [
-    "ornek_rapor",
-    "soru_cevap",
-    "arac_demo",
-    "sektor_ipucu",
-    "yerel_karne"
-   ],
-   "editor": {
-    "puan": 9.5,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.6,
-     "kitle": 9.5,
-     "tek_mesaj": 9.5,
-     "deger": 9.5,
-     "cta": 9.4,
-     "hata": 9.8,
-     "ozgunluk": 9.4
-    },
-    "notlar": "Hesap öğrenmelerine uygun olarak düz iddia kancası korundu. Öğrenme kurallarında belirtilen 'somut sayılardan kaçınma' ve 'son sahnede net kaydet/gönder çağrısı' kurallarına göre s3 ve açıklama düzenlendi. Akıcılığı bozan ifadeler giderildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Google olumsuz yorum silme adımlarında kritik kurallar var.\n\nİşletme sahibi olarak panelden her yorumu doğrudan silemezsiniz.\nYalnızca spam, sahte etkileşim veya hakaret gibi ihlaller kaldırılır.\nKaldırılmayan yorumlara sakin yanıt vermek yeni müşterilerin güvenini kazanır.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #googleharitalar #yerelseo #küçükişletme",
-  "anlatim": [
-   "Kasada gördüğünüz olumsuz yorumu doğrudan silemezsiniz.",
-   "Sadece sahte ve spam içerikleri bildirebilir, silinmeyen yorumlara yeni müşterileriniz için sakin yanıt verebilirsiniz.",
-   "Doğru itiraz adımlarını sitemizdeki detaylı rehberde tek tek anlattık.",
-   "Sektörünüzü yoruma yazın, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-17-markakarnem.jpg?v=9702d102",
-  "olusturma": "2026-12-10T04:10:32+03:00",
-  "cesit_v1": true,
-  "ses": "bb6e81755d",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-18": {
   "id": "2026-12-18-markakarnem",
   "gun": "2026-12-18",
@@ -965,6 +844,127 @@
   "olusturma": "2026-12-17T02:11:55+03:00",
   "cesit_v1": true,
   "ses": "f6acc5ac86",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-25": {
+  "id": "2026-12-25-markakarnem",
+  "gun": "2026-12-25",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Veteriner klinikleri internette nasıl görünüyor?",
+  "anahtar": "sektor:veteriner",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:veteriner",
+   "konu": "Veteriner klinikleri internette nasıl görünüyor?",
+   "anahtar_kelime": "veteriner klinikleri internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Veteriner klinikleri internette nasıl görünüyor?",
+    "Özet: Veteriner kliniğinizin Google Haritalar, web sitesi ve Instagram görünürlüğünü analiz edin; çalışma saatleri ve iletişim yollarındaki eksikleri görün.",
+    "Müşteri sizi nasıl buluyor?: Veteriner için tipik dijital karar süreci. Evcil hayvan sahipleri kliniği genellikle yakınlığa, güvene ve ulaşılabilirliğe göre seçer. Rutin aşı ve kontroller için planlı arama yapılırken, hastalık ya da kaza gibi durumlarda hızlı bir karar gerekir. Bu nedenle çalışma saatleri, telefon ve adres bilg",
+    "Üç kanal, tek görünüm: Veteriner klinikleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Haritada doğru kategori, güncel çalışma saatleri, telefon ve adres; klinik fotoğrafları ve yorumlar hayvan sahibinin ilk izlenimini oluşturur. Randevu için arayın · Hafta içi 09:00–20:00",
+    "Instagram Sosyal vitrin: Instagram; klinik ortamını, bakım önerilerini ve ekibi göstermek için kullanılabilir. Profilde iletişim ve çalışma saatlerine yönlendirme bulunması faydalıdır.",
+    "Web sitesi Dijital merkez: Web sitesi hizmetleri, çalışma saatlerini, iletişim ve adres bilgisini tek sayfada toplamak için uygundur. Mobilde tıkla-ara bağlantısı ve Google Haritalar bağlantısı, klinik ararken zamandan tasarruf sağlar. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Veteriner klinikleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Sektörel Analiz",
+     "baslik": "Veteriner klinikleri internette böyle görünüyor",
+     "alt": "Acil durumda doğru bilgi hasta kazandırır"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Dijital Teşhis",
+     "baslik": "Karar anında öne çıkan noktalar",
+     "maddeler": [
+      "Haritada güncel çalışma saatleri ve telefon",
+      "Güven veren klinik fotoğrafları ve yorumlar",
+      "Mobilde tek dokunuşla arama ve harita tarifi",
+      "Instagram profilinde açık adres yönlendirmesi"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/veteriner",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Klinik analizi sitede ücretsiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kliniğinizin dijital karnesini inceleyin",
+     "alt": "Kaydedin, kliniğinizin iletişim eksiklerini kapatın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Klinik Rehberi",
+    "baslik": "Haritada saati yazmayan klinik hasta kaçırır",
+    "alt": "Detaylı inceleme profildeki videoda"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-25",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "arac_demo",
+    "sektor_ipucu",
+    "yerel_karne",
+    "soru_cevap"
+   ],
+   "editor": {
+    "puan": 9.8,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.8,
+     "kitle": 10.0,
+     "tek_mesaj": 10.0,
+     "deger": 10.0,
+     "cta": 9.6,
+     "hata": 9.5,
+     "ozgunluk": 9.9
+    },
+    "notlar": "Taslak sektör kurallarına ve rakamsız iddia kancası stratejisine uygun. Ancak açıklama küçük harfle başlıyordu ve Kural 13 gereğince son sahnedeki somut kaydetme çağrısı açıklama metninin sonuna eklenmemişti. Açıklama metni dil ve CTA kurallarına tam uyumlu şekilde güncellendi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "veteriner klinikleri internette nasıl görünüyor inceledik.\n\nEvcil hayvan sahipleri acil durumlarda ilk olarak harita ve çalışma saatine bakar.\nWeb sitesi, Google Haritalar ve Instagram bilgilerinin tutarlılığı güven sağlar.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleharitalar #yerelseo #googleişletmeprofili #küçükişletme #markaskoru",
+  "anlatim": [
+   "Acil durumda doğru bilgi hasta kazandırır.",
+   "Haritada güncel çalışma saatleri, net fotoğraflar ve tek dokunuşla arama tercihi belirler.",
+   "Web siteniz, haritanız ve Instagram profiliniz elli iki kontrolle ücretsiz incelenir.",
+   "Kaydedin, kliniğinizin dijital karnesini profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-25-markakarnem.jpg?v=aea6c47f",
+  "olusturma": "2026-12-18T02:37:01+03:00",
+  "cesit_v1": true,
+  "ses": "e28c44f2c8",
   "ses_kaynagi": "gemini"
  }
 }
