@@ -260,7 +260,14 @@ def hafta_plani(tarayici, kodlar: list[str] | None = None, en_cok: int | None = 
             mevcut = p.get(gun.isoformat())
             # 2026-12-10: ileri tarihli "yedek" (yalnız yazılı) gün, gerçek format kurulabiliyorsa yeniden kurulur
             # (site erişilemediği gün kurulmuştu; önbellek/erişim düzelince ürünlü içerikle değişir, olmazsa eskisi kalır).
-            yeniden = bool(mevcut) and (mevcut.get("format") or (mevcut.get("senaryo") or {}).get("format")) == beyin.YEDEK
+            mf = mevcut and (mevcut.get("format") or (mevcut.get("senaryo") or {}).get("format"))
+            yeniden = bool(mevcut) and mf == beyin.YEDEK
+            # 2026-12-18: bir önceki günle aynı formattaki ileri gün de yeniden kurulur (Davetiyeler hep model_vitrin)
+            dunku_f = (p.get((gun - dt.timedelta(days=1)).isoformat()) or {}).get("format")
+            tekrar = bool(mevcut) and not yeniden and mf == dunku_f and not mevcut.get("tekrar_denendi") and mevcut.get("kaynak") == "otomatik"
+            if tekrar:
+                mevcut["tekrar_denendi"] = True
+                yeniden = True
             if mevcut and not yeniden:
                 continue
             if yeni >= sinir:
@@ -271,7 +278,7 @@ def hafta_plani(tarayici, kodlar: list[str] | None = None, en_cok: int | None = 
             try:
                 k = _klasor(kod, gun)
                 p[gun.isoformat()] = _tamamla(kod, m, _kur_otomatik(kod, m, tarayici, k, gun, ek, onceki,
-                                                                 ilk_atla={beyin.YEDEK} if yeniden else None), gun, tarayici, k)
+                                                                 ilk_atla=({beyin.YEDEK} | ({mf} if tekrar else set())) if yeniden else None), gun, tarayici, k)
                 yeni += 1
                 log(f"plan: {kod} {gun} → {p[gun.isoformat()]['format']}: {p[gun.isoformat()]['konu']}")
             except Exception as e:

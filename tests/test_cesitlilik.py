@@ -16,3 +16,14 @@ def test_tekrar_eden_acilis_ve_kapanis_yakalanir():
 
 def test_farkli_acilis_gecer():
     assert ses.cesit_sorunu(["Ajans üç hafta dedi, biz üç dakikada kurduk.", "x", "Esnaf bir dostunuza gönderin."], SON, M) == []
+
+
+def test_dunku_ve_sik_format_sona_itilir(monkeypatch):
+    import random
+    import datetime as dt
+    from otopilot import beyin
+    monkeypatch.setattr(beyin, "son_formatlar", lambda kod, gun, n=4: ["model_vitrin", "kampanya", "model_vitrin"])
+    monkeypatch.setattr(beyin, "format_carpani", lambda kod: {})
+    m = {"formatlar": {"model_vitrin": 4, "dijital_davetiye": 2, "siparis_nasil": 1, "kampanya": 1}}
+    ilk = [beyin.format_sirasi("davetiyeler", m, random.Random(i), dt.date(2026, 12, 20))[0] for i in range(300)]
+    assert ilk.count("model_vitrin") / len(ilk) < 0.05

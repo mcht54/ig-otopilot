@@ -111,7 +111,7 @@ def test_hafta_plani_once_yakin_gun_ve_sinir(durum, monkeypatch):
     monkeypatch.setattr(plan, "_kur_otomatik", lambda kod, m, t, k, gun, ek, onceki, **kw: {"gun": gun, "kod": kod})
     def tamamla(kod, m, oge, gun, t, k):
         kurulan.append((gun.isoformat(), kod))
-        return {**_oge(kod, gun.isoformat()), "anahtar": f"{kod}:{gun}"}
+        return {**_oge(kod, gun.isoformat()), "anahtar": f"{kod}:{gun}", "format": f"f{len(kurulan)}"}
     monkeypatch.setattr(plan, "_tamamla", tamamla)
     assert plan.hafta_plani(None, ["sgb", "davetiyeler"], en_cok=3) == 3
     yarin = (ortak.simdi().date() + dt.timedelta(days=1)).isoformat()
@@ -124,7 +124,7 @@ def test_hafta_plani_yedek_gunu_yeniden_kurar(durum, monkeypatch):
     """2026-12-10: site erişilemezken kurulan ileri tarihli 'yedek' gün, gerçek format kurulabilince değişir; kurulamazsa kalır."""
     monkeypatch.setattr(plan.beyin, "guncel_marka", lambda kod: ortak.marka(kod))
     yarin = (ortak.simdi().date() + dt.timedelta(days=1)).isoformat()
-    tum = {(ortak.simdi().date() + dt.timedelta(days=i)).isoformat(): {**_oge("davetiyeler", (ortak.simdi().date() + dt.timedelta(days=i)).isoformat()), "format": "model_vitrin"}
+    tum = {(ortak.simdi().date() + dt.timedelta(days=i)).isoformat(): {**_oge("davetiyeler", (ortak.simdi().date() + dt.timedelta(days=i)).isoformat()), "format": f"f{i}"}
            for i in range(1, plan.PLAN_GUN + 1)}
     tum[yarin] = {**tum[yarin], "format": "yedek", "anahtar": "yedek:x"}
     plan.yaz("davetiyeler", tum)
@@ -139,3 +139,21 @@ def test_hafta_plani_yedek_gunu_yeniden_kurar(durum, monkeypatch):
     monkeypatch.setattr(plan, "_tamamla", lambda kod, m, oge, gun, t, k: {**_oge(kod, gun.isoformat()), "format": "model_vitrin", "anahtar": "k"})
     assert plan.hafta_plani(None, ["davetiyeler"]) == 1
     assert plan.oku("davetiyeler")[yarin]["format"] == "model_vitrin"
+
+
+def test_hafta_plani_ardisik_ayni_formati_bir_kez_yeniden_kurar(durum, monkeypatch):
+    """2026-12-18: önceki günle aynı formattaki otomatik gün, o format atlanarak bir kez yeniden kurulur."""
+    monkeypatch.setattr(plan.beyin, "guncel_marka", lambda kod: ortak.marka(kod))
+    gunler = [(ortak.simdi().date() + dt.timedelta(days=i)).isoformat() for i in range(1, plan.PLAN_GUN + 1)]
+    tum = {g: {**_oge("davetiyeler", g), "format": f"f{i}", "kaynak": "otomatik"} for i, g in enumerate(gunler)}
+    tum[gunler[1]]["format"] = tum[gunler[0]]["format"]
+    plan.yaz("davetiyeler", tum)
+    cagri = []
+    def kur(kod, m, t, k, gun, ek, onceki, ilk_atla=None):
+        cagri.append(ilk_atla)
+        raise RuntimeError("kurulamadı")
+    monkeypatch.setattr(plan, "_kur_otomatik", kur)
+    plan.hafta_plani(None, ["davetiyeler"])
+    assert cagri == [{"yedek", "f0"}]
+    plan.hafta_plani(None, ["davetiyeler"])
+    assert cagri == [{"yedek", "f0"}], "bir kez denenir"

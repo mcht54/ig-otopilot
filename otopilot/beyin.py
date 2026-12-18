@@ -37,14 +37,30 @@ def format_carpani(kod: str) -> dict[str, float]:
     return {f: max(0.5, min(2.0, statistics.mean(v) / ort)) for f, v in skorlar.items() if len(v) >= 2}
 
 
+def son_formatlar(kod: str, gun: dt.date, n: int = 4) -> list[str]:
+    """Verilen günden önceki son n günün reels formatı (en yeni sonda): paylaşılmış geçmiş + plandaki önceki günler."""
+    from .ortak import DURUM
+    g = gun.isoformat()
+    gunluk = {k["tarih"]: k["format"] for k in gecmis(kod) if k.get("tur") == "reels" and k.get("format") and str(k.get("tarih", "")) < g}
+    try:
+        plan = json.loads((DURUM / kod / "plan.json").read_text(encoding="utf-8"))
+        gunluk.update({t: v["format"] for t, v in plan.items() if isinstance(v, dict) and v.get("format") and t < g})
+    except (OSError, ValueError):
+        pass
+    return [gunluk[t] for t in sorted(gunluk)][-n:]
+
+
 def format_sirasi(kod: str, marka: dict, rnd: random.Random, gun: dt.date | None = None, onceki_format: str | None = None) -> list[str]:
     taban = dict(marka["formatlar"])
     carpan = format_carpani(kod)
-    dun = ((gun or simdi().date()) - dt.timedelta(days=1)).isoformat()
-    dunku = onceki_format or next((k["format"] for k in gecmis(kod) if k.get("tarih") == dun and k.get("tur") == "reels"), None)
-    agirlik = {f: w * carpan.get(f, 1.0) * (0.25 if f == dunku else 1.0) for f, w in taban.items()}
+    son = son_formatlar(kod, gun or simdi().date())
+    dunku = onceki_format or (son[-1] if son else None)
+    agirlik = {f: w * carpan.get(f, 1.0) for f, w in taban.items()}
     if rnd.random() < 0.15:  # keşif: arada az denenen formatı da dene
         agirlik = {f: 1.0 for f in taban}
+    # 2026-12-18: Davetiyeler'de 9 günün 7'si model_vitrin oldu (dün ×0,25 yetmiyordu). Dünkü format ve son 4 günde
+    # iki kez çıkan format sona itilir; yalnız diğer formatlar kurulamazsa kullanılır.
+    agirlik = {f: w * (0.02 if f == dunku else 0.08 if son.count(f) >= 2 else 1.0) for f, w in agirlik.items()}
     sira = []
     havuz = dict(agirlik)
     while havuz:
