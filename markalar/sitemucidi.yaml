@@ -20,6 +20,7 @@ deger_onerisi:
 anahtar_kelimeler: [web sitesi kurma, ücretsiz web sitesi, hazır web sitesi, esnaf web sitesi, web sitesi yaptırmak, Google'da çıkmak]
 etiketler: ["#websitesi", "#websitesikurma", "#esnaf", "#küçükişletme", "#dijitalpazarlama", "#sakarya", "#hazırsite", "#yapayzeka", "#googledaçıkmak", "#girişimcilik"]
 cta: Profildeki linkten ücretsiz dene
+zemin_bulanik: true   # 2026-12-18: kapak/liste zemini site ekran görüntüsü → bulanık, tek yazı başlık
 kaydet_cta: "Kaydedin, esnaf bir dostunuza gönderin"
 yasak_ifadeler: [garanti, "%100", 1 numara, birinci sıra, en ucuz, bedava site]
 # 2026-12-09: her videoda tekrar eden açılışlar (anlatımın ilk satırında reddedilir)

@@ -27,7 +27,7 @@ def _font_b64() -> str:
 def _marka_js(marka: dict) -> dict:
     alan = ("ad", "site_kisa", "cta", "renk")
     m = {k: marka[k] for k in alan}
-    for k in ("tema", "slogan", "kaydet_cta"):  # 2026-12-10: marka teması + sonda kaydet/gönder çağrısı
+    for k in ("tema", "slogan", "kaydet_cta", "zemin_bulanik"):  # 2026-12-10: marka teması + sonda kaydet/gönder çağrısı
         if marka.get(k):
             m[k] = marka[k]
     m["logo_yol"] = Path(marka["logo_yol"]).as_uri()
@@ -228,6 +228,7 @@ def _yazi_sahnelerine_gorsel(tarayici, sahneler: list[dict], klasor: Path, ad: s
     if kaynak:
         for s in eksik:
             s["gorsel"] = kaynak
+            s["zemin_bulanik"] = True   # 2026-12-18: yazılı ekran görüntüsü zemini bulanık (iki kat yazı olmasın)
 
 
 def film_yap(tarayici, sahneler: list[dict], marka: dict, klasor: Path, ad: str, tohum: str,

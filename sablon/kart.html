@@ -13,6 +13,9 @@ html, body { width: 405px; height: 720px; overflow: hidden; background: var(--ko
 .guvenli { position: absolute; left: 26px; right: 26px; top: 86px; bottom: 158px; display: flex; flex-direction: column; }
 .zemin { position: absolute; inset: -4%; background-size: cover; background-position: center; animation: kb var(--sure) linear both; }
 .zemin.bulanik { filter: blur(14px) brightness(.55); inset: -8%; }
+/* 2026-12-18: Site Mucidi/MarkaKarnem kapağında arkadaki site/rapor yazısı bizim başlığımızla üst üste biniyordu (iki kat yazı,
+   erişim 2-12). Yazılı ekran görüntüsü zemini bulanıklaşır; tek okunan yazı başlık olur. */
+.tamekran.bulanik img { filter: blur(12px) brightness(.62) saturate(1.1); transform-origin: top center; scale: 1.08; }
 .karartma { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.25) 55%, rgba(0,0,0,.85) 100%); }
 .renkli { position: absolute; inset: 0; background: radial-gradient(120% 80% at 80% 0%, var(--ana) 0%, transparent 60%), var(--koyu); }
 .acikzemin { position: absolute; inset: 0; background: var(--acik); }
@@ -149,13 +152,14 @@ const yap = (html) => { const d = document.createElement("div"); d.innerHTML = h
 const kok = document.getElementById("kok");
 const sahne = yap('<div class="sahne"></div>'); kok.appendChild(sahne);
 if (S.ilk) sahne.classList.add("ilk");
+const BUL = () => !!(S.zemin_bulanik || M.zemin_bulanik);
 const zemin = (url, bulanik) => url ? sahne.appendChild(yap(`<div class="zemin ${bulanik ? "bulanik" : ""}" style="background-image:url('${url}')"></div>`)) : sahne.appendChild(yap('<div class="renkli"></div>'));
 const g = () => sahne.appendChild(yap('<div class="guvenli"></div>'));
 
 const T = {
   kapak() {
     if (S.telefon) {  // 2026-12-10: Instagram "kenarlıklı" videoyu önermez → site görüntüsü kenardan kenara, yavaş kayar
-      sahne.appendChild(yap(`<div class="tamekran"><img src="${S.gorsel}"></div>`));
+      sahne.appendChild(yap(`<div class="tamekran ${BUL() ? "bulanik" : ""}"><img src="${S.gorsel}"></div>`));
       sahne.appendChild(yap('<div class="isik-gecis"></div>')); sahne.appendChild(yap('<div class="karartma alt-koyu"></div>'));
       const k = g(); k.style.justifyContent = "flex-end"; k.style.gap = "12px"; k.style.right = "60px";
       if (S.etiket) k.appendChild(gecik(yap(`<div class="etiket vurgu sol">${esc(S.etiket)}</div>`), .1));
@@ -163,14 +167,14 @@ const T = {
       if (S.alt) k.appendChild(gecik(yap(`<p class="alt gir">${esc(S.alt)}</p>`), .6));
       return;
     }
-    const z = zemin(S.gorsel); if (S.gorsel) { z.classList.add("cek"); sahne.appendChild(yap('<div class="isik-gecis"></div>')); sahne.appendChild(yap('<div class="karartma kapak-koyu"></div>')); }
+    const z = zemin(S.gorsel, BUL()); if (S.gorsel) { if (!BUL()) z.classList.add("cek"); sahne.appendChild(yap('<div class="isik-gecis"></div>')); sahne.appendChild(yap('<div class="karartma kapak-koyu"></div>')); }
     const k = g(); k.style.justifyContent = "flex-end"; k.style.gap = "14px";
     if (S.etiket) k.appendChild(gecik(yap(`<div class="etiket sol">${esc(S.etiket)}</div>`), .15));
     k.appendChild(gecik(yap(`<h1 class="gir">${esc(S.baslik)}</h1>`), .3));
     if (S.alt) k.appendChild(gecik(yap(`<p class="alt gir">${esc(S.alt)}</p>`), .75));
   },
   liste() {
-    if (S.gorsel) { zemin(S.gorsel).classList.add("yari"); sahne.appendChild(yap('<div class="karartma tam-koyu"></div>')); } else zemin(null);
+    if (S.gorsel) { const zl = zemin(S.gorsel, BUL()); if (!BUL()) zl.classList.add("yari"); sahne.appendChild(yap('<div class="karartma tam-koyu"></div>')); } else zemin(null);
     const k = g(); k.style.justifyContent = "center"; k.style.gap = "12px";
     if (S.etiket) k.appendChild(gecik(yap(`<div class="etiket vurgu sol">${esc(S.etiket)}</div>`), .1));
     k.appendChild(gecik(yap(`<h2 class="gir" style="margin-bottom:6px">${esc(S.baslik)}</h2>`), .2));
