@@ -124,5 +124,14 @@
    "deger 10"
   ],
   "not": "Kanca 7 kelimelik net ve merak uyandıran bir soruyla açılıyor; izlenme derslerindeki soru kuralına tam uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırına sadık. Olgulara (Ustabaşı teması, ürün kataloğu, 7 gün deneme) ha"
+ },
+ {
+  "zaman": "2026-12-19T01:27+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca 6 kelimelik net bir soruyla açılıyor; izlenme derslerindeki soru ve yz_arama kurallarına tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında ve güvenli alana uygun. Olgularda belirtilen yapay zekâ asistanları,"
  }
 ]

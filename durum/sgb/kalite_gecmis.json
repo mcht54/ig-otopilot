@@ -124,5 +124,14 @@
    "deger 10"
   ],
   "not": "Haftalık öğrenme kuralına uygun olarak soru açılışı korundu ve somut sayı kullanılmadı. Geçmiş kalite notlarındaki art arda iki nokta (:) kullanımı temizlendi, 'Sapanca bungalov işletmesi' anlatım pürüzü 'Sapanca'daki iş"
+ },
+ {
+  "zaman": "2026-12-19T02:02+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca 7 kelimelik soru formatında kurgulanmış ve somut sayı içermeyerek haftalık performans kuralına tam uyum sağlamıştır. Açıklamadaki 'Sapanca bungalov işletmesi' ifadesi akıcılık için 'Sapanca'daki işletmeniz' olarak "
  }
 ]

@@ -133,5 +133,14 @@
    "cta 9.6"
   ],
   "not": "Taslak sektör kurallarına ve rakamsız iddia kancası stratejisine uygun. Ancak açıklama küçük harfle başlıyordu ve Kural 13 gereğince son sahnedeki somut kaydetme çağrısı açıklama metninin sonuna eklenmemişti. Açıklama me"
+ },
+ {
+  "zaman": "2026-12-19T01:54+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Taslak öğrenme kurallarına ve son güncellemelerdeki direktiflere eksiksiz uyuyor. Kancada soru kalıbı ve sayı kullanılmamış, 6 kelimelik net ve merak uyandıran bir iddia ile başlanmıştır. s3.alt çağrısı ile açıklamanın s"
  }
 ]

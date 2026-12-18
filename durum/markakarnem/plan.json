@@ -1,125 +1,4 @@
 {
- "2026-12-18": {
-  "id": "2026-12-18-markakarnem",
-  "gun": "2026-12-18",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Google Yorumları Nasıl Artırılır? Kurallara Uygun Yöntemler",
-  "anahtar": "soru:google-yorumlari-nasil-artirilir",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:google-yorumlari-nasil-artirilir",
-   "konu": "Google Yorumları Nasıl Artırılır? Kurallara Uygun Yöntemler",
-   "anahtar_kelime": "google yorumları nasıl artırılır",
-   "olgular": [
-    "Sayfa: Google Yorumları Nasıl Artırılır? Kurallara Uygun Yöntemler",
-    "Özet: Google yorumlarını artırmanın doğru yolu memnun müşteriye bağlantı ya da QR kod ile hatırlatmaktır. Ödül karşılığı yorum neden yasak, nasıl yanıt verilir?",
-    "Kısa cevap: Google yorumlarını artırmanın kurallara uygun yolu, hizmet sonrası memnun müşteriye Google yorum bağlantınızı ya da QR kodunuzu iletip yorum yazmasını hatırlatmaktır. Google, indirim, hediye ya da ücretsiz hizmet karşılığında yorum istemeyi, yorum değiştirtmeyi ya da kaldırtmayı sahte ve yanıltıcı i",
-    "Kısa cevap: Google yorumlarını artırmanın kurallara uygun yolu, hizmet sonrası memnun müşteriye Google yorum bağlantınızı ya da QR kodunuzu iletip yorum yazmasını hatırlatmaktır. Yorumlar gerçek bir deneyimi yansıtmalıdır. Google, indirim, hediye ya da ücretsiz hizmet karşılığında yorum istemeyi, yorum değiştir",
-    "Yorumlar neden önemli?: Yorumların iki ayrı işlevi vardır. Sıralamaya katkı: Google'ın yerel sıralama açıklamasına göre bilinirlik (prominence), yerel sıralamayı belirleyen üç etkenden biridir. Yorum sayısı ve puan bu bilinirliğin parçasıdır. Karar verme etkisi: Müşteri bir işletmeyi seçmeden önce yorumları okur. Yani yoru",
-    "Google'ın önerdiği yöntem: Google, müşterilerden yorum istemek için bir Google bağlantısı paylaşmayı ya da QR kod okutmayı önerir. Bağlantıyı İşletme Profili yönetim ekranındaki \"Yorum isteyin\" ya da \"Profili paylaş\" bölümünden alabilirsiniz. Bağlantıyı bir kez alıp kısa mesaj şablonlarınıza, çıktılarınıza ve dijital imzanıza",
-    "Doğru anı seçin: Yorum isteği, müşterinin deneyimi taze olduğu ve memnuniyetini dile getirdiği anda en doğal karşılığı bulur. Örneğin: Bir kuaför, işlem bittikten ve müşteri aynaya bakıp memnun kaldığını söyledikten sonra nazikçe hatırlatma yapabilir. Bir tesisatçı, arıza giderildikten sonra müşteriye teşekkür mesaj",
-    "Hatırlatmayı doğal kılın: Hizmet tamamlandığında kısa bir teşekkür mesajıyla birlikte bağlantıyı gönderin. Kasada, masada ya da teslim fişinde QR kod bulundurun. E-posta imzanıza ve faturanıza bağlantıyı ekleyin.",
-    "Örnek mesaj: Mesajın kısa, samimi ve baskısız olması yeterlidir: > \"Bizi tercih ettiğiniz için teşekkür ederiz. Deneyiminizi paylaşmak isterseniz görüşleriniz hem bizim hem de diğer müşterilerimiz için çok değerli: [bağlantı]\" Bu mesajda ne indirim vaadi ne de olumlu yorum talebi var. Müşteriden yalnızca kendi d"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Pratik rehber",
-     "baslik": "Müşteriden yorum istemenin kurallara uygun yolu",
-     "alt": "Hediye teklif etmeden gerçek yorumları artırın."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Temel kural",
-     "baslik": "Haritada güven veren yorum artırma yöntemi",
-     "maddeler": [
-      "Ödül veya indirim karşılığı yorum istemeyin",
-      "İşlem bittiğinde memnun anı yakalayın",
-      "Kasaya ve masalara profil QR kodunu ekleyin",
-      "Hizmet sonrası samimi bir teşekkür iletin"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/google-yorumlari-nasil-artirilir",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Ücretsiz kontrol sitede"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "İşletmenizin harita eksiklerini görün",
-     "alt": "Kaydedin, 52 kontrollü ücretsiz karnenizi çıkarın."
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "İşletme notu",
-    "baslik": "Yorum toplarken ceza almayın",
-    "alt": "Doğru yöntemi izlemek için profildeki videoya bakın."
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Yorumlar neden önemli?",
-    "Doğru anı seçin",
-    "Hatırlatmayı doğal kılın",
-    "Örnek mesaj"
-   ],
-   "tohum": "markakarnem:2026-12-18",
-   "denenen_formatlar": [
-    "ornek_rapor",
-    "soru_cevap",
-    "sektor_ipucu",
-    "arac_demo",
-    "yerel_karne"
-   ],
-   "editor": {
-    "puan": 9.8,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.8,
-     "kitle": 9.8,
-     "tek_mesaj": 10.0,
-     "deger": 9.7,
-     "cta": 9.8,
-     "hata": 10.0,
-     "ozgunluk": 9.7
-    },
-    "notlar": "Hesap öğrenmelerine uygun olarak soru kalıbı yerine iddia kancası kullanıldı, somut sayı içermeyen doğrudan durum odaklı bir başlık seçildi. Esnaf diline uygun net adımlar ve somut kaydetme çağrısı yerleştirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Google yorumları nasıl artırılır diyenler için doğru yöntem.\n\nİndirim ya da hediye teklif ederek yorum istemek Google kurallarına aykırıdır.\nYorum sayısını artırmanın en sağlıklı yolu, hizmet bittiğinde memnun müşteriye profil bağlantınızı veya QR kodunuzu iletmektir.\nDoğru anda paylaşılan samimi bir teşekkür mesajı doğal yorumları beraberinde getirir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, işletmenizde hemen uygulayın.\n\n#googleişletmeprofili #googleharitalar #küçükişletme #yerelseo #markaskoru",
-  "anlatim": [
-   "Dükkanınızda yorum toplarken yapılan o büyük hatayı sonuna kadar izleyip yakalayın.",
-   "Yorum karşılığı asla hediye veya indirim teklif etmeyin; aradığınız o hata tam olarak bu.",
-   "Doğru yöntem kasaya profil QR kodunu ekleyip memnuniyet anında nazikçe teşekkür etmektir.",
-   "Yoruma dükkanınızı yazın, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-18-markakarnem.jpg?v=31f2b7e8",
-  "olusturma": "2026-12-11T04:08:51+03:00",
-  "cesit_v1": true,
-  "ses": "764d9b7bbf",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-19": {
   "id": "2026-12-19-markakarnem",
   "gun": "2026-12-19",
@@ -966,5 +845,123 @@
   "cesit_v1": true,
   "ses": "e28c44f2c8",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-26": {
+  "id": "2026-12-26-markakarnem",
+  "gun": "2026-12-26",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Yapay Zekâ ile SEO: İşletmeniz ChatGPT, Gemini ve Google'da Nasıl Önerilir?",
+  "anahtar": "soru:yapay-zeka-ile-seo",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:yapay-zeka-ile-seo",
+   "konu": "Yapay Zekâ ile SEO: İşletmeniz ChatGPT, Gemini ve Google'da Nasıl Önerilir?",
+   "anahtar_kelime": "yapay zekâ ile seo",
+   "olgular": [
+    "Sayfa: Yapay Zekâ ile SEO: İşletmeniz ChatGPT, Gemini ve Google'da Nasıl Önerilir?",
+    "Özet: Yapay zeka SEO (GEO) nasıl yapılır? ChatGPT, Gemini ve Google Yapay Zeka Bakışı'nda işletmenizin önerilmesi için resmi kaynaklara dayanan 8 adım ve ölçüm yolu.",
+    "Kısa cevap: Yapay zekâ ile SEO (GEO), işletmenizin ChatGPT, Gemini, Perplexity ve Google'ın Yapay Zeka Bakışı gibi yanıtlarda kaynak olarak gösterilmesi için yapılan çalışmadır. Google, bunun için ayrı bir şart olmadığını, sayfanın dizinde ve arama sonucunda gösterilmeye uygun olmasının yeterli olduğunu söyler.",
+    "Neden şimdi önemli?: Müşteriler bir işletmeyi artık yalnızca Google'a yazarak değil, \"Adapazarı'nda iyi bir diş kliniği önerir misin?\" gibi sorularla yapay zekâ asistanlarına sorarak da arıyor. Asistan birkaç işletme adı sayar; listede yoksanız o müşteriyi görmeden kaybedersiniz. İyi haber şu: yapay zekâ SEO'su ayrı bir",
+    "Asistanlar bilgiyi nereden alıyor?: Yani önce klasik arama motorlarında görünür olmanız gerekir. Google'da ve Bing'de dizinde olmayan bir site, bu asistanların web aramasında da zor bulunur.",
+    "8 adımda yapay zekâ SEO'su: 1. Tarayıcılara kapıyı açın. robots.txt dosyanızın Googlebot, Bingbot, OAI-SearchBot ve PerplexityBot'u engellemediğinden emin olun. Engellenen bir site ilgili asistanın yanıtında kaynak olarak gösterilemez. 2. Google ve Bing'de dizine eklenin. Google Search Console'a ve Bing Webmaster Araçları'na s",
+    "llms.txt dosyası gerekli mi?: llms.txt, dil modellerine sitenizin özetini sunan bir dosya önerisidir. Kullanması zararsızdır ama henüz yaygın kabul görmüş bir standart değildir ve Google'ın Yapay Zeka Bakışı için gerekli değildir. Önceliğiniz yukarıdaki temel adımlar olmalıdır.",
+    "Önerilip önerilmediğinizi nasıl ölçersiniz?: Asistanların yanıtları her soruşta değişebilir; bu yüzden tek bir deneme ölçüm sayılmaz. Düzenli bir yöntem kullanın: Müşterinizin soracağı 3 soruyu yazın (ör. \"Sakarya'da iyi bir pastane önerir misin?\"). Bu soruları ayda bir aynı asistanlara sorun ve yanıtta adınızın geçip geçmediğini, yerinize kim",
+    "Gerçekçi beklenti: Hiçbir çalışma bir asistanın sizi önereceğini garanti etmez; yanıtları asistanı geliştiren şirket belirler. Ama taranabilir bir site, eksiksiz bir işletme profili, tutarlı bilgi ve gerçek yorumlar hem klasik aramada hem de yapay zekâ yanıtlarında şansınızı artıran ve kalıcı olan yatırımlardır."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Yapay Zekâ SEO",
+     "baslik": "Müşteriler işletmenizi artık yapay zekâya soruyor",
+     "alt": "ChatGPT ve Gemini yanıtlarında çıkmak klasik arama kurallarına bağlıdır"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Temel Adımlar",
+     "baslik": "Yapay zekâda önerilmenin temeli",
+     "maddeler": [
+      "Asistanlar yanıtları klasik arama dizininden alır",
+      "Arama botlarını robots.txt ile engellemeyin",
+      "Sitenizi arama motoru dizinlerine mutlaka ekleyin",
+      "Ayrı kodlar yerine temel arama görünürlüğünü çözün"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/yapay-zeka-ile-seo",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Rehberin tamamı sitede ve ücretsiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Dijital görünürlüğünüzü ölçün",
+     "alt": "Bu rehberi kaydedin ve işletme ortağınıza gönderin"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Yapay Zekâ SEO",
+    "baslik": "Müşteriler işletmenizi artık yapay zekâya soruyor",
+    "alt": "Yapay zekâda çıkmanın kuralları profildeki videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Neden şimdi önemli?",
+    "Asistanlar bilgiyi nereden alıyor?",
+    "8 adımda yapay zekâ SEO'su",
+    "llms.txt dosyası gerekli mi?"
+   ],
+   "tohum": "markakarnem:2026-12-26",
+   "denenen_formatlar": [
+    "yerel_karne",
+    "soru_cevap",
+    "ornek_rapor",
+    "arac_demo",
+    "sektor_ipucu"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Taslak öğrenme kurallarına ve son güncellemelerdeki direktiflere eksiksiz uyuyor. Kancada soru kalıbı ve sayı kullanılmamış, 6 kelimelik net ve merak uyandıran bir iddia ile başlanmıştır. s3.alt çağrısı ile açıklamanın son satırı birebir eşleşmekte olup Kural 13 tam olarak karşılanmıştır. Slot sınır"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yapay zekâ ile SEO için sitenizi arama motorlarına açın.\n\nChatGPT ve Gemini gibi asistanlar öneri sunarken klasik arama dizinlerini tarar.\nAyrı formüller aramak yerine sitenizin dizinde ve taranabilir olduğundan emin olun.\nEksiksiz bir profil ve tutarlı bilgilerle yapay zekâ yanıtlarında yerinizi alın.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nBu rehberi kaydedin ve işletme ortağınıza gönderin.\n\n#seo #dijitalpazarlama #yerelseo #esnaf #markaskoru",
+  "anlatim": [
+   "Yapay zekânın dükkanınızı neden önermediğini hemen yakalayın.",
+   "ChatGPT veya Gemini bilgiyi sıfırdan üretmez, klasik arama dizininden çeker; botları engellemeyip dizine eklenmeniz yeterlidir.",
+   "Sekiz adımlı rehberin tüm ayrıntılarını sitede ücretsiz inceleyebilirsiniz.",
+   "Bu rehberi ortağınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-26-markakarnem.jpg?v=5571150b",
+  "olusturma": "2026-12-19T01:55:52+03:00"
  }
 }

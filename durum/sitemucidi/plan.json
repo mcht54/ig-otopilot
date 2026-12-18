@@ -1,223 +1,4 @@
 {
- "2026-12-18": {
-  "id": "2026-12-18-sitemucidi",
-  "gun": "2026-12-18",
-  "kod": "sitemucidi",
-  "format": "sektor_demo",
-  "konu": "Diş kliniği için Derman teması ile 3 dakikada site",
-  "anahtar": "tema:derman",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "tema:derman",
-   "konu": "Diş kliniği için Derman teması ile 3 dakikada site",
-   "anahtar_kelime": "diş kliniği web sitesi",
-   "olgular": [
-    "Tema: Derman — Diş ve sağlık klinikleri için tam ekran slaytlı tasarım",
-    "Uygun sektörler: Diş kliniği, Poliklinik, Muayenehane, Sağlık ve klinik",
-    "Tema açıklaması: Profesyonel tasarım. Tam ekran fotoğraf slaytı, yuvarlak bölüm panelleri, koyu süreç alanı ve kayan sayfa geçişi.",
-    "Öne çıkanlar: Tam ekran fotoğraf slaytı, yuvarlak bölüm panelleri, koyu süreç alanı ve kayan sayfa geçişi.; Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar; Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu; Tedavi kartları",
-    "Videoda örnek işletme adı: Gülüş Diş Kliniği (gerçek işletme değil)",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-derman.png",
-     "etiket": "Derman Teması",
-     "baslik": "Diş kliniğinize kaç dakikada site kurulur?",
-     "alt": "Sadece işletme adını yazın, 3 dakikada hazır."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/olustur?tema=derman",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "bekle": 0.8,
-     "ust_yazi": "1. Derman temasını seçin",
-     "sure": 6.09,
-     "eylemler": [
-      {
-       "t": 1.1,
-       "tikla": "Bilgiler"
-      },
-      {
-       "t": 1.2,
-       "ust_yazi": "2. Gülüş Diş Kliniği yazın"
-      },
-      {
-       "t": 1.6,
-       "odak": "İşletme adı"
-      },
-      {
-       "t": 1.62,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.7000000000000002,
-       "tus": "G"
-      },
-      {
-       "t": 1.7700000000000002,
-       "tus": "ü"
-      },
-      {
-       "t": 1.8400000000000003,
-       "tus": "l"
-      },
-      {
-       "t": 1.9100000000000001,
-       "tus": "ü"
-      },
-      {
-       "t": 1.9800000000000002,
-       "tus": "ş"
-      },
-      {
-       "t": 2.0500000000000003,
-       "tus": " "
-      },
-      {
-       "t": 2.12,
-       "tus": "D"
-      },
-      {
-       "t": 2.1900000000000004,
-       "tus": "i"
-      },
-      {
-       "t": 2.2600000000000002,
-       "tus": "ş"
-      },
-      {
-       "t": 2.33,
-       "tus": " "
-      },
-      {
-       "t": 2.4000000000000004,
-       "tus": "K"
-      },
-      {
-       "t": 2.47,
-       "tus": "l"
-      },
-      {
-       "t": 2.54,
-       "tus": "i"
-      },
-      {
-       "t": 2.6100000000000003,
-       "tus": "n"
-      },
-      {
-       "t": 2.68,
-       "tus": "i"
-      },
-      {
-       "t": 2.75,
-       "tus": "ğ"
-      },
-      {
-       "t": 2.8200000000000003,
-       "tus": "i"
-      },
-      {
-       "t": 3.3900000000000006,
-       "tikla": "Önizleme"
-      },
-      {
-       "t": 3.4900000000000007,
-       "ust_yazi": "3. Siteniz 3 dakikada hazır"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "html_yol": "{{KLASOR}}/onizleme-derman.html",
-     "kaydir": true,
-     "sure": 7.5,
-     "kaydir_px": 3200,
-     "ust_yazi": "Derman teması canlı önizleme"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-derman.png",
-     "etiket": "Hazır Özellikler",
-     "baslik": "Kliniğiniz için neler hazır geliyor?",
-     "maddeler": [
-      "Tam ekran fotoğraf slaytı ve yuvarlak paneller",
-      "Kayan sayfa geçişi ve sayaçlar",
-      "Tedavi kartları ve ilerleme çubuğu"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Ücretsiz oluşturun ve 7 gün deneyin",
-     "alt": "Diş hekimi tanıdığınıza gönderin, hemen kaydedin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-derman.png",
-    "etiket": "Klinik Sahiplerine",
-    "baslik": "Diş kliniğiniz için site kurmak bu kadar kolay mı?",
-    "alt": "Derman temasını 3 dakikada test ettik, profil linkinde."
-   },
-   "format": "sektor_demo",
-   "tam_maddeler": [
-    "Tam ekran fotoğraf slaytı, yuvarlak bölüm panelleri, koyu süreç alanı ve kayan sayfa geçişi.",
-    "Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar",
-    "Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu"
-   ],
-   "tohum": "sitemucidi:2026-12-18",
-   "denenen_formatlar": [
-    "sektor_demo",
-    "yz_arama",
-    "tema_paket",
-    "ozellik"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca son izlenme derslerindeki soru kalıbına ve 7 kelime sınırına tam uygun. Kapak başlığı (h.baslik) kural 14 gereği en çok 6 kelime sınırına uyacak şekilde revize edildi. Olgulara sadık kalındı, kaydet/gönder çağrısı net."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Diş kliniği web sitesi kurmak için haftalarca beklemeyin.\n\nDerman temasıyla kliniğinizin adı yazıldığı an tasarım hazır.\nTam ekran slayt, tedavi kartları ve animasyonlu geçişler tek tıkla gelir.\nOluşturması tamamen ücretsiz, 7 gün boyunca rahatça deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKaydedin, diş hekimi tanıdığınıza gönderin. 🦷✨\n\n#websitesi #küçükişletme #hazırsite #sakarya #girişimcilik",
-  "anlatim": [
-   "Hastalar randevu almadan önce kliniği inceliyor.",
-   "Derman temasını seçip klinik adınızı yazmanız yetiyor.",
-   "Tam ekran slayt ve tedavi kartları anında yükleniyor.",
-   "Kayan sayfa geçişleriyle tüm süreçler hazır geliyor.",
-   "Kliniğiniz için kaydedin, profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-18-sitemucidi.jpg?v=c8c91c15",
-  "olusturma": "2026-12-11T04:13:59+03:00",
-  "cesit_v1": true,
-  "ses": "71442269fd",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-19": {
   "id": "2026-12-19-sitemucidi",
   "gun": "2026-12-19",
@@ -555,18 +336,20 @@
   "id": "2026-12-22-sitemucidi",
   "gun": "2026-12-22",
   "kod": "sitemucidi",
-  "format": "tema_paket",
-  "konu": "Danismanlik teması üç pakette",
-  "anahtar": "paket:danismanlik",
+  "format": "yz_arama",
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "anahtar": "yz:0",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "paket:danismanlik",
-   "konu": "Danismanlik teması üç pakette",
-   "anahtar_kelime": "hazır web sitesi",
+   "anahtar": "yz:0",
+   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+   "anahtar_kelime": "yapay zekâda görünmek",
    "olgular": [
-    "Danismanlik temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
-    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
+    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
+    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
+    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
+    "Örnek soru: Sakarya'da güvenilir bir oto servis önerir misin?"
    ],
    "sahneler": [
     {
@@ -574,47 +357,59 @@
      "tip": "kapak",
      "telefon": true,
      "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-danismanlik-vizyon.png",
-     "etiket": "Danışmanlık Teması",
-     "baslik": "Danışmanlık işinize 3 paketten hangisi uyar?",
-     "alt": "Yalın, Vizyon ve Premium paketleri karşılaştırdık."
+     "gorsel": "file://{{KLASOR}}/kapak-nova.png",
+     "etiket": "Yapay zekâ araması",
+     "baslik": "Yapay zekâ sizi müşteriye öneriyor mu?",
+     "alt": "“Sakarya'da güvenilir bir oto servis önerir misin?”"
     },
     {
      "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-danismanlik-yalin.png",
-     "baslik": "Yalın paket: Sade başlangıç için"
+     "tip": "liste",
+     "sure": 5.2,
+     "gorsel": "file://{{KLASOR}}/kapak-nova.png",
+     "etiket": "Öneri kaynakları",
+     "baslik": "Asistanlar bu bilgileri nereden toplar?",
+     "maddeler": [
+      "Açık ve net hizmet web sitesi",
+      "Google İşletme profili ve yorumlar",
+      "Düzenli adres, telefon ve SSS sayfası"
+     ]
     },
     {
-     "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-danismanlik-vizyon.png",
-     "baslik": "Vizyon ve Premium: Ek bölümler ve hareket"
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/nova/onizleme",
+     "kaydir": true,
+     "sure": 6.5,
+     "kaydir_px": 3000,
+     "ust_yazi": "Gelişmiş SEO ile SSS işaretlemesi hazır"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Kıyaslamak için kaydedin, ortağınıza gönderin",
-     "alt": "Ücretsiz oluşturun, 7 gün boyunca deneyin."
+     "baslik": "Siteniz yoksa yapay zekâda yoksunuz",
+     "alt": "3 dakikada ücretsiz kurup 7 gün deneyin; bu rehberi kaydedin."
     }
    ],
    "hikaye": {
     "telefon": true,
-    "gorsel": "file://{{KLASOR}}/paket-danismanlik-yalin.png",
-    "etiket": "Paket Karşılaştırma",
-    "baslik": "Danışmanlık için 3 farklı paket",
-    "alt": "Yalın, Vizyon ve Premium paket farkları videoda."
+    "gorsel": "file://{{KLASOR}}/kapak-nova.png",
+    "etiket": "Esnafa kritik soru",
+    "baslik": "Yapay zekâ dükkânınızı tanıyor mu?",
+    "alt": "Asistanların sizi önermesi için web siteniz hazır olsun."
    },
-   "format": "tema_paket",
+   "format": "yz_arama",
+   "tam_maddeler": [
+    "İşletmenin web sitesi",
+    "Google İşletme profili ve yorumlar",
+    "Net yazılmış hizmet, adres ve telefon"
+   ],
    "tohum": "sitemucidi:2026-12-22",
    "denenen_formatlar": [
-    "tema_paket",
+    "yz_arama",
     "sektor_demo",
     "ozellik",
-    "yz_arama"
+    "tema_paket"
    ],
    "editor": {
     "puan": 10.0,
@@ -628,27 +423,25 @@
      "hata": 10,
      "ozgunluk": 10
     },
-    "notlar": "Kanca 6 kelimelik net bir soruyla ve somut sayıyla ('3 paket') açılıyor, izlenme derslerine tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında ve güvenli alana uygun. 13. kural gereğince açıklamanın son satırındaki eylem çağrısı video son sahnesindeki 'ortağınıza gönderin' çağrısıyla birebir e"
+    "notlar": "Kanca 6 kelimelik net bir soruyla açılıyor; izlenme derslerindeki soru ve yz_arama kurallarına tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında ve güvenli alana uygun. Olgularda belirtilen yapay zekâ asistanları, SEO paketi, SSS ve Sakarya oto servis örneği kusursuz işlenmiş. Son sahnede ve "
    },
    "metin_kaynagi": "gemini"
   },
-  "aciklama": "Danışmanlık için hazır web sitesi hangi paketle kurulur? 📊\n\nDanışmanlık temasında Yalın, Vizyon ve Premium seçeneklerini inceledik.\nPaket yükseldikçe hareketli alanlar ve ek bölümler genişliyor.\nTüm ekranlar sistemdeki gerçek tema önizlemesidir.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKıyaslamak için kaydedin, danışman arkadaşınıza gönderin.\n\n#hazırwebsitesi #websitesi #küçükişletme #sakarya #girişimcilik",
+  "aciklama": "Yapay zekâda görünmek için işletmenizin neye ihtiyacı var?\n\nChatGPT ve Gemini gibi asistanlar öneri sunarken web sitelerindeki hizmet, adres ve SSS verilerini tarar.\nSiteniz yoksa veya bilgileriniz net değilse müşteriye tavsiye edilmezsiniz.\nSite Mucidi Gelişmiş SEO paketiyle işletme verilerinizi yapay zekânın okuyacağı biçimde hazırlayın.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nİşletmenizi dijitalde öne çıkarmak için bu bilgiyi kaydedin.\n\n#yapayzeka #esnaf #sakarya #websitesi #küçükişletme",
   "anlatim": [
-   "Danışmanlık işinde güveni doğrudan web sitesi verir.",
-   "Sade ve hızlı bir başlangıç için Yalın paket ideal.",
-   "Ek bölümler ve hareketli alanlar için Vizyon ile Premium hazır.",
-   "Favorinizi yoruma yazın, kıyaslamak için kaydedip profildeki linkten ücretsiz deneyin."
+   "Yapay zekânın aradığı o ayrıntıyı bulun.",
+   "ChatGPT ve Gemini dükkânınızı sitenizdeki adres ve yorumlardan tanır.",
+   "İşte aranan ayrıntı, Gelişmiş SEO paketindeki SSS işaretlemesidir.",
+   "Yapay zekâda önerilmek için kaydedin, profildeki linkten ücretsiz deneyin."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-22-sitemucidi.jpg?v=95fc1803",
-  "olusturma": "2026-12-15T04:09:47+03:00",
-  "cesit_v1": true,
-  "ses": "dcd7ccc8a9",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-22-sitemucidi.jpg?v=07154b54",
+  "olusturma": "2026-12-19T01:29:42+03:00",
+  "cesit_v1": true
  },
  "2026-12-23": {
   "id": "2026-12-23-sitemucidi",
@@ -974,5 +767,105 @@
   "cesit_v1": true,
   "ses": "eb674253b3",
   "ses_kaynagi": "gemini"
+ },
+ "2026-12-26": {
+  "id": "2026-12-26-sitemucidi",
+  "gun": "2026-12-26",
+  "kod": "sitemucidi",
+  "format": "yz_arama",
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "anahtar": "yz:3",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "yz:3",
+   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+   "anahtar_kelime": "yapay zekâda görünmek",
+   "olgular": [
+    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
+    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
+    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
+    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
+    "Örnek soru: Yakınımda iyi bir kuaför hangisi?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-kres-anaokulu-prestij.png",
+     "etiket": "Yapay Zekâ Araması",
+     "baslik": "Yapay zekâ müşteri önerirken neye bakıyor?",
+     "alt": "“Yakınımda kuaför var mı?” diye soran müşteriye ne yanıt veriliyor?"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.2,
+     "gorsel": "file://{{KLASOR}}/kapak-kres-anaokulu-prestij.png",
+     "etiket": "Yapay zekâ nereden okur?",
+     "baslik": "Cevabı bu kaynaklardan derler",
+     "maddeler": [
+      "İşletmenin web sitesi",
+      "Google İşletme profili ve yorumlar",
+      "Net yazılmış hizmet, adres, telefon ve SSS"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/kres-anaokulu-prestij/onizleme",
+     "kaydir": true,
+     "sure": 6.5,
+     "kaydir_px": 3000,
+     "ust_yazi": "Gelişmiş SEO paketi veriyi net işler"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sitesi olmayan işletme önerilmez",
+     "alt": "3 dakikada ücretsiz kurup 7 gün deneyin. Esnaf arkadaşınıza gönderin!"
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-kres-anaokulu-prestij.png",
+    "etiket": "Esnafın dikkatine",
+    "baslik": "Müşteriler artık ChatGPT ve Gemini'ye soruyor",
+    "alt": "Web siteniz yoksa yapay zekâ önerilerinde çıkmazsınız."
+   },
+   "format": "yz_arama",
+   "tam_maddeler": [
+    "İşletmenin web sitesi",
+    "Google İşletme profili ve yorumlar",
+    "Net yazılmış hizmet, adres ve telefon"
+   ],
+   "tohum": "sitemucidi:2026-12-26",
+   "denenen_formatlar": [
+    "yz_arama",
+    "tema_paket",
+    "sektor_demo",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": null,
+    "uygulandi": false
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yapay zekâda görünmek isteyen esnaf için rehber:\n\nİnsanlar artık işletme önerilerini ChatGPT ve Gemini gibi yapay zekâ asistanlarına soruyor.\nBu asistanlar cevabı web sitenizden, Google İşletme profilinizden ve SSS alanından derler.\nGelişmiş SEO paketi verilerinizi yapay zekânın kolayca okuyacağı yapıya getirir.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nKaydedin veya dükkân sahibi arkadaşınıza gönderin.\n\n#websitesi #hazırsite #yapayzeka #dijitalpazarlama #sakarya",
+  "anlatim": [
+   "Yapay zekâ müşteri önerirken neye bakıyor?",
+   "Cevabı bu kaynaklardan derler: İşletmenin web sitesi, Google İşletme profili ve yorumlar.",
+   "Şimdi gerçek ekranda bakalım: Gelişmiş SEO paketi veriyi net işler.",
+   "Sitesi olmayan işletme önerilmez. Profildeki linkten ücretsiz dene!"
+  ],
+  "anlatim_kaynagi": "kural",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-26-sitemucidi.jpg?v=e0abc938",
+  "olusturma": "2026-12-19T02:11:37+03:00"
  }
 }

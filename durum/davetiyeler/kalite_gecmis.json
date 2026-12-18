@@ -169,5 +169,32 @@
    "kanca 9"
   ],
   "not": "Taslak olgulara tam sadık. Haftanın öğrenme dersleri doğrultusunda kanca somut sayı ve süreç sorusu kalıbıyla ('4 adımda davetiye nasıl sipariş edilir?') güçlendirildi (6 kelime). Adımlar numaralandırılarak izleme akışı "
+ },
+ {
+  "zaman": "2026-12-19T01:35+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Haftanın ölçüm derslerine ve Kural 10'a uygun olarak kanca doğrudan süreç sorusuna ('Ortanca davetiye telefonda nasıl açılır?', 5 kelime) dönüştürüldü. 4. adım OLGULAR'daki 'katılım (LCV) ve kaydet' aşamasına tam sadık k"
+ },
+ {
+  "zaman": "2026-12-19T01:45+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Taslak genel olarak çok güçlü ve hesabın en yüksek izlenme getiren 'somut sayılı soru' kalıbına ('bu 4 şeffaf modeli gördünüz mü?') tam uyuyor. Kural 13 gereğince pasif kalan 'unutmayın' ifadeleri elenerek doğrudan somut"
+ },
+ {
+  "zaman": "2026-12-19T01:49+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kurguda 3 model (s1, s2, s3) yer almasına rağmen kanca ve açıklamada '4 model' vaat ediliyordu; Kural 4 gereğince ve haftanın en yüksek izlenme getiren formülüne ('bu 3 modeli gördünüz mü?') tam uyum için sayı 3 olarak d"
  }
 ]
