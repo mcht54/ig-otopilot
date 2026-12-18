@@ -962,6 +962,7 @@
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-26-markakarnem.jpg?v=5571150b",
-  "olusturma": "2026-12-19T01:55:52+03:00"
+  "olusturma": "2026-12-19T01:55:52+03:00",
+  "cesit_v1": true
  }
 }

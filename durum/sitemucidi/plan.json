@@ -441,7 +441,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-22-sitemucidi.jpg?v=07154b54",
   "olusturma": "2026-12-19T01:29:42+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "ses": "d98f6fd193",
+  "ses_kaynagi": "gemini"
  },
  "2026-12-23": {
   "id": "2026-12-23-sitemucidi",
