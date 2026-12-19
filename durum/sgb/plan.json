@@ -939,6 +939,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-26-sgb.jpg?v=584e1551",
   "olusturma": "2026-12-19T02:05:47+03:00",
-  "claude_v1": "2026-12-19T03:11+03:00"
+  "claude_v1": "2026-12-19T03:11+03:00",
+  "cesit_v1": true,
+  "ses": "715a79143c",
+  "ses_kaynagi": "gemini"
  }
 }
