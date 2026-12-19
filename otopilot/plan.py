@@ -339,6 +339,49 @@ def metin_parlat(kodlar: list[str] | None = None, en_cok: int = 4) -> int:
     return yapilan
 
 
+def claude_parlat(kodlar: list[str] | None = None, en_cok: int = 8) -> int:
+    """2026-12-19: Mac'te (OTOPILOT_CLAUDE) çalışır. İleri tarihli plan günlerinin ekran metni, açıklaması ve anlatımı Claude'la
+    yeniden yazılır; aynı kalite kapısından (metin_denetle + editör + çeşitlilik) geçer. Dokunulmayanlar: panelden elle
+    düzeltilmiş gün, sesi hazır ve metni iyi olan gün (gece ses kotası boşa yanmasın), bugün. Her gün bir kez (claude_v1)."""
+    if not llm.CLAUDE_CLI:
+        log("claude parlatma: OTOPILOT_CLAUDE yok (yalnız Mac'te çalışır)")
+        return 0
+    bugun, kodlar = simdi().date(), kodlar or marka_kodlari()
+    yapilan, basarisiz = 0, 0
+    for i in range(1, PLAN_GUN + 1):
+        gun = (bugun + dt.timedelta(days=i)).isoformat()
+        for kod in kodlar:
+            p = oku(kod)
+            oge = p.get(gun)
+            if not oge or oge.get("claude_v1") or oge.get("elle") or oge.get("anlatim_kaynagi") == "panel":
+                continue
+            s = oge.get("senaryo") or {}
+            kalip = s.get("metin_kaynagi") == "kural" or oge.get("anlatim_kaynagi") == "kural"
+            if ses_hazir_mi(oge) and not kalip:
+                continue
+            if yapilan >= en_cok or basarisiz >= 3:
+                return yapilan
+            m = beyin.guncel_marka(kod)
+            s2, ac2, k2 = beyin.parlat(s, m, kod, random.Random(s.get("tohum") or f"{kod}:{gun}"))
+            if k2 != "claude" or beyin.metin_denetle(s2, ac2, m, referans=s):
+                basarisiz += 1
+                log(f"claude parlatma: {kod} {gun} metin yazılamadı/denetimden geçmedi ({k2}); eskisi kalıyor")
+                continue
+            s2["metin_kaynagi"] = k2
+            an2, ak2 = ses.anlatim_yaz(s2, m, kod=kod, haric=oge.get("id"))
+            if ak2 == "kural":
+                basarisiz += 1
+                log(f"claude parlatma: {kod} {gun} anlatım yazılamadı; değişiklik uygulanmadı")
+                continue
+            oge.update(senaryo=s2, aciklama=ac2, anlatim=an2, anlatim_kaynagi=ak2, claude_v1=simdi().isoformat(timespec="minutes"))
+            oge.pop("ses", None)
+            p[gun] = oge
+            yaz(kod, p)
+            yapilan += 1
+            log(f"claude parlatma: {kod} {gun} yeniden yazıldı — {s2.get('editor', {}).get('ozet', '') if isinstance(s2.get('editor'), dict) else ''}")
+    return yapilan
+
+
 def ses_hazirla(kodlar: list[str] | None = None, en_cok: int = SES_EN_COK, saat_serbest: bool = False) -> int:
     """Sesi olmayan (ya da anlatımı panelden değişmiş) plan günlerine, en yakın günden başlayarak ses üretir."""
     import numpy as np
@@ -437,6 +480,7 @@ def bugunku(kod: str, klasor: Path) -> dict | None:
 
 def _duzenleme_uygula(oge: dict, satirlar: dict[str, str]) -> None:
     s = oge["senaryo"]
+    oge["elle"] = True   # panelden elle düzeltilen gün Claude parlatmasıyla ezilmez
     kapak = next((i for i, sh in enumerate(s["sahneler"]) if sh.get("tip") == "kapak"), 0)
     for k, v in satirlar.items():
         v = " ".join(str(v).split())

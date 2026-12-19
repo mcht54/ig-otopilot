@@ -133,5 +133,14 @@
    "deger 10"
   ],
   "not": "Kanca 7 kelimelik soru formatında kurgulanmış ve somut sayı içermeyerek haftalık performans kuralına tam uyum sağlamıştır. Açıklamadaki 'Sapanca bungalov işletmesi' ifadesi akıcılık için 'Sapanca'daki işletmeniz' olarak "
+ },
+ {
+  "zaman": "2026-12-19T03:11+03:00",
+  "puan": 9.0,
+  "zayif": [
+   "hata 8",
+   "ozgunluk 8"
+  ],
+  "not": "Kanca 7 kelimelik bir soru, somut sayı içermiyor ve haftanın kurallarına uyuyor. Komisyon açısı daha önce işlendi ama en çok izlenen tema olduğu için korundu. Bu kez itiraz cevabı (Ücretli mi?) ve panel istatistiği öne ç"
  }
 ]

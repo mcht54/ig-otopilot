@@ -732,7 +732,7 @@ def zamani_gelenler() -> list[str]:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("komut", choices=["otomatik", "uret", "olc", "rapor", "yenile", "kontrol", "nabiz", "plan", "etkilesim", "eksik"])
+    ap.add_argument("komut", choices=["otomatik", "uret", "olc", "rapor", "yenile", "kontrol", "nabiz", "plan", "etkilesim", "eksik", "claude-parlat"])
     ap.add_argument("--marka", action="append")
     ap.add_argument("--zorla", action="store_true")
     ap.add_argument("--format", help="deneme için formatı zorla")
@@ -752,6 +752,11 @@ def main(argv=None) -> int:
         return nabiz(a.tarih)
     if a.komut == "plan":
         return plan_komutu()
+    if a.komut == "claude-parlat":   # yalnız Mac (OTOPILOT_CLAUDE); plan.json'u değiştirir, gönderimi Mac betiği yapar
+        from . import plan
+        n = plan.claude_parlat(a.marka)
+        log(f"claude parlatma: {n} plan günü Claude'la yeniden yazıldı")
+        return 0
     if a.komut == "etkilesim":
         from . import etkilesim
         return etkilesim.calistir()

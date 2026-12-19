@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import subprocess
 import time
 
 import requests
@@ -236,9 +237,45 @@ def _groq(sistem: str, istem: str) -> str | None:
     return None
 
 
+# ---- Claude (2026-12-19): YALNIZ Mac'te, kullanıcının kendi Claude aboneliğiyle (`claude -p`). GitHub Actions'ta
+# OTOPILOT_CLAUDE tanımlı değildir → bu yol hiç çalışmaz, davranış eskisiyle aynı. API anahtarı kullanılmaz (ücret yok):
+# ortamda ANTHROPIC_API_KEY varsa CLI ücretli API'ye geçeceği için çağrı yapılmaz.
+CLAUDE_CLI = os.environ.get("OTOPILOT_CLAUDE", "")
+CLAUDE_TAVAN = int(os.environ.get("OTOPILOT_CLAUDE_TAVAN", "40"))
+_claude_sayac = {"istek": 0, "hata": 0}
+
+
+def _claude(sistem: str, istem: str) -> str | None:
+    if not CLAUDE_CLI or os.environ.get("ANTHROPIC_API_KEY") or "claude" in _kota_doldu:
+        return None
+    if _claude_sayac["istek"] >= CLAUDE_TAVAN or _claude_sayac["hata"] >= 3:
+        return None
+    _claude_sayac["istek"] += 1
+    try:
+        r = subprocess.run([CLAUDE_CLI, "-p", istem, "--system-prompt", sistem + "\nYalnız istenen JSON nesnesini döndür; açıklama, kod çiti yok.",
+                            "--tools", "", "--strict-mcp-config", "--no-session-persistence", "--output-format", "json",
+                            "--max-turns", "1"], capture_output=True, text=True, timeout=300)
+        j = json.loads(r.stdout or "{}")
+        if r.returncode != 0 or j.get("is_error"):
+            metin = (j.get("result") or r.stderr or "")[:200]
+            _claude_sayac["hata"] += 1
+            if re.search(r"limit|quota|kullan", metin, re.I):
+                kota_doldu("claude")
+            log(f"claude hata: {metin}")
+            return None
+        return j.get("result") or None
+    except Exception as e:  # noqa: BLE001
+        _claude_sayac["hata"] += 1
+        log(f"claude çağrılamadı: {type(e).__name__}: {str(e)[:160]}")
+        return None
+
+
 def json_sor(sistem: str, istem: str, saglayicilar: tuple[str, ...] = ("gemini", "groq")) -> dict | None:
-    """JSON nesnesi döndürür; hiçbir sağlayıcı çalışmazsa None. `saglayicilar` sırayı/alt kümeyi seçer."""
-    tablo = {"gemini": _gemini, "groq": _groq}
+    """JSON nesnesi döndürür; hiçbir sağlayıcı çalışmazsa None. `saglayicilar` sırayı/alt kümeyi seçer.
+    Mac'te OTOPILOT_CLAUDE tanımlıysa Claude her zaman önce denenir (ücretsiz katman yedekte kalır)."""
+    tablo = {"gemini": _gemini, "groq": _groq, "claude": _claude}
+    if CLAUDE_CLI:
+        saglayicilar = ("claude",) + tuple(a for a in saglayicilar if a != "claude")
     for ad, f in ((a, tablo[a]) for a in saglayicilar):
         yanit = f(sistem, istem)
         if not yanit:
@@ -280,4 +317,4 @@ def ara(istem: str) -> dict | None:
 
 
 def var_mi() -> bool:
-    return bool(gemini_anahtarlari() or os.environ.get("GROQ_API_KEY"))
+    return bool(CLAUDE_CLI or gemini_anahtarlari() or os.environ.get("GROQ_API_KEY"))
