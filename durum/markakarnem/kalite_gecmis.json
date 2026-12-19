@@ -151,5 +151,14 @@
    "kitle 9"
   ],
   "not": "Kanca rakam ve soru içermiyor. 6 kelimelik net bir iddia ve olgularla örtüşüyor. h.baslik soru kalıbındaydı; öğrenme kuralına göre (soru açılışı zayıf, iddia güçlü) iddia cümlesine çevrildi. Açıklamadaki 'Yanıtları kimse"
+ },
+ {
+  "zaman": "2026-12-20T01:56+03:00",
+  "puan": 9.8,
+  "zayif": [
+   "hata 9.3",
+   "kanca 9.8"
+  ],
+  "not": "s1.baslik içinde 4 madde listelenmesine rağmen 'üç temel alan' denilerek çelişki yaratılmıştı ve öğrenme kurallarındaki 'sayı içermeme' kuralı ihlal edilmişti. Ayrıca s3.baslik'taki 'görünümünü görün' kelime tekrarı düze"
  }
 ]

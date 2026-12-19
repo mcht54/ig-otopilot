@@ -1,125 +1,4 @@
 {
- "2026-12-19": {
-  "id": "2026-12-19-markakarnem",
-  "gun": "2026-12-19",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Yerel işletmeler internette nasıl görünüyor?",
-  "anahtar": "sektor:diger-yerel-isletmeler",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:diger-yerel-isletmeler",
-   "konu": "Yerel işletmeler internette nasıl görünüyor?",
-   "anahtar_kelime": "yerel işletmeler internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Yerel işletmeler internette nasıl görünüyor?",
-    "Özet: Yerel müşteriye hizmet veren işletmenizin Google Haritalar, web sitesi ve Instagram görünürlüğünü ücretsiz analiz edin; öncelikli eksiklerinizi görün.",
-    "Müşteri sizi nasıl buluyor?: Diğer Yerel İşletmeler için tipik dijital karar süreci. Çiçekçiden terziye, kırtasiyeden butik mağazalara kadar yerel müşteriye hizmet veren işletmelerin çoğu için ilk temas noktası harita aramalarıdır. Müşteri işletmenin açık olup olmadığını, nerede olduğunu ve nasıl ulaşılacağını bilmek ister. Web",
-    "Üç kanal, tek görünüm: Yerel işletmeler için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Doğru kategori, adres, telefon, çalışma saatleri, fotoğraflar ve yorumlar; yerel aramalarda işletmenin nasıl göründüğünü belirleyen temel bilgilerdir. Adres ve saatler için profili ziyaret edin",
-    "Instagram Sosyal vitrin: Instagram ürünleri, hizmetleri ve işletmenin güncel hâlini göstermek için kullanılabilir. Profilde adres ve iletişim bilgisi bulunması, takipçinin işletmeye ulaşmasını kolaylaştırır.",
-    "Web sitesi Dijital merkez: Web sitesi basit de olsa işletmeyi, hizmetleri ve iletişim yollarını anlatmalıdır. Mobil uyum, güvenli bağlantı (HTTPS) ve tıkla-ara bağlantısı temel kontrollerdir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontroller skoru düşürmez; raporda açıkça b",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Yerel işletmeler için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sektörünüze özel",
-     "baslik": "Yerel işletmeler internette nasıl görünüyor?",
-     "alt": "Cevabı 15 saniyede"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Kısaca",
-     "baslik": "Bilmeniz gerekenler",
-     "maddeler": [
-      "Müşteri sizi nasıl buluyor?",
-      "Üç kanal, tek görünüm",
-      "Google görünürlüğü",
-      "Instagram Sosyal vitrin"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/diger-yerel-isletmeler",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sizin durumunuz ne?",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Sektörünüze özel",
-    "baslik": "Yerel işletmeler internette nasıl görünüyor?",
-    "alt": "Detaylar profildeki videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-19",
-   "denenen_formatlar": [
-    "arac_demo",
-    "sektor_ipucu",
-    "soru_cevap",
-    "ornek_rapor",
-    "yerel_karne"
-   ],
-   "editor": {
-    "puan": 6.9,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 6,
-     "kitle": 7,
-     "tek_mesaj": 7,
-     "deger": 7,
-     "cta": 6,
-     "hata": 9,
-     "ozgunluk": 6
-    },
-    "notlar": "Taslakta defalarca tekrarlanan '... nasıl görünüyor?' soru kalıbı kullanılmıştı; hesap öğrenmelerine göre soru kancaları düşük izlenme getirdiği için başlık net bir iddia kancasına dönüştürüldü. Kancadaki soru ve sayı kaldırıldı, doğrudan yerel işletmenin dükkanına müşteri çekme sorununa odaklanıldı"
-   },
-   "metin_kaynagi": "groq"
-  },
-  "aciklama": "Yerel işletmeler internette nasıl görünüyor? 📍\nGoogle Haritalar, web sitesi ve Instagram üçlüsü birbiriyle tutarlı değilse müşteri sizi kaybeder.\n52 kontrolde eksiklerinizi görün, Marka Skoru'nuzu hesaplayın.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#yerelseo #küçükişletme #sakarya #esnaf #googleişletmeprofili",
-  "anlatim": [
-   "Dükkanınızın açık olması müşteri bulmaya yetmiyor.",
-   "Çiçekçiden terziye herkes için ilk durak artık Haritalar ve Instagram vitrini.",
-   "Harita, site ve sosyal medya tutarlılığını tek raporda ücretsiz inceliyoruz.",
-   "Yoruma 'harita' yazın, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-19-markakarnem.jpg?v=244c35c3",
-  "olusturma": "2026-12-12T04:07:27+03:00",
-  "cesit_v1": true,
-  "ses": "9cd8fb116f",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-20": {
   "id": "2026-12-20-markakarnem",
   "gun": "2026-12-20",
@@ -966,6 +845,127 @@
   "cesit_v1": true,
   "claude_v1": "2026-12-19T03:14+03:00",
   "ses": "aa2fcae03f",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-27": {
+  "id": "2026-12-27-markakarnem",
+  "gun": "2026-12-27",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Emlak ofisleri internette nasıl görünüyor?",
+  "anahtar": "sektor:emlak",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:emlak",
+   "konu": "Emlak ofisleri internette nasıl görünüyor?",
+   "anahtar_kelime": "emlak ofisleri internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Emlak ofisleri internette nasıl görünüyor?",
+    "Özet: Emlak ofisinizin Google profili, web sitesi ve Instagram görünürlüğünü analiz edin; bölge aramalarında ve iletişim yollarındaki eksikleri görün.",
+    "Müşteri sizi nasıl buluyor?: Emlak için tipik dijital karar süreci. Emlak sektöründe müşteri iki farklı amaçla gelir: ev arayanlar ve mülkünü satmak ya da kiraya vermek isteyenler. İkisi de ofisin bölgeyi tanıyıp tanımadığını, güvenilir olup olmadığını ve kolay ulaşılabilir olduğunu anlamak ister. Google profili bölge aramaları",
+    "Üç kanal, tek görünüm: Emlak ofisleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Google İşletme Profili, ofisin konumunu, çalışma saatlerini ve telefonunu gösterir. Doğru kategori, bölgeyi yansıtan adres ve güncel fotoğraflar, semt aramalarında ofisi bulan kişiye güven verir. Satış ve kiralama için arayın",
+    "Instagram Sosyal vitrin: Instagram yeni portföyleri, bölge tanıtımlarını ve ekibi göstermek için kullanılabilir. Profilde telefon ya da WhatsApp gibi net bir iletişim yolu bulunması önemlidir.",
+    "Web sitesi Dijital merkez: Web sitesi; hizmet verilen bölgeleri, satış ve kiralama süreçlerini ve iletişim yollarını anlatmak için uygundur. Başlıklarda ve açıklamalarda bölge adlarının doğal biçimde geçmesi, arama motorlarının sitenin hangi bölgeye hizmet verdiğini anlamasına yardımcı olur. 5252kontrolle ölçülür Marka Skoru,",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Emlak ofisleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Sektör incelemesi",
+     "baslik": "Emlak ofisleri internette nasıl görünüyor",
+     "alt": "Ev arayan ve satanların baktığı noktalar"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kritik noktalar",
+     "baslik": "Müşterinin baktığı üç temel alan",
+     "maddeler": [
+      "Bölge aramalarında Google harita kaydı",
+      "Portföy ve güven veren Instagram vitrini",
+      "Bölge adlarını içeren net bir web sitesi",
+      "Kolay ulaşılabilir WhatsApp ve telefon hattı"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/emlak",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "52 kontrolden geçen gerçek karne"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Ofisinizin dijital görünümünü görün",
+     "alt": "Kaydedin, emlakçı ortağınıza hemen gönderin"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Sektör incelemesi",
+    "baslik": "Emlak ofisleri internette böyle görünüyor",
+    "alt": "Tüm detaylar profildeki yeni videoda"
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2026-12-27",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "yerel_karne",
+    "arac_demo",
+    "sektor_ipucu",
+    "soru_cevap"
+   ],
+   "editor": {
+    "puan": 9.8,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.8,
+     "kitle": 10.0,
+     "tek_mesaj": 10.0,
+     "deger": 10.0,
+     "cta": 10.0,
+     "hata": 9.3,
+     "ozgunluk": 9.8
+    },
+    "notlar": "s1.baslik içinde 4 madde listelenmesine rağmen 'üç temel alan' denilerek çelişki yaratılmıştı ve öğrenme kurallarındaki 'sayı içermeme' kuralı ihlal edilmişti. Ayrıca s3.baslik'taki 'görünümünü görün' kelime tekrarı düzeltildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Emlak ofisleri internette nasıl görünüyor inceledik.\n\nEv arayan veya mülkünü teslim edecek müşteriler, ofisin bölge uzmanlığına ve iletişim kolaylığına bakar.\nGoogle Haritalar, Instagram ve web sitenizin birbiriyle tutarlı olması güven kazandırır.\nDijitaldeki eksiklerinizi ve Marka Skorunuzu 52 kontrolle öğrenin.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, emlakçı ortağınıza hemen gönderin.\n\n#emlakofisi #googleharitalar #yerelseo #markaskoru #sakarya",
+  "anlatim": [
+   "Ev arayanlar ofisinizden önce haritanıza bakar.",
+   "Bölge aramalarında bulunamayan ve iletişim yolu eksik olan profiller güven vermez.",
+   "Net bir web sitesi ve güncel vitrin ofisinizi öne çıkarır.",
+   "Haritanızı güçlendirmek için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-27-markakarnem.jpg?v=e0d745fe",
+  "olusturma": "2026-12-20T01:56:26+03:00",
+  "cesit_v1": true,
+  "ses": "e6a2cff24a",
   "ses_kaynagi": "gemini"
  }
 }

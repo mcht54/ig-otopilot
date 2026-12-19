@@ -196,5 +196,14 @@
    "deger 10"
   ],
   "not": "Kurguda 3 model (s1, s2, s3) yer almasına rağmen kanca ve açıklamada '4 model' vaat ediliyordu; Kural 4 gereğince ve haftanın en yüksek izlenme getiren formülüne ('bu 3 modeli gördünüz mü?') tam uyum için sayı 3 olarak d"
+ },
+ {
+  "zaman": "2026-12-20T01:54+03:00",
+  "puan": 8.6,
+  "zayif": [
+   "cta 6",
+   "kanca 8"
+  ],
+  "not": "Taslakta kanca izleyiciyi yakalayacak kadar net ve merak uyandırıcı değildi; kitle içgörüsündeki en büyük yanılgı olan adet hesabı öne çıkarıldı. s4 sahnesinde ve açıklamada Kural 13'ün zorunlu kıldığı somut kaydet/gönde"
  }
 ]

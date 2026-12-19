@@ -1,117 +1,4 @@
 {
- "2026-12-19": {
-  "id": "2026-12-19-sitemucidi",
-  "gun": "2026-12-19",
-  "kod": "sitemucidi",
-  "format": "yz_arama",
-  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-  "anahtar": "yz:1",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "yz:1",
-   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-   "anahtar_kelime": "yapay zekâda görünmek",
-   "olgular": [
-    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
-    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
-    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
-    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
-    "Örnek soru: Adapazarı'nda çocuk diş hekimi var mı?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-kampus.png",
-     "etiket": "Yapay Zekâ Araması",
-     "baslik": "ChatGPT bu diş hekimini nasıl buldu?",
-     "alt": "Adapazarı'nda çocuk diş hekimi arayan biri ne görür?"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.2,
-     "gorsel": "file://{{KLASOR}}/kapak-kampus.png",
-     "etiket": "Öneri Kaynağı",
-     "baslik": "Yapay zekâ cevabı buralardan toplar",
-     "maddeler": [
-      "Bilgileri net yazılmış web sitesi",
-      "Google İşletme profili ve yorumlar",
-      "Açık adres, hizmet listesi ve SSS alanı"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/kampus/onizleme",
-     "kaydir": true,
-     "sure": 6.5,
-     "kaydir_px": 3000,
-     "ust_yazi": "Gelişmiş SEO ile aramalara hazır olun"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sitesi olmayan yapay zekâda önerilmez",
-     "alt": "3 dakikada kurup 7 gün deneyin. Esnaf arkadaşınıza gönderin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-kampus.png",
-    "etiket": "Yeni Nesil Arama",
-    "baslik": "Yapay zekâda nasıl önerilirsiniz?",
-    "alt": "Siteniz yoksa yapay zekâ dükkânınızı öneremez."
-   },
-   "format": "yz_arama",
-   "tam_maddeler": [
-    "İşletmenin web sitesi",
-    "Google İşletme profili ve yorumlar",
-    "Net yazılmış hizmet, adres ve telefon"
-   ],
-   "tohum": "sitemucidi:2026-12-19",
-   "denenen_formatlar": [
-    "yz_arama",
-    "tema_paket",
-    "sektor_demo",
-    "ozellik"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca son ölçüm kurallarına uygun olarak 6 kelimelik merak uyandıran net bir soruyla başlıyor. 14. kural gereği kapak başlığı (h.baslik) 6 kelime sınırında ve güvenli alana uygun. Olgulardaki 'Adapazarı çocuk diş hekimi' örneği ve yapay zekânın veri toplama kaynakları somut şekilde aktarılmış. Kural"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Yapay zekâda görünmek için siteniz hazır mı?\n\nİnsanlar artık doğrudan ChatGPT veya Gemini'ye soruyor.\nYapay zekâ cevabı web sitelerinden ve profillerden derler.\nNet yazılmış hizmetler ve SSS yoksa öneride adınız geçmez.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nBu bilgiyi kaydetmeyi ve esnaf dostunuza göndermeyi unutmayın.\n\n#yapayzeka #websitesi #sakarya #dijitalpazarlama #küçükişletme",
-  "anlatim": [
-   "Artık herkes işletme tavsiyesini yapay zekâya soruyor.",
-   "Çünkü bu asistanlar cevabı bilgileri net web sitelerinden derliyor.",
-   "Gelişmiş SEO paketimiz dükkânınızı bu aramalara hemen hazır hâle getiriyor.",
-   "Yapay zekâda önerilmek için kaydedin, profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-19-sitemucidi.jpg?v=08dd116c",
-  "olusturma": "2026-12-12T04:12:54+03:00",
-  "cesit_v1": true,
-  "ses": "a844d009ff",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-20": {
   "id": "2026-12-20-sitemucidi",
   "gun": "2026-12-20",
@@ -882,6 +769,225 @@
   "claude_v1": "2026-12-19T03:16+03:00",
   "cesit_v1": true,
   "ses": "6ee700fb57",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-27": {
+  "id": "2026-12-27-sitemucidi",
+  "gun": "2026-12-27",
+  "kod": "sitemucidi",
+  "format": "sektor_demo",
+  "konu": "Kurumsal firma için Zirve teması ile 3 dakikada site",
+  "anahtar": "tema:kurumsal-firma-prestij",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "tema:kurumsal-firma-prestij",
+   "konu": "Kurumsal firma için Zirve teması ile 3 dakikada site",
+   "anahtar_kelime": "kurumsal firma web sitesi",
+   "olgular": [
+    "Tema: Zirve — Kurumsal firma için premium ve hareketli tasarım",
+    "Uygun sektörler: Kurumsal firma, Danışmanlık, Holding ve grup şirketleri",
+    "Tema açıklaması: Kurumsal sektörüne özel. Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
+    "Öne çıkanlar: Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.; Koyu kurumsal üst bant; Hizmet kartları ve süreç adımları; Ofis ve ekip galerisi",
+    "Videoda örnek işletme adı: Denge Danışmanlık (gerçek işletme değil)",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
+     "etiket": "Kurumsal firma",
+     "baslik": "Danışmanlık firmanız ne kadar kurumsal görünüyor?",
+     "alt": "Zirve temasıyla 3 dakikada sitenizi kurun."
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/olustur?tema=kurumsal-firma-prestij",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "bekle": 0.8,
+     "ust_yazi": "Zirve temasını seçin",
+     "sure": 6.09,
+     "eylemler": [
+      {
+       "t": 1.1,
+       "tikla": "Bilgiler"
+      },
+      {
+       "t": 1.2,
+       "ust_yazi": "Denge Danışmanlık yazın"
+      },
+      {
+       "t": 1.6,
+       "odak": "İşletme adı"
+      },
+      {
+       "t": 1.62,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 1.7000000000000002,
+       "tus": "D"
+      },
+      {
+       "t": 1.7700000000000002,
+       "tus": "e"
+      },
+      {
+       "t": 1.8400000000000003,
+       "tus": "n"
+      },
+      {
+       "t": 1.9100000000000001,
+       "tus": "g"
+      },
+      {
+       "t": 1.9800000000000002,
+       "tus": "e"
+      },
+      {
+       "t": 2.0500000000000003,
+       "tus": " "
+      },
+      {
+       "t": 2.12,
+       "tus": "D"
+      },
+      {
+       "t": 2.1900000000000004,
+       "tus": "a"
+      },
+      {
+       "t": 2.2600000000000002,
+       "tus": "n"
+      },
+      {
+       "t": 2.33,
+       "tus": "ı"
+      },
+      {
+       "t": 2.4000000000000004,
+       "tus": "ş"
+      },
+      {
+       "t": 2.47,
+       "tus": "m"
+      },
+      {
+       "t": 2.54,
+       "tus": "a"
+      },
+      {
+       "t": 2.6100000000000003,
+       "tus": "n"
+      },
+      {
+       "t": 2.68,
+       "tus": "l"
+      },
+      {
+       "t": 2.75,
+       "tus": "ı"
+      },
+      {
+       "t": 2.8200000000000003,
+       "tus": "k"
+      },
+      {
+       "t": 3.3900000000000006,
+       "tikla": "Önizleme"
+      },
+      {
+       "t": 3.4900000000000007,
+       "ust_yazi": "Siteniz anında hazır"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "html_yol": "{{KLASOR}}/onizleme-kurumsal-firma-prestij.html",
+     "kaydir": true,
+     "sure": 7.5,
+     "kaydir_px": 3200,
+     "ust_yazi": "Zirve teması canlı önizleme"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 4.6,
+     "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
+     "etiket": "Hazır özellikler",
+     "baslik": "Bu temada neler geliyor?",
+     "maddeler": [
+      "Hareketli premium düzen ve tam ekran",
+      "Koyu kurumsal üst bant ve animasyon",
+      "Hizmet kartları ve süreç adımları"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sitenizi ücretsiz oluşturup 7 gün deneyin",
+     "alt": "Kaydedin, kurumsal firmanızı internete taşıyın."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
+    "etiket": "Kurumsal tasarım",
+    "baslik": "3 dakikada kurumsal web sitesi nasıl açılır?",
+    "alt": "Zirve temasını hemen inceleyin."
+   },
+   "format": "sektor_demo",
+   "tam_maddeler": [
+    "Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
+    "Koyu kurumsal üst bant",
+    "Hizmet kartları ve süreç adımları"
+   ],
+   "tohum": "sitemucidi:2026-12-27",
+   "denenen_formatlar": [
+    "sektor_demo",
+    "tema_paket",
+    "ozellik",
+    "yz_arama"
+   ],
+   "editor": {
+    "puan": 8.7,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 9,
+     "cta": 8,
+     "hata": 8,
+     "ozgunluk": 9
+    },
+    "notlar": "Kapak başlığı (h.baslik) 7 kelimeyle kuraldaki 6 kelime sınırını aşıyordu, 5 kelimeye düşürüldü. Kapanış sahnesindeki çağrı (s4.alt) ile açıklamanın son satırı 13. kural gereğince birebir aynı hale getirildi. Açıklama metnine olgularda yer alan ücretsiz deneme ve yayına alma şartı netleştirilerek ek"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Kurumsal firma web sitesi açmak artık haftalar sürmüyor.\n\nZirve teması ile ajans beklemeden 3 dakikada sitenizi kurun.\nHareketli premium düzen, hizmet kartları ve süreç adımları anında hazır gelsin.\nSiteyi oluşturup 7 gün boyunca ücretsiz deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKaydedin, şirket ortağınıza gönderin.\n\n#kurumsalfirmawebsitesi #hazırsite #küçükişletme #sakarya #websitesikurma",
+  "anlatim": [
+   "Kurumsal görünmek için dev bütçeler gerekmiyor.",
+   "Zirve temasını seçip Denge Danışmanlık yazdık, site anında oluştu.",
+   "Tam ekran fotoğraflar ve premium animasyonlar doğrudan ekranda.",
+   "Koyu kurumsal üst bantla hizmet adımlarınızı kolayca sergileyin.",
+   "Sektörünüzü yoruma yazın, profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-27-sitemucidi.jpg?v=df19a318",
+  "olusturma": "2026-12-20T01:59:42+03:00",
+  "cesit_v1": true,
+  "ses": "1f03b68f0d",
   "ses_kaynagi": "gemini"
  }
 }

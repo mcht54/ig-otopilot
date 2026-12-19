@@ -1,127 +1,4 @@
 {
- "2026-12-19": {
-  "id": "2026-12-19-davetiyeler",
-  "gun": "2026-12-19",
-  "kod": "davetiyeler",
-  "format": "siparis_nasil",
-  "konu": "Basılı davetiye nasıl sipariş edilir",
-  "anahtar": "siparis:51",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "siparis:51",
-   "konu": "Basılı davetiye nasıl sipariş edilir",
-   "anahtar_kelime": "davetiye siparişi",
-   "olgular": [
-    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
-    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
-    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye; kod sipariş onayında e-postaya gelir.",
-    "Örnek model: Yatay Dikdörtgen Yeşil Zarf İç Kart Şeffaf Gümüş Yaldız Baskılı Mühürlü Davetiye – 104"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
-     "etiket": "Sipariş süreci",
-     "baslik": "Basılı davetiye siparişi nasıl verilir?",
-     "alt": "Model seçiminden baskı onayına tüm adımlar"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 3.0,
-     "no": 1,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
-     "etiket": "Model seçimi",
-     "baslik": "Modeli ve adedi belirleyin"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
-     "etiket": "Onay süreci",
-     "baslik": "Formu doldurup teklifinizi alın",
-     "maddeler": [
-      "İsim, tarih, saat ve mekânı yazın",
-      "Fiyat için teklifinizi isteyin",
-      "Yazım kontrolü WhatsApp'tan yapılır"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "rakam",
-     "sure": 3.6,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
-     "etiket": "Adet ipucu",
-     "rakam": "+%10",
-     "baslik": "Hane sayısına birkaç yedek ekleyin",
-     "alt": "100 ile 1000 adet arası seçim yapabilirsiniz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "₺650+KDV değerinde dijital davetiye hediye",
-     "alt": "Kaydedin, düğün hazırlığındaki nişanlınıza gönderin"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/28655.jpg",
-    "etiket": "Davetiye rehberi",
-    "baslik": "Davetiye siparişinde nelere dikkat edilmeli?",
-    "alt": "Hane hesabı ve baskı onayının püf noktaları"
-   },
-   "format": "siparis_nasil",
-   "tam_maddeler": [
-    "İsim, tarih, saat ve mekânı yazın",
-    "Teklifinizi alın",
-    "Yazım kontrolü WhatsApp'tan, sonra baskı"
-   ],
-   "tohum": "davetiyeler:2026-12-19",
-   "denenen_formatlar": [
-    "kampanya",
-    "dijital_davetiye",
-    "siparis_nasil",
-    "model_vitrin"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Taslak olgulara ve kitle içgörüsüne tam sadık. Kural 10 uyarınca kanca 5 kelimelik net süreç sorusuyla açılıyor (öğrenme verisinde en çok izlenen formül). Adet hesabı, WhatsApp onay süreci ve hediye dijital davetiye bilgileri kusursuz aktarılmış. Kural 13 gereğince son sahnedeki somut kaydet/gönder "
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Basılı davetiye siparişi nasıl verilir? 💍\n\nModelinizi seçip 100 ile 1000 adet arasında karar verin.\nForm üzerinden bilgilerinizi ileterek teklif isteyin.\nBaskı öncesi yazım kontrolü WhatsApp üzerinden onayınıza gelsin.\nÜstelik basılı siparişinize ₺650+KDV değerinde dijital davetiye hediye. ✨\n\nTüm modeller profildeki linkte: davetiyeler.tr\nKaydedin, düğün hazırlığındaki nişanlınıza gönderin.\n\n#davetiye #davetiyesiparişi #düğündavetiyesi #dijitaldavetiye #gelinadayı",
-  "anlatim": [
-   "Bu dört adımda gizli hediyeyi bulun!",
-   "Yeşil mühürlü şeffaf modeli seçip adedinizi belirleyin.",
-   "Bilgilerinizi girip teklif alın, WhatsApp'tan yazımı onaylayın.",
-   "Hane sayısına birkaç yedek ekleyerek adedi netleştirin.",
-   "Hediyeniz altı yüz elli liralık dijital davetiye; yoruma düğün yazın, tüm modeller profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-19-davetiyeler.jpg?v=2c5e8d22",
-  "olusturma": "2026-12-12T04:05:30+03:00",
-  "cesit_v1": true,
-  "ses": "80a58a9eda",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-20": {
   "id": "2026-12-20-davetiyeler",
   "gun": "2026-12-20",
@@ -1066,6 +943,129 @@
   "olusturma": "2026-12-19T01:51:18+03:00",
   "cesit_v1": true,
   "ses": "8dee48d23f",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-27": {
+  "id": "2026-12-27-davetiyeler",
+  "gun": "2026-12-27",
+  "kod": "davetiyeler",
+  "format": "siparis_nasil",
+  "konu": "Basılı davetiye nasıl sipariş edilir",
+  "anahtar": "siparis:52",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "siparis:52",
+   "konu": "Basılı davetiye nasıl sipariş edilir",
+   "anahtar_kelime": "davetiye siparişi",
+   "olgular": [
+    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
+    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
+    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
+    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye; kod sipariş onayında e-postaya gelir.",
+    "Örnek model: Kapaklı Gri Zarflı Şeffaf Düğün Davetiyesi Modeli-236"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
+     "etiket": "Davetiye siparişi",
+     "baslik": "Adet ve fiyat nasıl netleşir?",
+     "alt": "Hane başına kaç davetiye gerekir?"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 3.0,
+     "no": 1,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
+     "etiket": "1. adım",
+     "baslik": "Modeli seçin, adedi belirleyin"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
+     "etiket": "Süreç",
+     "baslik": "Sonrası çok kolay",
+     "maddeler": [
+      "İsim, tarih, saat ve mekânı yazın",
+      "Teklifinizi alın",
+      "WhatsApp'tan yazım kontrolü yapın"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "rakam",
+     "sure": 3.6,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
+     "etiket": "İpucu",
+     "rakam": "+%10",
+     "baslik": "Hane sayısına yedek ekleyin",
+     "alt": "Son dakika davetlileri için güvenlik payı"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Dijital davetiye de hediye",
+     "alt": "Siparişe ₺650+KDV değerinde"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
+    "etiket": "Sipariş ipucu",
+    "baslik": "Kaç davetiye bastırmalı?",
+    "alt": "Hane sayısı + birkaç yedek önerisi"
+   },
+   "format": "siparis_nasil",
+   "tam_maddeler": [
+    "İsim, tarih, saat ve mekânı yazın",
+    "Teklifinizi alın",
+    "Yazım kontrolü WhatsApp'tan, sonra baskı"
+   ],
+   "tohum": "davetiyeler:2026-12-27",
+   "denenen_formatlar": [
+    "dijital_davetiye",
+    "siparis_nasil",
+    "kampanya",
+    "model_vitrin"
+   ],
+   "editor": {
+    "puan": 8.6,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 9,
+     "cta": 6,
+     "hata": 10,
+     "ozgunluk": 9
+    },
+    "notlar": "Taslakta kanca izleyiciyi yakalayacak kadar net ve merak uyandırıcı değildi; kitle içgörüsündeki en büyük yanılgı olan adet hesabı öne çıkarıldı. s4 sahnesinde ve açıklamada Kural 13'ün zorunlu kıldığı somut kaydet/gönder çağrısı eksikti, tamamlandı."
+   },
+   "metin_kaynagi": "groq"
+  },
+  "aciklama": "",
+  "anlatim": [
+   "İşte kusursuz şeffaf düğün davetiyeniz!",
+   "Yüzden bine kadar adedi hane sayınıza göre belirleyin.",
+   "Bilgilerinizi girip teklif alın, WhatsApp'tan yazım kontrolünü tamamlayın.",
+   "Son dakika davetlileri için mutlaka birkaç yedek ekleyin.",
+   "Dijital hediyenizi kaçırmamak için kaydedin, tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-27-davetiyeler.jpg?v=12a92037",
+  "olusturma": "2026-12-20T01:55:36+03:00",
+  "cesit_v1": true,
+  "ses": "4e09206e5b",
   "ses_kaynagi": "gemini"
  }
 }
