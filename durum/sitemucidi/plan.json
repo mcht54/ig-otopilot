@@ -796,21 +796,21 @@
      "telefon": true,
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/kapak-kres-anaokulu-prestij.png",
-     "etiket": "Yapay Zekâ Araması",
-     "baslik": "Yapay zekâ müşteri önerirken neye bakıyor?",
-     "alt": "“Yakınımda kuaför var mı?” diye soran müşteriye ne yanıt veriliyor?"
+     "etiket": "Sakarya esnafı, dikkat",
+     "baslik": "Yapay zekâ sizi hangi bilgiden tanır?",
+     "alt": "Müşteri soruyor: “Yakınımda iyi bir kuaför hangisi?” Cevapta siz var mısınız?"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.2,
      "gorsel": "file://{{KLASOR}}/kapak-kres-anaokulu-prestij.png",
-     "etiket": "Yapay zekâ nereden okur?",
-     "baslik": "Cevabı bu kaynaklardan derler",
+     "etiket": "Cevabı buradan toplar",
+     "baslik": "Üç kaynağa bakar. Sizinki hangisinde?",
      "maddeler": [
-      "İşletmenin web sitesi",
-      "Google İşletme profili ve yorumlar",
-      "Net yazılmış hizmet, adres, telefon ve SSS"
+      "İşletmenizin web sitesi",
+      "Google İşletme profiliniz",
+      "Müşterilerinizin yorumları"
      ]
     },
     {
@@ -819,22 +819,22 @@
      "kaydir": true,
      "sure": 6.5,
      "kaydir_px": 3000,
-     "ust_yazi": "Gelişmiş SEO paketi veriyi net işler"
+     "ust_yazi": "Gelişmiş SEO, SSS ve adresinizi net işaretler"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sitesi olmayan işletme önerilmez",
-     "alt": "3 dakikada ücretsiz kurup 7 gün deneyin. Esnaf arkadaşınıza gönderin!"
+     "baslik": "Site yoksa cevapta adınız da yok",
+     "alt": "3 dakikada kurun, ücretsiz deneyin. Sitesi olmayan esnaf dostunuza gönderin."
     }
    ],
    "hikaye": {
     "telefon": true,
     "gorsel": "file://{{KLASOR}}/kapak-kres-anaokulu-prestij.png",
-    "etiket": "Esnafın dikkatine",
-    "baslik": "Müşteriler artık ChatGPT ve Gemini'ye soruyor",
-    "alt": "Web siteniz yoksa yapay zekâ önerilerinde çıkmazsınız."
+    "etiket": "Bir soru, bir cevap",
+    "baslik": "“Yakınımda iyi kuaför hangisi?” Cevapta kim var?",
+    "alt": "Yapay zekânın cevabı nereden topladığını yeni videoda gösterdik."
    },
    "format": "yz_arama",
    "tam_maddeler": [
@@ -850,24 +850,35 @@
     "ozellik"
    ],
    "editor": {
-    "puan": null,
-    "uygulandi": false
+    "puan": 7.6,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8,
+     "kitle": 8,
+     "tek_mesaj": 8,
+     "deger": 8,
+     "cta": 7,
+     "hata": 8,
+     "ozgunluk": 6
+    },
+    "notlar": "Kanca 6 kelimelik bir soru ve izlenme derslerindeki soru açılışına uyuyor. yz_arama formatı son üç sektor_demo içeriğinden farklı. Ancak kuaför örneği 'ChatGPT'ye kuaför öner' içeriğine, 'nereden toplar' açısı da 'Yapay zekâ önerdiği işletmeyi nereden biliyor?' videosuna çok yakın; bu yüzden özgünlü"
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Yapay zekâda görünmek isteyen esnaf için rehber:\n\nİnsanlar artık işletme önerilerini ChatGPT ve Gemini gibi yapay zekâ asistanlarına soruyor.\nBu asistanlar cevabı web sitenizden, Google İşletme profilinizden ve SSS alanından derler.\nGelişmiş SEO paketi verilerinizi yapay zekânın kolayca okuyacağı yapıya getirir.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nKaydedin veya dükkân sahibi arkadaşınıza gönderin.\n\n#websitesi #hazırsite #yapayzeka #dijitalpazarlama #sakarya",
+  "aciklama": "Yapay zekâda görünmek için sitenizde ne yazmalı? 🤖\nMüşteri artık “Yakınımda iyi bir kuaför hangisi?” diye ChatGPT'ye, Gemini'ye soruyor.\nYapay zekâ cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan toplar.\nHizmetiniz, adresiniz, telefonunuz ve sık sorulan sorular net yazılıysa okunabilir bir kaynak olursunuz.\nGelişmiş SEO paketi bu bilgileri yapay zekânın anlayacağı biçimde işaretler.\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nSitesi olmayan esnaf dostunuza gönderin 📩\n#yapayzeka #esnaf #websitesi #sakarya #küçükişletme",
   "anlatim": [
-   "Yapay zekâ müşteri önerirken neye bakıyor?",
-   "Cevabı bu kaynaklardan derler: İşletmenin web sitesi, Google İşletme profili ve yorumlar.",
-   "Şimdi gerçek ekranda bakalım: Gelişmiş SEO paketi veriyi net işler.",
-   "Sitesi olmayan işletme önerilmez. Profildeki linkten ücretsiz dene!"
+   "Kuaför sahipleri, videonun son cümlesine dikkat!",
+   "Müşteri yakında iyi kuaför sorar; cevap sitenizden, profilinizden, yorumlardan gelir.",
+   "Ama dikkat: Gelişmiş SEO, adresinizi ve SSS'nizi yapay zekâya net işaretler.",
+   "Sitesiz adınız yok; profildeki linkten ücretsiz deneyin."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-26-sitemucidi.jpg?v=e0abc938",
-  "olusturma": "2026-12-19T02:11:37+03:00"
+  "olusturma": "2026-12-19T02:11:37+03:00",
+  "claude_v1": "2026-12-19T03:16+03:00"
  }
 }

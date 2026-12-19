@@ -875,21 +875,21 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Yapay Zekâ SEO",
-     "baslik": "Müşteriler işletmenizi artık yapay zekâya soruyor",
-     "alt": "ChatGPT ve Gemini yanıtlarında çıkmak klasik arama kurallarına bağlıdır"
+     "etiket": "Yapay zekâ ile SEO",
+     "baslik": "Yapay zekâ önerisi klasik aramadan başlar",
+     "alt": "Asistan birkaç işletme sayar. Listede yoksanız müşteriyi görmeden kaybedersiniz."
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Temel Adımlar",
-     "baslik": "Yapay zekâda önerilmenin temeli",
+     "etiket": "Önce bunlar",
+     "baslik": "Asistanda önerilmenin temeli burada",
      "maddeler": [
-      "Asistanlar yanıtları klasik arama dizininden alır",
-      "Arama botlarını robots.txt ile engellemeyin",
-      "Sitenizi arama motoru dizinlerine mutlaka ekleyin",
-      "Ayrı kodlar yerine temel arama görünürlüğünü çözün"
+      "Google ve Bing'de dizinde olmayan site zor bulunur",
+      "Sitenizin robots.txt dosyası botları engellemesin",
+      "Sitenizi Google ve Bing araçlarına kaydedin",
+      "llms.txt şart değil, önce temel adımlar"
      ]
     },
     {
@@ -902,21 +902,21 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Rehberin tamamı sitede ve ücretsiz"
+     "ust_yazi": "Rehberin tamamı ve ölçüm yolu sitede"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Dijital görünürlüğünüzü ölçün",
-     "alt": "Bu rehberi kaydedin ve işletme ortağınıza gönderin"
+     "baslik": "Ayda bir aynı soruyu sorun, adınızı arayın",
+     "alt": "Kaydedin ve bu adımları sitenizi yapan kişiye gönderin"
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "Yapay Zekâ SEO",
-    "baslik": "Müşteriler işletmenizi artık yapay zekâya soruyor",
-    "alt": "Yapay zekâda çıkmanın kuralları profildeki videoda"
+    "etiket": "Yeni video",
+    "baslik": "Asistan işletme sayarken siz listede misiniz?",
+    "alt": "Önerilmenin nereden başladığı profildeki videoda"
    },
    "format": "soru_cevap",
    "tam_maddeler": [
@@ -934,35 +934,36 @@
     "sektor_ipucu"
    ],
    "editor": {
-    "puan": 10.0,
+    "puan": 9.5,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
+     "kanca": 9,
+     "kitle": 9,
      "tek_mesaj": 10,
      "deger": 10,
      "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
+     "hata": 9.6,
+     "ozgunluk": 9
     },
-    "notlar": "Taslak öğrenme kurallarına ve son güncellemelerdeki direktiflere eksiksiz uyuyor. Kancada soru kalıbı ve sayı kullanılmamış, 6 kelimelik net ve merak uyandıran bir iddia ile başlanmıştır. s3.alt çağrısı ile açıklamanın son satırı birebir eşleşmekte olup Kural 13 tam olarak karşılanmıştır. Slot sınır"
+    "notlar": "Kanca rakam ve soru içermiyor. 6 kelimelik net bir iddia ve olgularla örtüşüyor. h.baslik soru kalıbındaydı; öğrenme kuralına göre (soru açılışı zayıf, iddia güçlü) iddia cümlesine çevrildi. Açıklamadaki 'Yanıtları kimse vaat edemez' anlamca bulanıktı; olgudaki 'hiçbir çalışma garanti etmez' ifadesi"
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Yapay zekâ ile SEO için sitenizi arama motorlarına açın.\n\nChatGPT ve Gemini gibi asistanlar öneri sunarken klasik arama dizinlerini tarar.\nAyrı formüller aramak yerine sitenizin dizinde ve taranabilir olduğundan emin olun.\nEksiksiz bir profil ve tutarlı bilgilerle yapay zekâ yanıtlarında yerinizi alın.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nBu rehberi kaydedin ve işletme ortağınıza gönderin.\n\n#seo #dijitalpazarlama #yerelseo #esnaf #markaskoru",
+  "aciklama": "Yapay zekâ ile SEO klasik aramadan başlar 🤖\nMüşteri artık ChatGPT'ye ve Gemini'ye \"Sakarya'da iyi bir pastane önerir misin?\" diye soruyor.\nAsistan birkaç işletme sayar. O listede yoksanız müşteri sizi hiç görmez.\nAsistanlar bilgiyi arama motorlarından alır. Google'da ve Bing'de dizinde olmayan site zor bulunur.\nİlk adım: sitenizin robots.txt dosyası arama botlarını engellemesin. llms.txt şart değil.\nYanıtları kimse vaat edemez. Taranabilir site ve eksiksiz profil ise şansınızı artırır.\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin ve bu adımları sitenizi yapan kişiye gönderin.\n#yerelseo #seo #dijitalpazarlama #küçükişletme #sakarya",
   "anlatim": [
-   "Yapay zekânın dükkanınızı neden önermediğini hemen yakalayın.",
-   "ChatGPT veya Gemini bilgiyi sıfırdan üretmez, klasik arama dizininden çeker; botları engellemeyip dizine eklenmeniz yeterlidir.",
-   "Sekiz adımlı rehberin tüm ayrıntılarını sitede ücretsiz inceleyebilirsiniz.",
-   "Bu rehberi ortağınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
+   "Yapay zekânın sizi atladığı o ayrıntıyı yakalayın.",
+   "Asistan birkaç işletme sayar; ayrıntı şu: Google ve Bing'de dizinde değilseniz zor bulunursunuz, robots.txt dosyanız da botları engellemesin.",
+   "Ama asıl mesele ölçüm: rehberin tamamı sitede, ayda bir aynı soruyu sorup adınızı arayın.",
+   "Kaydedin, sitenizi yapan kişiye gönderin; ücretsiz karnenizi profildeki linkten çıkarın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-26-markakarnem.jpg?v=5571150b",
   "olusturma": "2026-12-19T01:55:52+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "claude_v1": "2026-12-19T03:14+03:00"
  }
 }

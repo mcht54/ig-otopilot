@@ -142,5 +142,14 @@
    "deger 10"
   ],
   "not": "Taslak öğrenme kurallarına ve son güncellemelerdeki direktiflere eksiksiz uyuyor. Kancada soru kalıbı ve sayı kullanılmamış, 6 kelimelik net ve merak uyandıran bir iddia ile başlanmıştır. s3.alt çağrısı ile açıklamanın s"
+ },
+ {
+  "zaman": "2026-12-19T03:14+03:00",
+  "puan": 9.5,
+  "zayif": [
+   "kanca 9",
+   "kitle 9"
+  ],
+  "not": "Kanca rakam ve soru içermiyor. 6 kelimelik net bir iddia ve olgularla örtüşüyor. h.baslik soru kalıbındaydı; öğrenme kuralına göre (soru açılışı zayıf, iddia güçlü) iddia cümlesine çevrildi. Açıklamadaki 'Yanıtları kimse"
  }
 ]

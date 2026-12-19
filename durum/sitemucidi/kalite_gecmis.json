@@ -133,5 +133,14 @@
    "deger 10"
   ],
   "not": "Kanca 6 kelimelik net bir soruyla açılıyor; izlenme derslerindeki soru ve yz_arama kurallarına tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında ve güvenli alana uygun. Olgularda belirtilen yapay zekâ asistanları,"
+ },
+ {
+  "zaman": "2026-12-19T03:15+03:00",
+  "puan": 7.6,
+  "zayif": [
+   "ozgunluk 6",
+   "cta 7"
+  ],
+  "not": "Kanca 6 kelimelik bir soru ve izlenme derslerindeki soru açılışına uyuyor. yz_arama formatı son üç sektor_demo içeriğinden farklı. Ancak kuaför örneği 'ChatGPT'ye kuaför öner' içeriğine, 'nereden toplar' açısı da 'Yapay "
  }
 ]
