@@ -1,125 +1,4 @@
 {
- "2026-12-20": {
-  "id": "2026-12-20-markakarnem",
-  "gun": "2026-12-20",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Google İşletme Doğrulama Sorunları ve Çözümleri",
-  "anahtar": "soru:google-isletme-dogrulama-sorunlari",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:google-isletme-dogrulama-sorunlari",
-   "konu": "Google İşletme Doğrulama Sorunları ve Çözümleri",
-   "anahtar_kelime": "google i̇şletme doğrulama sorunları ve çözümleri",
-   "olgular": [
-    "Sayfa: Google İşletme Doğrulama Sorunları ve Çözümleri",
-    "Özet: Google İşletme doğrulama kodu gelmiyor ya da video reddedildi mi? Doğrulama videosu nasıl çekilir, inceleme ne kadar sürer, adım adım görün.",
-    "Kısa cevap: Google İşletme Profili doğrulama yöntemini Google belirler; size sunulmayan bir yöntemi seçemezsiniz. Video doğrulamada kayıt mobil cihazda, İşletme Profili üzerinden canlı yapılmalı, en az 30 saniye sürmeli ve kesintisiz olmalıdır. Posta kartı kodlarının çoğu 14 gün içinde gelir. İnceleme 5 iş günü",
-    "Kısaca: Ne yapmalısınız?: Google İşletme Profili doğrulama yöntemini Google belirler; size sunulmayan bir yöntemi seçemezsiniz. Video doğrulamada kayıt mobil cihazda, İşletme Profili üzerinden canlı yapılmalı, en az 30 saniye sürmeli ve kesintisiz olmalıdır. Posta kartı kodlarının çoğu 14 gün içinde gelir. İnceleme 5 iş günü",
-    "Hangi doğrulama yöntemleri var?: Google'ın yardım sayfasına göre yöntemler telefon ya da SMS, e-posta, video kaydı, canlı video görüşmesi ve posta kartıdır. Hangisinin sunulacağına Google karar verir. Aynı sektörden iki işletmeye farklı yöntemler gösterilebilir. Bu yüzden bir tanıdığınızın kullandığı yöntemin size de çıkmasını bekl",
-    "Doğrulama videosu nasıl çekilir?: Google'ın video doğrulama sayfasına göre kayıt şu koşulları taşımalıdır: Mobil cihazda, İşletme Profiliniz üzerinden kaydedilip yüklenir. Bilgisayardan ya da galeriden video seçmek bu yöntemin parçası değildir. Canlı çekilir. Önceden kaydedilmiş videolara izin verilmez. Düzenlenmemiş, kesintisiz ve ",
-    "Videoda neleri göstermelisiniz?: Videoda şu unsurların yer alması beklenir: Konum: Sokak tabelası, bina numarası ya da yakındaki işletmeler. Adres profilinizdeki adresle eşleşmelidir. Örneğin cadde tabelasını çekip kamerayı yavaşça işletmenin girişine doğru getirebilirsiniz. İşletmenin varlığı: Tabela, vitrin ya da iç mekân. Tabela",
-    "Çekimden önce kısa bir hazırlık: Profildeki işletme adı ile tabelanın birebir uyuştuğunu kontrol edin. Telefonun hafızasında ve bataryada yer olduğundan emin olun; kayıt yarıda kesilirse baştan başlamanız gerekir. Kamerayı yavaş hareket ettirin. Bulanık ya da çok hızlı geçişler tabelayı okunmaz hâle getirebilir. Müşteri ya da çalış",
-    "Kod gelmiyorsa: Posta kartı beklerken yeni kod istemeyin. Yeni istek önceki kodu geçersiz kılar ve süreci uzatır. Kod beklenirken işletme adını, adresini ya da kategorisini düzenlemeyin; aksi hâlde gelen kod çalışmaz. Telefon yönteminde hattınızın bir santral menüsüne bağlı olup olmadığını kontrol edin. Arayanı \"sa"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Google Haritalar",
-     "baslik": "Galeriden yüklenen doğrulama videosu kabul edilmez",
-     "alt": "Google İşletme Profili video kaydının canlı ve kesintisiz olmasını ister."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Kritik Kurallar",
-     "baslik": "Onay almak için gereken adımlar",
-     "maddeler": [
-      "Kayıt mobil profilden canlı çekilmelidir",
-      "Sokak tabelası ve bina numarası görünmelidir",
-      "Tabela profildeki adla birebir uyuşmalıdır",
-      "Kod beklerken adres ya da isim değiştirmeyin"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/google-isletme-dogrulama-sorunlari",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Detaylar sitede, ücretsiz analiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Doğrulama yaparken takılmamak için kaydedin",
-     "alt": "52 kontrollü ücretsiz karnenizi çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "İşletme Rehberi",
-    "baslik": "Doğrulama videosu neden reddedilir?",
-    "alt": "Onay alma adımlarını profildeki yeni videoda görün"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Kısaca: Ne yapmalısınız?",
-    "Doğrulama videosu nasıl çekilir?",
-    "Videoda neleri göstermelisiniz?",
-    "Çekimden önce kısa bir hazırlık"
-   ],
-   "tohum": "markakarnem:2026-12-20",
-   "denenen_formatlar": [
-    "sektor_ipucu",
-    "ornek_rapor",
-    "soru_cevap",
-    "yerel_karne",
-    "arac_demo"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Hesap öğrenmelerine uygun olarak soru kalıplarından kaçınıldı; hikaye başlığındaki soru yapısı düz iddiaya çevrildi. Kancada sayı kullanılmadan doğrudan esnafın takıldığı kritik video doğrulama hatasına odaklanıldı ve net bir kaydet çağrısı korundu."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Google işletme doğrulama sorunları ve çözümleri burada 📍\n\nGoogle doğrulama videosunun galeriden yüklenmesine izin vermez.\nKayıt İşletme Profili üzerinden kesintisiz ve canlı yapılmalıdır.\nSokak tabelası ve kapı numarası mutlaka kayıtta görünmelidir.\nKod beklerken bilgileri düzenlemek ise süreci sıfırlar.\n\nİşletmenizi haritaya eklerken takılmamak için bu rehberi kaydedin.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleişletmeprofili #googleharitalar #yerelseo #esnaf #küçükişletme",
-  "anlatim": [
-   "Doğrulama videosundaki o kritik hatayı yakalayın.",
-   "Kayıt galeriden seçilemez; sokak tabelasını ve dükkan girişini canlı çekmelisiniz.",
-   "Onay beklerken profildeki adresi değiştirmemek sürecin en can alıcı detayıdır.",
-   "İleride takılmamak için bu rehberi kaydedin, ücretsiz karnenizi profilden alın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-20-markakarnem.jpg?v=91c03a59",
-  "olusturma": "2026-12-13T04:03:51+03:00",
-  "cesit_v1": true,
-  "ses": "6f589b46cf",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-21": {
   "id": "2026-12-21-markakarnem",
   "gun": "2026-12-21",
@@ -966,6 +845,127 @@
   "olusturma": "2026-12-20T01:56:26+03:00",
   "cesit_v1": true,
   "ses": "e6a2cff24a",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-28": {
+  "id": "2026-12-28-markakarnem",
+  "gun": "2026-12-28",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Web Sitesi Google'da Nasıl Yükselir? Sayfa Sayfa Kontrol",
+  "anahtar": "soru:web-sitesi-google-da-nasil-yukselir",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:web-sitesi-google-da-nasil-yukselir",
+   "konu": "Web Sitesi Google'da Nasıl Yükselir? Sayfa Sayfa Kontrol",
+   "anahtar_kelime": "web sitesi google'da nasıl yükselir",
+   "olgular": [
+    "Sayfa: Web Sitesi Google'da Nasıl Yükselir? Sayfa Sayfa Kontrol",
+    "Özet: Web sitenizin Google'da yükselmesi için sayfa yapısı, başlıklar, içerik, hız ve mobil deneyim nasıl düzenlenir? Pratik kontrol listesi.",
+    "Kısa cevap: Bir web sitesi Google'da, her sayfası belirli bir soruya ya da hizmete net cevap verdiğinde ve bu sayfalar teknik olarak sorunsuz olduğunda yükselir. Kurumsal sitelerde en büyük eksik genellikle hizmetlerin tek sayfada toplanması, sayfaların metinsiz olması ve başlık/açıklamaların boş bırakılmasıdır",
+    "Sitenizin haritasını çıkarın: Çoğu küçük işletme sitesi \"Ana sayfa, Hakkımızda, Hizmetler, İletişim\" yapısındadır. Tüm hizmetler tek sayfada, birkaç satırla anlatılır. Google'da \"şehir + hizmet\" araması yapan biri için bu sayfa zayıf bir cevaptır. Her önemli hizmet için ayrı bir sayfa, o hizmeti arayan kişinin sorularına çok dah",
+    "Sayfa başına kontrol listesi: Her hizmet sayfasını aşağıdaki tabloya göre kontrol edebilirsiniz.",
+    "Başlık ve açıklama nasıl yazılır?: Sayfa başlığı, sayfanın ne hakkında olduğunu ilk bakışta anlatmalıdır. Örnek bir yapı şöyle olabilir: \"Klima Bakımı – Kadıköy | Marka Adınız\". Burada hizmet, bölge ve marka birlikte yer alıyor. \"Ana Sayfa\" ya da yalnızca firma adı gibi başlıklar ise sayfanın konusunu söylemez. Meta açıklamada da ayn",
+    "Görseller ve iç bağlantılar: Görsel alt metnine \"resim1\" yazmak yerine görselde ne olduğunu anlatın. Örneğin \"Dış ünitesi balkona monte edilmiş split klima\" gibi. Bu hem ekran okuyucu kullananlara hem de Google'a yardımcı olur. İç bağlantılar için basit bir kural işe yarar: Bir hizmet sayfasında başka bir hizmetten söz ediyorsa",
+    "Teknik temel: İçerik ne kadar iyi olursa olsun, teknik sorunlar sayfanın görünmesini engelleyebilir. Şunlara bakın: Mobil uyum: Google, dizine eklerken sitenin mobil sürümünü esas alır. Mobilde metinler okunabilir, butonlar tıklanabilir olmalı. Siteyi kendi telefonunuzdan açıp telefon numarasına dokunmayı deneyin",
+    "İçerik: kim için, ne işe yarar?: İyi bir hizmet sayfası şu sorulara cevap verir: Bu hizmet nedir? Kimin işine yarar? Süreç nasıl işler?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Web Sitesi Kontrolü",
+     "baslik": "Tüm hizmetleri tek sayfaya toplamak Google'da kaybettiriyor",
+     "alt": "Google her hizmet için ayrı ve net cevap veren sayfalar arar."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Temel Adımlar",
+     "baslik": "Sayfa sayfa yapılması gereken düzenlemeler",
+     "maddeler": [
+      "Her ana hizmet için ayrı bir sayfa açın",
+      "Başlığa hizmeti, bölgeyi ve marka adını yazın",
+      "Görsellere ne olduğunu anlatan alt metin ekleyin",
+      "Mobilde butonların ve telefonun çalıştığını deneyin"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/web-sitesi-google-da-nasil-yukselir",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Kontrol listesinin tamamı sitede"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Web siteniz bu kurallara uyuyor mu?",
+     "alt": "Rehberi kaydedin, sitenizi bu adımlarla gözden geçirin."
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Web Sitesi SEO",
+    "baslik": "Hizmetleri tek sayfaya toplamak aramalarda geride bırakır",
+    "alt": "Sitenizi yükseltecek sayfa adımları profildeki videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Sitenizin haritasını çıkarın",
+    "Sayfa başına kontrol listesi",
+    "Başlık ve açıklama nasıl yazılır?",
+    "Görseller ve iç bağlantılar"
+   ],
+   "tohum": "markakarnem:2026-12-28",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "yerel_karne",
+    "arac_demo",
+    "soru_cevap",
+    "sektor_ipucu"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Taslak öğrenme kurallarına ve kanca direktiflerine tam uyuyor. Kanca 7 kelimelik net bir iddia ile başlıyor, sayı veya soru içermiyor. Kapanış sahnesindeki (s3.baslik) soru kalıbı, öğrenme derslerindeki iddia/eylem kuralı doğrultusunda doğrudan yönlendirici bir ifadeye dönüştürüldü. CTA ve açıklama "
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Web sitesi Google'da nasıl yükselir diyenler için sayfa rehberi 🔍\n\nÇoğu sitede tüm hizmetler tek sayfaya toplanıyor. Oysa arama yapanlar ve Google, her hizmet için ayrı ve doyurucu bir sayfa görmek ister.\nSayfa başlığına bölge ve hizmet adını eklemek, görselleri tanımlamak ve mobil uyumu sağlamak sitenizi aramalarda güçlendirir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nRehberi kaydedin, sitenizi bu adımlarla gözden geçirin. 📌\n\n#seo #yerelseo #küçükişletme #dijitalpazarlama",
+  "anlatim": [
+   "Sitenizdeki o gizli hatayı hemen bulun.",
+   "Bütün hizmetleri tek sayfaya doldurmak aramalarda görünmenizi engeller.",
+   "Her hizmete ayrı sayfa açıp başlığa bölgenizi ekleyin.",
+   "Bu rehberi sitenizi yöneten ortağınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-markakarnem.jpg?v=2c07d07d",
+  "olusturma": "2026-12-21T02:21:03+03:00",
+  "cesit_v1": true,
+  "ses": "257e223e8b",
   "ses_kaynagi": "gemini"
  }
 }

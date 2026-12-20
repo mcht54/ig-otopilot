@@ -160,5 +160,14 @@
    "kanca 9.8"
   ],
   "not": "s1.baslik içinde 4 madde listelenmesine rağmen 'üç temel alan' denilerek çelişki yaratılmıştı ve öğrenme kurallarındaki 'sayı içermeme' kuralı ihlal edilmişti. Ayrıca s3.baslik'taki 'görünümünü görün' kelime tekrarı düze"
+ },
+ {
+  "zaman": "2026-12-21T02:19+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Taslak öğrenme kurallarına ve kanca direktiflerine tam uyuyor. Kanca 7 kelimelik net bir iddia ile başlıyor, sayı veya soru içermiyor. Kapanış sahnesindeki (s3.baslik) soru kalıbı, öğrenme derslerindeki iddia/eylem kural"
  }
 ]

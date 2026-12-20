@@ -1,117 +1,4 @@
 {
- "2026-12-20": {
-  "id": "2026-12-20-sitemucidi",
-  "gun": "2026-12-20",
-  "kod": "sitemucidi",
-  "format": "ozellik",
-  "konu": "Site Mucidi özelliği: Müşteri yorumları",
-  "anahtar": "ozellik:testimonials",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "ozellik:testimonials",
-   "konu": "Site Mucidi özelliği: Müşteri yorumları",
-   "anahtar_kelime": "web sitesi özellikleri",
-   "olgular": [
-    "Özellik: Müşteri yorumları — Memnun müşterilerinizin sözleri sitede görünür",
-    "Esnafın derdi: İnsanlar önce başkasının deneyimine bakar",
-    "Örnek tema: Adalet (Hukuk bürosu, Mali müşavirlik)",
-    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-hukuk-profesyonel-prestij.png",
-     "etiket": "Güvenin Anahtarı",
-     "baslik": "Müşteri dükkâna girmeden kime güveniyor?",
-     "alt": "İnsanlar karar vermeden önce başkasının deneyimine bakıyor."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/hukuk-profesyonel-prestij/onizleme",
-     "kaydir": true,
-     "sure": 7,
-     "kaydir_px": 3600,
-     "ust_yazi": "Memnun müşteri sözleri tek tıkla sitede"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-hukuk-profesyonel-prestij.png",
-     "etiket": "Adalet Temasında",
-     "baslik": "Müşteri yorumlarını eklemek 3 adım",
-     "maddeler": [
-      "Adalet temasını seçin",
-      "Sihirbazdan yorumlar özelliğini açın",
-      "Önizlemede güven veren vitrini görün"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "7 gün ücretsiz deneyin",
-     "alt": "Bu videoyu kaydedin, işletme sahibi ortağınıza gönderin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-hukuk-profesyonel-prestij.png",
-    "etiket": "Müşteri Yorumları",
-    "baslik": "Yeni müşteri dükkâna nasıl güvenir?",
-    "alt": "Memnun müşteri sözlerini sitenizde tek tıkla gösterin."
-   },
-   "format": "ozellik",
-   "tam_maddeler": [
-    "Temanızı seçin",
-    "Özellikler sekmesinden açın",
-    "Önizlemede hemen görün"
-   ],
-   "tohum": "sitemucidi:2026-12-20",
-   "denenen_formatlar": [
-    "ozellik",
-    "yz_arama",
-    "tema_paket",
-    "sektor_demo"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca 5 kelimelik merak uyandıran net bir soruyla başlıyor ve izlenme derslerindeki soru kuralına tam uyuyor. Kapak başlığı 6 kelime sınırında ve güvenli alana uygun. Esnafın güven ve referans ihtiyacına doğrudan odaklanılmış; Adalet teması, sihirbazda tek tıkla açılma ve 7 gün ücretsiz deneme olgul"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Web sitesi özellikleri arasında en çok güven veren detay 💬\n\nİnsanlar bir hizmet almadan önce mutlaka başkalarının deneyimini inceler.\nAdalet temasıyla memnun müşterilerinizin yorumlarını sihirbazdan tek tıkla açın.\nSiteyi kurmak tamamen ücretsiz, 7 gün boyunca test edin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nKaydedin, işletmesini büyütmek isteyen ortağınıza gönderin. 👇\n\n#websitesiözellikleri #hazırsite #küçükişletme #sakarya #dijitalpazarlama",
-  "anlatim": [
-   "Müşteri dükkâna girmeden kime güveniyor, bulun!",
-   "İnsanlar karar vermeden önce mutlaka başkalarının gerçek deneyimlerine bakıyor.",
-   "Adalet temasında müşteri yorumları özelliğini sihirbazdan tek tıkla açın, güveni ekrana taşıyın.",
-   "İşletmenizin itibarını artırmak için kaydedin, profildeki linkten yedi gün ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-20-sitemucidi.jpg?v=cfa5c4ae",
-  "olusturma": "2026-12-13T04:08:07+03:00",
-  "cesit_v1": true,
-  "ses": "f270ae000a",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-21": {
   "id": "2026-12-21-sitemucidi",
   "gun": "2026-12-21",
@@ -988,6 +875,105 @@
   "olusturma": "2026-12-20T01:59:42+03:00",
   "cesit_v1": true,
   "ses": "1f03b68f0d",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-28": {
+  "id": "2026-12-28-sitemucidi",
+  "gun": "2026-12-28",
+  "kod": "sitemucidi",
+  "format": "tema_paket",
+  "konu": "Isitme-Merkezi teması üç pakette",
+  "anahtar": "paket:isitme-merkezi",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "paket:isitme-merkezi",
+   "konu": "Isitme-Merkezi teması üç pakette",
+   "anahtar_kelime": "hazır web sitesi",
+   "olgular": [
+    "Isitme-Merkezi temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
+    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-isitme-merkezi-vizyon.png",
+     "etiket": "3 farklı paket",
+     "baslik": "İşitme merkeziniz için hangi paket doğru?",
+     "alt": "Isitme-Merkezi temasında Yalın, Vizyon ve Premium farkı"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-isitme-merkezi-yalin.png",
+     "baslik": "Yalın: Sade ve net görünüm"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-isitme-merkezi-vizyon.png",
+     "baslik": "Vizyon ve Premium: Daha çok bölüm ve hareket"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Ücretsiz oluşturup 7 gün deneyin",
+     "alt": "Karşılaştırmak için kaydedin, ortağınıza gönderin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/paket-isitme-merkezi-yalin.png",
+    "etiket": "Paket karşılaştırma",
+    "baslik": "İşitme merkezinize hangi paket uyar?",
+    "alt": "Yalın, Vizyon ve Premium farkını görün"
+   },
+   "format": "tema_paket",
+   "tohum": "sitemucidi:2026-12-28",
+   "denenen_formatlar": [
+    "tema_paket",
+    "ozellik",
+    "yz_arama",
+    "sektor_demo"
+   ],
+   "editor": {
+    "puan": 9.3,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9,
+     "kitle": 9,
+     "tek_mesaj": 10,
+     "deger": 9,
+     "cta": 9,
+     "hata": 10,
+     "ozgunluk": 9
+    },
+    "notlar": "Kanca 6 kelimelik net bir soruyla açılıyor ve kuraldaki 7 kelime sınırına uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereğince video sonundaki somut çağrının açıklamada da tek ve net şekilde öne çıkması için açıklamanın son satırı s3.alt ile tam uyumlu hale getirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "İşitme merkeziniz için hazır web sitesi ararken hangi paket uygun?\n\nIsitme-Merkezi temasında Yalın, Vizyon ve Premium seçeneklerini tek ekranda görün.\nPaket yükseldikçe sitenizdeki hareket ve ek bölümler artar.\nOluşturmak ücretsizdir; kaydedip 7 gün boyunca rahatça deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKarşılaştırmak için kaydedin, ortağınıza gönderin.\n\n#hazırwebsitesi #esnaf #küçükişletme #sakarya #dijitalpazarlama",
+  "anlatim": [
+   "İşitme merkezinizin sitesi üç pakette hazır!",
+   "Yalın pakette sade ve net bir görünüm sizi karşılıyor.",
+   "Vizyon ve Premium seçtikçe ek bölümlerle hareket artıyor.",
+   "Paketinizi yoruma yazın, profildeki linkten ücretsiz deneyin!"
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-sitemucidi.jpg?v=068d0ae3",
+  "olusturma": "2026-12-21T02:25:30+03:00",
+  "cesit_v1": true,
+  "ses": "13f6ed6fe3",
   "ses_kaynagi": "gemini"
  }
 }

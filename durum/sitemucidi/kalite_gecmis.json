@@ -151,5 +151,14 @@
    "hata 8"
   ],
   "not": "Kapak başlığı (h.baslik) 7 kelimeyle kuraldaki 6 kelime sınırını aşıyordu, 5 kelimeye düşürüldü. Kapanış sahnesindeki çağrı (s4.alt) ile açıklamanın son satırı 13. kural gereğince birebir aynı hale getirildi. Açıklama me"
+ },
+ {
+  "zaman": "2026-12-21T02:24+03:00",
+  "puan": 9.3,
+  "zayif": [
+   "cta 9",
+   "deger 9"
+  ],
+  "not": "Kanca 6 kelimelik net bir soruyla açılıyor ve kuraldaki 7 kelime sınırına uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereğince video sonundaki somut çağrının açıklamada da tek ve net şekilde öne çıkm"
  }
 ]
