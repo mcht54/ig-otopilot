@@ -1,0 +1,23 @@
+# Instagram → Facebook sayfası aktarımı (otopilot/aktarim.py). Kullanıcı isteği 2026-12-20.
+# kaynak: sayfa = Instagram'ı bağlı Facebook sayfasının API kimliği (ya da ig_id)
+# imza: true → metnin sonuna "📷 Instagram: @hesap" eklenir (çok markalı sayfada kaynak belli olsun)
+hedefler:
+  - ad: sakarya-web-tasarim          # eski Orenda Coffe sayfası → "Sakarya Web Tasarım ve Sosyal Medya"
+    sayfa: 271338029399252
+    imza: false
+    kaynaklar:
+      - { sayfa: 481677638366517 }   # Mchttasarım Reklam Ajansı ↔ @mchttasarim
+  - ad: mucahit-cakir-dijital        # eski MarkaKarnem (İlker portföyü) → "Mücahit Çakır | Dijital"
+    sayfa: 133109053461564
+    imza: true
+    kaynaklar:
+      - { sayfa: 481677638366517 }   # @mchttasarim
+      - { sayfa: 1395082450364223 }  # Muhit Sakarya ↔ @muhitsakarya
+      - { sayfa: 1414375391764304 }  # @markakarnem.com.tr
+      - { sayfa: 1454073184459043 }  # @davetiyeler.tr
+      - { sayfa: 1375567352317461 }  # @sitemucidi
+      - { sayfa: 1436390906229601 }  # @sapancaguvenilirbungalov
+      - { sayfa: 1529709613552826 }  # Siteci Abi
+      - { sayfa: 1443321028870812 }  # Cüzdan Hocası
+      - { sayfa: 1447799135087040 }  # Kartvizitçi
+      - { sayfa: 1476239155572931 }  # Dijital Çırak

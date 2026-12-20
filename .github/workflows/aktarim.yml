@@ -1,0 +1,35 @@
+name: Instagram → Facebook aktarımı
+on:
+  workflow_dispatch:
+    inputs:
+      kip:
+        description: "kesif (erişim listesi) | kuru (yayınlamadan göster) | calistir"
+        default: calistir
+  schedule:
+    - cron: "7,27,47 * * * *"   # 20 dakikada bir
+permissions:
+  contents: write
+concurrency:
+  group: aktarim
+  cancel-in-progress: false
+jobs:
+  aktar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PYTHONPATH: .
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with: { python-version: "3.12" }
+      - run: pip install -q requests==2.34.2 PyYAML==6.0.4
+      - run: python -m otopilot.aktarim "${{ github.event.inputs.kip || 'calistir' }}"
+      - name: Durumu kaydet
+        if: always() && (github.event.inputs.kip || 'calistir') == 'calistir'
+        run: |
+          git config user.name "aktarim-bot"; git config user.email "aktarim-bot@users.noreply.github.com"
+          git add aktarim/durum.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -q -m "aktarım durumu $(date -u +%F_%H:%M)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
