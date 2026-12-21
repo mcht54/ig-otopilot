@@ -1,20 +1,20 @@
 # Öğrenme dersleri (otomatik — hesabın kendi ölçümünden; senaryo yazarı bu dosyayı okur)
 
-## Ne tutuyor (otomatik, son güncelleme 2026-12-17) — @sitemucidi
-Öğrenme döngüsü (Pzt/Per) bu bölümü hesabın kendi ölçümünden yeniden yazar — elle düzenleme. Veri: son 60 günün 23 olgun Reels'i (24 saati geçmiş), ölçüt: görüntülenme. Marka kurallarıyla çelişirse marka kuralları geçerli; örnek cümleleri KOPYALAMA, işe yarayan mekanizmayı kullan.
+## Ne tutuyor (otomatik, son güncelleme 2026-12-21) — @sitemucidi
+Öğrenme döngüsü (Pzt/Per) bu bölümü hesabın kendi ölçümünden yeniden yazar — elle düzenleme. Veri: son 60 günün 27 olgun Reels'i (24 saati geçmiş), ölçüt: görüntülenme. Marka kurallarıyla çelişirse marka kuralları geçerli; örnek cümleleri KOPYALAMA, işe yarayan mekanizmayı kullan.
 
-**En iyiler:** “Yapay zekâ önerdiği işletmeyi nereden biliyor?” (85) · “ChatGPT müşterinizi kime yönlendiriyor?” (28) · “Oto servis ve tamir için 3 dakikada web sitesi” (18) · “Kursun için hangi web site paketi daha uygun?” (14) · “Hangisi sizin işletmenize uyar?” (13) · “Hangisi sizin işletmenize uyar?” (13)
-**En zayıflar:** “Kliniğiniz için hangi paket daha doğru?” (1) · “Yapay zekâya sorulan soruda adınız geçiyor mu?” (3) · “ChatGPT'ye işletmenizi sorsalar ne cevap verir?” (3) · “Müşteri numaranızı kopyalamakla uğraşmasın” (3) · “Sakarya'da işitme cihazı merkezi sahibiysen izle” (4) · “Nakliye firması sahibiysen bu 3 dakikayı izle” (5)
+**En iyiler:** “Yapay zekâ önerdiği işletmeyi nereden biliyor?” (88) · “ChatGPT müşterinizi kime yönlendiriyor?” (36) · “Oto servisiniz internette neden görünmüyor?” (34) · “Oto servis ve tamir için 3 dakikada web sitesi” (19) · “Kursun için hangi web site paketi daha uygun?” (16) · “Reklam ajansı siteniz 3 dakikada biter mi?” (15) · “ChatGPT'ye 'kuaför öner' denince dükkânınız çıkıyor mu?” (15)
+**En zayıflar:** “Yapay zekâya sorulan soruda adınız geçiyor mu?” (3) · “Sakarya'da işitme cihazı merkezi sahibiysen izle” (4) · “ChatGPT'ye işletmenizi sorsalar ne cevap verir?” (5) · “Nakliye firması sahibiysen bu 3 dakikayı izle” (6) · “Müşteri numaranızı kopyalamakla uğraşmasın” (8) · “Müşteri dükkânınızı ararken kaybolmasın” (9) · “Telefon başında randevu yazmaktan kurtulun” (9)
 
 **Ne tutuyor:**
-- "yz_arama" serisi 8 videoda ortalama 18 görüntülenme alarak öne çıktı; 85 ve 28 izlenen en iyi iki içerik de bu formatta yer aldı.
-- Soru ile açılan 14 video ortalama 15 izlenmeye ulaştı; özellikle yapay zekâ odaklı merak uyandıran sorular izlenmeyi artırma eğiliminde.
+- "yz_arama" formatındaki 9 videonun ortalama 22 görüntülenmeye ulaşması eğilim gösteriyor.
+- "soru" açılışıyla başlayan 18 videonun ortalama 18 görüntülenme alması öne çıkıyor.
 **Ne tutmuyor:**
-- "ozellik" odaklı 4 video ortalama 6 görüntülenmede kalarak en zayıf performans gösteren seri oldu.
-- Düz bilgi veya iddia ile başlayan 9 video ortalama 8 görüntülenmede kalarak soru kancalarının gerisinde kaldı.
+- "ozellik" formatındaki 4 videonun ortalama 9 görüntülenmede kalması düşük ilgi gördü.
+- "düz bilgi/iddia" açılışına sahip 9 videonun ortalama 10 görüntülenmeyle sınırlı kalması.
 **Bu haftanın kuralları (uy):**
-1. Senaryoyu doğrudan soruyla başlat; soru açılışlı 14 videonun ortalama 15 izlenme aldığını dikkate alarak esnafın dikkatini çeken sorular sor.
-2. İçerikleri "yz_arama" formatında kurgula; 8 videoda ortalama 18 izlenme getiren ve 85 izlenmeyle zirve yapan yapay zekâ kurgusunu merkeze al.
-3. Kuru ürün tanıtımından kaçın; ortalama 6 izlenmede kalan 4 "ozellik" videosu yerine doğrudan esnafın sektörüne dokunan canlandırmalar yaz.
-**Seri önerisi (kod değiştirilmez, plan kullanıcı onayıyla):** “yz_arama” (8 video, ort. 18) en iyi; “ozellik” (4 video, ort. 6) en zayıf → “yz_arama” serisine daha çok gün verilebilir.
-_(çözümleme: gemini:gemini-flash-latest)_
+1. Toplam 9 videoda uygulanan "yz_arama" formatını kullanmaya devam et.
+2. 18 videoda öne çıkan "soru" türündeki açılış cümlelerini tercih et.
+3. En iyi %25'lik grupta görülen 10.4 saniye izlenme süresi hedefiyle kısa ve akıcı senaryolar yaz.
+**Seri önerisi (kod değiştirilmez, plan kullanıcı onayıyla):** “yz_arama” (9 video, ort. 22) en iyi; “ozellik” (4 video, ort. 9) en zayıf → “yz_arama” serisine daha çok gün verilebilir.
+_(çözümleme: gemini:gemini-flash-lite-latest)_
