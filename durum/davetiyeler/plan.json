@@ -944,100 +944,122 @@
   "id": "2026-12-28-davetiyeler",
   "gun": "2026-12-28",
   "kod": "davetiyeler",
-  "format": "yedek",
-  "konu": "Dijital davetiye için bilmeniz gerekenler",
-  "anahtar": "yedek:2026-12-28",
+  "format": "siparis_nasil",
+  "konu": "Basılı davetiye nasıl sipariş edilir",
+  "anahtar": "siparis:53",
   "ek_anahtarlar": [],
   "senaryo": {
-   "format": "yedek",
-   "anahtar": "yedek:2026-12-28",
-   "konu": "Dijital davetiye için bilmeniz gerekenler",
-   "anahtar_kelime": "dijital davetiye",
+   "anahtar": "siparis:53",
+   "konu": "Basılı davetiye nasıl sipariş edilir",
+   "anahtar_kelime": "davetiye siparişi",
    "olgular": [
-    "1.700+ model arasından tarzınızı seçin",
-    "Baskıdan önce tasarım taslağı onayı alın",
-    "Animasyon, LCV ve harita tek linkte",
-    "Sakarya'dan tüm Türkiye'ye teslimat"
+    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
+    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
+    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
+    "Örnek model: Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 312"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "etiket": "Dijital Davetiye",
-     "baslik": "Dijital davetiye telefonda nasıl açılır?",
-     "alt": "Animasyonlu açılış ve tüm detaylar"
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29483.jpg",
+     "etiket": "Sipariş rehberi",
+     "baslik": "Hatasız davetiye siparişi nasıl verilir?",
+     "alt": "Baskı öncesi kontrolün püf noktası"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 3.0,
+     "no": 1,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29483.jpg",
+     "etiket": "Adet seçimi",
+     "baslik": "Modeli seçin ve adedi belirleyin"
     },
     {
      "tur": "kart",
      "tip": "liste",
-     "sure": 5.6,
-     "etiket": "Özellikler",
-     "baslik": "Davetiye sürecinde neler var?",
+     "sure": 5.4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29483.jpg",
+     "etiket": "Bilgiler ve onay",
+     "baslik": "Tasarım onayınıza gelir",
      "maddeler": [
-      "1.700+ model arasından tarzınızı seçin",
-      "Baskıdan önce tasarım taslağı onayı alın",
-      "Animasyon, LCV ve harita tek linkte",
-      "Sakarya'dan tüm Türkiye'ye teslimat"
+      "İsim, tarih, saat ve mekânı yazın",
+      "Fiyat teklifinizi kolayca alın",
+      "Yazım kontrolü WhatsApp ile yapılır"
      ]
+    },
+    {
+     "tur": "kart",
+     "tip": "rakam",
+     "sure": 3.6,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29483.jpg",
+     "etiket": "Adet hesabı",
+     "rakam": "+%10",
+     "baslik": "Hane başına bir davetiye hesaplayın",
+     "alt": "Beklenmedik durumlar için birkaç yedek ekleyin"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Düğün hazırlığındaki arkadaşına gönder"
+     "baslik": "Kaydedin, gelin veya damat adayına gönderin",
+     "alt": ""
     }
    ],
    "hikaye": {
-    "etiket": "Dijital Davetiye",
-    "baslik": "Telefonda açılan davetiye nasıl görünür?",
-    "alt": "Tüm modeller profildeki linkte: davetiyeler.tr"
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/29483.jpg",
+    "etiket": "Davetiye adedi",
+    "baslik": "Kaç davetiye bastırmak gerekir?",
+    "alt": "Hane sayısı ve yedek hesabı videoda"
    },
+   "format": "siparis_nasil",
    "tam_maddeler": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
-    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
+    "İsim, tarih, saat ve mekânı yazın",
+    "Teklifinizi alın",
+    "Yazım kontrolü WhatsApp'tan, sonra baskı"
    ],
    "tohum": "davetiyeler:2026-12-28",
    "denenen_formatlar": [
     "dijital_davetiye",
     "kampanya",
     "model_vitrin",
-    "siparis_nasil",
-    "yedek"
+    "siparis_nasil"
    ],
    "editor": {
-    "puan": 8.0,
+    "puan": 9.1,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 7,
+     "kanca": 9,
      "kitle": 9,
-     "tek_mesaj": 7,
-     "deger": 8,
-     "cta": 7,
+     "tek_mesaj": 9,
+     "deger": 9,
+     "cta": 9,
      "hata": 10,
-     "ozgunluk": 8
+     "ozgunluk": 9
     },
-    "notlar": "Taslak kancada 'Dijital davetiye telefonda nasıl açılır?' vaadinde bulunurken, s1 içeriğinde basılı davetiye onay ve kargo teslimat adımlarına yer vererek tek mesaj kuralını (Kural 4) zedeliyordu. Olgulardaki 4 adımı tam karşılayacak şekilde kanca 'Davetiye siparişinde bu 4 detayı biliyor musunuz?' "
+    "notlar": "Taslak genel olarak çok başarılı; kitlenin 'yazım hatası' ve 'yanlış adet hesabı' korkularına doğrudan çözüm sunuyor. Kapak (h) alanındaki başlık videonun ana vaadiyle (s0) tam örtüşecek şekilde hizalandı. Kural 10, 13 ve 14'e tam uyum sağlandı."
    },
    "metin_kaynagi": "gemini"
   },
-  "aciklama": "Dijital davetiye telefonda nasıl açılır?\n\nAnimasyonlu açılış, LCV katılım bildirimi ve harita tek bir linkte toplanıyor.\nWhatsApp üzerinden tüm sevdiklerinize anında ulaştırın.\nBasılı modellerde sipariş öncesi tasarım onayıyla ilerleyin.\n\nHazırlık yapan arkadaşınıza gönderin ve kaydedin.\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#dijitaldavetiye #davetiye #düğündavetiyesi #gelinadayı",
+  "aciklama": "Hatasız davetiye siparişi için bu süreci izleyin.\n\nDavetiyeniz basılmadan önce WhatsApp üzerinden metin kontrolü yapılır.\nİsim, tarih ve salon bilgileri onayınız olmadan baskıya gitmez.\nAdet belirlerken kişi sayısı yerine hane sayısını ve yedekleri sayın.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nKaydedin, evlilik hazırlığındaki sevdiklerinize gönderin. ✨\n\n#davetiyesiparişi #davetiye #düğündavetiyesi #düğünhazırlığı #gelinadayı",
   "anlatim": [
-   "Basılı davetiyeyi alan herkes salonun yolunu unutuyor.",
-   "Bin yedi yüzden fazla model arasından seçin; onayladığınız taslakla animasyon, LCV ve harita tek linkte toplansın, Sakarya'dan tüm Türkiye'ye teslim edilsin.",
-   "Kimse salonu unutmasın; kaydedin ve düğün hazırlığındaki arkadaşınıza gönderin, tüm modeller profildeki linkte."
+   "Masada liste yaparken davetiye adedi karıştı.",
+   "Önce Dikdörtgen Krem Zarf modelinizi ve yüz ile bin arası adedinizi belirleyin.",
+   "Kişi başı değil, hane başına bir davetiye ve birkaç yedek hesaplayın.",
+   "İsim ve mekânı forma yazıp teklif isteyin, yazım kontrolü WhatsApp'tan onaylansın.",
+   "Kaydedin ve damat adayına gönderin, tüm modeller profildeki linkte."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-davetiyeler.jpg?v=14d79daf",
-  "olusturma": "2026-12-21T02:15:01+03:00",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-davetiyeler.jpg?v=8802c5fa",
+  "olusturma": "2026-12-21T04:09:27+03:00",
   "cesit_v1": true,
-  "ses": "b45edfbe10",
+  "ses": "874941cd21",
   "ses_kaynagi": "gemini"
  }
 }
