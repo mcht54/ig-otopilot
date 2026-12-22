@@ -1,125 +1,4 @@
 {
- "2026-12-21": {
-  "id": "2026-12-21-markakarnem",
-  "gun": "2026-12-21",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Restoran ve kafeler internette nasıl görünüyor?",
-  "anahtar": "sektor:restoran-cafe",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:restoran-cafe",
-   "konu": "Restoran ve kafeler internette nasıl görünüyor?",
-   "anahtar_kelime": "restoran ve kafeler internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Restoran ve kafeler internette nasıl görünüyor?",
-    "Özet: Restoran ve kafenizin Google Haritalar, menü sayfası, yorumlar ve Instagram görünürlüğünü ücretsiz analiz edin; öncelikli eksiklerinizi görün.",
-    "Müşteri sizi nasıl buluyor?: Restoran & Cafe için tipik dijital karar süreci. Yemek kararı genellikle hızlı ve konuma bağlıdır: insanlar “yakınımdaki kafe” gibi bir arama yapar, haritada birkaç seçeneğe bakar, fotoğraflara, puana ve açık olup olmadığına göre karar verir. Bu süreçte web sitesinden çok Google İşletme Profili ve I",
-    "Üç kanal, tek görünüm: Restoran ve kafeler için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Haritada doğru kategori (ör. restoran, kafe, kahvaltı salonu), güncel çalışma saatleri, telefon ve yol tarifi için doğru adres temel ihtiyaçtır. Yorumların güncelliği ve işletmenin yorumlara verdiği yanıtlar, karar veren kişiye mekân hakkında fikir verir. Her gün 09:00–23:00 · Rezervasyon için arayı",
-    "Instagram Sosyal vitrin: Instagram, mekânın atmosferini ve menüdeki ürünleri gösterdiği vitrindir. Biyografide adres, çalışma saatleri ve rezervasyon ya da iletişim bağlantısı bulunması, profilden mekâna geçişi kolaylaştırır.",
-    "Web sitesi Dijital merkez: Web sitesinin görevi çoğu zaman kısadır: okunabilir bir menü, rezervasyon ya da sipariş yolu, adres ve iletişim. Mobilde hızlı açılması ve menünün metin olarak yer alması, hem kullanıcı hem arama motorları için önemlidir. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. D",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Restoran ve kafeler için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Restoran ve Kafeler",
-     "baslik": "Restoran ve kafeler internette müşteriyi buradan topluyor",
-     "alt": "Acıkan müşteri sitenizden önce haritaya ve güncel fotoğraflara bakar"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Dijital Adımlar",
-     "baslik": "Müşteriyi içeri çeken kritik noktalar",
-     "maddeler": [
-      "Haritada doğru kategori ve güncel çalışma saati",
-      "Mobilde metin olarak kolay okunan menü",
-      "Yorumlara düzenli ve samimi yanıtlar vermek",
-      "Instagram biyografisinde net adres ve rezervasyon"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/restoran-cafe",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Tamamı 52 kontrolle incelenir"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Masalarınız dolmadan eksikleri görün",
-     "alt": "Bu rehberi kaydedin ve ücretsiz dijital karnenizi siteden çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Restoran ve Kafeler",
-    "baslik": "Acıkan müşteri haritanızda bunu arıyor",
-    "alt": "Masa doluluğunu artıran adımlar profildeki yeni videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-21",
-   "denenen_formatlar": [
-    "sektor_ipucu",
-    "yerel_karne",
-    "ornek_rapor",
-    "soru_cevap",
-    "arac_demo"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Öğrenme kurallarına uygun olarak soru kalıbı ve kancada sayı kullanılmadı, doğrudan sektöre seslenen net bir iddia kancası korundu. s3.baslik'taki anlam bulanıklığı ('dolmadan' ifadesi) giderildi. s2.ust_yazi ücretsiz analiz değeriyle güçlendirildi. Açıklamadaki pasif ve kural dışı 'birlikte bakalım"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Restoran ve kafeler internette nasıl görünüyor birlikte bakalım.\n\nYemek kararı hızlı verilir: İnsanlar haritada yakındaki işletmelere bakar, güncel fotoğraflara, puana ve menüye göre karar verir.\nWeb sitesi, Google Haritalar ve Instagram vitrininiz senkronize değilse müşteri kapıdan dönebilir.\n52 kontrolle mekânınızın dijital görünürlüğünü analiz edin, öncelikli eksiklerinizi görün.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, işletme ortağınıza gönderin.\n\n#restoran #googleharitalar #yerelseo #markaskoru #küçükişletme",
-  "anlatim": [
-   "Acıkan müşteri sitenizden önce haritadaki güncel fotoğraflara bakar.",
-   "Haritada doğru kategori, kolay okunan menü ve yorum yanıtları müşteriyi içeri çeker.",
-   "Mekânınızın tüm dijital vitrini elli iki kontrolle ayrıntılı incelenir.",
-   "Eksiklerinizi kapatmak için bu videoyu kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-21-markakarnem.jpg?v=074e84ac",
-  "olusturma": "2026-12-14T04:04:38+03:00",
-  "cesit_v1": true,
-  "ses": "152742308e",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-22": {
   "id": "2026-12-22-markakarnem",
   "gun": "2026-12-22",
@@ -966,6 +845,127 @@
   "olusturma": "2026-12-21T02:21:03+03:00",
   "cesit_v1": true,
   "ses": "257e223e8b",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-29": {
+  "id": "2026-12-29-markakarnem",
+  "gun": "2026-12-29",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Küçük İşletmeler İçin SEO: Haftada 1 Saatle Uygulanabilir Plan",
+  "anahtar": "soru:kucuk-isletmeler-icin-seo",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:kucuk-isletmeler-icin-seo",
+   "konu": "Küçük İşletmeler İçin SEO: Haftada 1 Saatle Uygulanabilir Plan",
+   "anahtar_kelime": "küçük i̇şletmeler i̇çin seo",
+   "olgular": [
+    "Sayfa: Küçük İşletmeler İçin SEO: Haftada 1 Saatle Uygulanabilir Plan",
+    "Özet: Zamanı ve bütçesi sınırlı işletmeler için sade SEO planı: ilk ay temel kurulum, sonra haftada bir saatlik düzenli işler ve atlanabilecekler.",
+    "Kısa cevap: Küçük işletmeler için SEO, sınırlı zamanla en çok etkiyi yaratan işlere odaklanmaktır: Google İşletme Profilini eksiksiz yapmak, web sitesinde her hizmeti ayrı ve anlaşılır anlatmak, müşterilerin sık sorduğu soruları yanıtlamak ve düzenli olarak yorum toplamak. İlk ay temel kurulum için, sonrasında ",
+    "SEO küçük bir işletme için ne anlama gelir?: SEO, insanlar Google'da sizin sunduğunuz hizmeti aradığında doğru yerde, doğru bilgiyle görünmenizi sağlayan çalışmaların genel adıdır. Büyük markalarla aynı oyunu oynamanız gerekmez. Mahallenizdeki bir kuaför, şehirdeki bir tesisatçı ya da küçük bir diş kliniği (bunlar yalnızca örnektir) için asıl ",
+    "İlk ay: temel kurulum: Tablodaki her işin pratikte ne anlama geldiğine bakalım.",
+    "Google İşletme Profili: Doğrulama: Profilinizi doğrulamadan işletme bilgilerinizi tam olarak yönetemezsiniz. Önce bunu halledin. Kategori: Sunduğunuz asıl hizmeti en iyi anlatan ana kategoriyi seçin. Örneğin yalnızca \"hizmet\" gibi genel bir ifade yerine işinizi net tanımlayan kategoriyi tercih edin. Saatler ve iletişim: Ça",
+    "Search Console ve dizin kontrolü: Kurulum: Search Console, sitenizin Google'da nasıl göründüğünü ücretsiz gösterir. Siteyi ekleyip sahipliğini doğrulayın. Sitemap gönderimi: Sitemap, sitenizdeki sayfaların listesidir. Google'a göndermek sayfalarınızın bulunmasını kolaylaştırır. `site:` kontrolü: Google'a site:alanadiniz.com yazarak ",
+    "Web sitesi sayfaları: Her hizmete ayrı sayfa: Tek sayfada beş hizmeti sıkıştırmak yerine her hizmete kendi sayfasını verin. Sayfada hizmetin ne olduğunu, kimler için uygun olduğunu, nasıl ilerlediğini ve nasıl iletişime geçileceğini anlatın. Benzersiz başlık ve açıklama: Her sayfanın başlığı farklı olmalı ve sayfanın içe",
+    "İletişim, mobil ve bağlantılar: İletişim bilgileri: Telefon, adres ve harita, her sayfadan kolayca ulaşılabilir olsun. Mobil kontrol: Sitenizi kendi telefonunuzdan açın. Yazılar okunuyor mu, butonlara rahat basılıyor mu, sayfa makul sürede açılıyor mu, bakın. Kırık bağlantılar: Açılmayan sayfalara giden bağlantıları bulup düzeltin"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Haftalık SEO Planı",
+     "baslik": "Küçük işletmelerin aramalarda öne çıkma planı",
+     "alt": "Hizmetlerinizi tek tek anlatıp aramalarda doğru bilgiyle görünün."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Temel Adımlar",
+     "baslik": "İlk ay yapılacak kurulum listesi",
+     "maddeler": [
+      "Google profilini doğrulayıp ana kategoriyi seçin",
+      "Search Console kurup site haritasını gönderin",
+      "Her hizmet için ayrı ve net bir sayfa açın",
+      "Mobil uyumu ve iletişim butonlarını test edin"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/kucuk-isletmeler-icin-seo",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Adım adım plan markakarnem.com.tr'de"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Bu planı kaydetmeyi unutmayın",
+     "alt": "Hemen uygulayın ve işletme ortağınıza gönderin."
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "SEO Rehberi",
+    "baslik": "Küçük işletmelerin aramalarda öne çıkma planı",
+    "alt": "Haftalık uygulama planı profildeki videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "SEO küçük bir işletme için ne anlama gelir?",
+    "İlk ay: temel kurulum",
+    "Google İşletme Profili",
+    "Search Console ve dizin kontrolü"
+   ],
+   "tohum": "markakarnem:2026-12-29",
+   "denenen_formatlar": [
+    "yerel_karne",
+    "ornek_rapor",
+    "sektor_ipucu",
+    "arac_demo",
+    "soru_cevap"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca rakamsız, net ve durdurucu bir iddiaya dönüştürüldü ('Büyük bütçe olmadan aramalarda öne çıkın'). s3 kapanışındaki pasif 'unutmayın' kalıbı doğrudan aksiyon bildiren net bir çağrıyla güncellendi ve Kural 13 gereğince açıklamanın son satırıyla tam uyumlu hale getirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Küçük işletmeler için SEO bütçeyle değil doğru adımlarla başlar.\n\nBüyük markalarla yarışmak zorunda değilsiniz.\nProfilinizi doğrulayın, her hizmetinize ayrı sayfa açın ve düzenli yorum toplayın.\nHaftalık bir saatlik odaklanma doğru müşteriye ulaşmak için yeterlidir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nBu planı işletmenizi büyütmek için kaydedin.\n\n#küçükişletme #seo #googleişletmeprofili #sakarya #markaskoru",
+  "anlatim": [
+   "Aramalarda çıkmak dev bütçeler gerektirmez.",
+   "Profilinizi doğrulayıp her hizmete ayrı sayfa açın, mobil iletişimi güçlendirin.",
+   "Karmaşık ayarlarla uğraşmadan haftada kısa bir zaman ayırarak düzeni kurun.",
+   "Adımları hemen uygulamak için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-markakarnem.jpg?v=40e4d1d3",
+  "olusturma": "2026-12-22T04:17:09+03:00",
+  "cesit_v1": true,
+  "ses": "4ae46023d0",
   "ses_kaynagi": "gemini"
  }
 }

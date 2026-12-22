@@ -160,5 +160,14 @@
    "deger 10"
   ],
   "not": "Kanca 6 kelimelik soru cümlesiyle haftalık öğrenme kuralına tam uyuyor ve somut sayı içermiyor. İşletme davet formatı hedeflenen kitleye doğrudan sesleniyor. Açıklamadaki art arda iki nokta (:) pürüzü giderilerek akıcılı"
+ },
+ {
+  "zaman": "2026-12-22T04:24+03:00",
+  "puan": 7.4,
+  "zayif": [
+   "cta 6",
+   "hata 6"
+  ],
+  "not": "s1 başlığı 'riskler' demesine rağmen 2 maddede kontrol adımı yazılarak mantık ve odak kayması yaşanmış. Ayrıca s1.madde1'de noktalama eksik. Açıklamada misafir uyarısı yapılırken art arda iki nokta kullanılarak işletme k"
  }
 ]

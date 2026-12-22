@@ -169,5 +169,23 @@
    "deger 10"
   ],
   "not": "Taslak öğrenme kurallarına ve kanca direktiflerine tam uyuyor. Kanca 7 kelimelik net bir iddia ile başlıyor, sayı veya soru içermiyor. Kapanış sahnesindeki (s3.baslik) soru kalıbı, öğrenme derslerindeki iddia/eylem kural"
+ },
+ {
+  "zaman": "2026-12-22T04:11+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Taslak öğrenme kurallarına, sektör analizine ve kanca direktiflerine tam uyum sağlıyor. Kanca rakamsız, net bir iddia kurgusuyla hazırlanmış. Öğrenme derslerindeki 'soru açılışı yerine iddia açılışı' ilkesine tam uyum iç"
+ },
+ {
+  "zaman": "2026-12-22T04:14+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca rakamsız, net ve durdurucu bir iddiaya dönüştürüldü ('Büyük bütçe olmadan aramalarda öne çıkın'). s3 kapanışındaki pasif 'unutmayın' kalıbı doğrudan aksiyon bildiren net bir çağrıyla güncellendi ve Kural 13 gereğin"
  }
 ]
