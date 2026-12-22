@@ -187,5 +187,14 @@
    "deger 10"
   ],
   "not": "Kanca rakamsız, net ve durdurucu bir iddiaya dönüştürüldü ('Büyük bütçe olmadan aramalarda öne çıkın'). s3 kapanışındaki pasif 'unutmayın' kalıbı doğrudan aksiyon bildiren net bir çağrıyla güncellendi ve Kural 13 gereğin"
+ },
+ {
+  "zaman": "2026-12-22T07:39+03:00",
+  "puan": 9.3,
+  "zayif": [
+   "kanca 8.5",
+   "ozgunluk 8.5"
+  ],
+  "not": "Öğrenme kuralları gereği zayıf performans gösteren soru kalıbı ve sayı kullanımı kaldırıldı; kanca net, durdurucu bir iddiaya dönüştürüldü. Kural 13 gereğince s3.alt çağrısı ile açıklamanın son satırı birebir hizalandı."
  }
 ]

@@ -851,24 +851,24 @@
   "id": "2026-12-29-markakarnem",
   "gun": "2026-12-29",
   "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Küçük İşletmeler İçin SEO: Haftada 1 Saatle Uygulanabilir Plan",
-  "anahtar": "soru:kucuk-isletmeler-icin-seo",
+  "format": "sektor_ipucu",
+  "konu": "Spor salonları ve fitness stüdyoları internette nasıl görünüyor?",
+  "anahtar": "sektor:spor-fitness",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "soru:kucuk-isletmeler-icin-seo",
-   "konu": "Küçük İşletmeler İçin SEO: Haftada 1 Saatle Uygulanabilir Plan",
-   "anahtar_kelime": "küçük i̇şletmeler i̇çin seo",
+   "anahtar": "sektor:spor-fitness",
+   "konu": "Spor salonları ve fitness stüdyoları internette nasıl görünüyor?",
+   "anahtar_kelime": "spor salonları ve fitness stüdyoları internette nasıl görünüyor",
    "olgular": [
-    "Sayfa: Küçük İşletmeler İçin SEO: Haftada 1 Saatle Uygulanabilir Plan",
-    "Özet: Zamanı ve bütçesi sınırlı işletmeler için sade SEO planı: ilk ay temel kurulum, sonra haftada bir saatlik düzenli işler ve atlanabilecekler.",
-    "Kısa cevap: Küçük işletmeler için SEO, sınırlı zamanla en çok etkiyi yaratan işlere odaklanmaktır: Google İşletme Profilini eksiksiz yapmak, web sitesinde her hizmeti ayrı ve anlaşılır anlatmak, müşterilerin sık sorduğu soruları yanıtlamak ve düzenli olarak yorum toplamak. İlk ay temel kurulum için, sonrasında ",
-    "SEO küçük bir işletme için ne anlama gelir?: SEO, insanlar Google'da sizin sunduğunuz hizmeti aradığında doğru yerde, doğru bilgiyle görünmenizi sağlayan çalışmaların genel adıdır. Büyük markalarla aynı oyunu oynamanız gerekmez. Mahallenizdeki bir kuaför, şehirdeki bir tesisatçı ya da küçük bir diş kliniği (bunlar yalnızca örnektir) için asıl ",
-    "İlk ay: temel kurulum: Tablodaki her işin pratikte ne anlama geldiğine bakalım.",
-    "Google İşletme Profili: Doğrulama: Profilinizi doğrulamadan işletme bilgilerinizi tam olarak yönetemezsiniz. Önce bunu halledin. Kategori: Sunduğunuz asıl hizmeti en iyi anlatan ana kategoriyi seçin. Örneğin yalnızca \"hizmet\" gibi genel bir ifade yerine işinizi net tanımlayan kategoriyi tercih edin. Saatler ve iletişim: Ça",
-    "Search Console ve dizin kontrolü: Kurulum: Search Console, sitenizin Google'da nasıl göründüğünü ücretsiz gösterir. Siteyi ekleyip sahipliğini doğrulayın. Sitemap gönderimi: Sitemap, sitenizdeki sayfaların listesidir. Google'a göndermek sayfalarınızın bulunmasını kolaylaştırır. `site:` kontrolü: Google'a site:alanadiniz.com yazarak ",
-    "Web sitesi sayfaları: Her hizmete ayrı sayfa: Tek sayfada beş hizmeti sıkıştırmak yerine her hizmete kendi sayfasını verin. Sayfada hizmetin ne olduğunu, kimler için uygun olduğunu, nasıl ilerlediğini ve nasıl iletişime geçileceğini anlatın. Benzersiz başlık ve açıklama: Her sayfanın başlığı farklı olmalı ve sayfanın içe",
-    "İletişim, mobil ve bağlantılar: İletişim bilgileri: Telefon, adres ve harita, her sayfadan kolayca ulaşılabilir olsun. Mobil kontrol: Sitenizi kendi telefonunuzdan açın. Yazılar okunuyor mu, butonlara rahat basılıyor mu, sayfa makul sürede açılıyor mu, bakın. Kırık bağlantılar: Açılmayan sayfalara giden bağlantıları bulup düzeltin"
+    "Sayfa: Spor salonları ve fitness stüdyoları internette nasıl görünüyor?",
+    "Özet: Spor salonu, pilates ve fitness stüdyonuzun Google Haritalar, Instagram ve web sitesi görünürlüğünü analiz edin; ders ve iletişim eksiklerini görün.",
+    "Müşteri sizi nasıl buluyor?: Spor & Fitness için tipik dijital karar süreci. Spor salonu ya da stüdyo seçiminde yakınlık, çalışma saatleri ve ders programı belirleyicidir. Kişi çoğu zaman eve ya da işe yakın seçenekleri haritada karşılaştırır, ardından Instagram'da salonun atmosferine, eğitmenlere ve derslere bakar. Deneme ders",
+    "Üç kanal, tek görünüm: Spor salonları ve fitness stüdyoları için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Haritada doğru kategori (spor salonu, pilates stüdyosu vb.), güncel çalışma saatleri, salonun ve ekipmanların fotoğrafları ile yorumlar karşılaştırma sırasında öne çıkar. Deneme dersi için DM · Her gün 07:00–23:00",
+    "Instagram Sosyal vitrin: Instagram; dersleri, eğitmenleri ve topluluk atmosferini göstermek için ana kanallardan biridir. Düzenli paylaşım, biyografide program ve iletişim bağlantısı, profilden salona geçişi kolaylaştırır.",
+    "Web sitesi Dijital merkez: Web sitesi ders programını, üyelik seçeneklerini ve deneme dersi yolunu tek yerde toplamak için uygundur. Mobilde hızlı açılması ve WhatsApp bağlantısı bulunması, bilgi almak isteyen kişinin işini kolaylaştırır. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanama",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Spor salonları ve fitness stüdyoları için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
    ],
    "sahneler": [
     {
@@ -876,26 +876,26 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Haftalık SEO Planı",
-     "baslik": "Küçük işletmelerin aramalarda öne çıkma planı",
-     "alt": "Hizmetlerinizi tek tek anlatıp aramalarda doğru bilgiyle görünün."
+     "etiket": "Sektör Analizi",
+     "baslik": "Spor salonları internette nasıl görünüyor?",
+     "alt": "Harita, Instagram ve web sitesi görünürlüğünü 15 saniyede öğrenin."
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Temel Adımlar",
-     "baslik": "İlk ay yapılacak kurulum listesi",
+     "etiket": "Dijital İnceleme",
+     "baslik": "Öne çıkan dijital görünürlük eksikleri",
      "maddeler": [
-      "Google profilini doğrulayıp ana kategoriyi seçin",
-      "Search Console kurup site haritasını gönderin",
-      "Her hizmet için ayrı ve net bir sayfa açın",
-      "Mobil uyumu ve iletişim butonlarını test edin"
+      "Müşteri yakınlık ve ders programına bakıyor",
+      "Haritada kategori, saatler ve yorumlar inceleniyor",
+      "Instagram'da eğitmenler ve salon atmosferi aranıyor",
+      "Web sitesinde mobil hız ve WhatsApp hattı aranıyor"
      ]
     },
     {
      "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/kucuk-isletmeler-icin-seo",
+     "url": "https://markakarnem.com.tr/sektorler/spor-fitness",
      "sure": 5.5,
      "once_tikla": [
       "Reddet"
@@ -903,28 +903,28 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Adım adım plan markakarnem.com.tr'de"
+     "ust_yazi": "52 kontrollü analiz sitede yer alıyor"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Bu planı kaydetmeyi unutmayın",
-     "alt": "Hemen uygulayın ve işletme ortağınıza gönderin."
+     "baslik": "Salonunuzun dijital skorunu hemen öğrenin",
+     "alt": "Bu rehberi kaydedin, profildeki linkten ücretsiz karne çıkarın."
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "SEO Rehberi",
-    "baslik": "Küçük işletmelerin aramalarda öne çıkma planı",
-    "alt": "Haftalık uygulama planı profildeki videoda"
+    "etiket": "Spor Salonu Rehberi",
+    "baslik": "Fitness stüdyonuz haritada doğru görünüyor mu?",
+    "alt": "Görünürlük eksiklerinizi görmek için profildeki videoyu izleyin."
    },
-   "format": "soru_cevap",
+   "format": "sektor_ipucu",
    "tam_maddeler": [
-    "SEO küçük bir işletme için ne anlama gelir?",
-    "İlk ay: temel kurulum",
-    "Google İşletme Profili",
-    "Search Console ve dizin kontrolü"
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
    ],
    "tohum": "markakarnem:2026-12-29",
    "denenen_formatlar": [
@@ -935,37 +935,37 @@
     "soru_cevap"
    ],
    "editor": {
-    "puan": 10.0,
+    "puan": 9.3,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
+     "kanca": 8.5,
+     "kitle": 9.5,
+     "tek_mesaj": 10.0,
+     "deger": 9.5,
+     "cta": 9.0,
+     "hata": 10.0,
+     "ozgunluk": 8.5
     },
-    "notlar": "Kanca rakamsız, net ve durdurucu bir iddiaya dönüştürüldü ('Büyük bütçe olmadan aramalarda öne çıkın'). s3 kapanışındaki pasif 'unutmayın' kalıbı doğrudan aksiyon bildiren net bir çağrıyla güncellendi ve Kural 13 gereğince açıklamanın son satırıyla tam uyumlu hale getirildi."
+    "notlar": "Öğrenme kuralları gereği zayıf performans gösteren soru kalıbı ve sayı kullanımı kaldırıldı; kanca net, durdurucu bir iddiaya dönüştürüldü. Kural 13 gereğince s3.alt çağrısı ile açıklamanın son satırı birebir hizalandı."
    },
    "metin_kaynagi": "gemini"
   },
-  "aciklama": "Küçük işletmeler için SEO bütçeyle değil doğru adımlarla başlar.\n\nBüyük markalarla yarışmak zorunda değilsiniz.\nProfilinizi doğrulayın, her hizmetinize ayrı sayfa açın ve düzenli yorum toplayın.\nHaftalık bir saatlik odaklanma doğru müşteriye ulaşmak için yeterlidir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nBu planı işletmenizi büyütmek için kaydedin.\n\n#küçükişletme #seo #googleişletmeprofili #sakarya #markaskoru",
+  "aciklama": "Spor salonları ve fitness stüdyoları internette nasıl görünüyor?\n\nPotansiyel üyeler salonunuzu seçerken önce Haritalar'da çalışma saatlerine ve yorumlara bakar. 📊\nArdından Instagram'da salon atmosferini ve eğitmen kadrosunu inceler.\nWeb sitenizdeki mobil hız ve WhatsApp hattı ise üyeliğe geçişi kolaylaştırır.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#sporsalonu #fitness #dijitalpazarlama #googleharitalar #markaskoru",
   "anlatim": [
-   "Aramalarda çıkmak dev bütçeler gerektirmez.",
-   "Profilinizi doğrulayıp her hizmete ayrı sayfa açın, mobil iletişimi güçlendirin.",
-   "Karmaşık ayarlarla uğraşmadan haftada kısa bir zaman ayırarak düzeni kurun.",
-   "Adımları hemen uygulamak için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
+   "Spor salonlarının dijital karnesini çıkardık.",
+   "Müşteri haritada saatlere ve yorumlara bakıp Instagram'da salon atmosferini inceliyor.",
+   "Tüm bu adımları detaylı kontrollerle tarayıp salonunuzun eksiklerini listeliyoruz.",
+   "Salonunuzu öne geçirmek için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-markakarnem.jpg?v=40e4d1d3",
-  "olusturma": "2026-12-22T04:17:09+03:00",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-markakarnem.jpg?v=4ef9ac1b",
+  "olusturma": "2026-12-22T07:40:29+03:00",
   "cesit_v1": true,
-  "ses": "4ae46023d0",
+  "ses": "9108e5d7c9",
   "ses_kaynagi": "gemini"
  }
 }
