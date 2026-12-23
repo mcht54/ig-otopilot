@@ -241,5 +241,23 @@
    "deger 10"
   ],
   "not": "Kanca ve kapak başlığı 'sen' diline çevrilerek izleyiciyle doğrudan temas kuracak şekilde 6 kelimede netleştirildi (Kural 10 ve 14). Açıklamadaki aksiyon çağrısı video son sahnesindeki somut 'kaydet ve gönder' kurgusuyla"
+ },
+ {
+  "zaman": "2026-12-23T04:04+03:00",
+  "puan": 9.9,
+  "zayif": [
+   "ozgunluk 9.5",
+   "cta 10"
+  ],
+  "not": "Kanca ve kapak başlığı 'sen' diline çevrilerek doğrudan izleyiciye hitap eden 4 kelimelik net soru kalıbına getirildi. Kural 10, 13 ve 14 ile hesabın ölçüm derslerinde öne çıkan 'somut adet ve soru' stratejisine tam uyum"
+ },
+ {
+  "zaman": "2026-12-23T04:07+03:00",
+  "puan": 7.6,
+  "zayif": [
+   "hata 5",
+   "kanca 7"
+  ],
+  "not": "Sahnelerdeki model eşleşmelerinde bilgi hatası var (Model 1 başlığına Model 2'nin özelliği yazılmış). Kanca cümlesi hesabın en çok izlenen 'soru' formatına çevrilerek daha etkili hale getirildi."
  }
 ]

@@ -810,171 +810,91 @@
   "id": "2026-12-29-davetiyeler",
   "gun": "2026-12-29",
   "kod": "davetiyeler",
-  "format": "yedek",
-  "konu": "Davetiyeler.TR ne işe yarar?",
-  "anahtar": "yedek:2026-12-29",
+  "format": "siparis_nasil",
+  "konu": "Basılı davetiye nasıl sipariş edilir",
+  "anahtar": "siparis:53",
   "ek_anahtarlar": [],
   "senaryo": {
-   "format": "yedek",
-   "anahtar": "yedek:2026-12-29",
-   "konu": "Davetiyeler.TR ne işe yarar?",
-   "anahtar_kelime": "sünnet davetiyesi",
+   "anahtar": "siparis:53",
+   "konu": "Basılı davetiye nasıl sipariş edilir",
+   "anahtar_kelime": "davetiye siparişi",
    "olgular": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+…",
-    "Basılı davetiyede siparişten önce tasarım taslağı…",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım…",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
+    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
+    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
+    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
+    "Örnek model: Yatay Dikdörtgen Krem Zarf Gold İç Kart Yaldızlı Davetiye – 9"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "etiket": "Kolay Davetiye",
-     "baslik": "Davetiye seçerken bu kolaylıkları gördünüz mü?",
-     "alt": "Tasarımdan teslime tüm süreç parmaklarınızın ucunda"
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
+     "etiket": "Sipariş ipucu",
+     "baslik": "Davetiye siparişi verirken kaç adet seçmeli?",
+     "alt": "Doğru adet ve baskı süreci videoda"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 3.0,
+     "no": 1,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
+     "etiket": "Adet seçimi",
+     "baslik": "Hane başına 1 adet ve birkaç yedek"
     },
     {
      "tur": "kart",
      "tip": "liste",
-     "sure": 5.6,
-     "etiket": "Kolaylıklar",
-     "baslik": "Davetiyeler.TR ile süreciniz nasıl kolaylaşır?",
+     "sure": 5.4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
+     "etiket": "Kolay süreç",
+     "baslik": "Bilgilerinizi yazın ve teklif isteyin",
      "maddeler": [
-      "1.700+ basılı model seçeneği",
-      "Baskı öncesi WhatsApp'tan taslak onayı",
-      "LCV ve haritalı dijital davetiye linki",
-      "Sakarya'dan tüm Türkiye'ye güvenli gönderim"
+      "İsim, tarih, saat ve mekânı forma girin",
+      "Fiyat için teklifinizi hemen talep edin",
+      "Metin kontrolünü WhatsApp'tan onaylayın"
      ]
+    },
+    {
+     "tur": "kart",
+     "tip": "rakam",
+     "sure": 3.6,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
+     "etiket": "Örnek model",
+     "rakam": "+%10",
+     "baslik": "Yaldızlı kart ve krem zarflı şıklık",
+     "alt": "Yatay Dikdörtgen Krem Zarf Gold İç Kart Yaldızlı Davetiye 9"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Kaydedin, davetiye seçecek arkadaşınıza gönderin"
+     "baslik": "Detaylar için kaydedin gelin adayına gönderin",
+     "alt": ""
     }
    ],
    "hikaye": {
-    "etiket": "Davetiyeler.TR",
-    "baslik": "Davetiyenizi kolayca hazırlayın",
-    "alt": "1.700+ model profildeki linkte"
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
+    "etiket": "Sipariş rehberi",
+    "baslik": "Davetiye siparişi kaç adet olmalı?",
+    "alt": "Hane sayısı ve yedek hesabı burada"
    },
+   "format": "siparis_nasil",
    "tam_maddeler": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
-    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
+    "İsim, tarih, saat ve mekânı yazın",
+    "Teklifinizi alın",
+    "Yazım kontrolü WhatsApp'tan, sonra baskı"
    ],
    "tohum": "davetiyeler:2026-12-29",
    "denenen_formatlar": [
     "kampanya",
     "dijital_davetiye",
     "model_vitrin",
-    "siparis_nasil",
-    "yedek"
-   ],
-   "metin_kaynagi": "gemini",
-   "editor": {
-    "puan": 9.7,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 9
-    },
-    "notlar": "Taslak kitlenin süreç ve yazım hatası stresini hafifleten doğru olgulara odaklanmış. Ancak kanca ve kapak başlığı hesabın en çok izlenen formülü olan somut sayı kuralına (Kural 10, Ölçüm Dersleri) tam uyduruldu: 'Davetiyede bu 4 kolaylığı gördünüz mü?'. Kapak 6 kelime sınırına çekildi ve CTA doğruda"
-   }
-  },
-  "aciklama": "Düğün ve sünnet davetiyesi sürecinde kafanız mı karışık?\n\n1.700+ model arasından tarzınıza uygun davetiyeyi kolayca seçin.\nBaskı öncesi tasarım taslağını onaylayarak sürprizleri önleyin.\nAnimasyonlu, LCV ve harita özellikli dijital davetiyenizi tek tıkla paylaşın.\nSakarya'dan Türkiye'nin her yerine güvenle teslim ediyoruz.\n\nTüm modeller profildeki linkte: davetiyeler.tr\nKaydedin, davetiye seçecek sevdiklerinize gönderin.",
-  "anlatim": [
-   "Davetiye seçerken bu kolaylıkları gördünüz mü?",
-   "Bin yedi yüz model arasından seçin, baskı öncesi WhatsApp'tan taslak onayı alın ve haritalı, LCV bildirimli dijital davetiyenizi tek linkle paylaşın.",
-   "Sizce en pratik özellik hangisi, yoruma yazın; kaydedip evlenecek arkadaşınıza gönderin, tüm modeller profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-davetiyeler.jpg?v=5f7ad3e1",
-  "olusturma": "2026-12-22T04:07:49+03:00",
-  "cesit_v1": true,
-  "ses": "081daf33db",
-  "ses_kaynagi": "gemini"
- },
- "2026-12-30": {
-  "id": "2026-12-30-davetiyeler",
-  "gun": "2026-12-30",
-  "kod": "davetiyeler",
-  "format": "yedek",
-  "konu": "Davetiyeler.TR ne işe yarar?",
-  "anahtar": "yedek:2026-12-30",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "format": "yedek",
-   "anahtar": "yedek:2026-12-30",
-   "konu": "Davetiyeler.TR ne işe yarar?",
-   "anahtar_kelime": "kına davetiyesi",
-   "olgular": [
-    "1.700+ düğün, nişan ve kına davetiyesi",
-    "Baskı öncesi tasarım taslağı onayı",
-    "Animasyonlu ve LCV'li dijital davetiye",
-    "Sakarya'dan tüm Türkiye'ye gönderim"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "etiket": "Davetiyeler.TR",
-     "baslik": "1.700+ model arasından davetiyenizi seçtiniz mi?",
-     "alt": "Basılı ve dijital davetiyede tüm süreç yanınızda"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.6,
-     "etiket": "Tüm Süreç",
-     "baslik": "Davetiye sürecinde size neler sunuyoruz?",
-     "maddeler": [
-      "1.700+ düğün, nişan ve kına davetiyesi",
-      "Baskı öncesi tasarım taslağı onayı",
-      "Animasyonlu ve LCV'li dijital davetiye",
-      "Sakarya'dan tüm Türkiye'ye gönderim"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kaydedin, evlenecek yakınınıza gönderin"
-    }
-   ],
-   "hikaye": {
-    "etiket": "Davetiyeler.TR",
-    "baslik": "1.700+ model arasından davetiyenizi seçtiniz mi?",
-    "alt": "Tüm modeller profildeki linkte"
-   },
-   "tam_maddeler": [
-    "Düğün, nişan, nikah, kına, sünnet için 1.700+ davetiye modeli",
-    "Basılı davetiyede siparişten önce tasarım taslağı onayınıza gelir",
-    "Dijital davetiye animasyonlu açılış, LCV, geri sayım ve harita ile tek linkle WhatsApp'tan paylaşılır",
-    "Sakarya'dan Türkiye'nin her yerine gönderim"
-   ],
-   "tohum": "davetiyeler:2026-12-30",
-   "denenen_formatlar": [
-    "model_vitrin",
-    "dijital_davetiye",
-    "kampanya",
-    "siparis_nasil",
-    "yedek"
+    "siparis_nasil"
    ],
    "editor": {
-    "puan": 10.0,
+    "puan": 9.9,
     "uygulandi": false,
     "puanlar": {
      "kanca": 10,
@@ -983,27 +903,176 @@
      "deger": 10,
      "cta": 10,
      "hata": 10,
-     "ozgunluk": 10
+     "ozgunluk": 9.5
     },
-    "notlar": "Kanca ve kapak başlığı 'sen' diline çevrilerek izleyiciyle doğrudan temas kuracak şekilde 6 kelimede netleştirildi (Kural 10 ve 14). Açıklamadaki aksiyon çağrısı video son sahnesindeki somut 'kaydet ve gönder' kurgusuyla birebir eşitlendi (Kural 13)."
+    "notlar": "Kanca ve kapak başlığı 'sen' diline çevrilerek doğrudan izleyiciye hitap eden 4 kelimelik net soru kalıbına getirildi. Kural 10, 13 ve 14 ile hesabın ölçüm derslerinde öne çıkan 'somut adet ve soru' stratejisine tam uyum sağlandı."
    },
    "metin_kaynagi": "gemini"
   },
-  "aciklama": "Kına davetiyesi ve düğün için tüm detaylar tek adreste.\n\n1.700+ model arasından tarzınızı belirleyin, baskı öncesi tasarım onayınızı WhatsApp'tan verin.\nDijital davetiyenizi animasyonlu açılış ve LCV ile tek linkle kolayca paylaşın.\nSakarya'dan Türkiye'nin her yerine özenle ulaştırıyoruz.\n\nKaydedin, davetiye hazırlığındaki arkadaşınıza gönderin!\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#kınadavetiyesi #davetiye #düğündavetiyesi #dijitaldavetiye",
+  "aciklama": "Davetiye siparişi verirken hatasız bir süreç izleyin. 📌\n\nAdedinizi hane sayısına göre belirleyip birkaç yedek ekleyin. 💌\nBilgilerinizi girip teklif alın, WhatsApp onayından sonra baskıya geçsin.\nUnutmamak için kaydedin, gelin adayına gönderin. ✨\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #davetiyesiparişi #düğünhazırlığı #gelinadayı #davetiyemodelleri",
   "anlatim": [
-   "bin yedi yüz+ model arasından davetiyenizi seçtiniz mi? Dikkatle bakın.",
-   "Düğün, nişan ve kınada bin yedi yüz'den fazla model, baskı öncesi taslak onayı ve LCV'li dijital davetiye Sakarya'dan Türkiye'ye ulaşıyor.",
-   "Hazırlıkta rehber olması için kaydedin, evlenecek yakınınıza gönderin; tüm modeller profildeki linkte."
+   "Kaç adet bastıracağını tek seferde doğru tahmin edebilecek misin, dikkatle izle!",
+   "Kişi sayısı değil, hane başına bir adet seçip birkaç yedek eklemeyi unutmayın.",
+   "İsim, tarih, saat ve mekânı forma girip fiyat teklifinizi kolayca isteyebilirsiniz.",
+   "Krem zarflı yaldızlı modelimiz gibi tasarımlar baskıdan önce WhatsApp'tan onayınıza sunulur.",
+   "Adet hesaplarken kafanız karışmasın diye bu rehberi kaydedin, tüm modeller profildeki linkte!"
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: yedek formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-davetiyeler.jpg?v=674fd9eb",
-  "olusturma": "2026-12-23T03:21:44+03:00",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-davetiyeler.jpg?v=aca782b5",
+  "olusturma": "2026-12-23T04:05:46+03:00",
   "cesit_v1": true,
-  "ses": "d024dcb851",
+  "ses": "77085610df",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-30": {
+  "id": "2026-12-30-davetiyeler",
+  "gun": "2026-12-30",
+  "kod": "davetiyeler",
+  "format": "model_vitrin",
+  "konu": "Nişan davetiyesi modelleri",
+  "anahtar": "kategori:nisan-davetiyeleri:2026-12-30",
+  "ek_anahtarlar": [
+   "urun:29516",
+   "urun:29288",
+   "urun:29155",
+   "urun:29531"
+  ],
+  "senaryo": {
+   "anahtar": "kategori:nisan-davetiyeleri:2026-12-30",
+   "ek_anahtarlar": [
+    "urun:29516",
+    "urun:29288",
+    "urun:29155",
+    "urun:29531"
+   ],
+   "konu": "Nişan davetiyesi modelleri",
+   "anahtar_kelime": "nişan davetiyesi modelleri",
+   "olgular": [
+    "Kategori: Nişan Davetiyeleri (777 model)",
+    "Model 1: Dikdörtgen Kapaklı Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 320 — Dikdörtgen Kapaklı Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 320 — dikdörtgen, krem zarf, gold yaldız, oval kesim. Düğün, nişan ",
+    "Model 2: Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 2 — Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 2 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye;",
+    "Model 3: Kare Lacivert Zarf Gold Yaldızlı Davetiye 15 — Kare Lacivert Zarf Gold Yaldızlı Davetiye 15 — kare, lacivert zarf, gold yaldız. Düğün ve nişan için isim ve tarih baskılı davetiye; fiyat t",
+    "Model 4: Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 324 — Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 324 — dikdörtgen, krem zarf, gold yaldız, oval kesim. Düğün, nişan ve kına ",
+    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29516.jpg",
+     "foto_not": "No. 1 · Dikdörtgen Kapaklı Krem Zarf Oval Kesimli…",
+     "etiket": "Nişan Davetiyeleri",
+     "baslik": "Nişanınız için bu 4 modelden hangisi?",
+     "alt": "Tarzınıza en uygun modeli seçin"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 2,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29288.jpg",
+     "etiket": "Model 1",
+     "baslik": "Krem Zarf Oval Kesim Gold Yaldız"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 3,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29155.jpg",
+     "etiket": "Model 2",
+     "baslik": "Kampanyalı Oval Kesim Model"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29531.jpg",
+     "etiket": "Model 3",
+     "baslik": "Kare Lacivert Zarf Gold Yaldız"
+    },
+    {
+     "tur": "kart",
+     "tip": "izgara",
+     "sure": 4.0,
+     "zemin": "yerel:durum/davetiyeler-katalog/img/29531.jpg",
+     "gorseller": [
+      "yerel:durum/davetiyeler-katalog/img/29516.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29288.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29155.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29531.jpg"
+     ],
+     "yazilar": [
+      "Dikdörtgen Kapaklı Krem…",
+      "Kampanyalı Dikdörtgen Zarf…",
+      "Kare Lacivert Zarf Gold…",
+      "Dikdörtgen Krem Zarf Oval…"
+     ],
+     "baslik": "Nişanınız için bu 4 modelden hangisi?",
+     "alt": "Kaydedin, fikir alması için nişanlınıza gönderin"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "777 nişan modeli profildeki linkte",
+     "alt": ""
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/29516.jpg",
+    "etiket": "Nişan Modelleri",
+    "baslik": "Nişanınız için bu 4 modelden hangisi?",
+    "alt": "Kaydedin, nişanlınıza gönderin"
+   },
+   "format": "model_vitrin",
+   "tohum": "davetiyeler:2026-12-30",
+   "denenen_formatlar": [
+    "model_vitrin",
+    "dijital_davetiye",
+    "kampanya",
+    "siparis_nasil"
+   ],
+   "editor": {
+    "puan": 7.6,
+    "uygulandi": true,
+    "puanlar": {
+     "kanca": 7,
+     "kitle": 8,
+     "tek_mesaj": 9,
+     "deger": 8,
+     "cta": 9,
+     "hata": 5,
+     "ozgunluk": 7
+    },
+    "notlar": "Sahnelerdeki model eşleşmelerinde bilgi hatası var (Model 1 başlığına Model 2'nin özelliği yazılmış). Kanca cümlesi hesabın en çok izlenen 'soru' formatına çevrilerek daha etkili hale getirildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Nişan davetiyesinde kararsız kalanlar için 4 farklı model seçeneği!\n\nKrem zarflı gold yaldızlı tasarımlardan kare lacivert modellere kadar 777 nişan davetiyesi profilde.\nBaskı öncesi onay taslağı WhatsApp'tan ulaştırılır. Sipariş adedi 100-1000 arası seçilebilir.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nKaydedin, fikir alması için nişanlınıza gönderin.\n\n#nişandavetiyesi #davetiyemodelleri #düğünhazırlığı #davetiye",
+  "anlatim": [
+   "Nişanınız için bu dört modelden hangisi?",
+   "Krem zarflı gold yaldızlı oval kesim zarafeti mi?",
+   "Yoksa bütçenize uygun kampanyalı oval model mi?",
+   "Ya da kare lacivert zarftaki o asil şıklık mı?",
+   "Kaydedin, karar vermek için nişanlınıza gönderin.",
+   "Tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-davetiyeler.jpg?v=5a2abebe",
+  "olusturma": "2026-12-23T04:09:34+03:00",
+  "cesit_v1": true,
+  "ses": "8ff316476a",
   "ses_kaynagi": "gemini"
  }
 }
