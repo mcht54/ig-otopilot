@@ -1,117 +1,4 @@
 {
- "2026-12-22": {
-  "id": "2026-12-22-sitemucidi",
-  "gun": "2026-12-22",
-  "kod": "sitemucidi",
-  "format": "yz_arama",
-  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-  "anahtar": "yz:0",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "yz:0",
-   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
-   "anahtar_kelime": "yapay zekâda görünmek",
-   "olgular": [
-    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
-    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
-    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
-    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
-    "Örnek soru: Sakarya'da güvenilir bir oto servis önerir misin?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-nova.png",
-     "etiket": "Yapay zekâ araması",
-     "baslik": "Yapay zekâ sizi müşteriye öneriyor mu?",
-     "alt": "“Sakarya'da güvenilir bir oto servis önerir misin?”"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.2,
-     "gorsel": "file://{{KLASOR}}/kapak-nova.png",
-     "etiket": "Öneri kaynakları",
-     "baslik": "Asistanlar bu bilgileri nereden toplar?",
-     "maddeler": [
-      "Açık ve net hizmet web sitesi",
-      "Google İşletme profili ve yorumlar",
-      "Düzenli adres, telefon ve SSS sayfası"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/nova/onizleme",
-     "kaydir": true,
-     "sure": 6.5,
-     "kaydir_px": 3000,
-     "ust_yazi": "Gelişmiş SEO ile SSS işaretlemesi hazır"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Siteniz yoksa yapay zekâda yoksunuz",
-     "alt": "3 dakikada ücretsiz kurup 7 gün deneyin; bu rehberi kaydedin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-nova.png",
-    "etiket": "Esnafa kritik soru",
-    "baslik": "Yapay zekâ dükkânınızı tanıyor mu?",
-    "alt": "Asistanların sizi önermesi için web siteniz hazır olsun."
-   },
-   "format": "yz_arama",
-   "tam_maddeler": [
-    "İşletmenin web sitesi",
-    "Google İşletme profili ve yorumlar",
-    "Net yazılmış hizmet, adres ve telefon"
-   ],
-   "tohum": "sitemucidi:2026-12-22",
-   "denenen_formatlar": [
-    "yz_arama",
-    "sektor_demo",
-    "ozellik",
-    "tema_paket"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca 6 kelimelik net bir soruyla açılıyor; izlenme derslerindeki soru ve yz_arama kurallarına tam uyumlu. Kapak başlığı 5 kelimeyle 6 kelime sınırında ve güvenli alana uygun. Olgularda belirtilen yapay zekâ asistanları, SEO paketi, SSS ve Sakarya oto servis örneği kusursuz işlenmiş. Son sahnede ve "
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Yapay zekâda görünmek için işletmenizin neye ihtiyacı var?\n\nChatGPT ve Gemini gibi asistanlar öneri sunarken web sitelerindeki hizmet, adres ve SSS verilerini tarar.\nSiteniz yoksa veya bilgileriniz net değilse müşteriye tavsiye edilmezsiniz.\nSite Mucidi Gelişmiş SEO paketiyle işletme verilerinizi yapay zekânın okuyacağı biçimde hazırlayın.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nİşletmenizi dijitalde öne çıkarmak için bu bilgiyi kaydedin.\n\n#yapayzeka #esnaf #sakarya #websitesi #küçükişletme",
-  "anlatim": [
-   "Yapay zekânın aradığı o ayrıntıyı bulun.",
-   "ChatGPT ve Gemini dükkânınızı sitenizdeki adres ve yorumlardan tanır.",
-   "İşte aranan ayrıntı, Gelişmiş SEO paketindeki SSS işaretlemesidir.",
-   "Yapay zekâda önerilmek için kaydedin, profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-22-sitemucidi.jpg?v=07154b54",
-  "olusturma": "2026-12-19T01:29:42+03:00",
-  "cesit_v1": true,
-  "ses": "d98f6fd193",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-23": {
   "id": "2026-12-23-sitemucidi",
   "gun": "2026-12-23",
@@ -980,6 +867,113 @@
   "olusturma": "2026-12-22T04:26:34+03:00",
   "cesit_v1": true,
   "ses": "b8e1fa4299",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-30": {
+  "id": "2026-12-30-sitemucidi",
+  "gun": "2026-12-30",
+  "kod": "sitemucidi",
+  "format": "tema_paket",
+  "konu": "Transit teması üç pakette",
+  "anahtar": "paket:transit",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "paket:transit",
+   "konu": "Transit teması üç pakette",
+   "anahtar_kelime": "hazır web sitesi",
+   "olgular": [
+    "Transit temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
+    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-transit.png",
+     "etiket": "Transit teması",
+     "baslik": "Paket yükseldikçe sitede neler değişiyor?",
+     "alt": "Üç farklı paketi yan yana koyduk."
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-transit-yalin.png",
+     "baslik": "Yalın: Sade ve temel bölümler"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-transit-vizyon.png",
+     "baslik": "Vizyon: Daha çok hareket ve içerik"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-transit.png",
+     "baslik": "Premium: Ek bölümler ve dinamik yapı"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Oluşturması ücretsiz 7 gün deneyin",
+     "alt": "Kaydedin, web sitesi kuracak ortağınıza gönderin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/paket-transit-yalin.png",
+    "etiket": "Paket Rehberi",
+    "baslik": "Transit temasında 3 paket farkı",
+    "alt": "Yalın, Vizyon ve Premium karşılaştırması"
+   },
+   "format": "tema_paket",
+   "tohum": "sitemucidi:2026-12-30",
+   "denenen_formatlar": [
+    "tema_paket",
+    "yz_arama",
+    "sektor_demo",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": 10.0,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
+    },
+    "notlar": "Kanca 5 kelimelik net ve merak uyandıran bir soruyla açılıyor; 7 kelime sınırına uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereği son sahnedeki somut kaydet/gönder çağrısı ile açıklamanın son satırı birebir eşleşiyor. Tüm olgular doğru kullanılmış, teknik veya yazım hatası yok."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "İşletmeniz için hazır web sitesi seçerken hangi paket yeterli?\n\nTransit temasında Yalın, Vizyon ve Premium paketlerini inceledik.\nPaket yükseldikçe hareket ve ek bölümler artıyor.\nSite oluşturmak ücretsiz, kaydedip 7 gün deneyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#hazırwebsitesi #küçükişletme #esnaf #sakarya #websitesikurma\nKaydedin, web sitesi kuracak ortağınıza gönderin.",
+  "anlatim": [
+   "Her işletmeye aynı web sitesi gerekmez.",
+   "Yalın pakette sadece en temel bölümler yer alıyor.",
+   "Vizyon ile siteniz daha hareketli ve zenginleşiyor.",
+   "Premium ise ek bölümlerle tam dinamik yapı sunuyor.",
+   "Tercihinizi yoruma yazıp ortağınıza gönderin; profildeki linkten yedi gün ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-sitemucidi.jpg?v=5565783e",
+  "olusturma": "2026-12-23T03:42:24+03:00",
+  "cesit_v1": true,
+  "ses": "ab0f549700",
   "ses_kaynagi": "gemini"
  }
 }

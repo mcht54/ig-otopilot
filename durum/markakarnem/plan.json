@@ -1,125 +1,4 @@
 {
- "2026-12-22": {
-  "id": "2026-12-22-markakarnem",
-  "gun": "2026-12-22",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Sitem Google'da Kaçıncı Sırada? Ücretsiz Sıralama Sorgulama",
-  "anahtar": "soru:sitem-google-da-kacinci-sirada",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:sitem-google-da-kacinci-sirada",
-   "konu": "Sitem Google'da Kaçıncı Sırada? Ücretsiz Sıralama Sorgulama",
-   "anahtar_kelime": "sitem google'da kaçıncı sırada",
-   "olgular": [
-    "Sayfa: Sitem Google'da Kaçıncı Sırada? Ücretsiz Sıralama Sorgulama",
-    "Özet: Siteniz ya da firmanız Google'da kaçıncı sırada? Search Console ile ücretsiz öğrenin, Haritalar sırasını doğru kontrol edin; adım adım anlatım.",
-    "Kısa cevap: Sitenizin Google'da kaçıncı sırada olduğunu öğrenmenin ücretsiz ve en güvenilir yolu Google Search Console'daki Performans raporudur. Rapor her arama sorgusu için tıklama, gösterim, tıklama oranı ve ortalama konumu gösterir. Kendi telefonunuzdan arayıp bakmak yanıltıcıdır, çünkü Google sonuçları kon",
-    "Kısa cevap: Sitenizin Google'da kaçıncı sırada olduğunu öğrenmenin ücretsiz ve en güvenilir yolu Google Search Console'daki Performans raporudur. Rapor, her arama sorgusu için tıklama, gösterim, tıklama oranı ve ortalama konumu gösterir. Kendi telefonunuzdan arayıp bakmak yanıltıcıdır. Google sonuçları konuma, ",
-    "3 dakikada öğrenmenin yolu: \"Sitem kaçıncı sırada?\", \"internet sitem Google'da kaçıncı sırada?\" ya da \"Google'da firmam kaçıncı sırada?\" sorularının ücretsiz ve güvenilir cevabı aynıdır: Google Search Console. Kısaca: search.google.com/search-console adresine Google hesabınızla girin ve sitenizi ekleyin (bir kez doğrulama gere",
-    "Neden kendi aramanız yanıltır?: Google'ın Search Console yardım sayfası bunu açıkça söyler: raporda gördüğünüz bir sorguyu kendiniz aradığınızda sitenizi aynı yerde görmeyebilirsiniz. Sonuçlar zamana, konuma, cihaza ve yakın geçmişteki aramalara göre değişir. Bir örnek düşünün. Mahallede kafe işleten biri, kendi işletmesinin adını",
-    "Search Console'a nasıl başlanır?: Search Console ücretsizdir ve veriler doğrudan Google'dan gelir. Başlamak için şunları yapın: Google hesabınızla Search Console'a girin ve sitenizi mülk olarak ekleyin. Sitenin size ait olduğunu doğrulayın. Google bunun için farklı doğrulama yöntemleri sunar. Sitenizi kuran kişiden ya da web ajansın",
-    "Performans raporunda ne görürsünüz?: Raporda dört ölçüm vardır: Rapor varsayılan olarak son üç ayı gösterir. Tablonun üstündeki sekmelerle veriyi sorgulara, sayfalara, ülkelere, cihazlara ve tarihlere göre gruplayabilirsiniz.",
-    "Belirli bir sorgunun sırasını bulmak: Merak ettiğiniz arama için sıranızı görmek istiyorsanız şu yolu izleyin: Performans raporunu açın. Ortalama konum kutusunu açık hâle getirin. Tıklama ve gösterim kutularını da açık tutun, böylece sıranın trafiğe etkisini birlikte görürsünüz. Sorgular sekmesine geçin ve listede aradığınız ifadeyi bul"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Google Rehberi",
-     "baslik": "Kendi telefonunuzdan yaptığınız arama yanıltır",
-     "alt": "Google sıranızı ücretsiz Search Console Performans raporuyla görün"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Doğru Kontrol",
-     "baslik": "Sıranızı doğru öğrenmenin adımları",
-     "maddeler": [
-      "Aramalar konuma ve cihaza göre değişir",
-      "Search Console mülkünüzü doğrulayın",
-      "Performans raporundan ortalama konumu açın",
-      "Sorgular sekmesinden kelimenizi bulun"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/sitem-google-da-kacinci-sirada",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Ücretsiz analiz markakarnem.com.tr adresinde"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "İşletmenizin dijital karnesini görün",
-     "alt": "Bu adımları kaydetmeyi ve işletme ortağınıza göndermeyi unutmayın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Sıralama Kontrolü",
-    "baslik": "Sitenizi aratıp bakmak doğru sırayı vermez",
-    "alt": "Gerçek veriyi ücretsiz görme adımları videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "3 dakikada öğrenmenin yolu",
-    "Neden kendi aramanız yanıltır?",
-    "Search Console'a nasıl başlanır?",
-    "Performans raporunda ne görürsünüz?"
-   ],
-   "tohum": "markakarnem:2026-12-22",
-   "denenen_formatlar": [
-    "soru_cevap",
-    "yerel_karne",
-    "arac_demo",
-    "sektor_ipucu",
-    "ornek_rapor"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Öğrenme kurallarına uygun olarak soru kalıbı ve kancada sayı kullanılmadı, doğrudan esnaf yanılgısını hedefleyen net bir iddia kancası korundu. s3.alt metnindeki pasif 'unutmayın' ifadesi kaldırılarak kural 13'e tam uyumlu doğrudan kaydet ve gönder eylemine dönüştürüldü. Açıklama metninin son satırı"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Sitem Google'da kaçıncı sırada diyorsanız kendi aramanız yanıltır.\n\nGoogle sonuçları konuma, cihaza ve arama geçmişine göre kişiselleşir.\nSitenizin gerçek sıralamasını Google Search Console Performans raporundan ücretsiz görebilirsiniz.\nAdımları uygulamak için bu rehberi kaydedin.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #yerelseo #küçükişletme",
-  "anlatim": [
-   "\"Google’da sitem neden çıkmıyor\" diyorsanız kendi telefonunuzdan yaptığınız arama yanıltır.",
-   "Aramalar konuma göre değiştiğinden Search Console Performans raporundaki ortalama konumu inceleyin.",
-   "Müşterilerinizin sizi hangi kelimelerle bulduğunu ve eksiklerinizi tek raporda görün.",
-   "Bu bilgiyi işletme ortağınıza gönderin ve ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-22-markakarnem.jpg?v=b9e0296b",
-  "olusturma": "2026-12-15T04:06:48+03:00",
-  "cesit_v1": true,
-  "ses": "d6a7cdf2b3",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-23": {
   "id": "2026-12-23-markakarnem",
   "gun": "2026-12-23",
@@ -966,6 +845,125 @@
   "olusturma": "2026-12-22T07:40:29+03:00",
   "cesit_v1": true,
   "ses": "9108e5d7c9",
+  "ses_kaynagi": "gemini"
+ },
+ "2026-12-30": {
+  "id": "2026-12-30-markakarnem",
+  "gun": "2026-12-30",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "Yapay Zeka SEO (GEO) Nedir?",
+  "anahtar": "soru:yapay-zeka-seo",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:yapay-zeka-seo",
+   "konu": "Yapay Zeka SEO (GEO) Nedir?",
+   "anahtar_kelime": "yapay zeka seo (geo) nedir",
+   "olgular": [
+    "Sayfa: Yapay Zeka SEO (GEO) Nedir?",
+    "Özet: Yapay zeka SEO, işletmenizin ChatGPT, Gemini ve Google yapay zeka özetlerinde kaynak gösterilmesi için yapılan çalışmadır. Resmi kaynaklara göre özet.",
+    "Kısa cevap: Yapay zeka SEO (GEO, üretken motor optimizasyonu), bir web sitesinin ChatGPT, Gemini, Perplexity ve Google'ın yapay zeka özetleri gibi sistemlerin yanıtlarında kaynak olarak gösterilmesi için yapılan çalışmadır. Google'a göre yapay zeka özetlerinde görünmek için ek bir şart ya da özel bir dosya yokt",
+    "Google ne diyor?: Google'ın resmi sayfasına göre Yapay Zeka Bakışı ve Yapay Zeka Modu'nda görünmek için ek şart yoktur. Özel bir yapay zeka dosyası ya da ayrı bir işaretleme oluşturmanız gerekmez. Sayfanın dizine eklenmiş ve arama sonucunda gösterilmeye uygun olması yeterlidir. Google'ın önerdiği temel uygulamalar şu",
+    "ChatGPT ve Perplexity için: Bu sistemler siteleri kendi tarayıcılarıyla okur. OpenAI'a göre ChatGPT aramasında görünmek için OAI-SearchBot adlı tarayıcıya robots.txt dosyasında izin verilmelidir. Perplexity için aynı şey PerplexityBot için geçerlidir. Bu tarayıcıları engelleyen bir site, ilgili asistanın yanıtlarında kaynak ol",
+    "Klasik SEO'dan farkı ne?: Temel aynıdır: taranabilir, anlaşılır ve güvenilir içerik. Yapay zeka SEO ayrı bir hile değil, iyi SEO'nun devamıdır. Hiçbir çalışma bir asistanın sizi önereceğini garanti etmez.",
+    "İlgili rehberler: SEO puanı sorgulama Küçük işletmeler için SEO Meta açıklama nasıl yazılır Title etiketi nasıl yazılır",
+    "Kendi durumunuzu görün: İşletmenizin durumunu tahmin etmeyin. Ücretsiz MarkaKarnenizi oluşturun. Web siteniz, Google İşletme Profiliniz ve Instagram'ınız 52 kontrolle ölçülür; ölçülemeyen bilgi tahmin edilmez.",
+    "Sık sorulan sorular: "
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Soru-Cevap",
+     "baslik": "Yapay zeka için özel bir şart yok",
+     "alt": "ChatGPT ve Google özetlerinde görünmenin temelini keşfedin."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Temel Gerçekler",
+     "baslik": "Yapay zeka SEO hakkında bilmeniz gerekenler",
+     "maddeler": [
+      "Google ek dosya ya da özel işaretleme istemez",
+      "ChatGPT ve Perplexity botlarına izin verilmelidir",
+      "Yapay zeka SEO iyi içerik kurallarının devamıdır"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sozluk/yapay-zeka-seo",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Detaylı rehber sitede"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Dijital varlığınızı analiz edin",
+     "alt": "Bu rehberi kaydedin ve profilinizdeki eksikleri görün"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Soru-Cevap",
+    "baslik": "Yapay zekada çıkmak için özel dosya gerekir mi?",
+    "alt": "Cevap ve yapay zeka SEO kuralları yeni videoda"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "Google ne diyor?",
+    "ChatGPT ve Perplexity için",
+    "Klasik SEO'dan farkı ne?"
+   ],
+   "tohum": "markakarnem:2026-12-30",
+   "denenen_formatlar": [
+    "arac_demo",
+    "ornek_rapor",
+    "yerel_karne",
+    "soru_cevap",
+    "sektor_ipucu"
+   ],
+   "editor": {
+    "puan": 9.9,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.8,
+     "kitle": 9.9,
+     "tek_mesaj": 10.0,
+     "deger": 9.9,
+     "cta": 10.0,
+     "hata": 10.0,
+     "ozgunluk": 9.8
+    },
+    "notlar": "Taslak genel olarak çok başarılı; rakamsız, sade ve doğrudan olgulara dayalı. Öğrenme derslerinde belirtilen 'soru açılışı yerine net iddia açılışı' kuralına tam uyum sağlamak için h.baslik soru kalıbından net bir iddia cümlesine dönüştürüldü."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Yapay zeka SEO (GEO) nedir ve işletmenizi nasıl etkiler?\n\nChatGPT ve Google aramalarında çıkmak için gizli bir hileye gerek yok.\nGoogle özel bir dosya istemez; taranabilir ve güvenilir içerik arar.\nArama botlarına izin vermek ve sitenizi anlaşılır kılmak yeterlidir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nBu rehberi kaydedin ve profilinizdeki eksikleri görün. 📌\n\n#seo #dijitalpazarlama #esnaf #küçükişletme #markaskoru",
+  "anlatim": [
+   "Sitenizi yapay zekaya kapatan ayrıntıyı bulun.",
+   "Google yapay zeka özetlerinde çıkmak için özel bir dosya gerekmez.",
+   "Fakat robots dosyanız ChatGPT ve Perplexity botlarını engelliyorsa görünemezsiniz.",
+   "Rehberi kaybetmemek için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-markakarnem.jpg?v=0080861a",
+  "olusturma": "2026-12-23T03:24:17+03:00",
+  "cesit_v1": true,
+  "ses": "6f5c582180",
   "ses_kaynagi": "gemini"
  }
 }

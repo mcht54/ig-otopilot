@@ -196,5 +196,14 @@
    "ozgunluk 8.5"
   ],
   "not": "Öğrenme kuralları gereği zayıf performans gösteren soru kalıbı ve sayı kullanımı kaldırıldı; kanca net, durdurucu bir iddiaya dönüştürüldü. Kural 13 gereğince s3.alt çağrısı ile açıklamanın son satırı birebir hizalandı."
+ },
+ {
+  "zaman": "2026-12-23T03:23+03:00",
+  "puan": 9.9,
+  "zayif": [
+   "kanca 9.8",
+   "ozgunluk 9.8"
+  ],
+  "not": "Taslak genel olarak çok başarılı; rakamsız, sade ve doğrudan olgulara dayalı. Öğrenme derslerinde belirtilen 'soru açılışı yerine net iddia açılışı' kuralına tam uyum sağlamak için h.baslik soru kalıbından net bir iddia "
  }
 ]

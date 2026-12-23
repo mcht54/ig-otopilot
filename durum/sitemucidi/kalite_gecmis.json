@@ -169,5 +169,14 @@
    "deger 10"
   ],
   "not": "Kanca 6 kelimelik net bir soruyla açılıyor ve 7 kelime sınırına uyuyor. Kapak başlığı 4 kelimeyle güvenli alanda. 13. kural gereğince video sonundaki 'kaydet/gönder' çağrısı açıklamanın en son satırına taşınarak tam uyum"
+ },
+ {
+  "zaman": "2026-12-23T03:41+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca 5 kelimelik net ve merak uyandıran bir soruyla açılıyor; 7 kelime sınırına uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereği son sahnedeki somut kaydet/gönder çağrısı ile açıklamanın son satırı"
  }
 ]

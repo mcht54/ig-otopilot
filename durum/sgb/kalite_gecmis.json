@@ -169,5 +169,14 @@
    "hata 6"
   ],
   "not": "s1 başlığı 'riskler' demesine rağmen 2 maddede kontrol adımı yazılarak mantık ve odak kayması yaşanmış. Ayrıca s1.madde1'de noktalama eksik. Açıklamada misafir uyarısı yapılırken art arda iki nokta kullanılarak işletme k"
+ },
+ {
+  "zaman": "2026-12-23T03:31+03:00",
+  "puan": 9.3,
+  "zayif": [
+   "cta 9",
+   "deger 9"
+  ],
+  "not": "Taslak işletme hedef kitlesini doğru yakalamış ve haftalık soru kancası kuralına uymuş. Ancak s3.alt alanındaki CTA kuralına (kaydet/gönder uyumu) uyarlanması ve açıklamada geçmiş değerlendirmelerde dikkat çekilen art ar"
  }
 ]
