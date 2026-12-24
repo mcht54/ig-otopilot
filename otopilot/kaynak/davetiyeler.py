@@ -185,6 +185,8 @@ SIPARIS_KANCA = ["Davetiye kişi başı mı, hane başı mı basılır?", "Davet
 
 def soru_eki(kelime: str) -> str:
     """Ünlü uyumuna göre mı/mi/mu/mü."""
+    if kelime.lower().endswith("oval"):   # ince l: "oval mi"
+        return "mi"
     unlu = [h for h in kelime.lower() if h in "aıoueiöü"]
     return {"a": "mı", "ı": "mı", "e": "mi", "i": "mi", "o": "mu", "u": "mu", "ö": "mü", "ü": "mü"}[unlu[-1]] if unlu else "mı"
 
