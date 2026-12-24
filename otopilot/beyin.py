@@ -393,6 +393,10 @@ def yedek_icerik(kod: str, marka: dict, ctx: dict) -> dict:
         ],
         "hikaye": {"etiket": marka["ad"], "baslik": baslik, "alt": marka["cta"]},
     }
+    if kod == "davetiyeler":   # 2026-12-25: kapak boş zemin olmasın, önbellekteki gerçek ürün fotoğrafı kullanılır
+        fotolar = sorted((davetiyeler.ONB / "img").glob("*.jpg"))
+        if fotolar:
+            s["sahneler"][0]["gorsel"] = f"yerel:{rnd.choice(fotolar).relative_to(davetiyeler.KOK).as_posix()}"
     s["tam_maddeler"] = list(maddeler)
     return slot_yaz(s, {k: _kisalt(v, slot_sinir(k)) for k, v in slotlar(s).items()})
 

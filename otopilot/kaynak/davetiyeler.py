@@ -173,6 +173,37 @@ def _kategori_sec(ctx) -> tuple[str, dict]:
     return slug, kats[slug]
 
 
+# 2026-12-25 ölçüm (27 video, ilk 3 sn'de geçme): en az geçilenler gerçek ürün fotoğrafı + iki seçenekli soru ("bordo mu,
+# siyah mı?" %72), en çok geçilenler "nasıl hazırlanır / 3 adımda" açılışları (%91-94). Örnek az; eğilim olarak uygulanır.
+# "kanca_yeni" yayın anında film.kanca_karari ile hem ekrana hem ilk sesli cümleye yazılır; ses üretilemezse eski kanca kalır.
+# "krem/beyaz" yok: ürün adında krem yazarken fotoğraf koyu renk çıkabiliyor (30 Aralık kapağında görüldü)
+RENKLER = ["lacivert", "siyah", "bordo", "yeşil", "mavi", "pembe", "kahverengi", "kraft", "gri", "lila", "mor", "kırmızı"]
+STILLER = ["şeffaf", "mühürlü", "yaldızlı", "çiçekli", "oval", "kare", "minimal", "kadife", "varaklı"]
+SIPARIS_KANCA = ["Davetiye kişi başı mı, hane başı mı basılır?", "Davetiyede yedek şart mı, israf mı?",
+                 "100 kişiye 100 davetiye mi lazım?", "Davetiye baskıdan önce onaya geliyor mu?"]
+
+
+def soru_eki(kelime: str) -> str:
+    """Ünlü uyumuna göre mı/mi/mu/mü."""
+    unlu = [h for h in kelime.lower() if h in "aıoueiöü"]
+    return {"a": "mı", "ı": "mı", "e": "mi", "i": "mi", "o": "mu", "u": "mu", "ö": "mü", "ü": "mü"}[unlu[-1]] if unlu else "mı"
+
+
+def ikili_kanca(tur: str, sec: list[dict]) -> str | None:
+    """Kapaktaki modelle diğerlerinden birinin GERÇEK adındaki farktan iki seçenekli kanca: 'Nişan davetiyesi oval mi,
+    kare mi?'. Adlarda ayırt edici renk/stil yoksa None (uydurulmaz)."""
+    adlar = [set(re.findall(r"\w+", u["ad"].replace("İ", "i").replace("I", "ı").lower())) for u in sec]
+    for liste in (STILLER, RENKLER):
+        for a in liste:
+            if a not in adlar[0] or a in tur.lower():
+                continue
+            for diger in adlar[1:]:
+                for b in liste:
+                    if b != a and b in diger and a not in diger and b not in adlar[0] and b not in tur.lower():
+                        return f"{tur} {a} {soru_eki(a)}, {b} {soru_eki(b)}?"
+    return None
+
+
 def model_vitrin(ctx) -> dict | None:
     slug, kat = _kategori_sec(ctx)
     havuz = urunler(kat["id"], 60, sayfa=ctx["rnd"].randint(1, max(1, min(5, kat["count"] // 60))))
@@ -182,6 +213,7 @@ def model_vitrin(ctx) -> dict | None:
     if len(sec) < 4:
         return None
     tur = KATEGORI_AD.get(slug, kat["name"])
+    kanca = ikili_kanca(tur, sec)
     return {
         "anahtar": f"kategori:{slug}:{ctx['tarih']}",
         "ek_anahtarlar": [f"urun:{u['id']}" for u in sec],
@@ -193,7 +225,8 @@ def model_vitrin(ctx) -> dict | None:
         "sahneler": [
             # 2026-12-10: kapaktaki model "No. 1" olarak işaretli; 2-3-4 tam adlarıyla gelir → "4 model" vaadi karşılanır
             {"tur": "kart", "tip": "kapak", "sure": 2.8, "gorsel": sec[0]["gorsel"], "foto_not": f"No. 1 · {kisa_ad(sec[0]['ad'], 46)}",
-             "etiket": tur, "baslik": f"{tur} seçemeyenlere 4 model", "alt": "Favorinizin numarasını yoruma yazın"},
+             "etiket": tur, "baslik": kanca or "Bu 4 modelden hangisi sizin?", "kanca_yeni": kanca,
+             "alt": "Favorinizin numarasını yoruma yazın"},
             {"tur": "kart", "tip": "urun", "sure": 2.4, "no": 2, "gorsel": sec[1]["gorsel"], "etiket": "No. 2", "baslik": kisa_ad(sec[1]["ad"], 62)},
             {"tur": "kart", "tip": "urun", "sure": 2.4, "no": 3, "gorsel": sec[2]["gorsel"], "etiket": "No. 3", "baslik": kisa_ad(sec[2]["ad"], 62)},
             {"tur": "kart", "tip": "urun", "sure": 2.4, "no": 4, "gorsel": sec[3]["gorsel"], "etiket": "No. 4", "baslik": kisa_ad(sec[3]["ad"], 62)},
@@ -261,6 +294,7 @@ def siparis_nasil(ctx) -> dict | None:
     if not sec:
         return None
     u = sec[0]
+    kanca = SIPARIS_KANCA[ctx["simdi"].toordinal() % len(SIPARIS_KANCA)]
     hafta = ctx["simdi"].isocalendar().week
     return {
         "anahtar": f"siparis:{hafta}",
@@ -271,7 +305,7 @@ def siparis_nasil(ctx) -> dict | None:
                     "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye; kod sipariş onayında e-postaya gelir.",
                     f"Örnek model: {u['ad']}"],
         "sahneler": [
-            {"tur": "kart", "tip": "kapak", "sure": 2.8, "gorsel": u["gorsel"], "etiket": "Sipariş rehberi", "baslik": "Davetiye siparişi 3 adımda", "alt": "Kaç adet lazım? Videonun sonunda"},
+            {"tur": "kart", "tip": "kapak", "sure": 2.8, "gorsel": u["gorsel"], "etiket": "Sipariş rehberi", "baslik": kanca, "kanca_yeni": kanca, "alt": "Doğru adet ve yazım kontrolü"},
             {"tur": "kart", "tip": "urun", "sure": 3.0, "no": 1, "gorsel": u["gorsel"], "etiket": "1. adım", "baslik": "Modeli seçin, adedi belirleyin"},
             {"tur": "kart", "tip": "liste", "sure": 5.4, "gorsel": u["gorsel"], "etiket": "Adım adım", "baslik": "Sonrası çok kolay",
              "maddeler": ["İsim, tarih, saat ve mekânı yazın", "Teklifinizi alın", "Yazım kontrolü WhatsApp'tan, sonra baskı"]},

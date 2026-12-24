@@ -510,6 +510,10 @@ def kanca_karari(senaryo: dict, anlatim: list[str] | None, marka: dict, yapay_ze
     ekran = (ilk.get("baslik") if kapak else ilk.get("ust_yazi")) or ""
     hedef = ekran
     merak = marka.get("kanca") == "merak"
+    # 2026-12-25: biçimin videodan üretip verdiği hazır kanca (ör. davetiyeler iki seçenekli soru) önceliklidir
+    yeni = ilk.get("kanca_yeni") if kapak else None
+    if yeni and not oyun_kancasi(yeni) and kanca_metni(yeni):
+        return None if ekran == yeni and kanca_uyumu(anlatim[0], yeni) >= 0.8 else yeni
     if ilk.get("tur") == "sayfa" and "/d/" in str(ilk.get("url", "")) and merak and not ekran.strip().endswith("?"):
         hedef = _davetiye_kancasi(ilk["url"]) or ekran
     elif merak and kapak and ekran and "?" not in ekran and not oyun_kancasi(ekran) and yapay_zeka:

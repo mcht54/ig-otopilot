@@ -47,5 +47,5 @@ strateji:
     - Dijital davetiye 4 adımda oluşturulur ve yayınlanmadan önce tam haliyle önizlenir
     - Kampanya varken basılı davetiye alana dijital davetiye hediye (yalnız sitede yazdığı sürece söylenir)
   icerik_sutunlari: [model vitrini ve stil seçimi, dijital davetiye nasıl açılır, sipariş ve adet ipuçları, düğün hazırlık takvimi ipuçları, sezon/kampanya]
-  kanca_kaliplari: ["Davetiyen telefonda böyle açılsın", "Kaç davetiye bastırmalı? Çoğu kişi bunu yanlış hesaplıyor", "Bu 4 modelden hangisi senin tarzın?", "Düğüne 2 ay kala davetiye için en geç ne zaman?"]
-  kacinilacaklar: [olmayan teslim süresi ya da fiyat söylemek, başka firmayı kötülemek, sitede bitmiş kampanyayı anlatmak]
+  kanca_kaliplari: ["Bordo mu, siyah mı? (ölçümde en az geçilen kalıp: gerçek iki model + iki seçenek)", "Davetiye kişi başı mı, hane başı mı basılır?", "Bu 4 modelden hangisi sizin?", "Düğüne 2 ay kala davetiye için en geç ne zaman?"]
+  kacinilacaklar: ["'nasıl hazırlanır', 'nasıl oluşturulur', '3 adımda sipariş' diye açmak (ölçümde ilk 3 saniyede en çok geçilen açılışlar)", olmayan teslim süresi ya da fiyat söylemek, başka firmayı kötülemek, sitede bitmiş kampanyayı anlatmak]

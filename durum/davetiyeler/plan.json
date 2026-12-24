@@ -174,7 +174,8 @@
      "gorsel": "yerel:durum/davetiyeler-katalog/img/29883.jpg",
      "etiket": "Sipariş rehberi",
      "baslik": "Davetiye siparişi nasıl verilir?",
-     "alt": "Adım adım kolay süreç ve kontrol"
+     "alt": "Adım adım kolay süreç ve kontrol",
+     "kanca_yeni": "Davetiye kişi başı mı, hane başı mı basılır?"
     },
     {
      "tur": "kart",
@@ -311,7 +312,8 @@
      "foto_not": "No. 1 · Şeffaf Kare Düğün – Model 7110",
      "etiket": "Nikah Davetiyesi",
      "baslik": "Bu 4 şeffaf nikah modelini gördünüz mü?",
-     "alt": "Zarif kare tasarımlarla nikahınıza özel dokunuş"
+     "alt": "Zarif kare tasarımlarla nikahınıza özel dokunuş",
+     "kanca_yeni": "Şeffaf davetiye nikâha gider mi, gitmez mi?"
     },
     {
      "tur": "kart",
@@ -445,7 +447,8 @@
      "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
      "etiket": "Davetiye siparişi",
      "baslik": "Adet ve fiyat nasıl netleşir?",
-     "alt": "Hane başına kaç davetiye gerekir?"
+     "alt": "Hane başına kaç davetiye gerekir?",
+     "kanca_yeni": "Davetiyede yedek şart mı, israf mı?"
     },
     {
      "tur": "kart",
@@ -581,7 +584,8 @@
      "foto_not": "No. 1 · Dikdörtgen Krem Zarf Oval Kesimli Gofreli…",
      "etiket": "Nişan Davetiyesi",
      "baslik": "Nişanınız için bu 4 modeli gördünüz mü?",
-     "alt": "Oval kesimden mühürlü tasarıma 4 seçenek"
+     "alt": "Oval kesimden mühürlü tasarıma 4 seçenek",
+     "kanca_yeni": "Oval kesim mi, mühürlü zarf mı?"
     },
     {
      "tur": "kart",
@@ -704,7 +708,8 @@
      "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
      "etiket": "Sipariş ipucu",
      "baslik": "Davetiye siparişi verirken kaç adet seçmeli?",
-     "alt": "Doğru adet ve baskı süreci videoda"
+     "alt": "Doğru adet ve baskı süreci videoda",
+     "kanca_yeni": "100 kişiye 100 davetiye mi lazım?"
     },
     {
      "tur": "kart",
@@ -840,7 +845,8 @@
      "foto_not": "No. 1 · Dikdörtgen Kapaklı Krem Zarf Oval Kesimli…",
      "etiket": "Nişan Davetiyeleri",
      "baslik": "Nişanınız için bu 4 modelden hangisi?",
-     "alt": "Tarzınıza en uygun modeli seçin"
+     "alt": "Tarzınıza en uygun modeli seçin",
+     "kanca_yeni": "Yaldızlı oval mi, lacivert kare mi?"
     },
     {
      "tur": "kart",
@@ -973,7 +979,8 @@
      "gorsel": "yerel:durum/davetiyeler-katalog/img/29358.jpg",
      "etiket": "Sipariş rehberi",
      "baslik": "Kaç adet davetiye bastırmak lazım?",
-     "alt": "Doğru adet hesabı ve kolay sipariş adımları"
+     "alt": "Doğru adet hesabı ve kolay sipariş adımları",
+     "kanca_yeni": "Davetiye baskıdan önce onaya geliyor mu?"
     },
     {
      "tur": "kart",
