@@ -159,7 +159,12 @@ p.alt { font-weight: 500; font-size: 16px; line-height: 1.4; opacity: .92; text-
 .levha.bant > :not(.kanca):not(.kutu) { margin-left: 18px; }
 /* 2026-12-24 (MarkaKarnem geri bildirimi): ekran görüntüsü zemininde levhanın altından sitenin kendi başlığı/metni okunur
    biçimde çakışıyordu → zemin üst yarıda koyulaşır, alt yazı ayrı beyaz kutu değil levhanın içinde (tek katman). */
-.karartma.acilis-ekran { background: linear-gradient(180deg, rgba(0,0,0,.38) 0%, rgba(0,0,0,.34) 30%, rgba(0,0,0,.06) 54%, rgba(0,0,0,.22) 100%); }
+.karartma.acilis-ekran { background: linear-gradient(180deg, rgba(0,0,0,.52) 0%, rgba(0,0,0,.40) 15%, rgba(0,0,0,.32) 32%, rgba(0,0,0,.06) 54%, rgba(0,0,0,.22) 100%); }
+/* 2026-12-24 kuru çalıştırma (açık temalı sitede): zemin yakınlaşırken sitenin başlığı levhanın sağından/üstünden görünüp
+   etiketle çakışıyordu → ekran zemininde levha kenardan kenara, etiket levhanın içinde (zeminde yüzen yazı yok). */
+.levha.genis { right: 0; }
+.levha.genis .kutu { align-self: stretch; border-radius: 0; }
+.levha .kutu .etiket { display: inline-block; margin: 0 0 10px; }
 .levha .kutu { position: relative; overflow: hidden; background: linear-gradient(165deg, color-mix(in srgb, var(--koyu) 86%, #fff) 0%, var(--koyu) 55%, color-mix(in srgb, var(--koyu) 80%, var(--ana)) 100%); border-left: 6px solid var(--ana); border-radius: 0 14px 14px 0;
   padding: 13px 18px 15px 20px; box-shadow: 0 14px 40px rgba(0,0,0,.5); max-width: 100%; }
 .levha .kutu h1.kanca { background: none; box-shadow: none; border: 0; border-radius: 0; padding: 0 0 10px; overflow: visible; }
@@ -215,10 +220,11 @@ const T = {
     else sahne.appendChild(yap('<div class="renkli"></div>'));
     const ekranZ = !!(S.telefon || S.ekran);   // zemin site/rapor ekran görüntüsü (üstünde kendi yazıları var)
     sahne.appendChild(yap('<div class="isik-gecis"></div>')); sahne.appendChild(yap(`<div class="karartma ${ekranZ ? "acilis-ekran" : "acilis-koyu"}"></div>`));
-    const L = sahne.appendChild(yap(`<div class="levha ${ekranZ ? "bant" : ""}"></div>`));
-    if (S.etiket) L.appendChild(yap(`<div class="etiket">${esc(S.etiket)}</div>`));
+    const L = sahne.appendChild(yap(`<div class="levha ${ekranZ ? "bant genis" : ""}"></div>`));
+    if (S.etiket && !ekranZ) L.appendChild(yap(`<div class="etiket">${esc(S.etiket)}</div>`));
     if (ekranZ) {
       const K = L.appendChild(yap('<div class="kutu"></div>'));
+      if (S.etiket) K.appendChild(yap(`<div class="etiket">${esc(S.etiket)}</div>`));
       sigdir(K.appendChild(yap(`<h1 class="kanca">${esc(S.baslik)}</h1>`)), 236, 28);
       if (S.alt) K.appendChild(gecik(yap(`<p class="alt-ic sonra">${esc(S.alt)}</p>`), .7));
     } else {
