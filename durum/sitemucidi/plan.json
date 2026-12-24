@@ -889,9 +889,9 @@
      "telefon": true,
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
-     "etiket": "Instagram vitrini",
-     "baslik": "Siteye gelen Instagram'ınızı da takip etsin",
-     "alt": "Sitenize Instagram vitrini ekleyin."
+     "etiket": "Instagram Vitrini",
+     "baslik": "Siteye gelenler Instagram hesabınızı takip ediyor mu?",
+     "alt": "Sitenize Instagram tarzı fotoğraf ızgarası ekleyin."
     },
     {
      "tur": "sayfa",
@@ -899,35 +899,35 @@
      "kaydir": true,
      "sure": 7,
      "kaydir_px": 3600,
-     "ust_yazi": "Instagram vitrini: tek tıkla açılır"
+     "ust_yazi": "Sihirbazda tek tıkla açabilirsiniz"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 4.6,
      "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
-     "etiket": "Nasıl açılır?",
-     "baslik": "Instagram vitrini 3 adımda",
+     "etiket": "Nasıl Açılır?",
+     "baslik": "Vitrini eklemek sadece 3 adım",
      "maddeler": [
-      "Temanızı seçin",
-      "Özellikler sekmesinden açın",
-      "Önizlemede hemen görün"
+      "Zirve veya sektörel temanızı seçin",
+      "Özellikler sekmesinden vitrini açın",
+      "Instagram ızgaranızı anında görün"
      ]
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Siz de deneyin",
-     "alt": "Site oluşturmak ücretsiz, 7 gün deneme."
+     "baslik": "Ücretsiz Deneyin",
+     "alt": "Dijitalde büyümek isteyen esnaf arkadaşınıza gönderin."
     }
    ],
    "hikaye": {
     "telefon": true,
     "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
     "etiket": "İpucu",
-    "baslik": "Siteye gelen Instagram'ınızı da takip etsin",
-    "alt": "Çözüm: Instagram vitrini"
+    "baslik": "Siteye gelenler Instagram'ı takip etsin",
+    "alt": "Tek tıkla Instagram vitrinini açın."
    },
    "format": "ozellik",
    "tam_maddeler": [
@@ -942,21 +942,38 @@
     "yz_arama",
     "tema_paket"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "gemini",
+   "editor": {
+    "puan": 8.3,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 8,
+     "cta": 7,
+     "hata": 8,
+     "ozgunluk": 9
+    },
+    "notlar": "Kanca soru formatında ve hedef kitlenin derdine dokunuyor (8/10). Ancak 13. kural gereğince son sahnede yer alan somut gönder çağrısı, açıklama metninin en son satırında yer almıyordu (hashtagler sona koyulmuştu). Açıklama sonu 13. kurala uygun şekilde düzeltildi."
+   }
   },
-  "aciklama": "Siteye gelen Instagram'ınızı da takip etsin\nSitenize Instagram vitrini ekleyin.\n\nInstagram vitrini 3 adımda\n✔️ Temanızı seçin\n✔️ Özellikler sekmesinden açın\n✔️ Önizlemede hemen görün\n\nWeb sitesi özellikleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #dijitalpazarlama #hazırsite #girişimcilik",
+  "aciklama": "Web sitesi özellikleri arasında Instagram vitrini var mı?\n\nSiteye gelen ziyaretçilerinizin Instagram hesabınızı takip etmesini sağlayabilirsiniz.\nZirve veya kurumsal temanızı seçin, sihirbazdan tek tıkla Instagram ızgaranızı açın.\nOluşturması ücretsiz, kaydettikten sonra 7 gün boyunca deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nDijitalde büyümek isteyen esnaf arkadaşınıza gönderin.\n#websitesi #websitesikurma #esnaf #hazırsite #küçükişletme",
   "anlatim": [
-   "Siteye gelen Instagram'ınızı da takip etsin! Sitenize Instagram vitrini ekleyin!",
-   "Şimdi gerçek ekranda bakalım: Instagram vitrini: tek tıkla açılır.",
-   "Instagram vitrini üç adımda: Temanızı seçin, Özellikler sekmesinden açın.",
-   "Siz de deneyin. Profildeki linkten ücretsiz dene!"
+   "Siteye gelenler Instagram hesabınızı takip ediyor mu?",
+   "Web sitenizdeki ziyaretçileri doğrudan Instagram hesabınıza çekmek aslında tek tıkla mümkün.",
+   "Temanızı seçip özellikler sekmesinden vitrini açın, Instagram ızgaranız sitede anında görünsün.",
+   "Dijitalde büyümek isteyen esnaf arkadaşınıza gönderin."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-31-sitemucidi.jpg?v=8c1ca251",
-  "olusturma": "2026-12-24T03:29:05+03:00"
+  "olusturma": "2026-12-24T03:29:05+03:00",
+  "cesit_v1": true,
+  "ses": "e5dddab135",
+  "ses_kaynagi": "gemini"
  }
 }

@@ -223,5 +223,14 @@
    "cta 9"
   ],
   "not": "Taslak genel olarak başarılı. Ancak öğrenme derslerindeki 'somut sayı yok' prensibi ve 7 kelimelik kanca kuralı doğrultusunda s0.baslik ve h.baslik metninden sayı kullanımı kaldırılarak net bir iddiaya dönüştürüldü. Ayrı"
+ },
+ {
+  "zaman": "2026-12-24T04:02+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Taslak tüm stratejik kurallara ve kısıtlamalara eksiksiz uyuyor. Elektrik ve elektronik işletmelerinin acil arama ve dijital görünürlük dinamiklerini net bir kurguyla ele alıyor. Kanca 7 kelime sınırında, metinler karakt"
  }
 ]

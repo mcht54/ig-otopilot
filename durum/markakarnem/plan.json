@@ -849,23 +849,24 @@
   "id": "2026-12-31-markakarnem",
   "gun": "2026-12-31",
   "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Core Web Vitals Nedir? LCP, INP ve CLS",
-  "anahtar": "soru:core-web-vitals",
+  "format": "sektor_ipucu",
+  "konu": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
+  "anahtar": "sektor:elektrik-elektronik",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "soru:core-web-vitals",
-   "konu": "Core Web Vitals Nedir? LCP, INP ve CLS",
-   "anahtar_kelime": "core web vitals nedir",
+   "anahtar": "sektor:elektrik-elektronik",
+   "konu": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
+   "anahtar_kelime": "elektrik ve elektronik işletmeleri internette nasıl görünüyor",
    "olgular": [
-    "Sayfa: Core Web Vitals Nedir? LCP, INP ve CLS",
-    "Özet: Core Web Vitals, Google'ın sayfa deneyimini ölçmek için kullandığı üç metriktir: yükleme (LCP), etkileşim (INP) ve görsel kararlılık (CLS). Eşik değerleriyle.",
-    "Kısa cevap: Core Web Vitals, Google'ın gerçek kullanıcı deneyimini ölçmek için tanımladığı üç metriktir: en büyük içeriğin yüklenme süresi (LCP), sayfanın etkileşimlere yanıt hızı (INP) ve sayfa yüklenirken içeriğin kayması (CLS). Google, iyi bir deneyim için LCP'nin 2,5 saniye, INP'nin 200 milisaniye ve CLS'ni",
-    "Üç metrik: ",
-    "Nasıl ölçülür?: PageSpeed Insights ve Search Console'daki Core Web Vitals raporu gerçek kullanıcı verisini (yeterli trafik varsa) gösterir. Laboratuvar ölçümleri sorunları bulmak için faydalıdır, ancak gerçek kullanıcı deneyimiyle birebir aynı olmayabilir. Core Web Vitals sayfa deneyiminin bir parçasıdır; iyi değer",
-    "İlgili rehberler: Web sitesi Google'da nasıl yükselir Web sitesi hızı nasıl artırılır Web sitesi SEO analizi Web sitem Google'da neden yükselmiyor",
-    "Kendi durumunuzu görün: İşletmenizin durumunu tahmin etmeyin. Ücretsiz MarkaKarnenizi oluşturun. Web siteniz, Google İşletme Profiliniz ve Instagram'ınız 52 kontrolle ölçülür; ölçülemeyen bilgi tahmin edilmez.",
-    "Sık sorulan sorular: "
+    "Sayfa: Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
+    "Özet: Elektrikçi, elektronik tamir ve satış işletmenizin Google profili, web sitesi ve iletişim yollarının nasıl göründüğünü ücretsiz analiz edin.",
+    "Müşteri sizi nasıl buluyor?: Elektrik & Elektronik için tipik dijital karar süreci. Elektrik arızası ya da bozulan bir cihaz genellikle beklenmedik bir anda ortaya çıkar; kişi yakın, güvenilir ve hemen ulaşılabilir bir usta ya da servis arar. Elektronik satış noktalarında ise ürün ve mağaza bilgisi öne çıkar. Her iki durumda da",
+    "Üç kanal, tek görünüm: Elektrik ve elektronik işletmeleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori, telefon, çalışma saatleri ve konum; yapılan işlerin fotoğrafları ve yorumlar güven oluşturur. Arıza için arayın · Hafta içi 08:00–19:00",
+    "Instagram Sosyal vitrin: Instagram ikincil bir kanaldır; yapılan uygulamalar ya da mağaza ürünleri paylaşılabilir. Profilde iletişim yönlendirmesi bulunması yeterlidir.",
+    "Web sitesi Dijital merkez: Web sitesi hizmet kapsamını, hizmet bölgesini, işletme bilgilerini ve iletişim yollarını anlatmak için uygundur. Başlık ve açıklamaların verilen hizmetleri yansıtması, doğru aramalarda anlaşılmayı kolaylaştırır. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanama",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Elektrik ve elektronik işletmeleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
    ],
    "sahneler": [
     {
@@ -873,26 +874,26 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "Google Ölçütleri",
-     "baslik": "Google sitenizi üç ana ölçütle değerlendirir",
-     "alt": "Core Web Vitals ile yükleme, etkileşim ve kararlılık ölçülür."
+     "etiket": "DİJİTAL KARNENİZ",
+     "baslik": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
+     "alt": "Acil arızada müşterinin karşısına nasıl çıkıyorsunuz?"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Önemli Ölçütler",
-     "baslik": "Core Web Vitals bileşenleri",
+     "etiket": "MÜŞTERİ YOLCULUĞU",
+     "baslik": "Acil aramada öne çıkmanın yolları",
      "maddeler": [
-      "LCP: En büyük içeriğin yüklenme süresi",
-      "INP: Tıklamalara verilen yanıt hızı",
-      "CLS: Yükleme anındaki sayfa kaymaları",
-      "PageSpeed Insights ile hızlıca ölçülür"
+      "Arızada müşteri yakın ve ulaşılabilir usta arar",
+      "Google profilinde doğru telefon ve kategori şarttır",
+      "Güncel çalışma saatleri ve fotoğraflar güven verir",
+      "Web sitesi hizmet bölgesini net şekilde anlatmalıdır"
      ]
     },
     {
      "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sozluk/core-web-vitals",
+     "url": "https://markakarnem.com.tr/sektorler/elektrik-elektronik",
      "sure": 5.5,
      "once_tikla": [
       "Reddet"
@@ -900,28 +901,28 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Sitenizin durumunu ücretsiz ölçün"
+     "ust_yazi": "52 kontrolle Marka Skorunuzu öğrenin"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sitenizin dijital karne skorunu öğrenin",
-     "alt": "52 kontrollü ücretsiz analiz için profil linkine tıklayın."
+     "baslik": "Dükkanınızın dijitaldeki eksikleri neler?",
+     "alt": "Ücretsiz karnenizi profildeki linkten çıkarın"
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "Google Ölçütleri",
-    "baslik": "Google sitenizi üç ana ölçütle değerlendirir",
-    "alt": "Detaylar ve kontrol adımları videoda."
+    "etiket": "İŞLETME ANALİZİ",
+    "baslik": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
+    "alt": "Dükkanınızın dijital durumunu görmek için videoyu izleyin"
    },
-   "format": "soru_cevap",
+   "format": "sektor_ipucu",
    "tam_maddeler": [
-    "Üç metrik",
-    "Nasıl ölçülür?",
-    "Core Web Vitals, Google'ın gerçek kullanıcı…",
-    "PageSpeed Insights ve Search Console'daki Core Web…"
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
    ],
    "tohum": "markakarnem:2026-12-31",
    "denenen_formatlar": [
@@ -932,35 +933,37 @@
     "soru_cevap"
    ],
    "editor": {
-    "puan": 9.3,
+    "puan": 10.0,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 8.5,
-     "kitle": 9.2,
-     "tek_mesaj": 9.5,
-     "deger": 9.5,
-     "cta": 9.0,
-     "hata": 10.0,
-     "ozgunluk": 9.5
+     "kanca": 10,
+     "kitle": 10,
+     "tek_mesaj": 10,
+     "deger": 10,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 10
     },
-    "notlar": "Taslak genel olarak başarılı. Ancak öğrenme derslerindeki 'somut sayı yok' prensibi ve 7 kelimelik kanca kuralı doğrultusunda s0.baslik ve h.baslik metninden sayı kullanımı kaldırılarak net bir iddiaya dönüştürüldü. Ayrıca Kural 13 gereğince s3.alt çağrısı ile açıklamanın son satırı birebir hizaland"
+    "notlar": "Taslak tüm stratejik kurallara ve kısıtlamalara eksiksiz uyuyor. Elektrik ve elektronik işletmelerinin acil arama ve dijital görünürlük dinamiklerini net bir kurguyla ele alıyor. Kanca 7 kelime sınırında, metinler karakter limitlerine tamamen uygun ve OLGULAR bilgileriyle birebir örtüşüyor."
    },
    "metin_kaynagi": "gemini"
   },
-  "aciklama": "Core web vitals nedir ve sitenizi nasıl etkiler?\n\nGoogle, sayfa deneyimini LCP, INP ve CLS metrikleriyle ölçer.\nPageSpeed Insights ve Search Console üzerinden sitenizin durumunu kontrol edebilirsiniz.\nİşletmenizin dijitaldeki eksiklerini tahminlere değil veriye dayanarak görün.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#corewebvitalsnedir #seo #dijitalpazarlama #googleişletmeprofili #sakarya",
+  "aciklama": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?\n\nElektrik arızasında müşteri hemen yakınındaki güvenilir ustayı arar.\nGoogle profilinizdeki telefon, saat ve fotoğraflar ilk kararı belirler.\nİşletmenizin dijital görünürlüğünü 52 kontrolle analiz ediyoruz.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#elektrikçi #googleişletmeprofili #yerelseo #esnaf #markakarnem",
   "anlatim": [
-   "Müşteriyi sayfada tutan web siteleri bu ölçütlerle kazanıyor.",
-   "Google; açılış hızı, tıklama tepkisi ve sayfa kaymalarını doğrudan inceliyor.",
-   "Sitenizin bu değerlerini tahmin etmeyin, detaylı raporda görün.",
-   "Sektörünüzü yoruma yazın, ücretsiz karnenizi profildeki linkten hemen çıkarın."
+   "Elektrik ve elektronik işletmeleri internette yanlış görünüyor.",
+   "Müşteri arızada tabelaya değil haritadaki telefona bakıyor, eksik bilgide usta bulunamıyor.",
+   "Web siteniz, haritanız ve sosyal medyanız tek merkezden yönetilmeli.",
+   "Doğru görünmek için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
   ],
   "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-31-markakarnem.jpg?v=10062e80",
-  "olusturma": "2026-12-24T03:26:03+03:00",
-  "cesit_v1": true
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-31-markakarnem.jpg?v=7b348092",
+  "olusturma": "2026-12-24T04:03:43+03:00",
+  "cesit_v1": true,
+  "ses": "12ef333688",
+  "ses_kaynagi": "gemini"
  }
 }

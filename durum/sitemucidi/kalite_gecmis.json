@@ -178,5 +178,14 @@
    "deger 10"
   ],
   "not": "Kanca 5 kelimelik net ve merak uyandıran bir soruyla açılıyor; 7 kelime sınırına uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereği son sahnedeki somut kaydet/gönder çağrısı ile açıklamanın son satırı"
+ },
+ {
+  "zaman": "2026-12-24T04:06+03:00",
+  "puan": 8.3,
+  "zayif": [
+   "cta 7",
+   "deger 8"
+  ],
+  "not": "Kanca soru formatında ve hedef kitlenin derdine dokunuyor (8/10). Ancak 13. kural gereğince son sahnede yer alan somut gönder çağrısı, açıklama metninin en son satırında yer almıyordu (hashtagler sona koyulmuştu). Açıkla"
  }
 ]
