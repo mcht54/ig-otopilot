@@ -224,6 +224,12 @@ def dijital_davetiye(ctx) -> dict | None:
     fiyat = int(urun[0]["prices"]["price"]) / 100 if urun else 0
     ozellik = temiz(urun[0]["short_description"]) if urun else "Animasyonlu açılışlı, LCV'li, geri sayımlı ve haritalı dijital davetiye."
     sunnet = "sunnet" in m["slug"]
+    # 2026-12-24: açılış sürprizi videonun merakıdır; kanca sürprizi sorar, baştan göstermez (kazı-kazan kalp → kazıma sorusu)
+    try:
+        kazima = "data-dd-kazi" in getir(m["url"]).text
+    except Exception:  # noqa: BLE001
+        kazima = False
+    kanca = "Kalbi kazıyınca ne çıkıyor?" if kazima else "Bu davetiye açılınca ne çıkıyor?"
     return {
         "anahtar": f"dijital:{m['slug']}",
         "konu": f"Dijital davetiye modeli: {m['ad']}",
@@ -234,7 +240,7 @@ def dijital_davetiye(ctx) -> dict | None:
                     "Davetiye tek bağlantıyla WhatsApp'tan paylaşılır; misafir LCV ile katılımını bildirir.",
                     f"Canlı örnek: {m['url']}"],
         "sahneler": [
-            {"tur": "sayfa", "url": m["url"], "sure": 8.5, "ust_yazi": "Davetiyeniz WhatsApp'ta böyle açılır",
+            {"tur": "sayfa", "url": m["url"], "sure": 8.5, "ust_yazi": kanca,
              "eylemler": [{"t": 1.6, "tikla": "davetiyeyi aç"}, {"t": 4.8, "ust_yazi": "Animasyonlu açılış + müzik"}]},
             {"tur": "sayfa", "url": m["url"], "sure": 6.5, "once_tikla": ["atla"], "once_js": ["document.querySelectorAll('.__ust').forEach(e=>e.remove())"],
              "kaydir": True, "kaydir_px": 2400, "kaydir_bas": 0.4, "ust_yazi": "Geri sayım, harita, LCV tek linkte"},

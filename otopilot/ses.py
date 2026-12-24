@@ -126,7 +126,10 @@ ACILIS_TIPLERI = {
     "sahne": "SOMUT SAHNE: hedef kitleden birinin gününden tek bir an (saat, yer, küçük bir sorun); soru değil, düz cümle.",
     "tersine": "TERS KÖŞE: yaygın bir inancın tersini söyleyen kısa, iddialı ama doğru bir tespit; soru değil.",
     "esnaf_cumlesi": "GERÇEK CÜMLE: hedef kitlenin ya da müşterisinin sık kurduğu gerçekçi bir cümleyle, tırnak içinde başla.",
-    "meydan_okuma": "MEYDAN OKUMA: izleyiciye küçük bir görev ver ('Sonuna kadar bakın, bir ayrıntı var'); o ayrıntıyı videoda mutlaka göster.",
+    # 2026-12-24 kullanıcı kararı: "meydan okuma" tipi kaldırıldı ("Sonuna kadar bakın, yorum butonunu yakalayabilecek misiniz?"
+    # anlaşılmadı, vaat edilen düğme videoda yoktu). Yerine izleyicinin derdini söyleyen tip.
+    "dert": "DERT: izleyicinin yaşadığı somut sorunu tek net cümleyle söyle ('Müşteriden Google yorumu istemek zor mu?'); "
+            "video o derdin çözümünü göstersin.",
     "gozlem": "GÖZLEM: herkesin bildiği ama kimsenin söylemediği bir durum; rakam ve istatistik uydurma, soru değil.",
     "soru": "SORU: tek, somut ve beklenmedik bir soru ('Müşteriniz/Müşterileriniz…' ile BAŞLAMA).",
 }
@@ -182,6 +185,23 @@ def cesit_sorunu(satirlar, son: list[list[str]], marka: dict | None = None) -> l
     return hatalar
 
 
+def kanca_sorunu(satirlar, senaryo: dict) -> list[str]:
+    """2026-12-24 açılış standardı: ilk sesli cümle ekrandaki ilk kancayla aynı mesaj mı? Yumuşak denetim: yalnız ikinci
+    denemeye geri bildirim olur, metni reddetmez (taslağa düşürmez); videoda film.acilis_kancasi ekranı sesle eşler."""
+    if not satirlar or not senaryo.get("sahneler"):
+        return []
+    from .film import KANCA_ESIK, kanca_uyumu, oyun_kancasi
+    ilk = senaryo["sahneler"][0]
+    ekran = ilk.get("baslik") or ilk.get("ust_yazi") or ""
+    h = []
+    if oyun_kancasi(str(satirlar[0] or "")):
+        h.append("0: ilk satır oyun/bekletme kancası ('sonuna kadar bakın', '... yakalayabilecek misiniz', 'o ayrıntıyı bulun'); "
+                 "izleyicinin derdini ya da merakını söyleyen net bir cümle kur")
+    if ekran and kanca_uyumu(str(satirlar[0] or ""), ekran) < KANCA_ESIK:
+        h.append(f"0: ilk satır 1. sahnenin ekran kancasıyla ('{ekran}') aynı mesajı taşımıyor; aynı anahtar kelimelerle, en çok 8 kelimeyle söyle")
+    return h
+
+
 def anlatim_denetle(satirlar, senaryo: dict, marka: dict) -> list[str]:
     from .beyin import GENEL_YASAK
     hatalar = []
@@ -223,7 +243,16 @@ def anlatim_yaz(senaryo: dict, marka: dict, kod: str | None = None, haric: str |
     sistem = (f"{marka['ad']} için Instagram Reels anlatım metni yazıyorsun. {VARSAYILAN_TARZ}\n"
               f"Hedef kitle: {marka['hedef_kitle'].strip()}\n"
               "KURALLAR: Türkçe, 'siz' diye hitap. Her sahneye TEK satır. 1. satır ilk saniyede durduran çarpıcı bir kanca "
-              "(soru ya da şaşırtan tespit). Ekrandaki yazıyı kelimesi kelimesine okuma; canlı, akıcı, merak uyandıran anlatıcı dili kullan. "
+              "(soru ya da şaşırtan tespit). 1. SATIR = 1. SAHNENİN EKRAN KANCASI: ekrandaki ilk başlıkla AYNI mesajı, aynı anahtar "
+              "kelimelerle, en çok 8 kelimeyle söyle (sessiz izleyen de sesli izleyen de aynı kancayı alır; 'sonuna kadar izleyin/bakın', "
+              "'bugün size … anlatacağım' gibi bekletme yok, konu ilk 3 saniyede belli olur). Diğer satırlarda ekrandaki yazıyı "
+              "kelimesi kelimesine okuma; canlı, akıcı, merak uyandıran anlatıcı dili kullan. İçerik izleyicinin bir tanıdığına "
+              "göndereceği bir neden taşısın (işe yarar bilgi, fark ettiren hata, güncel gelişme, kendini bulacağı durum); uydurma yok. "
+              "OYUN KANCASI YASAK: 'sonuna kadar bakın/izleyin', '... yakalayabilecek/bulabilecek/tahmin edebilecek misiniz?', "
+              "'son cümleye dikkat', 'o ayrıntıyı/o gizli hatayı bulun' gibi izleyiciye görev veren ya da bekleten cümle kurma; "
+              "kanca izleyicinin derdini, merakını ya da somut faydayı söyler ve videoda GÖSTERİLMEYEN bir şeyi vaat etmez. "
+              "OLGULAR'da gerçek ve somut bir rakam/resmî kayıt bilgisi varsa (ör. belgeli tesis sayısı) kancada onu öne çıkar; "
+              "rakamı birebir OLGULAR'daki gibi kullan, uydurma. Açılış tipi yalnız söyleyiş biçimidir, ekran kancasının mesajını değiştirmez. "
               "Son satır harekete çağrı (" + marka["cta"] + "). Rakam yalnız OLGULAR'da ya da ekranda varsa. Web adresi, emoji, etiket yok. "
               "OLGULAR'da ya da ekranda olmayan hiçbir özellik, hizmet, süre, kargo/teslimat, fiyat ya da vaat SÖYLEME. "
               "Toplam en çok 60 kelime; video 30 saniyeyi geçmesin. "
@@ -247,7 +276,7 @@ def anlatim_yaz(senaryo: dict, marka: dict, kod: str | None = None, haric: str |
             break
         satirlar = [konusma_metni(s, marka) for s in veri.get("satirlar", [])]
         hatalar = anlatim_denetle(satirlar, senaryo, marka)
-        cesit = cesit_sorunu(satirlar, son, marka) if not hatalar else []
+        cesit = (cesit_sorunu(satirlar, son, marka) + kanca_sorunu(satirlar, senaryo)) if not hatalar else []
         if not hatalar and (not cesit or deneme == 1):
             if cesit:
                 log(f"anlatım çeşitlilik uyarısı (ikinci denemede de): {cesit}")

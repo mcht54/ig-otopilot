@@ -20,6 +20,7 @@ etiketler: ["#sapanca", "#sapancabungalov", "#bungalov", "#sapancagölü", "#bun
 cta: Belgeli bungalovlar profildeki linkte
 kaydet_cta: "Kaydedin, tatil planlayan arkadaşınıza gönderin"
 yasak_ifadeler: [garanti, en ucuz, "%100", rezervasyon yap]
+acilis: true        # 2026-12-24 açılış standardı (ONAYLI; false = eski açılış)
 saat: {reels: "18:00", hikaye: "11:30"}
 formatlar: {guvenlik_ipucu: 3, rehber: 3, belge_sorgula: 1, isletme_davet: 1}
 ses: {gemini: Zephyr, edge: tr-TR-EmelNeural, ton_en: "attention-grabbing, energetic yet trustworthy"}

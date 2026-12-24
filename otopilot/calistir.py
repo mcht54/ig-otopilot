@@ -74,6 +74,89 @@ def video_denetle(yol: Path, en_az: float = 5, en_cok: float = 90) -> list[str]:
     return h
 
 
+# ---------------- açılış/akış kalite denetimi (2026-12-24) ----------------
+# otopilot/video_kalite.py = ~/Documents/mcht-video-kalite/video_kalite.py'nin birebir kopyası (10 hesabın ortak ölçütü;
+# değişince kopyayı da güncelle). Yalnız ffmpeg + stdlib; tesseract yoksa yazı ölçümleri "olculemedi" olur, video düşmez.
+# YAYINI ASLA DURDURMAZ. VIDEO_KALITE=kapali → hiç çalışmaz; VIDEO_KALITE_YENIDEN=kapali → yeniden üretim yok, yalnız kayıt.
+ACILIS_SORUNLARI = {"ilk_kare_bos", "icerik_kucuk", "ilk_saniye_hareket", "ilk_saniye_yazi", "kanca_uyumu"}
+
+
+def _bayrak(ad: str) -> bool:
+    return os.environ.get(ad, "acik").strip().lower() not in ("kapali", "0", "false", "hayir")
+
+
+def _ozet(r: dict) -> dict:
+    o = r.get("olcum", {})
+    return {"puan": r.get("puan"), "gecti": r.get("gecti"), "sorunlar": r.get("sorun_kodlari", []),
+            "olcum": {k: o[k] for k in ("ilk_kare_bos_oran", "ilk_kare_icerik_alan", "ilk_saniye_hareket", "en_uzun_durgun_sn",
+                                         "ses_baslangic_sn", "ilk_saniye_buyuk_kelime") if k in o},
+            "olculemedi": r.get("olculemedi", [])}
+
+
+def acilis_kalite(tarayici, reel: Path, senaryo: dict, m: dict, klasor: Path, anlatim: list[str] | None, bilgi: dict) -> Path:
+    """Render sonrası açılış ölçümü. Açılış sorunu varsa ve ilk sahne kapak değilse (açılış kartı eklenebilir) aynı ses ve
+    sahnelerle BİR KEZ açılış düzeltmeli yeniden üretir; puanı yüksekse onu kullanır. Sonuç senaryo['kalite'] ve
+    klasor/kalite.json'a yazılır. Her hata yutulur: ilk video aynen yayına devam eder."""
+    if not _bayrak("VIDEO_KALITE"):
+        return reel
+    try:
+        from . import video_kalite as vk
+        from .film import acilis_acik
+        ilk_cumle = (anlatim or [""])[0]
+        r = vk.denetle(reel, metin={"ilk_cumle": ilk_cumle, "ekran_kanca": bilgi.get("ekran_kanca") or ""})
+        kayit = {**_ozet(r), "yeniden": False, "acilis_karti": bool(bilgi.get("acilis_karti"))}
+        log(f"video kalite: {'GEÇTİ' if r['gecti'] else 'KALDI'} {r['puan']}/100 {r.get('sorunlar', [])}")
+        ilk = (senaryo.get("sahneler") or [{}])[0]
+        duzeltilir = (acilis_acik(m) and m.get("acilis_karti", True) is not False and not bilgi.get("acilis_karti") and bilgi.get("parcalar")
+                      and not (ilk.get("tur") == "kart" and ilk.get("tip") == "kapak"))
+        if not r["gecti"] and set(r.get("sorun_kodlari", [])) & ACILIS_SORUNLARI and duzeltilir and _bayrak("VIDEO_KALITE_YENIDEN"):
+            b2: dict = {"ses_kaynagi_once": bilgi.get("ses_kaynagi")}
+            yol2, _ = film_yap(tarayici, senaryo["sahneler"], m, klasor, "reel-duzelt", senaryo["tohum"], anlatim=anlatim,
+                               hazir_parcalar=bilgi["parcalar"], bilgi=b2, duzelt=True)
+            r2 = vk.denetle(yol2, metin={"ilk_cumle": ilk_cumle, "ekran_kanca": b2.get("ekran_kanca") or ""})
+            log(f"video kalite (açılış düzeltmeli 2. üretim): {r2['puan']}/100 {r2.get('sorunlar', [])}")
+            if r2["puan"] > r["puan"] and not video_denetle(yol2):
+                shutil.move(str(yol2), str(reel))
+                kayit = {**_ozet(r2), "yeniden": True, "ilk_puan": r["puan"], "acilis_karti": bool(b2.get("acilis_karti"))}
+            else:
+                yol2.unlink(missing_ok=True)
+                kayit["yeniden_denendi"] = r2["puan"]
+        senaryo["kalite"] = kayit
+        json_kaydet(klasor / "kalite.json", kayit)
+    except Exception as e:  # noqa: BLE001 — kalite denetimi yeni hata riski getirmez
+        log(f"video kalite denetimi çalışmadı ({type(e).__name__}: {gizle(str(e))[:160]}); yayın etkilenmez")
+    return reel
+
+
+def kanca_onar(senaryo: dict, anlatim: list[str] | None, hazir_parcalar: list | None, m: dict) -> tuple[list[str] | None, list | None]:
+    """2026-12-24 kullanıcı kararı: kanca izleyicinin derdini/merakını söyleyen net cümle; oyun kancası ("sonuna kadar bakın,
+    ... yakalayabilecek misiniz?") yasak. Plan sesleri günler önce üretildiği için yayın anında onarılır: yeni kanca ekran
+    başlığı VE ilk sesli cümle olur, anlatım aynı marka sesiyle yeniden seslendirilir. Ses üretilemezse ya da herhangi bir
+    hata olursa HİÇBİR ŞEY değişmez (eski metin + eski ses; yayın etkilenmez). ACILIS_KANCA_ONAR=kapali ile kapanır."""
+    from . import film, ses
+    if not anlatim or not film.acilis_acik(m) or not _bayrak("ACILIS_KANCA_ONAR"):
+        return anlatim, hazir_parcalar
+    try:
+        kanca = film.kanca_karari(senaryo, anlatim, m)
+        if not kanca:
+            return anlatim, hazir_parcalar
+        yeni = [ses.konusma_metni(kanca, m), *anlatim[1:]]
+        if hazir_parcalar:   # plan sesi hazır: tüm anlatım aynı sesle yeniden (tek satır eklemek ses rengini bozar)
+            parcalar, kaynak = ses.seslendir(yeni, m)
+            if not parcalar or kaynak not in ("gemini", "gemini-denetimsiz"):
+                log(f"kanca onarımı: yeni ses üretilemedi ({kaynak}); eski kanca ve ses kullanılıyor")
+                return anlatim, hazir_parcalar
+            hazir_parcalar = parcalar
+        eski = (senaryo["sahneler"][0].get("baslik") or senaryo["sahneler"][0].get("ust_yazi"))
+        film.kanca_uygula(senaryo, kanca)
+        senaryo["kanca_onarimi"] = {"eski_ekran": eski, "eski_ses": anlatim[0], "yeni": kanca}
+        log(f"kanca onarımı: ekran '{eski}' / ses '{anlatim[0]}' → '{kanca}'")
+        return yeni, hazir_parcalar
+    except Exception as e:  # noqa: BLE001 — onarım yeni hata riski getirmez
+        log(f"kanca onarımı çalışmadı ({type(e).__name__}: {gizle(str(e))[:160]}); eski kanca kullanılıyor")
+        return anlatim, hazir_parcalar
+
+
 # ---------------- üretim ----------------
 
 def hikaye_sahnesi(senaryo: dict, kapak_uri: str) -> dict:
@@ -134,8 +217,12 @@ def _uret_bir(kod: str, m: dict, tarayici, klasor: Path, senaryo: dict, aciklama
     if kaynak == "kural" or anlatim_kaynagi == "kural":
         raise SesYok(f"TASLAK: metin kalıp (ekran: {kaynak}, anlatım: {anlatim_kaynagi}); yapay zekâ yeniden yazamadı, "
                      "onaylı içerik bankasında uygun içerik yok")
+    anlatim, hazir_parcalar = kanca_onar(senaryo, anlatim, hazir_parcalar, m)
+    from . import film as _film
+    _film.SON_BILGI.clear()   # açılış bilgisi (ekran kancası, açılış kartı, ses parçaları) kalite denetimi için
     reel, ses_kaynagi = film_yap(tarayici, senaryo["sahneler"], m, klasor, "reel", senaryo["tohum"], anlatim=anlatim,
                                  hazir_parcalar=hazir_parcalar)
+    film_bilgi = dict(_film.SON_BILGI)
     senaryo.update(anlatim=anlatim, anlatim_kaynagi=anlatim_kaynagi, ses_kaynagi=ses_kaynagi)
     log(f"anlatım ({anlatim_kaynagi}, ses: {ses_kaynagi}): {' / '.join(anlatim)}")
     if ses_kaynagi == "yok":
@@ -143,6 +230,7 @@ def _uret_bir(kod: str, m: dict, tarayici, klasor: Path, senaryo: dict, aciklama
     vh = video_denetle(reel)
     if vh:
         raise RuntimeError(f"video kalite: {vh}")
+    reel = acilis_kalite(tarayici, reel, senaryo, m, klasor, anlatim, film_bilgi)
     kapak = kapak_kare(reel, klasor / "kapak.jpg", 1.2)
     hikaye, _ = film_yap(tarayici, [hikaye_sahnesi(senaryo, kapak.as_uri())], m, klasor, "hikaye", senaryo["tohum"] + "h")
     hh = video_denetle(hikaye, en_az=3, en_cok=15)
@@ -312,6 +400,8 @@ def gunluk(kod: str, zorla: bool = False) -> dict:
         "metin_kaynagi": s["metin_kaynagi"], "durum": "onizleme", "klasor": str(klasor.relative_to(CIKTI.parent)),
         "anlatim": s.get("anlatim"), "ses_kaynagi": s.get("ses_kaynagi"), "aciklama": sonuc["aciklama"],
     }
+    if s.get("kalite"):  # 2026-12-24: açılış kalite puanı (ölçümle karşılaştırmak için; olcum ayrıntısı klasördeki kalite.json'da)
+        kayit["acilis_kalite"] = {k: s["kalite"].get(k) for k in ("puan", "gecti", "sorunlar", "yeniden")}
     _SUREN[kod] = {"kayit": kayit, "yayin_basladi": False}
     try:  # video yedeği: bir platform hata verirse sonradan yalnız o platforma gönderilebilsin (eksik komutu)
         yedek = CIKTI / f"{tarih}-{kod}-reel.mp4"

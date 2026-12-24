@@ -112,11 +112,13 @@ def temizle(tut: set[str]) -> None:
 
 def kapak_onizleme(tarayici, senaryo: dict, m: dict, klasor: Path, cikti: Path) -> Path | None:
     """İlk sahnenin karesi (360 px genişlik, küçük jpg)."""
-    from .film import kapak_kare, klip_uret
+    from .film import acilis_acik, kapak_kare, klip_uret
     try:
         ilk = dict(senaryo["sahneler"][0])
         if ilk.get("tur") == "kart":
             ilk["sure"] = 2.6
+            ilk["ilk"] = True                  # 2026-12-24: panel önizlemesi videonun gerçek açılışıyla aynı görünsün
+            ilk["acilis"] = acilis_acik(m)
             klip = klip_uret(tarayici, ilk, m, klasor / "onizleme-ilk.mp4")
             ham = kapak_kare(klip, klasor / "onizleme-ham.jpg", 2.2)
             klip.unlink(missing_ok=True)

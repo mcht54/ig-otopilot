@@ -220,7 +220,15 @@ def parlat(senaryo: dict, marka: dict, kod: str, rnd: random.Random) -> tuple[di
         "kanca_kurali": ("Yazmadan önce en az 5 FARKLI tipte kanca düşün (merak boşluğu, beklenmedik gerçek/karşıtlık, doğrudan soru, "
                          "sonucu başta gösterme, hata/uyarı, somut sahne); bunları kanca_adaylari listesine yaz ve içeriğin gerçekten "
                          "karşıladığı en güçlüsünü ilk slotta kullan. Selam/giriş cümlesiyle başlama. son_kancalar_tekrar_etme'deki "
-                         "açılışları ve son formatın kanca tipini TEKRARLAMA."),
+                         "açılışları ve son formatın kanca tipini TEKRARLAMA. AÇILIŞ STANDARDI (2026-12-24): ilk slot (kapak başlığı) "
+                         "en çok 7 kelime, büyük yazılır ve videonun ilk sesli cümlesiyle aynı mesajdır; sorun, merak, somut fayda ya da "
+                         "şaşırtan doğru bilgiyle konuyu ilk 3 saniyede netleştirir ('sonuna kadar izleyin', 'bugün size' gibi bekletme yok). "
+                         "İçerik izleyicinin bir tanıdığına göndereceği bir neden taşır (işe yarar bilgi, fark ettiren hata, güncel gelişme, "
+                         "kendini bulacağı durum); yalnız 'arkadaşına gönder' çağrısı yetmez, bilgi uydurulmaz. OYUN KANCASI YASAK (2026-12-24): "
+                         "'sonuna kadar bakın', '... yakalayabilecek/bulabilecek misiniz?', 'o ayrıntıyı bulun' gibi görev/bekletme "
+                         "cümleleri kurma; kanca izleyicinin derdini, merakını ya da somut faydayı söyler (düz tespit yerine merak/fayda "
+                         "sorusu tercih et) ve videoda gösterilmeyen bir şeyi vaat etmez. Olgularda gerçek, somut bir rakam ya da resmî "
+                         "kayıt bilgisi varsa (ör. belgeli tesis sayısı) kancada onu öne çıkar; rakam birebir olgulardaki gibi, uydurma yok."),
         "son_kancalar_tekrar_etme": onceki,
         "en_iyi_performans_kancalari": [k["baslik"] for k in iyi[:3]],
         "en_zayif_performans_kancalari": [k["baslik"] for k in iyi[-3:]] if len(iyi) > 5 else [],
