@@ -259,5 +259,14 @@
    "kanca 7"
   ],
   "not": "Sahnelerdeki model eşleşmelerinde bilgi hatası var (Model 1 başlığına Model 2'nin özelliği yazılmış). Kanca cümlesi hesabın en çok izlenen 'soru' formatına çevrilerek daha etkili hale getirildi."
+ },
+ {
+  "zaman": "2026-12-24T03:16+03:00",
+  "puan": 9.8,
+  "zayif": [
+   "ozgunluk 9.5",
+   "tek_mesaj 9.6"
+  ],
+  "not": "Kanca ve akış kitlenin en büyük dertlerinden 'adet hesabı ve baskı hatası korkusu' ekseninde dopamin döngüsü kuralına göre yeniden kurgulandı. Kural 13 gereğince s4.baslik ve açıklama sonu net bir 'kaydet ve gönder' çağr"
  }
 ]

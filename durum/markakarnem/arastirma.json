@@ -1,34 +1,40 @@
 {
  "trendler": [
-  "Kısa süreli, can alıcı bir tespitle başlayan ve sonra çözümü gösteren video kurgusu (Örn: 'Müşteri kaybediyorsunuz')",
-  "Somut, görsel ve mizahi analogiler içeren içerikler (Örn: Kasadaki çikolata metaforu)",
-  "Bizzat sahada, fuar veya işletme ortamında çekilen 'gerçekten yapıyoruz' kanıtı videoları"
+  "Saha ve fiziksel mekân arkası dinamik çekimler (etkinlik, fuar ve üretim anları)",
+  "Müşteri satın alma psikolojisini ve rakip kıyaslamasını sorgulayan analiz videoları",
+  "Adım adım işletme kurma veya geliştirme odaklı seri/meydan okuma formatları",
+  "Az izlenme/takipçi ile doğrudan müşteri kazanma taktikleri sunan hap içerikler",
+  "Fiziksel ürünlerin ve el emeği üretim süreçlerinin gösterildiği ilgi çekici kısa formatlar"
  ],
  "kancalar": [
-  "Kasanın önündeki [ürün/şey] oraya tesadüfen konmadı...",
-  "Her gün farkında olmadan müşteri kaybediyorsunuz.",
-  "'Biz ikinciyiz' diye yazsanız da kazandınız...",
-  "Dükkanınızı taşımadan daha işlek bir sokağa taşıyın."
+  "Müşteri neden yan dükkandan aldı? Aynı ürün, aynı fiyat...",
+  "Haritada aynı caddedesiniz ama rakibiniz ilk sırada, siz neden yoksunuz?",
+  "Az takipçiyle dükkana kapıdan müşteri sokmanın formülü",
+  "Google'da aratınca dükkanınız çıkmıyorsa ilk kontrol etmeniz gereken yer",
+  "30 günde yerel haritalarda görünürlüğü ikiye katlıyoruz: Gün 1"
  ],
  "rakip_dersleri": [
-  "Hedef kitlenin (esnaf) anlayacağı basit dil ve görsel metaforlar, teknik jargondan çok daha yüksek etkileşim sağlıyor (en yüksek kat: 24.6 olan video sahada çekilmiş ve markalarla doğrudan bağlantı kuruyor).",
-  "Sadece hizmet listeleme (feed postları) düşük performans gösteriyor; aksiyona iten, acı noktasını (pain point) canlandıran kısa videolar öne çıkıyor.",
-  "Etkileşimi yüksek olan içerikler, soyut dijital kavramları (SEO, reklam) somut günlük durumlarla (kasada ürün, fuar stoğu) ilişkilendiriyor."
+  "Ajans hizmetlerini listeleyen ('360 derece pazarlama', 'profesyonel çözümler') genel kurumsal metinler ortalama veya ortalamanın altında (0.8x - 1.8x) kalıyor.",
+  "Masa başı grafikler yerine sahadan, canlı etkinlikten ve fiziksel ortamdan gelen dinamik kurgular hesabın kendi ortalamasının 23 katına kadar çıkabiliyor.",
+  "Merak unsuru taşıyan ('Neden karşıdan aldı?') ve somut bir problemi sorgulayan başlıklar organik izlenme yakalıyor.",
+  "Süreç ve seri formatları (örn. 30 günde marka inşa etme adımları), izleyicide devamlılık ve takip hissi yaratıyor."
  ],
  "sorular": [],
  "mevsim": [],
  "kacinilacak": [
-  "Teknik terimlerle dolu, 'hizmetlerimiz şunlardır' cümleleriyle başlayan uzun metinli feed paylaşımları",
-  "Sadece ajansın veya danışmanın kendini öne çıkaran, esnafın sorununu çözmeden 'biz iyiyiz' mesajı veren içerikler",
-  "Google ve Meta reklam yönetimi gibi genel kavramları somut bir vaka veya görsel destek olmadan anlatmak"
+  "Esnafa hitap etmeyen '360 derece ajans hizmeti', 'kreatif masa başı' gibi soyut kurumsal pazarlama jargonu kullanmak",
+  "Aynı açıklama ve hizmet listesini birden fazla gönderide kopyala-yapıştır tekrar etmek",
+  "Fiziksel dükkan sorunlarına değinmeden yalnızca genel sosyal medya yönetimi reklamı yapmak",
+  "İşletme sahibine doğrudan fayda veya çözüm sunmayan durağan liste/grafik paylaşımları"
  ],
  "farklilasma": [
-  "Rakipler genelde ajans pazarlamasına odaklanırken, biz doğrudan 'Google'da neden çıkmıyorum?' sorusunu çözen, teknik bilginin sıfır olduğu basit 'Yap-Bırak' rehberleri sunabiliriz.",
-  "Rakiplerin kullanmadığı 'Arka Plan Etkisi'ni kullanarak, Google Haritalar skorunun restoran/kuaför kazancına olan somut etkisini grafiklerle göstermek.",
-  "Sadece dijital değil, 'Sokaktaki İnsan + Dijital' hibrit stratejisiyle, Instagram'ı bir vitrin değil, yerel müşteri yakalama aleti olarak konumlandırmak."
+  "Rakipler sadece ajans hizmeti listelerken, yerel bir dükkanın (ör. kafe veya kuaför) Google Haritalar profilini canlıda analiz edip yapılan kritik hataları ekran kaydıyla göstermek",
+  "Aynı cadde veya bölgedeki iki rakip işletmenin yerel arama görünürlüğünü karşılaştırıp 'neden biri önde?' sorusunu sahadan yanıtlamak",
+  "Teknik SEO terimleri yerine 'Dükkanı haritada ilk 3'e nasıl sokarsınız?' gibi tamamen esnafın dilinden konuşan mikro seri videoları üretmek",
+  "Gerçek bir küçük işletmeyi konuk alarak sıfırdan harita optimizasyonu ve yerel müşteri çekme sürecini gün gün belgelemek"
  ],
- "tarih": "2026-12-17",
- "son_deneme": "2026-12-17T02:05:34.366264+03:00",
+ "tarih": "2026-12-24",
+ "son_deneme": "2026-12-24T03:04:21.766765+03:00",
  "durum": "basarili",
  "kaynaklar": [
   "instagram.com/eleganzaajans",

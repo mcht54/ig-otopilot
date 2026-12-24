@@ -178,5 +178,14 @@
    "deger 9"
   ],
   "not": "Taslak işletme hedef kitlesini doğru yakalamış ve haftalık soru kancası kuralına uymuş. Ancak s3.alt alanındaki CTA kuralına (kaydet/gönder uyumu) uyarlanması ve açıklamada geçmiş değerlendirmelerde dikkat çekilen art ar"
+ },
+ {
+  "zaman": "2026-12-24T03:27+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Taslak soru kancası kuralına uyuyor ve işletme davet formatını çok iyi yansıtıyor. CTA alanı (s3.alt) ve açıklamanın son satırı Kural 13 uyarınca gönder/kaydet odağıyla ve birbiriyle tam uyumlu hale getirildi."
  }
 ]

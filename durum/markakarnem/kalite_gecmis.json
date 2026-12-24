@@ -205,5 +205,23 @@
    "ozgunluk 9.8"
   ],
   "not": "Taslak genel olarak çok başarılı; rakamsız, sade ve doğrudan olgulara dayalı. Öğrenme derslerinde belirtilen 'soru açılışı yerine net iddia açılışı' kuralına tam uyum sağlamak için h.baslik soru kalıbından net bir iddia "
+ },
+ {
+  "zaman": "2026-12-24T03:21+03:00",
+  "puan": 9.8,
+  "zayif": [
+   "hata 9.5",
+   "kanca 9.5"
+  ],
+  "not": "Taslak genel olarak çok başarılı ve öğrenme kurallarına uygun. Ancak öğrenme derslerinde belirtilen 'soru açılışı yerine net iddia açılışı' ilkesine tam uyum sağlamak adına kapak başlığındaki (h.baslik) soru yapısı net b"
+ },
+ {
+  "zaman": "2026-12-24T03:25+03:00",
+  "puan": 9.3,
+  "zayif": [
+   "kanca 8.5",
+   "cta 9"
+  ],
+  "not": "Taslak genel olarak başarılı. Ancak öğrenme derslerindeki 'somut sayı yok' prensibi ve 7 kelimelik kanca kuralı doğrultusunda s0.baslik ve h.baslik metninden sayı kullanımı kaldırılarak net bir iddiaya dönüştürüldü. Ayrı"
  }
 ]

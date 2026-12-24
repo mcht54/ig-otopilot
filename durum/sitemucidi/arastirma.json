@@ -1,36 +1,37 @@
 {
  "trendler": [
-  "Gerçek işletme sahiplerinin ağzından başarı hikayeleri ve 'dükkan kapalıyken bile müşteri/satış alma' temalı vaka anlatımları",
-  "Google Haritalar üzerinde sitesi olmayan yerel işletmeleri tespit edip yapay zekayla anında site kurma ekran kayıtları",
-  "'1 günde dükkanını internete taşı' temalı hızlı kurulum ve dönüşüm içerikleri",
-  "İşletmeye hediye/ekipman sağlayan yüksek etkileşimli soru-cevap ve çekiliş kurguları"
+  "Çekiliş ve yarışma odaklı etkileşim içerikleri",
+  "Gerçek müşteri başarı hikayeleri ve vaka analizleri (Case Study)",
+  "Google Haritalar ve yerel işletme kayıtlarından müşteri kazanma rehberleri",
+  "Otomasyon ve 7/24 WhatsApp müşteri yakalama çözümleri"
  ],
  "kancalar": [
-  "Eskiden dükkân kapanınca kazanç biterdi; peki gece siz uyurken müşteriniz nereden geliyor?",
-  "Haritalarda dükkanınızı arattığınızda web siteniz çıkmıyorsa her gün kaç müşteri kaçırıyorsunuz?",
-  "Sitesi olmayan yerel işletmeleri haritadan bulup 15 dakikada yayına aldık!",
-  "Pahalı ajanslara ve aylarca beklemeye gerek kalmadan esnaf sitesi kurmanın en kolay yolu",
-  "Google'da 'en yakın usta' aramasında ilk sırada çıkmak için teknik bilginizin olmasına gerek yok!"
+  "Pahalı ajanslara servet ödemeden 48 saatte Google'da yerinizi alın",
+  "Müşterileriniz yapay zekaya sorduğunda dükkanınız çıkıyor mu?",
+  "Google Haritalar kaydınızı nasıl haftalık müşteri getiren bir makineye dönüştürürsünüz?",
+  "Teknikten anlamanıza gerek yok: İşletmeniz için 3 adımda dijital kurulum"
  ],
  "rakip_dersleri": [
-  "Soyut ürün anlatımları yerine gerçek bir işletmecinin 'eskiden sadece dükkanda satardık, şimdi her saat kazanıyoruz' minvalindeki samimi deneyimi en yüksek organik çarpanı (19x+) getiriyor.",
-  "Yapay zekâ ve harita araçlarıyla pratik site inşasını gösteren canlı ekran demoları milyonluk kitlelere ulaşıyor; somut çözüm göstermek teoriden çok daha fazla izleniyor.",
-  "Kuru kuruya indirim veya yazılım özellikleri listelemek düşük etkileşim alırken, işletmenin kazancını ve iş yükünü hafifleten fayda odaklı hikayeler tutuyor."
+  "Mühendislik terimleri, ERP/CRM ve ağır teknik jargon içeren gönderiler düşük etkileşim alıyor (0.6x - 1.0x seviyesinde kalıyor).",
+  "Gerçek işletme sahiplerinin büyüme yolculuğunu gösteren samimi videolar ve başarı hikayeleri ortalamanın 7 katından fazla etkileşim getiriyor.",
+  "Doğrudan etkileşim odaklı kurgular (çekiliş, soru-cevap) yorum sayısını ve görünürlüğü devasa oranda artırıyor.",
+  "Google Haritalar ve yerel arama temalı içerikler izleyicinin ilgisini daha hızlı çekiyor."
  ],
  "sorular": [],
  "mevsim": [],
  "kacinilacak": [
-  "Kodlama, domain yönlendirme, hosting ve teknik SEO gibi esnafı ürküten karmaşık yazılım jargonu kullanmak",
-  "İçeriği yalnızca e-ticaret ve kargolu ürün satışına sıkıştırıp hizmet esnafını (kuaför, usta, servis, klinik) yok saymak",
-  "Sadece kampanya afişi veya durağan sistem paneli gösteren sıkıcı kurumsal videolar üretmek"
+  "AEO, GEO, altyapı mühendisliği gibi esnafın anlamadığı ağır teknik kelimeler kullanmak",
+  "Karmaşık ve uzun ajans süreçlerini öne çıkararak fiyat/zaman korkusu yaratmak",
+  "Soyut ve genel geçer kurumsal hizmet tanıtımları yapmak",
+  "Sadece kurumsal jargona dayalı jenerik ajans reklamı paylaşmak"
  ],
  "farklilasma": [
-  "Rakipler ağırlıklı olarak fiziksel ürün satan e-ticaret işletmelerine odaklanmışken, hizmet esnafının (kuaför, tesisatçı, oto servis, klinik) 'telefonla arama alma', 'konum buldurma' ve 'randevu alma' ihtiyaçlarına odakl",
-  "Teknikten anlamayan küçük esnafın en büyük korkusu olan 'pahalı ajans masrafı ve aylar süren gecikme' kaygısını 24 saatte hazır, şeffaf ve ekonomik çözümlerle doğrudan yıkmak",
-  "Yapay zekâ arama motorları ve yerel Google aramalarında mahalledeki esnafın nasıl doğrudan tavsiye edilen işletme haline geleceğini basit adımlarla anlatmak"
+  "Esnafın dilinden konuşarak 'web sitesi + Google Haritalar + Yapay Zeka araması' paketini 48 saatte teslim anahtar teslim çözüm olarak sunmak",
+  "Her meslek grubuna özel (oto servis, kuaför, diş kliniği) mikro dönüşüm örnekleri ve canlı rehberler hazırlamak",
+  "Karmaşık paneller yerine esnafın cebindeki WhatsApp üzerinden müşteri yönlendiren sistemleri vurgulamak"
  ],
- "tarih": "2026-12-17",
- "son_deneme": "2026-12-17T02:08:18.739157+03:00",
+ "tarih": "2026-12-24",
+ "son_deneme": "2026-12-24T03:07:40.010959+03:00",
  "durum": "basarili",
  "kaynaklar": [
   "instagram.com/syncoretr",
