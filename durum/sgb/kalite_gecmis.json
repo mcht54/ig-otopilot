@@ -187,5 +187,14 @@
    "deger 10"
   ],
   "not": "Taslak soru kancası kuralına uyuyor ve işletme davet formatını çok iyi yansıtıyor. CTA alanı (s3.alt) ve açıklamanın son satırı Kural 13 uyarınca gönder/kaydet odağıyla ve birbiriyle tam uyumlu hale getirildi."
+ },
+ {
+  "zaman": "2026-12-25T03:17+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Soru kancası kuralına tam uyuyor ve doğrudan işletme sahibinin maliyet hassasiyetine dokunuyor. Slotlar karakter sınırlarına ve içerik amacına uygun. Açıklamadaki art arda iki nokta (:) pürüzü ve anlatım bozukluğu gideri"
  }
 ]

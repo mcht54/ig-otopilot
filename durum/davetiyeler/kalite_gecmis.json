@@ -268,5 +268,14 @@
    "tek_mesaj 9.6"
   ],
   "not": "Kanca ve akış kitlenin en büyük dertlerinden 'adet hesabı ve baskı hatası korkusu' ekseninde dopamin döngüsü kuralına göre yeniden kurgulandı. Kural 13 gereğince s4.baslik ve açıklama sonu net bir 'kaydet ve gönder' çağr"
+ },
+ {
+  "zaman": "2026-12-25T03:01+03:00",
+  "puan": 7.7,
+  "zayif": [
+   "cta 7",
+   "hata 7"
+  ],
+  "not": "Sahnelerde Model 4 (Model 5163) ile CTA sahnesinin (s4/s5) sırası karışmıştı; akış Model 1-2-3-4 ve en son CTA olacak şekilde düzeltildi. Kapak başlığı (h.baslik) Kural 14 gereği en fazla 6 kelime sınırına getirildi. Kan"
  }
 ]

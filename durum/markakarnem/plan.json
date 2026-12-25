@@ -1,125 +1,4 @@
 {
- "2026-12-24": {
-  "id": "2026-12-24-markakarnem",
-  "gun": "2026-12-24",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "SEO Puanı Nasıl Sorgulanır? Sitenizin SEO Puanını Ücretsiz Öğrenin",
-  "anahtar": "soru:seo-puani-nasil-sorgulanir",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:seo-puani-nasil-sorgulanir",
-   "konu": "SEO Puanı Nasıl Sorgulanır? Sitenizin SEO Puanını Ücretsiz Öğrenin",
-   "anahtar_kelime": "seo puanı nasıl sorgulanır",
-   "olgular": [
-    "Sayfa: SEO Puanı Nasıl Sorgulanır? Sitenizin SEO Puanını Ücretsiz Öğrenin",
-    "Özet: Sitenizin SEO puanını ücretsiz sorgulayın: hangi araç ne ölçer, puan kaç olmalı, Google SEO puanı kullanır mı? Adım adım sorgulama ve sonuçları okuma.",
-    "Kısa cevap: Sitenizin SEO puanını ücretsiz öğrenmek için adresinizi bir SEO analiz aracına yazmanız yeterli; araç başlık, meta açıklama, mobil uyum, hız, site haritası ve güvenli bağlantı gibi kontrolleri yapıp 0–100 arası bir puan verir. Bu puan Google'ın kullandığı bir ölçü değildir ve her araç farklı hesapla",
-    "Adım adım SEO puanı sorgulama: Ücretsiz SEO analizi sayfasına sitenizin adresini yazın (ör. ornek.com). Kayıt gerekmez. Birkaç saniye içinde 0–100 arası SEO puanınız ve her kontrolün sonucu çıkar. Önce başarısız kontrollere bakın; her birinin yanında nasıl düzeltileceğini anlatan rehber bağlantısı vardır. Düzeltmeleri yaptıktan s",
-    "SEO puanı neyi ölçer, neyi ölçmez?: Bu yüzden puan yüksek olsa da sıranız düşük olabilir. Gerçek sıranızı öğrenmek için sitem Google'da kaçıncı sırada rehberine bakın.",
-    "SEO puanı kaç olmalı?: Herkes için geçerli bir eşik yoktur ve Google sitelere \"SEO puanı\" vermez. Pratik bir hedef: dizine eklenmeyi engelleyen (noindex, robots.txt engeli), başlığı ve meta açıklaması eksik ya da mobilde bozuk görünen hiçbir sayfa kalmasın. Bu temel sorunlar çözüldükten sonra puanı birkaç puan artırmak iç",
-    "Puanı en hızlı yükselten düzeltmeler: Her sayfaya benzersiz, 50–60 karakterlik bir başlık ve 150 karakter civarında bir meta açıklama yazın; uzunluğu meta açıklama uzunluğu aracıyla kontrol edebilirsiniz. Sitenin tamamını HTTPS'e taşıyın ve eski adresleri yönlendirin. Büyük görselleri sıkıştırın; mobil açılış hızı en sık düşük çıkan kon",
-    "İlgili rehberler: Küçük işletmeler için SEO Meta açıklama nasıl yazılır Title etiketi nasıl yazılır SEO analizi",
-    "MarkaKarnem ile analiz edin: Sitenizin SEO puanını şimdi ücretsiz öğrenin. Web siteniz, Google İşletme Profiliniz ve Instagram'ınız 52 kontrolle ölçülür; ölçülemeyen bilgi tahmin edilmez."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "SEO Rehberi",
-     "baslik": "Google sitelere SEO puanı vermez",
-     "alt": "Araçlar teknik eksikleri gösterir, gerçek sıranızı tek başına belirlemez."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Adım Adım",
-     "baslik": "Sitenizin puanını sorgularken dikkat edin",
-     "maddeler": [
-      "Sitenizi analiz aracına yazıp sonucu görün",
-      "Puan yüksek olsa bile sıranız düşük kalabilir",
-      "Başlık, açıklama ve mobil hız hatalarını çözün",
-      "Görselleri küçültüp güvenli bağlantıyı açın"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sorular/seo-puani-nasil-sorgulanir",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Örnek rapor sitede, ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sitenizin teknik durumu ne?",
-     "alt": "Bu videoyu kaydedin, sitenizin karnesini profilden çıkarın."
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Soru-cevap",
-    "baslik": "SEO Puanı Nasıl Sorgulanır? Sitenizin SEO Puanını Ücretsiz…",
-    "alt": "Cevap profildeki videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Adım adım SEO puanı sorgulama",
-    "SEO puanı neyi ölçer, neyi ölçmez?",
-    "SEO puanı kaç olmalı?",
-    "Puanı en hızlı yükselten düzeltmeler"
-   ],
-   "tohum": "markakarnem:2026-12-24",
-   "denenen_formatlar": [
-    "ornek_rapor",
-    "soru_cevap",
-    "sektor_ipucu",
-    "arac_demo",
-    "yerel_karne"
-   ],
-   "editor": {
-    "puan": 9.8,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.8,
-     "kitle": 9.8,
-     "tek_mesaj": 10,
-     "deger": 9.8,
-     "cta": 9.7,
-     "hata": 9.5,
-     "ozgunluk": 9.8
-    },
-    "notlar": "Taslak genel olarak güçlü ve yanılgıyı hedefleyen iddia kancasıyla açılıyor. Ancak öğrenme kurallarına göre kapanış ve hikaye başlığındaki soru/kesik ifadeler düzeltildi; açıklamanın ilk satırı merak uyandıran doğrudan iddiaya çevrildi ve çağrı metni s3.alt ile tam uyumlu hale getirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Sitenizin SEO puanı nasıl sorgulanır merak ediyorsanız bakın: 🔍\n\nGoogle sitelere doğrudan bir puan vermez; analiz araçları teknik eksikleri tespit eder.\nBaşlıklar, meta açıklamalar ve mobil hız arama görünürlüğünü doğrudan etkiler.\nTeknik hataları tespit edip gidererek sitenizi aramalara hazır hale getirebilirsiniz. 📌\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nBu rehberi kaydedin, web sitenizi kontrol edin.\n\n#seo #küçükişletme #dijitalpazarlama #esnaf",
-  "anlatim": [
-   "“SEO puanım yüksek ama Google’da çıkmıyorum.”",
-   "Çünkü Google sitelere puan vermez, araçlar sadece başlık ve hız gibi teknik eksikleri ölçer.",
-   "MarkaKarnem ile sitenizi elli iki kontrolden geçirip asıl nerede takıldığınızı görün.",
-   "Bu bilgiyi web tasarımcınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-24-markakarnem.jpg?v=2fd303da",
-  "olusturma": "2026-12-17T02:11:55+03:00",
-  "cesit_v1": true,
-  "ses": "f6acc5ac86",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-25": {
   "id": "2026-12-25-markakarnem",
   "gun": "2026-12-25",
@@ -965,5 +844,196 @@
   "cesit_v1": true,
   "ses": "12ef333688",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-01": {
+  "id": "2027-01-01-markakarnem",
+  "gun": "2027-01-01",
+  "kod": "markakarnem",
+  "format": "arac_demo",
+  "konu": "Instagram etkileşim oranı nasıl hesaplanır",
+  "anahtar": "arac:2027-01",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "arac:2027-01",
+   "konu": "Instagram etkileşim oranı nasıl hesaplanır",
+   "anahtar_kelime": "instagram etkileşim oranı",
+   "olgular": [
+    "Instagram etkileşim oranınızı ücretsiz hesaplayın: takipçi, beğeni ve yorum sayınızı girin, oranı anında görün. Giriş ya da şifre gerekmez; formül açıkça gösterilir.",
+    "Instagram etkileşim oranı nedir?: Etkileşim oranı, takipçilerinizin ne kadarının paylaşımlarınıza tepki verdiğini gösteren yüzdedir. Takipçi sayısı kitlenizin büyüklüğünü, etkileşim oranı ise o kitlenin ne kadar ilgili olduğunu anlatır. Bir işletme için yüksek takipçi sayısı tek başına müşteri getirmez. Paylaşımlarınıza yorum yazan,",
+    "Etkileşim oranı formülü: (Beğeni + Yorum + Kaydetme + Paylaşım) ÷ Takipçi × 100 Örnek: 2.000 takipçili bir hesabın gönderileri ortalama 70 beğeni, 6 yorum ve 4 kaydetme alıyorsa toplam etkileşim 80 olur. 80 ÷ 2.000 × 100 = %4.",
+    "Etkileşim oranı doğru nasıl ölçülür?: Tek gönderiye bakmayın. Son 10 gönderinin ortalamasını alın; tek bir gönderi yanıltır. Aynı yöntemi kullanın. Bir ay takipçiye, sonraki ay erişime göre hesaplarsanız sonuçlar karşılaştırılamaz. Gönderi türlerini ayırın. Reels, fotoğraf ve kaydırmalı gönderilerin oranını ayrı ayrı hesaplayın. Aydan a",
+    "Sık sorulan sorular: En yaygın yöntem takipçiye göre hesaptır: bir gönderinin aldığı beğeni, yorum, kaydetme ve paylaşım sayıları toplanır, takipçi sayısına bölünür ve 100 ile çarpılır. Tek gönderi yerine son 10 gönderinin ortalamasını kullanmak daha güvenilir sonuç verir. Herkes için geçerli tek bir sayı yoktur. Oran s"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Ücretsiz Araç",
+     "baslik": "Takipçileriniz paylaşımlarınızla ne kadar ilgili?",
+     "alt": "Takipçi sayısı tek başına müşteri getirmez"
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/araclar/instagram-etkilesim-orani-hesaplama",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "sure": 7.1,
+     "ust_yazi": "Beğeni yorum ve takipçiyi girin",
+     "once_js": [
+      "document.querySelector('input')?.scrollIntoView({block:'center'})"
+     ],
+     "eylemler": [
+      {
+       "t": 1.0,
+       "odak": "Takipçi sayısı"
+      },
+      {
+       "t": 1.02,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 1.1,
+       "tus": "2"
+      },
+      {
+       "t": 1.2200000000000002,
+       "tus": "0"
+      },
+      {
+       "t": 1.34,
+       "tus": "0"
+      },
+      {
+       "t": 1.46,
+       "tus": "0"
+      },
+      {
+       "t": 1.88,
+       "odak": "ortalama beğeni"
+      },
+      {
+       "t": 1.9,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 1.98,
+       "tus": "7"
+      },
+      {
+       "t": 2.1,
+       "tus": "0"
+      },
+      {
+       "t": 2.52,
+       "odak": "ortalama yorum"
+      },
+      {
+       "t": 2.54,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 2.62,
+       "tus": "6"
+      },
+      {
+       "t": 3.04,
+       "odak": "Ortalama kaydetme"
+      },
+      {
+       "t": 3.06,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 3.14,
+       "tus": "4"
+      },
+      {
+       "t": 3.7600000000000002,
+       "tikla": "Etkileşim oranını hesapla"
+      },
+      {
+       "t": 3.86,
+       "ust_yazi": "Şifresiz anında oranı görün"
+      },
+      {
+       "t": 4.16,
+       "js": "(() => { const b = [...document.querySelectorAll('button')].find(e => /hesapla/i.test(e.innerText)); const y = b ? b.getBoundingClientRect().top + scrollY - 140 : scrollY + 450; scrollTo(0, y); })()"
+      }
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.0,
+     "etiket": "Doğru Ölçüm",
+     "baslik": "Doğru analiz için bunlara dikkat edin",
+     "maddeler": [
+      "Son 10 gönderinin ortalamasını alın",
+      "Her zaman aynı yöntemle hesaplayın",
+      "Reels ve görselleri ayrı ölçün"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Oranınızı hesaplayın ve kaydedin",
+     "alt": "Ücretsiz oranınızı hesaplamak için profildeki linke tıklayın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Ücretsiz Araç",
+    "baslik": "Takipçilerinizin ne kadarı gerçekten ilgili?",
+    "alt": "Profildeki linkten şifresiz hesaplayın"
+   },
+   "format": "arac_demo",
+   "tam_maddeler": [
+    "Son 10 gönderinin ortalamasını alın",
+    "Hep aynı yöntemle hesaplayın",
+    "Reels ve fotoğrafı ayrı ölçün"
+   ],
+   "tohum": "markakarnem:2027-01-01",
+   "denenen_formatlar": [
+    "arac_demo",
+    "yerel_karne",
+    "soru_cevap",
+    "ornek_rapor",
+    "sektor_ipucu"
+   ],
+   "editor": {
+    "puan": 9.1,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8.5,
+     "kitle": 9.5,
+     "tek_mesaj": 9.5,
+     "deger": 9.5,
+     "cta": 8.5,
+     "hata": 9.0,
+     "ozgunluk": 9.5
+    },
+    "notlar": "Öğrenme dersleri doğrultusunda soru cümleli kanca yerine net durdurucu iddia kancası tercih edildi ('Yüksek takipçi sayısı tek başına müşteri getirmez'). Kural 13 gereğince s3.alt çağrısı ile açıklama metninin dönüşüm satırı birebir hizalandı."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Instagram etkileşim oranı takipçilerinizin ilgisini gösterir 📊\n\nYüksek takipçi sayısı tek başına müşteri getirmez.\nDoğru ölçüm için tek gönderiye değil, son 10 paylaşımın ortalamasına bakın.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr 🔗\n\n#dijitalpazarlama #küçükişletme #markaskoru #sakarya #instagramipuçları",
+  "anlatim": [
+   "\"Takipçileriniz paylaşımlarınızla ne kadar ilgili?\"",
+   "Şifre vermeden takipçi, beğeni ve yorum sayılarınızı girerek oranınızı anında görün.",
+   "Tek gönderiyle yetinmeyin; son paylaşımlarınızın ortalamasını alıp türlerine göre ayrı değerlendirin.",
+   "Sektörünüzü yoruma yazın, rehberi kaydedip profildeki linkten oranınızı ücretsiz hesaplayın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: arac_demo formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-01-markakarnem.jpg?v=89217634",
+  "olusturma": "2026-12-25T03:08:22+03:00",
+  "cesit_v1": true
  }
 }

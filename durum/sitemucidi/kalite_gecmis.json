@@ -187,5 +187,14 @@
    "deger 8"
   ],
   "not": "Kanca soru formatında ve hedef kitlenin derdine dokunuyor (8/10). Ancak 13. kural gereğince son sahnede yer alan somut gönder çağrısı, açıklama metninin en son satırında yer almıyordu (hashtagler sona koyulmuştu). Açıkla"
+ },
+ {
+  "zaman": "2026-12-25T03:19+03:00",
+  "puan": 9.4,
+  "zayif": [
+   "deger 9",
+   "kanca 9"
+  ],
+  "not": "Kanca 7 kelimelik net ve acil dert odaklı bir soruyla açılıyor; izlenme derslerindeki soru mekanizmasına ve 7 kelime kuralına tam uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereğince son sahnedeki ne"
  }
 ]

@@ -1,152 +1,4 @@
 {
- "2026-12-24": {
-  "id": "2026-12-24-davetiyeler",
-  "gun": "2026-12-24",
-  "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Nikah davetiyesi modelleri",
-  "anahtar": "kategori:nikah-davetiyeleri:2026-12-24",
-  "ek_anahtarlar": [
-   "urun:23151",
-   "urun:23823",
-   "urun:23559",
-   "urun:23367"
-  ],
-  "senaryo": {
-   "anahtar": "kategori:nikah-davetiyeleri:2026-12-24",
-   "ek_anahtarlar": [
-    "urun:23151",
-    "urun:23823",
-    "urun:23559",
-    "urun:23367"
-   ],
-   "konu": "Nikah davetiyesi modelleri",
-   "anahtar_kelime": "nikah davetiyesi modelleri",
-   "olgular": [
-    "Kategori: Nikah Davetiyeleri (875 model)",
-    "Model 1: Şeffaf Kare Düğün Davetiyesi – Model 7131 — Şeffaf Kare Düğün Davetiyesi – Model 7131 — şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 2: Şeffaf Kare Düğün Davetiyesi – Model 7186 — Şeffaf Kare Düğün Davetiyesi – Model 7186 — şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 3: Şeffaf Kare Düğün Davetiyesi – Model 7164 — Şeffaf Kare Düğün Davetiyesi – Model 7164 — şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 4: Şeffaf Kare Düğün Davetiyesi – Model 7149 — Şeffaf Kare Düğün Davetiyesi – Model 7149 — şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye (sitede yazıyor)."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/23151.jpg",
-     "foto_not": "No. 1 · Şeffaf Kare Düğün – Model 7131",
-     "etiket": "Nikah Davetiyeleri",
-     "baslik": "Nikahınız için bu 4 şeffaf modeli gördünüz mü?",
-     "alt": "Beğendiğiniz modeli gelin adayına göndermeyi unutmayın"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 2,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/23823.jpg",
-     "etiket": "Model 7131",
-     "baslik": "Şeffaf Kare Düğün – Model 7131"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 3,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/23559.jpg",
-     "etiket": "Model 7186",
-     "baslik": "Şeffaf Kare Düğün – Model 7186"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/23367.jpg",
-     "etiket": "Model 7164",
-     "baslik": "Şeffaf Kare Düğün – Model 7164"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "yerel:durum/davetiyeler-katalog/img/23367.jpg",
-     "gorseller": [
-      "yerel:durum/davetiyeler-katalog/img/23151.jpg",
-      "yerel:durum/davetiyeler-katalog/img/23823.jpg",
-      "yerel:durum/davetiyeler-katalog/img/23559.jpg",
-      "yerel:durum/davetiyeler-katalog/img/23367.jpg"
-     ],
-     "yazilar": [
-      "Şeffaf Kare Düğün – Model…",
-      "Şeffaf Kare Düğün – Model…",
-      "Şeffaf Kare Düğün – Model…",
-      "Şeffaf Kare Düğün – Model…"
-     ],
-     "baslik": "Şeffaf Kare Düğün – Model 7149",
-     "alt": "Nikah hazırlığı için bu 4 modeli hemen kaydedin"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "875 nikah davetiyesi modeli sitemizde",
-     "alt": "Basılı davetiye alana dijital davetiye hediye"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/23151.jpg",
-    "etiket": "Şeffaf Davetiyeler",
-    "baslik": "Nikahınız için 4 şeffaf davetiye modeli",
-    "alt": "Tarzınıza uyan modeli kaydedip arkadaşınıza gönderin"
-   },
-   "format": "model_vitrin",
-   "tohum": "davetiyeler:2026-12-24",
-   "denenen_formatlar": [
-    "model_vitrin",
-    "siparis_nasil",
-    "dijital_davetiye",
-    "kampanya"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Taslak genel olarak çok güçlü ve hesabın en yüksek izlenme getiren 'somut sayılı soru' kalıbına ('bu 4 şeffaf modeli gördünüz mü?') tam uyuyor. Kural 13 gereğince pasif kalan 'unutmayın' ifadeleri elenerek doğrudan somut eylem çağrısına ('kaydedin, gelin adayına gönderin') dönüştürüldü."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Nikah davetiyesi modelleri arasından şeffaf tasarımı seçenlere 4 öneri! 💍\n\n875 farklı nikah davetiyesi modeli arasından tarzınızı seçebilirsiniz.\n100-1000 adet arası sipariş verebilir, baskı öncesi onay alabilirsiniz.\nBasılı davetiye siparişinizde ₺650+KDV değerindeki dijital davetiye hediyedir.\n\nFavori modelinizi kaydetmeyi ve gelin adayına göndermeyi unutmayın!\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#nikahdavetiyesi #davetiyemodelleri #düğünhazırlığı #dijitaldavetiye #davetiye",
-  "anlatim": [
-   "Nikah davetiyesinde şeffaf modeller hep öne çıkar.",
-   "Model yedi bin yüz otuz bir kare formuyla çok zarif.",
-   "Yedi bin yüz seksen altı modern çizgisiyle dikkat çekiyor.",
-   "Yedi bin yüz altmış dört net yazı stiliyle parlıyor.",
-   "Basılı seçiminizde dijital davetiyeniz de hediye olarak geliyor.",
-   "Bu şeffaf zarafet için kaydedip eşinize gönderin, tüm modeller profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-24-davetiyeler.jpg?v=1fd209b9",
-  "olusturma": "2026-12-19T01:47:56+03:00",
-  "cesit_v1": true,
-  "ses": "a913115bd2",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-25": {
   "id": "2026-12-25-davetiyeler",
   "gun": "2026-12-25",
@@ -1075,5 +927,151 @@
   "cesit_v1": true,
   "ses": "69a0603a67",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-01": {
+  "id": "2027-01-01-davetiyeler",
+  "gun": "2027-01-01",
+  "kod": "davetiyeler",
+  "format": "model_vitrin",
+  "konu": "Lüks davetiye modelleri",
+  "anahtar": "kategori:luks-davetiyeler:2027-01-01",
+  "ek_anahtarlar": [
+   "urun:21160",
+   "urun:21015",
+   "urun:21472",
+   "urun:21544"
+  ],
+  "senaryo": {
+   "anahtar": "kategori:luks-davetiyeler:2027-01-01",
+   "ek_anahtarlar": [
+    "urun:21160",
+    "urun:21015",
+    "urun:21472",
+    "urun:21544"
+   ],
+   "konu": "Lüks davetiye modelleri",
+   "anahtar_kelime": "lüks davetiye modelleri",
+   "olgular": [
+    "Kategori: Lüks Davetiyeler (172 model)",
+    "Model 1: Lüks Kare Düğün Davetiyesi – Model 5131 — Lüks Kare Düğün Davetiyesi – Model 5131. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
+    "Model 2: Lüks Kare Düğün Davetiyesi – Model 5118 — Lüks Kare Düğün Davetiyesi – Model 5118. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
+    "Model 3: Lüks Kare Düğün Davetiyesi – Model 5156 — Lüks Kare Düğün Davetiyesi – Model 5156. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
+    "Model 4: Lüks Kare Düğün Davetiyesi – Model 5163 — Lüks Kare Düğün Davetiyesi – Model 5163. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
+    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/21160.jpg",
+     "foto_not": "No. 1 · Lüks Kare Düğün – Model 5131",
+     "etiket": "Lüks Davetiyeler",
+     "baslik": "Lüks davetiyede bu 4 modeli gördünüz mü?",
+     "kanca_yeni": null,
+     "alt": "Düğün ve nikahınız için özel kare tasarımlar"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 2,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/21015.jpg",
+     "etiket": "Model 5131",
+     "baslik": "Model 5131 – Lüks Kare Tasarım"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 3,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/21472.jpg",
+     "etiket": "Model 5118",
+     "baslik": "Model 5118 – Lüks Kare Tasarım"
+    },
+    {
+     "tur": "kart",
+     "tip": "urun",
+     "sure": 2.4,
+     "no": 4,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/21544.jpg",
+     "etiket": "Model 5156",
+     "baslik": "Model 5156 – Lüks Kare Tasarım"
+    },
+    {
+     "tur": "kart",
+     "tip": "izgara",
+     "sure": 4.0,
+     "zemin": "yerel:durum/davetiyeler-katalog/img/21544.jpg",
+     "gorseller": [
+      "yerel:durum/davetiyeler-katalog/img/21160.jpg",
+      "yerel:durum/davetiyeler-katalog/img/21015.jpg",
+      "yerel:durum/davetiyeler-katalog/img/21472.jpg",
+      "yerel:durum/davetiyeler-katalog/img/21544.jpg"
+     ],
+     "yazilar": [
+      "Lüks Kare Düğün – Model 5131",
+      "Lüks Kare Düğün – Model 5118",
+      "Lüks Kare Düğün – Model 5156",
+      "Lüks Kare Düğün – Model 5163"
+     ],
+     "baslik": "Model 5163 – Lüks Kare Tasarım",
+     "alt": "100 ile 1000 adet arası sipariş imkânı"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kararsız kalmamak için kaydedin ve gönderin!",
+     "alt": ""
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/21160.jpg",
+    "etiket": "Lüks Davetiyeler",
+    "baslik": "Lüks davetiyede öne çıkan 4 model",
+    "alt": "Düğününüz için zarif kare tasarımlar"
+   },
+   "format": "model_vitrin",
+   "tohum": "davetiyeler:2027-01-01",
+   "denenen_formatlar": [
+    "dijital_davetiye",
+    "kampanya",
+    "model_vitrin",
+    "siparis_nasil"
+   ],
+   "editor": {
+    "puan": 7.7,
+    "uygulandi": true,
+    "puanlar": {
+     "kanca": 7,
+     "kitle": 8,
+     "tek_mesaj": 9,
+     "deger": 8,
+     "cta": 7,
+     "hata": 7,
+     "ozgunluk": 8
+    },
+    "notlar": "Sahnelerde Model 4 (Model 5163) ile CTA sahnesinin (s4/s5) sırası karışmıştı; akış Model 1-2-3-4 ve en son CTA olacak şekilde düzeltildi. Kapak başlığı (h.baslik) Kural 14 gereği en fazla 6 kelime sınırına getirildi. Kanca sorusu izleyiciyi daha hızlı yakalayacak net bir formüle çevrildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Düğün ve nikahınız için öne çıkan 4 lüks kare davetiye modelini inceleyin! ✨\n\n100 ile 1000 adet arası sipariş verebilirsiniz.\nBaskı öncesinde yazım kontrolü ve onay süreci WhatsApp üzerinden yürütülür.\n172 lüks davetiye modelinin tamamı sitemizde sizi bekliyor.\n\nKararsız kalmamak için kaydedin, gelin adayına gönderin!\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#lüksdavetiyemodelleri #düğünhazırlığı #davetiye #gelinadayı #davetiyemodelleri",
+  "anlatim": [
+   "Lüks davetiyede bu dört modeli görmeden geçmeyin.",
+   "Kare formuyla Model beş bin yüz otuz bir düğününüz için zarafeti öne çıkarıyor.",
+   "Model beş bin yüz on sekiz ise nikah hazırlığında şık bir dokunuş arayanlara özel.",
+   "Model beş bin yüz elli altı ile kare tasarımda aradığınız lüks detayları yakalayın.",
+   "Model beş bin yüz altmış üç dahil yüz ile bin adet arası sipariş verebilirsiniz.",
+   "Hazırlıktaki arkadaşınıza gönderin, tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-01-davetiyeler.jpg?v=3b587e4e",
+  "olusturma": "2026-12-25T03:02:43+03:00",
+  "cesit_v1": true
  }
 }
