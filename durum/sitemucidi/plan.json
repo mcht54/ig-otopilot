@@ -1095,18 +1095,21 @@
   },
   "aciklama": "Su tesisatı web sitesi ile acil arayan müşteriyi kaçırmayın.\n\nSu borusu patlayan ya da kaçağı olan müşteri doğrudan internete bakar.\nSu Ustası temasıyla tek dokunuşla arama ve hizmet bölgesi haritanız hazır gelir.\nKod bilmeden 3 dakikada sitenizi kurabilir, 7 gün boyunca deneyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#sutesisatıwebsitesi #websitesi #küçükişletme #esnaf #sakarya\nKaydedin, tesisatçı ustanıza gönderin.",
   "anlatim": [
-   "Su kaçağı arayan müşteri sizi bulabiliyor mu? Su Ustası temasıyla üç dakikada sitenizi kurun!",
-   "Şimdi gerçek ekranda bakalım: Su Ustası temasını seçin.",
-   "Tesisata özel hazır önizleme.",
-   "Bu temada hangi özellikler var?: Tek dokunuşla hemen arama butonu, Hizmet bölgesi haritası ve kartları.",
-   "Sitenizi hemen ücretsiz oluşturun. Profildeki linkten ücretsiz dene!"
+   "Acil tesisatçı arayan müşteri rakibinize mi gidiyor?",
+   "Su Ustası temasıyla üç dakikada profesyonel sitenizi kurun.",
+   "Tesisat sektörüne özel hazırlanan önizlemeyle işinizi anında sergileyin.",
+   "Tek tıkla arama butonu, hizmet haritası ve yorumlar hazır.",
+   "Kaydedin, tesisatçı ustanıza gönderin. Profildeki linkten ücretsiz dene!"
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "gemini",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-01-sitemucidi.jpg?v=796ea562",
-  "olusturma": "2026-12-25T03:22:42+03:00"
+  "olusturma": "2026-12-25T03:22:42+03:00",
+  "cesit_v1": true,
+  "ses": "c56655b98d",
+  "ses_kaynagi": "gemini"
  }
 }
