@@ -28,6 +28,7 @@ gecis: koyu         # sahne geçişi kısa karartma (çapraz geçişte iki yazı
 kanca: merak        # düz tespit kancası yayın anında merak/fayda sorusuna çevrilir (ücretsiz yapay zekâ, denetimli; geçmezse eski kanca)
 saat: {reels: "13:30", hikaye: "09:00"}
 formatlar: {soru_cevap: 3, yerel_karne: 2, arac_demo: 1, ornek_rapor: 1, sektor_ipucu: 2}
+taraf_gunleri: [0, 2, 5]   # 2026-12-26: Pzt/Çar/Cmt izleyiciye taraf seçtiren video (otopilot/taraf.py); [] = kapalı
 ses: {gemini: Fenrir, edge: tr-TR-AhmetNeural, ton_en: "curious, dramatic and energetic (emphasize the numbers)"}
 muzik: {hava: enerjik, tempo: 118, ton: D}
 strateji:

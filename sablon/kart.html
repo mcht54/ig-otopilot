@@ -178,6 +178,51 @@ p.alt { font-weight: 500; font-size: 16px; line-height: 1.4; opacity: .92; text-
 /* RİTİM (2026-12-24): durgun bloklar (liste sonu, kapanış) 3,5 sn'den uzun donuk kalmasın: giriş bittikten sonra ilgili
    öğeler sırayla hafif nabız atar (okuma sırasını gösterir; sürekli zıplama değil, her öğe periyotta bir kez). */
 .hap { align-self: flex-start; background: var(--ana); color: #fff; font-weight: 800; font-size: 19px; line-height: 1.2; padding: 10px 15px; border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.35); text-wrap: balance; }
+/* TARAF (2026-12-26): izleyiciyi iki saygın seçenekten birine yerleştiren video. Kapak: üstte A, altta B, ortada soru bandı.
+   Savunma: seçeneğin görüntüsü + gerekçesi. Düğüm: kararı zorlaştıran gerçek. Oy: yoruma tek kelime. */
+.yarim { position: absolute; left: 0; right: 0; height: 405px; background-size: cover; background-position: center; }
+.yarim.a { top: -45px; animation: yarim-a var(--sure) cubic-bezier(.3,0,.2,1) both; }
+.yarim.b { top: 364px; animation: yarim-b var(--sure) cubic-bezier(.3,0,.2,1) both; }
+@keyframes yarim-a { from { transform: scale(1.12) translateX(-2.5%); } to { transform: scale(1.02); } }
+@keyframes yarim-b { from { transform: scale(1.12) translateX(2.5%); } to { transform: scale(1.02); } }
+.yarim-golge { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.12) 17%, transparent 32%, transparent 72%, rgba(0,0,0,.6) 100%); }
+.soru-bant { position: absolute; left: 0; right: 0; top: 358px; transform: translateY(-50%); background: var(--koyu); border-top: 5px solid var(--ana); border-bottom: 5px solid var(--vurgu);
+  padding: 15px 60px 17px 20px; box-shadow: 0 0 44px rgba(0,0,0,.5); z-index: 2; }
+.soru-bant h1 { font-size: 38px; line-height: 1.05; color: #fff; }
+.taraf-ad { position: absolute; left: 18px; z-index: 3; max-width: 290px; background: var(--ana); color: #fff; font-weight: 900; font-size: 25px; line-height: 1.05; letter-spacing: -.01em; padding: 10px 16px 11px;
+  border-radius: 12px; box-shadow: 0 10px 28px rgba(0,0,0,.4); }
+.soru-bant .taraf-ad.a { bottom: calc(100% + 12px); }
+.soru-bant .taraf-ad.b { top: calc(100% + 12px); }
+.yarim.flu { filter: blur(9px); }
+.taraf-ad.b { background: var(--vurgu); color: var(--koyu); }
+.savunma-foto { position: absolute; left: 0; right: 0; top: 0; height: 418px; overflow: hidden; }
+.savunma-foto div { position: absolute; inset: 0; background-size: cover; background-position: center; animation: acilis-cek var(--sure) cubic-bezier(.3,0,.2,1) both; }
+.savunma-foto::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, transparent 22%, transparent 78%, var(--koyu) 100%); }
+.savunma-yazi { position: absolute; left: 22px; right: 60px; top: 388px; display: flex; flex-direction: column; gap: 13px; align-items: flex-start; }
+.savunma-yazi .taraf-ad { position: static; }
+.savunma-yazi .taraf-ad.b { background: var(--vurgu); color: var(--koyu); }
+.savunma-yazi h2 { font-size: 27px; line-height: 1.16; }
+.oy-kart { display: flex; align-items: center; gap: 14px; background: #fff; color: var(--koyu); border-radius: 18px; padding: 10px 14px 10px 10px; font-weight: 900; font-size: 25px; line-height: 1.05; text-align: left;
+  box-shadow: 0 14px 34px rgba(0,0,0,.3); border-left: 7px solid var(--ana); }
+.oy-kart.b { border-left-color: var(--vurgu); }
+.oy-kart i { flex: none; width: 78px; height: 78px; border-radius: 12px; background-size: cover; background-position: center; }
+.oy-yaz { align-self: flex-start; display: flex; align-items: center; gap: 10px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 11px 16px; font-weight: 700; font-size: 16px; }
+.oy-yaz::after { content: ""; width: 2px; height: 18px; background: currentColor; animation: imlec 1s steps(2) infinite; }
+@keyframes imlec { 50% { opacity: 0; } }
+.oy-site { font-weight: 700; font-size: 13px; opacity: .8; }
+.td .soru-bant { background: rgba(251,246,238,.97); border-color: var(--vurgu); border-width: 1px; box-shadow: 0 0 44px rgba(30,18,12,.45); }
+.td .soru-bant::after { content: ""; position: absolute; left: 0; right: 0; top: 4px; bottom: 4px; border-top: 1px solid rgba(201,161,91,.4); border-bottom: 1px solid rgba(201,161,91,.4); pointer-events: none; }
+.td .soru-bant h1, .td .savunma-yazi h2 { font-family: "C", Georgia, serif; font-weight: 600; letter-spacing: -.005em; color: var(--murekkep); font-feature-settings: "lnum" 1; }
+.td .soru-bant h1 { font-size: 44px; line-height: 1; }
+.td .savunma-yazi h2 { font-size: 33px; line-height: 1.06; }
+.td .taraf-ad { font-family: "C", Georgia, serif; font-weight: 600; font-size: 29px; border-radius: 3px; letter-spacing: 0; }
+.td .taraf-ad.b { background: var(--koyu); color: #f6e7c8; }
+.td .savunma-foto::after { background: linear-gradient(180deg, rgba(30,18,12,.25) 0%, transparent 20%, transparent 80%, var(--kagit) 100%); }
+.td .oy-kart { font-family: "C", Georgia, serif; font-weight: 600; font-size: 31px; color: var(--murekkep); border-radius: 4px; border: 1px solid rgba(201,161,91,.7); border-left: 6px solid var(--ana); box-shadow: 0 14px 30px rgba(92,58,30,.18); }
+.td .oy-kart.b { border-left-color: var(--koyu); }
+.td .oy-kart i { border-radius: 2px; }
+.td .oy-yaz { background: #fff; border-color: rgba(201,161,91,.8); color: #6b5a50; }
+.td .oy-site { color: var(--ana); }
 </style>
 </head>
 <body>
@@ -406,13 +451,46 @@ const TD = {
     if (M.kaydet_cta) k.appendChild(gecik(yap(`<div class="el gir" style="font-size:27px;margin-top:6px;color:var(--ana)">${esc(M.kaydet_cta)}</div>`), 1.15));
   },
 };
+// TARAF sahneleri iki temada da aynı kurguyu kullanır (davetiye temasında renk ve yazı tipi CSS'ten değişir)
+const yarimlar = () => { for (const [h, u] of [["a", S.gorsel], ["b", S.gorsel2]]) sahne.appendChild(yap(`<div class="yarim ${h}" style="background-image:url('${u}')"></div>`)); };
+const TT = {
+  ikiliKapak() {
+    yarimlar(); sahne.appendChild(yap('<div class="yarim-golge"></div>'));
+    const b = sahne.appendChild(yap('<div class="soru-bant"></div>'));
+    sigdir(b.appendChild(yap(`<h1>${esc(S.baslik)}</h1>`)), 124, 28);
+    b.appendChild(yap(`<div class="taraf-ad a">${esc(S.a_ad)}</div>`)); b.appendChild(yap(`<div class="taraf-ad b">${esc(S.b_ad)}</div>`));
+  },
+  savunma() {
+    if (M.tema === "davetiye") kagit(); else sahne.appendChild(yap('<div style="position:absolute;inset:0;background:var(--koyu)"></div>'));
+    sahne.appendChild(yap(`<div class="savunma-foto"><div style="background-image:url('${S.gorsel}')"></div></div>`));
+    const k = sahne.appendChild(yap('<div class="savunma-yazi"></div>'));
+    k.appendChild(gecik(yap(`<div class="taraf-ad ${S.yan} sol">${esc(S.etiket)}</div>`), .05));
+    sigdir(k.appendChild(gecik(yap(`<h2 class="gir">${esc(S.baslik)}</h2>`), .3)), 128, 21);
+  },
+  dugum() {
+    yarimlar(); sahne.querySelectorAll(".yarim").forEach(y => y.classList.add("flu")); sahne.appendChild(yap('<div class="karartma tam-koyu"></div>'));
+    const k = g(); k.style.justifyContent = "center"; k.style.gap = "14px"; k.style.right = "60px"; k.style.color = "#fff";
+    k.appendChild(gecik(yap(`<div class="etiket vurgu sol">${esc(S.etiket)}</div>`), .05));
+    k.appendChild(gecik(yap(`<h1 class="gir" style="font-size:33px;line-height:1.1">${esc(S.baslik)}</h1>`), .2));
+    if (S.alt) k.appendChild(gecik(yap(`<p class="alt gir" style="font-size:18px">${esc(S.alt)}</p>`), .7));
+  },
+  oy() {
+    if (M.tema === "davetiye") { kagit(); cerceve(); } else sahne.appendChild(yap('<div class="renkli"></div>'));
+    const k = g(); k.style.justifyContent = "center"; k.style.gap = "14px"; k.style.right = "60px";
+    k.appendChild(gecik(yap(`<h2 class="gir ${M.tema === "davetiye" ? "serif" : ""}" style="font-size:${M.tema === "davetiye" ? 36 : 30}px;margin-bottom:4px">${esc(S.baslik)}</h2>`), .05));
+    k.appendChild(gecik(yap(`<div class="oy-kart a sol"><i style="background-image:url('${S.gorsel}')"></i>${esc(S.a_ad)}</div>`), .2));
+    k.appendChild(gecik(yap(`<div class="oy-kart b sol"><i style="background-image:url('${S.gorsel2}')"></i>${esc(S.b_ad)}</div>`), .4));
+    k.appendChild(gecik(yap(`<div class="oy-yaz gir">${esc(S.alt)}</div>`), .7));
+    k.appendChild(gecik(yap(`<div class="oy-site gir">${esc(M.ad)} · ${esc(M.site_kisa)}</div>`), 1.0));
+  },
+};
 if (M.tema === "davetiye") {
   document.documentElement.classList.add("tema-davetiye"); document.body.classList.add("tema-davetiye"); sahne.classList.add("td");
-  (TD[S.tip] || T[S.tip] || TD.kapak)();
-  if (S.tip !== "cta" && S.tip !== "kapak" && S.tip !== "hikaye") sahne.appendChild(yap(`<div class="imza">${esc(M.ad)}</div>`));
+  (S.tip === "kapak" && S.gorsel2 ? TT.ikiliKapak : TT[S.tip] || TD[S.tip] || T[S.tip] || TD.kapak)();
+  if (!["cta", "kapak", "hikaye", "savunma", "dugum", "oy"].includes(S.tip)) sahne.appendChild(yap(`<div class="imza">${esc(M.ad)}</div>`));
 } else {
-  (T[S.tip] || T.kapak)();
-  if (S.tip !== "cta" && S.tip !== "hikaye") sahne.appendChild(yap(`<div class="marka-alt">${esc(M.ad)}</div>`));
+  (S.tip === "kapak" && S.gorsel2 ? TT.ikiliKapak : TT[S.tip] || T[S.tip] || T.kapak)();
+  if (!["cta", "hikaye", "oy"].includes(S.tip)) sahne.appendChild(yap(`<div class="marka-alt">${esc(M.ad)}</div>`));
   if (S.tip === "cta" && M.kaydet_cta) sahne.querySelector(".guvenli").appendChild(gecik(yap(`<div class="kaydet gir">${esc(M.kaydet_cta)}</div>`), 1.6));
 }
 if (S.ilk && S.acilis) sahne.classList.add("acilis");
@@ -426,7 +504,7 @@ if (S.ilk && S.acilis) sahne.classList.add("acilis");
         izgara: [".paspartu", 2.2], telefon: [".telefon, h2", 1.6], kapak: ["h1", 1.8] }
     : { liste: [".madde", .6 + nListe * araL + .4], cta: [".maskot, .logokutu, .url, .kaydet", 2.0], rakam: [".rakam, h2", 1.6],
         urun: [".urunkart", 1.6], izgara: ["figure", 2.0], telefon: [".hap", 1.4], kapak: ["h1", 1.8], hikaye: [".url, .maskot, .logokutu", 2.0] };
-  const h = HEDEF[S.tip];
+  const h = { savunma: [".taraf-ad, h2", 1.7], dugum: ["h1, .alt", 1.8], oy: [".oy-kart, .oy-yaz", 1.4] }[S.tip] || (S.tip === "kapak" && S.gorsel2 ? [".taraf-ad", .5] : HEDEF[S.tip]);
   if (h) ritim(q(h[0]), h[1]);
 }
 </script>

@@ -23,7 +23,7 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-from . import beyin, llm, ses
+from . import beyin, llm, ses, taraf
 from .kaynak import ekran_goruntusu, getir, temiz
 from .ortak import CIKTI, DURUM, json_kaydet, log, marka, marka_kodlari, simdi
 
@@ -234,7 +234,7 @@ def _tamamla(kod: str, m: dict, oge: dict, gun: dt.date, tarayici, klasor: Path)
             "ek_anahtarlar": s.get("ek_anahtarlar", []), "senaryo": _yer_tut(s, klasor), "aciklama": oge["aciklama"],
             "anlatim": anlatim, "anlatim_kaynagi": ak, "kaynak": oge["kaynak"], "neden": oge.get("neden", ""),
             "tanitim_id": oge.get("tanitim_id"), "varlik": bool(yuklendi), "gorsel": gorsel_url(f"{ad}.jpg", surum) if on and yuklendi else None,
-            "olusturma": simdi().isoformat(timespec="seconds")}
+            "olusturma": simdi().isoformat(timespec="seconds"), **({"cesit_v1": True} if s.get("sabit") else {})}
 
 
 def _klasor(kod: str, gun: dt.date) -> Path:
@@ -270,6 +270,12 @@ def hafta_plani(tarayici, kodlar: list[str] | None = None, en_cok: int | None = 
             if tekrar:
                 mevcut["tekrar_denendi"] = True
                 yeniden = True
+            # 2026-12-26: taraf günü başka formatla kuruluysa bir kez taraf videosuyla değişir (kurulamazsa eskisi kalır).
+            # Panelden istenen/elle düzeltilen güne ve son güne (yarın, sesi hazır) dokunulmaz.
+            taraf_gunu = (bool(mevcut) and not yeniden and mf != "taraf" and i > 1 and taraf.gunu_mu(markalar.setdefault(kod, beyin.guncel_marka(kod)), gun)
+                          and mevcut.get("kaynak") == "otomatik" and not mevcut.get("elle") and not mevcut.get("taraf_denendi"))
+            if taraf_gunu:
+                yeniden = True
             if mevcut and not yeniden:
                 continue
             if yeni >= sinir:
@@ -278,9 +284,14 @@ def hafta_plani(tarayici, kodlar: list[str] | None = None, en_cok: int | None = 
             ek = {x["anahtar"] for x in p.values()} | {a for x in p.values() for a in x.get("ek_anahtarlar", [])}
             onceki = (p.get((gun - dt.timedelta(days=1)).isoformat()) or {}).get("format")
             try:
+                if taraf_gunu:
+                    mevcut["taraf_denendi"] = True
                 k = _klasor(kod, gun)
-                p[gun.isoformat()] = _tamamla(kod, m, _kur_otomatik(kod, m, tarayici, k, gun, ek, onceki,
-                                                                 ilk_atla=({beyin.YEDEK} | ({mf} if tekrar else set())) if yeniden else None), gun, tarayici, k)
+                kurulan = _kur_otomatik(kod, m, tarayici, k, gun, ek, onceki,
+                                        ilk_atla=({beyin.YEDEK} | ({mf} if tekrar else set())) if yeniden else None)
+                if taraf_gunu and kurulan["senaryo"]["format"] != "taraf":
+                    raise RuntimeError("taraf videosu kurulamadı")
+                p[gun.isoformat()] = _tamamla(kod, m, kurulan, gun, tarayici, k)
                 yeni += 1
                 log(f"plan: {kod} {gun} → {p[gun.isoformat()]['format']}: {p[gun.isoformat()]['konu']}")
             except Exception as e:
@@ -358,6 +369,8 @@ def claude_parlat(kodlar: list[str] | None = None, en_cok: int = 8) -> int:
             if not oge or oge.get("claude_v1") or oge.get("elle") or oge.get("anlatim_kaynagi") == "panel":
                 continue
             s = oge.get("senaryo") or {}
+            if s.get("sabit"):   # taraf videosu: metin bankadan, yeniden yazılmaz
+                continue
             kalip = s.get("metin_kaynagi") == "kural" or oge.get("anlatim_kaynagi") == "kural"
             if ses_hazir_mi(oge) and not kalip:
                 continue

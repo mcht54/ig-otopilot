@@ -11,10 +11,13 @@ import re
 import statistics
 
 from . import llm
+from . import taraf
 from .kaynak import davetiyeler, markakarnem, sgb, sitemucidi
 from .ortak import gecmis, kullanilan_anahtarlar, log, simdi
 
 KAYNAKLAR = {"sitemucidi": sitemucidi, "davetiyeler": davetiyeler, "sgb": sgb, "markakarnem": markakarnem}
+for _k in KAYNAKLAR.values():
+    _k.FORMATLAR["taraf"] = taraf.taraf   # 2026-12-26: yorum getiren iki seçenekli video (markalar/<kod>.yaml taraf_gunleri)
 
 # Slot → en fazla karakter (videoda okunabilirlik + Instagram arayüzü)
 SINIR = {"etiket": 26, "baslik": 62, "alt": 84, "ust_yazi": 46, "madde": 54}
@@ -204,7 +207,9 @@ Yalnız JSON döndür."""
 
 
 def parlat(senaryo: dict, marka: dict, kod: str, rnd: random.Random) -> tuple[dict, str, str]:
-    """(senaryo, aciklama, kaynak) döndürür. kaynak: 'gemini' | 'groq' | 'kural'."""
+    """(senaryo, aciklama, kaynak) döndürür. kaynak: 'gemini' | 'groq' | 'banka' | 'kural'."""
+    if senaryo.get("sabit"):   # taraf videosu: metin elle yazılmış ve denetlenmiş, yapay zekâ yeniden yazmaz
+        return senaryo, taraf.aciklama(senaryo, marka, rnd), senaryo["sabit"]
     kural = kural_aciklama(senaryo, marka, rnd)
     if not llm.var_mi():
         return senaryo, kural, "kural"
@@ -345,6 +350,8 @@ def planla(kod: str, marka: dict, tarayici, klasor, atla: set[str] | None = None
     }
     klasor.mkdir(parents=True, exist_ok=True)
     sira = format_sirasi(kod, marka, rnd, g, onceki_format)
+    if taraf.gunu_mu(marka, g):
+        sira = ["taraf"] + sira
     zorla = os.environ.get("OTOPILOT_FORMAT")
     if zorla:
         sira = [zorla] + [f for f in sira if f != zorla]

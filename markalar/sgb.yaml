@@ -23,6 +23,8 @@ yasak_ifadeler: [garanti, en ucuz, "%100", rezervasyon yap]
 acilis: true        # 2026-12-24 açılış standardı (ONAYLI; false = eski açılış)
 saat: {reels: "18:00", hikaye: "11:30"}
 formatlar: {guvenlik_ipucu: 3, rehber: 3, belge_sorgula: 1, isletme_davet: 1}
+taraf_gunleri: [0, 2, 5]   # 2026-12-26: Pzt/Çar/Cmt izleyiciye taraf seçtiren video (otopilot/taraf.py); [] = kapalı
+taraf_cta: "Kapora göndermeden önce sorulacaklar profildeki linkte"
 ses: {gemini: Zephyr, edge: tr-TR-EmelNeural, ton_en: "attention-grabbing, energetic yet trustworthy"}
 muzik: {hava: sicak, tempo: 106, ton: G}
 strateji:

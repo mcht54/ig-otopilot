@@ -90,7 +90,7 @@ def _yerel_gorseller(sahne: dict, klasor: Path) -> dict:
         return u
 
     s = dict(sahne)
-    for k in ("gorsel", "zemin"):
+    for k in ("gorsel", "gorsel2", "zemin"):
         if s.get(k):
             s[k] = indir(s[k])
     if isinstance(s.get("gorseller"), list):

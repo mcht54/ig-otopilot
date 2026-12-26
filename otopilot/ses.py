@@ -231,6 +231,8 @@ def anlatim_denetle(satirlar, senaryo: dict, marka: dict) -> list[str]:
 
 def anlatim_yaz(senaryo: dict, marka: dict, kod: str | None = None, haric: str | None = None) -> tuple[list[str], str]:
     """Sahne başına bir konuşma satırı. Gemini denetimden geçemezse kural metni."""
+    if senaryo.get("sabit_anlatim"):   # taraf videosu: anlatım bankada ekranla birlikte yazıldı
+        return list(senaryo["sabit_anlatim"]), senaryo["sabit"]
     import random as _r
     kod = kod or marka.get("kod")
     son = son_anlatimlar(kod, haric)

@@ -29,6 +29,7 @@ gecis: koyu         # sahne geçişi kısa karartma (çapraz geçişte iki başl
 kanca: merak        # dijital davetiye kancası sürprizi sorar ('Kalbi kazıyınca ne çıkıyor?')
 saat: {reels: "20:00", hikaye: "10:30"}
 formatlar: {model_vitrin: 4, dijital_davetiye: 2, siparis_nasil: 1, kampanya: 1}
+taraf_gunleri: [0, 2, 5]   # 2026-12-26: Pzt/Çar/Cmt izleyiciye taraf seçtiren video (otopilot/taraf.py); [] = kapalı
 ses: {gemini: Laomedeia, edge: tr-TR-EmelNeural, ton_en: "warm, joyful and excited"}
 muzik: {hava: sicak, tempo: 104, ton: F}
 strateji:

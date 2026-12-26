@@ -122,6 +122,7 @@ def test_hafta_plani_once_yakin_gun_ve_sinir(durum, monkeypatch):
 
 def test_hafta_plani_yedek_gunu_yeniden_kurar(durum, monkeypatch):
     """2026-12-10: site erişilemezken kurulan ileri tarihli 'yedek' gün, gerçek format kurulabilince değişir; kurulamazsa kalır."""
+    monkeypatch.setenv("OTOPILOT_TARAF", "kapali")  # taraf günü yenilemesi ayrı testte (test_taraf.py)
     monkeypatch.setattr(plan.beyin, "guncel_marka", lambda kod: ortak.marka(kod))
     yarin = (ortak.simdi().date() + dt.timedelta(days=1)).isoformat()
     tum = {(ortak.simdi().date() + dt.timedelta(days=i)).isoformat(): {**_oge("davetiyeler", (ortak.simdi().date() + dt.timedelta(days=i)).isoformat()), "format": f"f{i}"}
@@ -143,6 +144,7 @@ def test_hafta_plani_yedek_gunu_yeniden_kurar(durum, monkeypatch):
 
 def test_hafta_plani_ardisik_ayni_formati_bir_kez_yeniden_kurar(durum, monkeypatch):
     """2026-12-18: önceki günle aynı formattaki otomatik gün, o format atlanarak bir kez yeniden kurulur."""
+    monkeypatch.setenv("OTOPILOT_TARAF", "kapali")  # taraf günü yenilemesi ayrı testte (test_taraf.py)
     monkeypatch.setattr(plan.beyin, "guncel_marka", lambda kod: ortak.marka(kod))
     gunler = [(ortak.simdi().date() + dt.timedelta(days=i)).isoformat() for i in range(1, plan.PLAN_GUN + 1)]
     tum = {g: {**_oge("davetiyeler", g), "format": f"f{i}", "kaynak": "otomatik"} for i, g in enumerate(gunler)}
