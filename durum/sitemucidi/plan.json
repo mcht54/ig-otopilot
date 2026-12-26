@@ -1,117 +1,4 @@
 {
- "2026-12-25": {
-  "id": "2026-12-25-sitemucidi",
-  "gun": "2026-12-25",
-  "kod": "sitemucidi",
-  "format": "ozellik",
-  "konu": "Site Mucidi özelliği: Ürün kataloğu",
-  "anahtar": "ozellik:product_catalog",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "ozellik:product_catalog",
-   "konu": "Site Mucidi özelliği: Ürün kataloğu",
-   "anahtar_kelime": "web sitesi özellikleri",
-   "olgular": [
-    "Özellik: Ürün kataloğu — Ad, fiyat etiketi, açıklama ve görselli ürün kartları",
-    "Esnafın derdi: Ürünlerinizi katalog gibi gösterin",
-    "Örnek tema: Ustabaşı (Oto servis ve tamir, Tesisat ve tadilat)",
-    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-     "etiket": "Ürün kataloğu",
-     "baslik": "Ürün fiyatlarını tek tek anlatmaktan yoruldunuz mu?",
-     "alt": "Ustabaşı temasında ürün kataloğunu tek tıkla açın."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/yerel-hizmet-prestij/onizleme",
-     "kaydir": true,
-     "sure": 7,
-     "kaydir_px": 3600,
-     "ust_yazi": "Görselli ve fiyatlı ürün kartları"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-     "etiket": "Nasıl açılır?",
-     "baslik": "Sihirbazda 3 kolay adım",
-     "maddeler": [
-      "Ustabaşı temanızı seçin",
-      "Ürün kataloğunu tek tıkla açın",
-      "Fiyat ve açıklamaları anında ekleyin"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Esnaf arkadaşınıza gönderin",
-     "alt": "Oluşturmak ücretsiz, 7 gün deneyin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-    "etiket": "Esnaf ipucu",
-    "baslik": "Ürünlerinizi tek tıkla katalog yapın",
-    "alt": "Sihirbazla ücretsiz oluşturun, 7 gün deneyin."
-   },
-   "format": "ozellik",
-   "tam_maddeler": [
-    "Temanızı seçin",
-    "Özellikler sekmesinden açın",
-    "Önizlemede hemen görün"
-   ],
-   "tohum": "sitemucidi:2026-12-25",
-   "denenen_formatlar": [
-    "ozellik",
-    "sektor_demo",
-    "yz_arama",
-    "tema_paket"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca 7 kelimelik net ve merak uyandıran bir soruyla açılıyor; izlenme derslerindeki soru kuralına tam uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırına sadık. Olgulara (Ustabaşı teması, ürün kataloğu, 7 gün deneme) harfiyen uyulmuş. 13. kural gereğince son sahnedeki ve açıklamadaki paylaşım çağrı"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "İşletmeniz için web sitesi özellikleri seçerken bunu ekleyin:\n\nOto servis, tesisat ve tadilat işinde fiyatları tek tek anlatmak zor.\nUstabaşı temasıyla ad, fiyat ve görselli ürün kartlarını tek tıkla açın.\nSihirbazda sitenizi hemen oluşturup 7 gün boyunca deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\nKataloğunu internete taşımak isteyen bir esnafa gönderin.\n\n#websitesi #webözellikleri #esnaf #küçükişletme #sakarya",
-  "anlatim": [
-   "\"Ürün fiyatlarını tek tek anlatmaktan yoruldunuz mu?\"",
-   "Ustabaşı temasında görselli ve fiyatlı ürün kartlarıyla tüm listenizi kolayca sergileyin.",
-   "Sihirbazda üç kolay adımda temanızı seçin, ürün kataloğunu tek tıkla hemen açın.",
-   "Sektörünüzü yoruma yazıp esnaf arkadaşınıza gönderin, profildeki linkten yedi gün ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-25-sitemucidi.jpg?v=f2aeb45e",
-  "olusturma": "2026-12-18T02:46:02+03:00",
-  "cesit_v1": true,
-  "ses": "eb674253b3",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-26": {
   "id": "2026-12-26-sitemucidi",
   "gun": "2026-12-26",
@@ -1111,5 +998,91 @@
   "cesit_v1": true,
   "ses": "c56655b98d",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-02": {
+  "id": "2027-01-02-sitemucidi",
+  "gun": "2027-01-02",
+  "kod": "sitemucidi",
+  "format": "tema_paket",
+  "konu": "Urun-Katalogu teması üç pakette",
+  "anahtar": "paket:urun-katalogu",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "paket:urun-katalogu",
+   "konu": "Urun-Katalogu teması üç pakette",
+   "anahtar_kelime": "hazır web sitesi",
+   "olgular": [
+    "Urun-Katalogu temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
+    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-urun-katalogu-vizyon.png",
+     "etiket": "Ürün Kataloğu Teması",
+     "baslik": "Ürün kataloğunuz için hangi paket uygun?",
+     "alt": "Paket yükseldikçe hareket ve bölümler artar"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-urun-katalogu-yalin.png",
+     "baslik": "Yalın pakette sade ve hızlı görünüm"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-urun-katalogu-vizyon.png",
+     "baslik": "Vizyon ve Premium'da ek bölümler var"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Katalog hazırlayan esnaf arkadaşına gönder!",
+     "alt": "Oluşturması ücretsiz, 7 gün deneyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/paket-urun-katalogu-yalin.png",
+    "etiket": "Katalog Teması",
+    "baslik": "Ürün kataloğunuz için hangi paket?",
+    "alt": "Yalın, Vizyon ve Premium karşılaştırması"
+   },
+   "format": "tema_paket",
+   "tohum": "sitemucidi:2027-01-02",
+   "denenen_formatlar": [
+    "tema_paket",
+    "yz_arama",
+    "sektor_demo",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": null,
+    "uygulandi": false
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Ürün kataloğunuz için hazır web sitesi paketlerini karşılaştırdık.\n\nUrun-Katalogu temasıyla ürünlerinizi internette sergileyin.\nYalın, Vizyon ve Premium paketlerden işletmenize uyanı seçin.\nPaket yükseldikçe hareketli alanlar ve ek bölümler eklenir.\nSite oluşturmak ücretsiz, kaydedince 7 gün deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#hazırwebsitesi #esnaf #küçükişletme #dijitalpazarlama #sakarya\n\nKatalog hazırlayan esnaf arkadaşına gönder!",
+  "anlatim": [
+   "Ürün kataloğunuz için hangi paket uygun? Paket yükseldikçe hareket ve bölümler artar!",
+   "Yalın pakette sade ve hızlı görünüm.",
+   "Vizyon ve Premium'da ek bölümler var.",
+   "Katalog hazırlayan esnaf arkadaşına gönder! Profildeki linkten ücretsiz dene!"
+  ],
+  "anlatim_kaynagi": "kural",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-sitemucidi.jpg?v=c9605107",
+  "olusturma": "2026-12-26T03:23:25+03:00"
  }
 }

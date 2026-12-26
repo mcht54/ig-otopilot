@@ -196,5 +196,14 @@
    "deger 10"
   ],
   "not": "Soru kancası kuralına tam uyuyor ve doğrudan işletme sahibinin maliyet hassasiyetine dokunuyor. Slotlar karakter sınırlarına ve içerik amacına uygun. Açıklamadaki art arda iki nokta (:) pürüzü ve anlatım bozukluğu gideri"
+ },
+ {
+  "zaman": "2026-12-26T03:04+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "cta 10",
+   "deger 10"
+  ],
+  "not": "Kanca 6 kelimelik soru yapısıyla haftalık kurala ve Kural 21'deki somut veri (374 belgeli tesis) kullanımına tam uyuyor. İşletme davet formatı hedefe doğrudan sesleniyor. CTA uyumunu kusursuzlaştırmak için açıklamadaki ç"
  }
 ]

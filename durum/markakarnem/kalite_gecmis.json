@@ -241,5 +241,14 @@
    "kanca 8.5"
   ],
   "not": "Öğrenme dersleri doğrultusunda soru cümleli kanca yerine net durdurucu iddia kancası tercih edildi ('Yüksek takipçi sayısı tek başına müşteri getirmez'). Kural 13 gereğince s3.alt çağrısı ile açıklama metninin dönüşüm sa"
+ },
+ {
+  "zaman": "2026-12-26T02:51+03:00",
+  "puan": 9.9,
+  "zayif": [
+   "deger 9.8",
+   "kanca 9.8"
+  ],
+  "not": "Taslak öğrenme kurallarına ve marka kısıtlamalarına tam uyum gösteriyor; rakamsız durdurucu iddia kancası korunarak 7 kelime sınırına sadık kalındı. Kural 13 gereğince açıklamanın son satırı s3.alt çağrısı ile birebir hi"
  }
 ]

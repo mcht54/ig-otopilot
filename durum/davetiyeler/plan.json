@@ -1,128 +1,4 @@
 {
- "2026-12-25": {
-  "id": "2026-12-25-davetiyeler",
-  "gun": "2026-12-25",
-  "kod": "davetiyeler",
-  "format": "siparis_nasil",
-  "konu": "Basılı davetiye nasıl sipariş edilir",
-  "anahtar": "siparis:52",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "siparis:52",
-   "konu": "Basılı davetiye nasıl sipariş edilir",
-   "anahtar_kelime": "davetiye siparişi",
-   "olgular": [
-    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
-    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
-    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye; kod sipariş onayında e-postaya gelir.",
-    "Örnek model: Yatay Dikdörtgen Lacivert Zarf Gümüş Yaldızlı Şeffaf Davetiye – 90"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29883.jpg",
-     "etiket": "Sipariş rehberi",
-     "baslik": "Davetiye siparişi nasıl verilir?",
-     "alt": "Adım adım kolay süreç ve kontrol",
-     "kanca_yeni": "Davetiye kişi başı mı, hane başı mı basılır?"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 3.0,
-     "no": 1,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29883.jpg",
-     "etiket": "Model ve adet",
-     "baslik": "Modeli seçin, adedi belirleyin"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29883.jpg",
-     "etiket": "Onay süreci",
-     "baslik": "Bilgileri girin, teklifinizi alın",
-     "maddeler": [
-      "İsim, tarih, saat ve mekânı yazın",
-      "Fiyat teklifinizi doğrudan alın",
-      "Yazım kontrolü WhatsApp'tan yapılır"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "rakam",
-     "sure": 3.6,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29883.jpg",
-     "etiket": "Adet ipucu",
-     "rakam": "+%10",
-     "baslik": "Hane başına bir adet hesaplayın",
-     "alt": "Birkaç adet yedek eklemeyi unutmayın"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "₺650+KDV dijital davetiye hediye",
-     "alt": "Kaydedin, düğün hazırlığındaki çifte gönderin"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/29883.jpg",
-    "etiket": "Davetiye ipucu",
-    "baslik": "Kaç davetiye basılmalı?",
-    "alt": "Hane sayısı ve yedekleri böyle hesaplayın"
-   },
-   "format": "siparis_nasil",
-   "tam_maddeler": [
-    "İsim, tarih, saat ve mekânı yazın",
-    "Teklifinizi alın",
-    "Yazım kontrolü WhatsApp'tan, sonra baskı"
-   ],
-   "tohum": "davetiyeler:2026-12-25",
-   "denenen_formatlar": [
-    "siparis_nasil",
-    "model_vitrin",
-    "dijital_davetiye",
-    "kampanya"
-   ],
-   "editor": {
-    "puan": 9.6,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 9,
-     "hata": 10,
-     "ozgunluk": 9
-    },
-    "notlar": "Taslak olgulara tam sadık. Haftanın öğrenme dersleri doğrultusunda kanca somut sayı ve süreç sorusu kalıbıyla ('4 adımda davetiye nasıl sipariş edilir?') güçlendirildi (6 kelime). Adımlar numaralandırılarak izleme akışı ritmik ve net hale getirildi. Son sahneye ve açıklamaya Kural 13'e tam uygun som"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Davetiye siparişi verirken adımları kolayca tamamlayın.\n\nModelinizi seçip 100 ile 1000 arası adedinizi belirleyin.\nBaskı öncesi yazım kontrolü WhatsApp üzerinden onayınıza sunulur.\nBasılı davetiye siparişinize ₺650+KDV değerinde dijital davetiye hediye edilir.\n\nKaydedin, evlenecek arkadaşlarınıza gönderin.\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #davetiyesiparişi #dijitaldavetiye #düğünhazırlığı",
-  "anlatim": [
-   "\"Davetiye siparişi nasıl verilir?\" diyorsanız dinleyin.",
-   "Lacivert şeffaf modelden yüz ile bin arası adedinizi belirleyin.",
-   "Bilgileri girip teklif alın, yazımı WhatsApp üzerinden birlikte kontrol edelim.",
-   "Hane sayısına göre hesaplayıp birkaç adet yedek ekleyin.",
-   "Sipariş işte bu kadar kolay; dijital hediyeniz için kaydedip çifte gönderin, tüm modeller profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-25-davetiyeler.jpg?v=428ab61b",
-  "olusturma": "2026-12-18T02:31:30+03:00",
-  "cesit_v1": true,
-  "ses": "2079c8460a",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-26": {
   "id": "2026-12-26-davetiyeler",
   "gun": "2026-12-26",
@@ -1075,5 +951,131 @@
   "cesit_v1": true,
   "ses": "b0e1eb61f6",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-02": {
+  "id": "2027-01-02-davetiyeler",
+  "gun": "2027-01-02",
+  "kod": "davetiyeler",
+  "format": "dijital_davetiye",
+  "konu": "Dijital davetiye modeli: Tac",
+  "anahtar": "dijital:ornek-tac",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "dijital:ornek-tac",
+   "konu": "Dijital davetiye modeli: Tac",
+   "anahtar_kelime": "dijital davetiye",
+   "olgular": [
+    "Model: Tac (düğün/nişan/kına)",
+    "Ürün açıklaması: Animasyonlu açılışlı, LCV’li, geri sayımlı ve haritalı dijital davetiye. Tek link ile WhatsApp’tan paylaşılır.",
+    "Fiyat: ₺650 (sitedeki fiyat)",
+    "Oluşturma 4 adım: model seç, bilgiler, müzik ve fotoğraf, katılım (LCV) ve kaydet.",
+    "Davetiye tek bağlantıyla WhatsApp'tan paylaşılır; misafir LCV ile katılımını bildirir.",
+    "Canlı örnek: https://www.davetiyeler.tr/d/ornek-tac/"
+   ],
+   "sahneler": [
+    {
+     "tur": "sayfa",
+     "url": "https://www.davetiyeler.tr/d/ornek-tac/",
+     "sure": 8.5,
+     "ust_yazi": "Davetiyeniz telefonda animasyonla açılsın mı?",
+     "eylemler": [
+      {
+       "t": 1.6,
+       "tikla": "davetiyeyi aç"
+      },
+      {
+       "t": 4.8,
+       "ust_yazi": "Animasyonlu açılış ve geri sayım"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.davetiyeler.tr/d/ornek-tac/",
+     "sure": 6.5,
+     "once_tikla": [
+      "atla"
+     ],
+     "once_js": [
+      "document.querySelectorAll('.__ust').forEach(e=>e.remove())"
+     ],
+     "kaydir": true,
+     "kaydir_px": 2400,
+     "kaydir_bas": 0.4,
+     "ust_yazi": "LCV ve harita tek linkle elinizde"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.0,
+     "etiket": "4 adımda hazır",
+     "baslik": "Tac dijital davetiye adımları",
+     "maddeler": [
+      "Modeli seçip bilgilerinizi girin",
+      "Müziğinizi ve fotoğrafınızı ekleyin",
+      "LCV katılım formunu ayarlayın",
+      "Tek linki WhatsApp ile paylaşın"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kargo beklemeden anında cebinizde",
+     "alt": "Tac dijital davetiye ₺650"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "kayit_url": "https://www.davetiyeler.tr/d/ornek-tac/",
+    "etiket": "Dijital davetiye",
+    "baslik": "Telefonda animasyonla açılan dijital davetiye",
+    "alt": "Tac modelini profilde inceleyin"
+   },
+   "format": "dijital_davetiye",
+   "tam_maddeler": [
+    "Modelinizi seçin",
+    "İsim, tarih ve mekânı yazın",
+    "Müzik ve fotoğraf ekleyin",
+    "Linki WhatsApp'tan gönderin"
+   ],
+   "tohum": "davetiyeler:2027-01-02",
+   "denenen_formatlar": [
+    "dijital_davetiye",
+    "kampanya",
+    "siparis_nasil",
+    "model_vitrin"
+   ],
+   "editor": {
+    "puan": 9.7,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.6,
+     "kitle": 9.7,
+     "tek_mesaj": 9.8,
+     "deger": 9.7,
+     "cta": 9.8,
+     "hata": 10.0,
+     "ozgunluk": 9.5
+    },
+    "notlar": "Taslak kurgusu ve kanca soru kalıbıyla izleyiciyi yakalıyor. Kural 13 gereği video son sahnesine (s3) ve açıklamanın sonuna net bir 'kaydet ve gönder' aksiyon çağrısı yerleştirilerek etkileşim potansiyeli maksimize edildi."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Davetiyeniz telefonda animasyonla açılsın: Tac dijital davetiye ✨\n\nAnimasyonlu açılış, müzik, geri sayım ve harita tek bağlantıda bir araya geliyor.\nMisafirleriniz LCV ile katılım durumunu anında bildirir, liste stresi biter.\n4 adımda hazırlayıp WhatsApp üzerinden tek linkle hemen paylaşabilirsiniz 💍\n\nTüm modeller profildeki linkte: davetiyeler.tr\nKaydedin, düğün hazırlığındaki sevdiklerinize gönderin.\n\n#dijitaldavetiye #davetiye #düğündavetiyesi #gelinadayı #düğünhazırlığı",
+  "anlatim": [
+   "Davetiyeniz telefonda animasyonla açılsın.",
+   "Misafirleriniz katılım durumunu bildirsin, konumu haritadan anında bulsun.",
+   "Dört adımda müziğinizi ekleyin, tek linkle WhatsApp'tan kolayca paylaşın.",
+   "Tac modeli altı yüz elli lira, kaydedin, tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-davetiyeler.jpg?v=3362872b",
+  "olusturma": "2026-12-26T02:50:00+03:00",
+  "cesit_v1": true
  }
 }

@@ -1,125 +1,4 @@
 {
- "2026-12-25": {
-  "id": "2026-12-25-markakarnem",
-  "gun": "2026-12-25",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Veteriner klinikleri internette nasıl görünüyor?",
-  "anahtar": "sektor:veteriner",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:veteriner",
-   "konu": "Veteriner klinikleri internette nasıl görünüyor?",
-   "anahtar_kelime": "veteriner klinikleri internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Veteriner klinikleri internette nasıl görünüyor?",
-    "Özet: Veteriner kliniğinizin Google Haritalar, web sitesi ve Instagram görünürlüğünü analiz edin; çalışma saatleri ve iletişim yollarındaki eksikleri görün.",
-    "Müşteri sizi nasıl buluyor?: Veteriner için tipik dijital karar süreci. Evcil hayvan sahipleri kliniği genellikle yakınlığa, güvene ve ulaşılabilirliğe göre seçer. Rutin aşı ve kontroller için planlı arama yapılırken, hastalık ya da kaza gibi durumlarda hızlı bir karar gerekir. Bu nedenle çalışma saatleri, telefon ve adres bilg",
-    "Üç kanal, tek görünüm: Veteriner klinikleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Haritada doğru kategori, güncel çalışma saatleri, telefon ve adres; klinik fotoğrafları ve yorumlar hayvan sahibinin ilk izlenimini oluşturur. Randevu için arayın · Hafta içi 09:00–20:00",
-    "Instagram Sosyal vitrin: Instagram; klinik ortamını, bakım önerilerini ve ekibi göstermek için kullanılabilir. Profilde iletişim ve çalışma saatlerine yönlendirme bulunması faydalıdır.",
-    "Web sitesi Dijital merkez: Web sitesi hizmetleri, çalışma saatlerini, iletişim ve adres bilgisini tek sayfada toplamak için uygundur. Mobilde tıkla-ara bağlantısı ve Google Haritalar bağlantısı, klinik ararken zamandan tasarruf sağlar. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Veteriner klinikleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sektörel Analiz",
-     "baslik": "Veteriner klinikleri internette böyle görünüyor",
-     "alt": "Acil durumda doğru bilgi hasta kazandırır"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Dijital Teşhis",
-     "baslik": "Karar anında öne çıkan noktalar",
-     "maddeler": [
-      "Haritada güncel çalışma saatleri ve telefon",
-      "Güven veren klinik fotoğrafları ve yorumlar",
-      "Mobilde tek dokunuşla arama ve harita tarifi",
-      "Instagram profilinde açık adres yönlendirmesi"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/veteriner",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Klinik analizi sitede ücretsiz"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kliniğinizin dijital karnesini inceleyin",
-     "alt": "Kaydedin, kliniğinizin iletişim eksiklerini kapatın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Klinik Rehberi",
-    "baslik": "Haritada saati yazmayan klinik hasta kaçırır",
-    "alt": "Detaylı inceleme profildeki videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-25",
-   "denenen_formatlar": [
-    "ornek_rapor",
-    "arac_demo",
-    "sektor_ipucu",
-    "yerel_karne",
-    "soru_cevap"
-   ],
-   "editor": {
-    "puan": 9.8,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.8,
-     "kitle": 10.0,
-     "tek_mesaj": 10.0,
-     "deger": 10.0,
-     "cta": 9.6,
-     "hata": 9.5,
-     "ozgunluk": 9.9
-    },
-    "notlar": "Taslak sektör kurallarına ve rakamsız iddia kancası stratejisine uygun. Ancak açıklama küçük harfle başlıyordu ve Kural 13 gereğince son sahnedeki somut kaydetme çağrısı açıklama metninin sonuna eklenmemişti. Açıklama metni dil ve CTA kurallarına tam uyumlu şekilde güncellendi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "veteriner klinikleri internette nasıl görünüyor inceledik.\n\nEvcil hayvan sahipleri acil durumlarda ilk olarak harita ve çalışma saatine bakar.\nWeb sitesi, Google Haritalar ve Instagram bilgilerinin tutarlılığı güven sağlar.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#googleharitalar #yerelseo #googleişletmeprofili #küçükişletme #markaskoru",
-  "anlatim": [
-   "Acil durumda doğru bilgi hasta kazandırır.",
-   "Haritada güncel çalışma saatleri, net fotoğraflar ve tek dokunuşla arama tercihi belirler.",
-   "Web siteniz, haritanız ve Instagram profiliniz elli iki kontrolle ücretsiz incelenir.",
-   "Kaydedin, kliniğinizin dijital karnesini profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-25-markakarnem.jpg?v=aea6c47f",
-  "olusturma": "2026-12-18T02:37:01+03:00",
-  "cesit_v1": true,
-  "ses": "e28c44f2c8",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-26": {
   "id": "2026-12-26-markakarnem",
   "gun": "2026-12-26",
@@ -1037,5 +916,116 @@
   "cesit_v1": true,
   "ses": "f538f243e0",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-02": {
+  "id": "2027-01-02-markakarnem",
+  "gun": "2027-01-02",
+  "kod": "markakarnem",
+  "format": "ornek_rapor",
+  "konu": "MarkaKarnem raporunda neler var",
+  "anahtar": "ornek:2027-01",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "ornek:2027-01",
+   "konu": "MarkaKarnem raporunda neler var",
+   "anahtar_kelime": "ücretsiz seo analizi",
+   "olgular": [
+    "Tam MarkaKarnenin neler içerdiğini gösteren örnek rapor. İşletme ve değerler örnektir; gerçek bir işletmeye ait değildir.",
+    "Web sitesi, Google İşletme Profili ve Instagram 52 kontrolle analiz edilir.",
+    "Rapor bölümleri: Marka Skoru, Analiz kapsamı, Toplam tespit, Öncelikli alan, Öncelikli bulgular, Kanal skorları, Kontrol sonuçları, Tespit akışı"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Örnek Rapor",
+     "baslik": "İşletmenizin dijital karnesi böyle görünür",
+     "alt": "Marka Skoru ve eksikler tek raporda"
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/ornek-rapor",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "sure": 8.0,
+     "kaydir": true,
+     "kaydir_px": 3200,
+     "kaydir_oran": 0.8,
+     "ust_yazi": "Kanal skorları ve öncelikli adımlar"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.0,
+     "etiket": "Detaylı Analiz",
+     "baslik": "Tüm kanallar birlikte incelenir",
+     "maddeler": [
+      "Web sitesi performansı",
+      "Google İşletme Profili",
+      "Instagram etkileşimi"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kendi işletme karnenizi çıkarın",
+     "alt": "Bu rehberi kaydedin ve işletme ortağınıza gönderin."
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Örnek Rapor",
+    "baslik": "İşletmenizin dijital karnesi böyle görünür",
+    "alt": "Rapor detaylarını profildeki linkten görün"
+   },
+   "format": "ornek_rapor",
+   "tam_maddeler": [
+    "Web sitesi",
+    "Google İşletme Profili",
+    "Instagram"
+   ],
+   "tohum": "markakarnem:2027-01-02",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "soru_cevap",
+    "yerel_karne",
+    "sektor_ipucu",
+    "arac_demo"
+   ],
+   "editor": {
+    "puan": 9.9,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.8,
+     "kitle": 9.8,
+     "tek_mesaj": 9.9,
+     "deger": 9.8,
+     "cta": 9.9,
+     "hata": 10.0,
+     "ozgunluk": 9.8
+    },
+    "notlar": "Taslak öğrenme kurallarına ve marka kısıtlamalarına tam uyum gösteriyor; rakamsız durdurucu iddia kancası korunarak 7 kelime sınırına sadık kalındı. Kural 13 gereğince açıklamanın son satırı s3.alt çağrısı ile birebir hizalandı."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "İşletmeniz için ücretsiz seo analizi raporunda neler var?\n\nWeb sitesi, Google İşletme Profili ve Instagram kanallarınız detaylıca incelenir.\nMarka Skoru, öncelikli bulgular ve kanal bazlı sonuçlar tek raporda sunulur.\nEksiklerinizi görüp öncelikli adımlarınızı netleştirebilirsiniz.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\nBu rehberi ileride kullanmak için kaydedin ve işletme ortağınıza gönderin.\n\n#ücretsizseoanalizi #markaskoru #dijitalpazarlama #googleişletmeprofili #esnaf",
+  "anlatim": [
+   "İşletmenizin dijital karnesi böyle görünür.",
+   "Rapor, web sitenizden harita profilinize kadar öncelikli adımları sıralar.",
+   "Web sitesi performansı, Google İşletme Profili ve Instagram birlikte incelenir.",
+   "Rehberi kaydedip işletme ortağınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: ornek_rapor formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-markakarnem.jpg?v=3f1b27d5",
+  "olusturma": "2026-12-26T02:53:17+03:00",
+  "cesit_v1": true
  }
 }

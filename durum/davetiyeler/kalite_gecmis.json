@@ -277,5 +277,14 @@
    "hata 7"
   ],
   "not": "Sahnelerde Model 4 (Model 5163) ile CTA sahnesinin (s4/s5) sırası karışmıştı; akış Model 1-2-3-4 ve en son CTA olacak şekilde düzeltildi. Kapak başlığı (h.baslik) Kural 14 gereği en fazla 6 kelime sınırına getirildi. Kan"
+ },
+ {
+  "zaman": "2026-12-26T02:48+03:00",
+  "puan": 9.7,
+  "zayif": [
+   "ozgunluk 9.5",
+   "kanca 9.6"
+  ],
+  "not": "Taslak kurgusu ve kanca soru kalıbıyla izleyiciyi yakalıyor. Kural 13 gereği video son sahnesine (s3) ve açıklamanın sonuna net bir 'kaydet ve gönder' aksiyon çağrısı yerleştirilerek etkileşim potansiyeli maksimize edild"
  }
 ]
