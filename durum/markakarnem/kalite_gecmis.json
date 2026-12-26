@@ -250,5 +250,14 @@
    "kanca 9.8"
   ],
   "not": "Taslak öğrenme kurallarına ve marka kısıtlamalarına tam uyum gösteriyor; rakamsız durdurucu iddia kancası korunarak 7 kelime sınırına sadık kalındı. Kural 13 gereğince açıklamanın son satırı s3.alt çağrısı ile birebir hi"
+ },
+ {
+  "zaman": "2026-12-27T02:36+03:00",
+  "puan": 9.5,
+  "zayif": [
+   "cta 9",
+   "kanca 9.2"
+  ],
+  "not": "Haftalık öğrenme dersleri doğrultusunda 'somut sayı kullanmayın' ve 'soru kalıbı yerine net iddia kancası kullanın' ilkelerine tam uyum sağlandı. Kapak başlığı (h.baslik) soru formundan çıkarılıp net durdurucu iddiaya dö"
  }
 ]

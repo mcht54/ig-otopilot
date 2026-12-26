@@ -286,5 +286,14 @@
    "kanca 9.6"
   ],
   "not": "Taslak kurgusu ve kanca soru kalıbıyla izleyiciyi yakalıyor. Kural 13 gereği video son sahnesine (s3) ve açıklamanın sonuna net bir 'kaydet ve gönder' aksiyon çağrısı yerleştirilerek etkileşim potansiyeli maksimize edild"
+ },
+ {
+  "zaman": "2026-12-27T02:29+03:00",
+  "puan": 9.5,
+  "zayif": [
+   "kanca 9.2",
+   "ozgunluk 9.4"
+  ],
+  "not": "Açıklamadaki '172 lüks davetiye modelleri' gramer hatası '172 lüks davetiye modeli' olarak düzeltildi. Kural 14 uyarınca kapak başlığı (h.baslik) 7 kelimeden 6 kelimeye indirilerek profil ızgarası sınırına getirildi. Son"
  }
 ]

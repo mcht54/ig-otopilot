@@ -1,126 +1,4 @@
 {
- "2026-12-26": {
-  "id": "2026-12-26-markakarnem",
-  "gun": "2026-12-26",
-  "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Yapay Zekâ ile SEO: İşletmeniz ChatGPT, Gemini ve Google'da Nasıl Önerilir?",
-  "anahtar": "soru:yapay-zeka-ile-seo",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "soru:yapay-zeka-ile-seo",
-   "konu": "Yapay Zekâ ile SEO: İşletmeniz ChatGPT, Gemini ve Google'da Nasıl Önerilir?",
-   "anahtar_kelime": "yapay zekâ ile seo",
-   "olgular": [
-    "Sayfa: Yapay Zekâ ile SEO: İşletmeniz ChatGPT, Gemini ve Google'da Nasıl Önerilir?",
-    "Özet: Yapay zeka SEO (GEO) nasıl yapılır? ChatGPT, Gemini ve Google Yapay Zeka Bakışı'nda işletmenizin önerilmesi için resmi kaynaklara dayanan 8 adım ve ölçüm yolu.",
-    "Kısa cevap: Yapay zekâ ile SEO (GEO), işletmenizin ChatGPT, Gemini, Perplexity ve Google'ın Yapay Zeka Bakışı gibi yanıtlarda kaynak olarak gösterilmesi için yapılan çalışmadır. Google, bunun için ayrı bir şart olmadığını, sayfanın dizinde ve arama sonucunda gösterilmeye uygun olmasının yeterli olduğunu söyler.",
-    "Neden şimdi önemli?: Müşteriler bir işletmeyi artık yalnızca Google'a yazarak değil, \"Adapazarı'nda iyi bir diş kliniği önerir misin?\" gibi sorularla yapay zekâ asistanlarına sorarak da arıyor. Asistan birkaç işletme adı sayar; listede yoksanız o müşteriyi görmeden kaybedersiniz. İyi haber şu: yapay zekâ SEO'su ayrı bir",
-    "Asistanlar bilgiyi nereden alıyor?: Yani önce klasik arama motorlarında görünür olmanız gerekir. Google'da ve Bing'de dizinde olmayan bir site, bu asistanların web aramasında da zor bulunur.",
-    "8 adımda yapay zekâ SEO'su: 1. Tarayıcılara kapıyı açın. robots.txt dosyanızın Googlebot, Bingbot, OAI-SearchBot ve PerplexityBot'u engellemediğinden emin olun. Engellenen bir site ilgili asistanın yanıtında kaynak olarak gösterilemez. 2. Google ve Bing'de dizine eklenin. Google Search Console'a ve Bing Webmaster Araçları'na s",
-    "llms.txt dosyası gerekli mi?: llms.txt, dil modellerine sitenizin özetini sunan bir dosya önerisidir. Kullanması zararsızdır ama henüz yaygın kabul görmüş bir standart değildir ve Google'ın Yapay Zeka Bakışı için gerekli değildir. Önceliğiniz yukarıdaki temel adımlar olmalıdır.",
-    "Önerilip önerilmediğinizi nasıl ölçersiniz?: Asistanların yanıtları her soruşta değişebilir; bu yüzden tek bir deneme ölçüm sayılmaz. Düzenli bir yöntem kullanın: Müşterinizin soracağı 3 soruyu yazın (ör. \"Sakarya'da iyi bir pastane önerir misin?\"). Bu soruları ayda bir aynı asistanlara sorun ve yanıtta adınızın geçip geçmediğini, yerinize kim",
-    "Gerçekçi beklenti: Hiçbir çalışma bir asistanın sizi önereceğini garanti etmez; yanıtları asistanı geliştiren şirket belirler. Ama taranabilir bir site, eksiksiz bir işletme profili, tutarlı bilgi ve gerçek yorumlar hem klasik aramada hem de yapay zekâ yanıtlarında şansınızı artıran ve kalıcı olan yatırımlardır."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Yapay zekâ ile SEO",
-     "baslik": "Yapay zekâ önerisi klasik aramadan başlar",
-     "alt": "Asistan birkaç işletme sayar. Listede yoksanız müşteriyi görmeden kaybedersiniz."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Önce bunlar",
-     "baslik": "Asistanda önerilmenin temeli burada",
-     "maddeler": [
-      "Google ve Bing'de dizinde olmayan site zor bulunur",
-      "Sitenizin robots.txt dosyası botları engellemesin",
-      "Sitenizi Google ve Bing araçlarına kaydedin",
-      "llms.txt şart değil, önce temel adımlar"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/yapay-zeka-ile-seo",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Rehberin tamamı ve ölçüm yolu sitede"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Ayda bir aynı soruyu sorun, adınızı arayın",
-     "alt": "Kaydedin ve bu adımları sitenizi yapan kişiye gönderin"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Yeni video",
-    "baslik": "Asistan işletme sayarken siz listede misiniz?",
-    "alt": "Önerilmenin nereden başladığı profildeki videoda"
-   },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Neden şimdi önemli?",
-    "Asistanlar bilgiyi nereden alıyor?",
-    "8 adımda yapay zekâ SEO'su",
-    "llms.txt dosyası gerekli mi?"
-   ],
-   "tohum": "markakarnem:2026-12-26",
-   "denenen_formatlar": [
-    "yerel_karne",
-    "soru_cevap",
-    "ornek_rapor",
-    "arac_demo",
-    "sektor_ipucu"
-   ],
-   "editor": {
-    "puan": 9.5,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9,
-     "kitle": 9,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 9.6,
-     "ozgunluk": 9
-    },
-    "notlar": "Kanca rakam ve soru içermiyor. 6 kelimelik net bir iddia ve olgularla örtüşüyor. h.baslik soru kalıbındaydı; öğrenme kuralına göre (soru açılışı zayıf, iddia güçlü) iddia cümlesine çevrildi. Açıklamadaki 'Yanıtları kimse vaat edemez' anlamca bulanıktı; olgudaki 'hiçbir çalışma garanti etmez' ifadesi"
-   },
-   "metin_kaynagi": "claude"
-  },
-  "aciklama": "Yapay zekâ ile SEO klasik aramadan başlar 🤖\nMüşteri artık ChatGPT'ye ve Gemini'ye \"Sakarya'da iyi bir pastane önerir misin?\" diye soruyor.\nAsistan birkaç işletme sayar. O listede yoksanız müşteri sizi hiç görmez.\nAsistanlar bilgiyi arama motorlarından alır. Google'da ve Bing'de dizinde olmayan site zor bulunur.\nİlk adım: sitenizin robots.txt dosyası arama botlarını engellemesin. llms.txt şart değil.\nYanıtları kimse vaat edemez. Taranabilir site ve eksiksiz profil ise şansınızı artırır.\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin ve bu adımları sitenizi yapan kişiye gönderin.\n#yerelseo #seo #dijitalpazarlama #küçükişletme #sakarya",
-  "anlatim": [
-   "Yapay zekânın sizi atladığı o ayrıntıyı yakalayın.",
-   "Asistan birkaç işletme sayar; ayrıntı şu: Google ve Bing'de dizinde değilseniz zor bulunursunuz, robots.txt dosyanız da botları engellemesin.",
-   "Ama asıl mesele ölçüm: rehberin tamamı sitede, ayda bir aynı soruyu sorup adınızı arayın.",
-   "Kaydedin, sitenizi yapan kişiye gönderin; ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "claude",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-26-markakarnem.jpg?v=5571150b",
-  "olusturma": "2026-12-19T01:55:52+03:00",
-  "cesit_v1": true,
-  "claude_v1": "2026-12-19T03:14+03:00",
-  "ses": "aa2fcae03f",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-27": {
   "id": "2026-12-27-markakarnem",
   "gun": "2026-12-27",
@@ -1026,5 +904,123 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-markakarnem.jpg?v=a5e02c36",
   "olusturma": "2026-12-26T20:28:29+03:00",
   "cesit_v1": true
+ },
+ "2027-01-03": {
+  "id": "2027-01-03-markakarnem",
+  "gun": "2027-01-03",
+  "kod": "markakarnem",
+  "format": "soru_cevap",
+  "konu": "SEO Analizi Nedir, Nasıl Yapılır ve Sonuçları Nasıl Okunur?",
+  "anahtar": "soru:seo-analizi",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "soru:seo-analizi",
+   "konu": "SEO Analizi Nedir, Nasıl Yapılır ve Sonuçları Nasıl Okunur?",
+   "anahtar_kelime": "seo analizi nedir, nasıl yapılır ve sonuçları nasıl okunur",
+   "olgular": [
+    "Sayfa: SEO Analizi Nedir, Nasıl Yapılır ve Sonuçları Nasıl Okunur?",
+    "Özet: SEO analizi teknik durumu, içeriği, sayfa deneyimini ve yerel sinyalleri inceler. Bir raporda nelere bakmalı, hangi sonuca ne kadar güvenmeli?",
+    "Kısa cevap: SEO analizi, bir web sitesinin arama motorlarında görünürlüğünü etkileyen teknik, içerik ve deneyim unsurlarının ölçülebilir kontrollerle incelenmesidir. İyi bir analiz yalnızca bir puan vermez: hangi kontrolün geçtiğini, hangisinin kaldığını, hangisinin ölçülemediğini ve neyin önce düzeltilmesi ger",
+    "SEO analizi nedir?: SEO analizi, bir web sitesinin arama motorlarında görünürlüğünü etkileyen teknik, içerik ve deneyim unsurlarının ölçülebilir kontrollerle incelenmesidir. Kabaca bir sağlık kontrolü gibi düşünebilirsiniz: Doktor tek bir sayı söyleyip bırakmaz, neyin yolunda olduğunu, neyin dikkat istediğini ve neyin ",
+    "Bir SEO analizi neleri kapsar?: Aşağıdaki tablo, analizin hangi alanlara baktığını ve bu alanların neden önemli olduğunu özetler.",
+    "Alanları örneklerle anlamak: Taranabilirlik: Diyelim ki bir kafenin web sitesi yenilendi ve yapım aşamasında sayfalara noindex etiketi konuldu. Site yayına girdikten sonra bu etiket kaldırılmazsa Google o sayfaları dizine eklemez. Sayfalar ne kadar güzel olursa olsun aramada çıkmaz. Analiz, bu tür engelleri ilk sırada yakalamay",
+    "Sonuçları nasıl okumalı?: Rapor önünüze geldiğinde kırmızı ve yeşil işaretlerin arasında kaybolmak kolaydır. Şu sırayı izlemek işinizi kolaylaştırır: Önce \"ölçülemedi\" olanlara bakın. Bir kontrol ölçülemediyse, sonucu \"sorun yok\" diye yorumlamayın. Ölçülemeyen madde, bilinmeyen maddedir. Nedenini araştırın; örneğin sayfa o a",
+    "Küçük bir işletme için pratik yaklaşım: Önce sitenin taranabilir ve dizine eklenebilir olduğundan emin olun. Ana sayfanın ve en önemli hizmet sayfalarının title, meta açıklama ve H1 alanlarını gözden geçirin. Adres, telefon ve harita bilgilerinin sitede ve işletme profilinde aynı olduğunu kontrol edin. Kırık bağlantıları ve mobil görünüm ",
+    "MarkaKarnem analizi nasıl çalışır?: MarkaKarnem, web sitenizi gerçekten açıp ölçer; Google İşletme ve Instagram verilerini yalnızca resmi API'lerden alır. Toplam 52 kontrol yapılır (web sitesi 16, SEO 15, Google 12, Instagram 9). Bir kontrol güvenilir şekilde ölçülemezse \"Doğrulanamadı\" yazılır ve skoru düşürmez. Yani ölçemediğiniz bi"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "SEO Kontrolü",
+     "baslik": "Güzel tasarım tek başına aramalarda çıkarmaz",
+     "alt": "SEO analizi sitenizin teknik ve içerik sağlığını ölçer."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Temel Adımlar",
+     "baslik": "Bir raporda nelere bakmalısınız?",
+     "maddeler": [
+      "Taranabilirlik ve dizine eklenme engelleri",
+      "Başlık, açıklama ve içerik uyumu",
+      "Harita ve iletişim bilgilerinin tutarlılığı",
+      "Ölçülemeyen maddeleri sorunsuz saymamak"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/rehber/seo-analizi",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Raporun tamamı sitede ve ücretsiz"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sitenizin arama karnesini inceleyin",
+     "alt": "52 kontrollü ücretsiz karnenizi siteden çıkarın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Arama Karnesi",
+    "baslik": "Siteniz Google aramalarında neden çıkmıyor?",
+    "alt": "Cevabı ve temel adımları profilde inceleyin"
+   },
+   "format": "soru_cevap",
+   "tam_maddeler": [
+    "SEO analizi nedir?",
+    "Bir SEO analizi neleri kapsar?",
+    "Alanları örneklerle anlamak",
+    "Sonuçları nasıl okumalı?"
+   ],
+   "tohum": "markakarnem:2027-01-03",
+   "denenen_formatlar": [
+    "soru_cevap",
+    "arac_demo",
+    "sektor_ipucu",
+    "yerel_karne",
+    "ornek_rapor"
+   ],
+   "editor": {
+    "puan": 9.5,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.2,
+     "kitle": 9.8,
+     "tek_mesaj": 9.7,
+     "deger": 9.6,
+     "cta": 9.0,
+     "hata": 9.8,
+     "ozgunluk": 9.5
+    },
+    "notlar": "Haftalık öğrenme dersleri doğrultusunda 'somut sayı kullanmayın' ve 'soru kalıbı yerine net iddia kancası kullanın' ilkelerine tam uyum sağlandı. Kapak başlığı (h.baslik) soru formundan çıkarılıp net durdurucu iddiaya dönüştürüldü. Kural 13 gereğince s3.alt çağrısı ile açıklamanın son satırı birebir"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "SEO analizi nedir ve siteniz neden aramada çıkmaz?\n\nİyi bir web sitesi tasarımı aramalarda görünmek için tek başına yetmez.\nSEO analizi sitenizin taranabilirlik, teknik durum ve içerik sağlığını ölçer.\nRaporda yalnızca renklere değil, doğrulanamayan maddelere de bakılmalıdır.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n52 kontrollü ücretsiz karnenizi siteden çıkarın.\n\n#seo #küçükişletme #dijitalpazarlama #sakarya #markaskoru",
+  "anlatim": [
+   "SEO kontrolü olmadan güzel tasarım aramalarda çıkarmaz.",
+   "Raporda taranabilirlik engellerine, başlık uyumuna ve ölçülemeyen maddelere mutlaka bakın.",
+   "Sitenizi gerçekten tarayan ayrıntılı analizin tamamını sitemizde görebilirsiniz.",
+   "Web sitesini yenileyen arkadaşınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-03-markakarnem.jpg?v=67c632ed",
+  "olusturma": "2026-12-27T02:41:39+03:00"
  }
 }
