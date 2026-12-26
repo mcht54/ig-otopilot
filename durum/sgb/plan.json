@@ -935,6 +935,9 @@
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-sgb.jpg?v=ea54322e",
-  "olusturma": "2026-12-26T03:09:06+03:00"
+  "olusturma": "2026-12-26T03:09:06+03:00",
+  "cesit_v1": true,
+  "ses": "98199b9abd",
+  "ses_kaynagi": "gemini"
  }
 }
