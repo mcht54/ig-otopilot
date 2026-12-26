@@ -1027,89 +1027,115 @@
   "id": "2027-01-02-sitemucidi",
   "gun": "2027-01-02",
   "kod": "sitemucidi",
-  "format": "tema_paket",
-  "konu": "Urun-Katalogu teması üç pakette",
-  "anahtar": "paket:urun-katalogu",
+  "format": "taraf",
+  "konu": "Gece gelen mesaja hemen mi, sabah mı?",
+  "anahtar": "taraf:mesai",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "paket:urun-katalogu",
-   "konu": "Urun-Katalogu teması üç pakette",
-   "anahtar_kelime": "hazır web sitesi",
+   "format": "taraf",
+   "anahtar": "taraf:mesai",
+   "konu": "Gece gelen mesaja hemen mi, sabah mı?",
+   "anahtar_kelime": "küçük işletme",
+   "sabit": "banka",
    "olgular": [
-    "Urun-Katalogu temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
-    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+    "İlk cevap veren işi alabiliyor",
+    "Dükkân kapandıysa kapanmıştır",
+    "Müşteri aynı mesajı başka yere de atmış olabilir"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-urun-katalogu-vizyon.png",
-     "etiket": "Ürün Kataloğu Teması",
-     "baslik": "Ürün kataloğunuz için hangi paket uygun?",
-     "alt": "Paket yükseldikçe hareket ve bölümler artar"
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/sohbet-gece.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/sohbet-sabah.jpg",
+     "a_ad": "Hemen",
+     "b_ad": "Sabah",
+     "baslik": "Gece gelen mesaja hemen mi, sabah mı?",
+     "kanca_yeni": "Gece gelen mesaja hemen mi, sabah mı?"
     },
     {
      "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-urun-katalogu-yalin.png",
-     "baslik": "Yalın pakette sade ve hızlı görünüm"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/sohbet-gece.jpg",
+     "yan": "a",
+     "etiket": "Hemen",
+     "baslik": "İlk cevap veren işi alabiliyor"
     },
     {
      "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-urun-katalogu-vizyon.png",
-     "baslik": "Vizyon ve Premium'da ek bölümler var"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/sohbet-sabah.jpg",
+     "yan": "b",
+     "etiket": "Sabah",
+     "baslik": "Dükkân kapandıysa kapanmıştır"
     },
     {
      "tur": "kart",
-     "tip": "cta",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "Katalog hazırlayan esnaf arkadaşına gönder!",
-     "alt": "Oluşturması ücretsiz, 7 gün deneyin."
+     "gorsel": "yerel:sablon/taraf/sitemucidi/sohbet-gece.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/sohbet-sabah.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Müşteri aynı mesajı başka yere de atmış olabilir"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/sohbet-gece.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/sohbet-sabah.jpg",
+     "a_ad": "Hemen",
+     "b_ad": "Sabah",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/paket-urun-katalogu-yalin.png",
-    "etiket": "Katalog Teması",
-    "baslik": "Ürün kataloğunuz için hangi paket?",
-    "alt": "Yalın, Vizyon ve Premium karşılaştırması"
+    "gorsel": "yerel:sablon/taraf/sitemucidi/sohbet-gece.jpg",
+    "etiket": "Hemen / Sabah",
+    "baslik": "Gece gelen mesaja hemen mi, sabah mı?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "tema_paket",
+   "sabit_anlatim": [
+    "Gece gelen mesaja hemen mi, sabah mı?",
+    "Hemen diyene göre işi ilk cevap veren alıyor.",
+    "Sabah diyene göre dükkân kapandıysa kapanmıştır, akşam ailenindir.",
+    "Yalnız müşteri aynı mesajı bir başkasına da atmış olabilir.",
+    "Siz ne yapıyorsunuz? Hemen ya da sabah yazın."
+   ],
+   "sabit_aciklama": "Gece on bir buçukta \"yeriniz var mı\" mesajı geldi. Küçük işletme sahibi cevap vermeli mi, sabahı mı beklemeli?",
+   "secenekler": [
+    "Hemen",
+    "Sabah"
+   ],
    "tohum": "sitemucidi:2027-01-02",
    "denenen_formatlar": [
+    "taraf",
     "tema_paket",
     "yz_arama",
     "sektor_demo",
     "ozellik"
    ],
-   "editor": {
-    "puan": null,
-    "uygulandi": false
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "Ürün kataloğunuz için hazır web sitesi paketlerini karşılaştırdık.\n\nUrun-Katalogu temasıyla ürünlerinizi internette sergileyin.\nYalın, Vizyon ve Premium paketlerden işletmenize uyanı seçin.\nPaket yükseldikçe hareketli alanlar ve ek bölümler eklenir.\nSite oluşturmak ücretsiz, kaydedince 7 gün deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#hazırwebsitesi #esnaf #küçükişletme #dijitalpazarlama #sakarya\n\nKatalog hazırlayan esnaf arkadaşına gönder!",
+  "aciklama": "Gece gelen mesaja hemen mi, sabah mı?\n\nGece on bir buçukta \"yeriniz var mı\" mesajı geldi. Küçük işletme sahibi cevap vermeli mi, sabahı mı beklemeli?\n\n💬 Hemen / Sabah: tarafınızı yoruma tek kelimeyle yazın.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #küçükişletme #dijitalpazarlama #googledaçıkmak",
   "anlatim": [
-   "Ürün kataloğunuz için paket seçimi görünümü değiştirir.",
-   "Yalın pakette ürünleriniz sade ve hızlıca listelenir.",
-   "Vizyon ve Premium seçince hareketli ek bölümler açılır.",
-   "Kataloğunu internete koyacak arkadaşınıza gönderin, profildeki linkten ücretsiz deneyin."
+   "Gece gelen mesaja hemen mi, sabah mı?",
+   "Hemen diyene göre işi ilk cevap veren alıyor.",
+   "Sabah diyene göre dükkân kapandıysa kapanmıştır, akşam ailenindir.",
+   "Yalnız müşteri aynı mesajı bir başkasına da atmış olabilir.",
+   "Siz ne yapıyorsunuz? Hemen ya da sabah yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-sitemucidi.jpg?v=c9605107",
-  "olusturma": "2026-12-26T03:23:25+03:00",
-  "cesit_v1": true,
-  "ses": "0bfdb6b0f2",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-sitemucidi.jpg?v=56aabd14",
+  "olusturma": "2026-12-26T20:28:51+03:00",
+  "cesit_v1": true
  }
 }

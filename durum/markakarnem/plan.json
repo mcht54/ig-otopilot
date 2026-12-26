@@ -913,113 +913,116 @@
   "id": "2027-01-02-markakarnem",
   "gun": "2027-01-02",
   "kod": "markakarnem",
-  "format": "ornek_rapor",
-  "konu": "MarkaKarnem raporunda neler var",
-  "anahtar": "ornek:2027-01",
+  "format": "taraf",
+  "konu": "Müşteriden yorum istemek doğal mı, ayıp mı?",
+  "anahtar": "taraf:yorum-istemek",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "ornek:2027-01",
-   "konu": "MarkaKarnem raporunda neler var",
-   "anahtar_kelime": "ücretsiz seo analizi",
+   "format": "taraf",
+   "anahtar": "taraf:yorum-istemek",
+   "konu": "Müşteriden yorum istemek doğal mı, ayıp mı?",
+   "anahtar_kelime": "google yorumu",
+   "sabit": "banka",
    "olgular": [
-    "Tam MarkaKarnenin neler içerdiğini gösteren örnek rapor. İşletme ve değerler örnektir; gerçek bir işletmeye ait değildir.",
-    "Web sitesi, Google İşletme Profili ve Instagram 52 kontrolle analiz edilir.",
-    "Rapor bölümleri: Marka Skoru, Analiz kapsamı, Toplam tespit, Öncelikli alan, Öncelikli bulgular, Kanal skorları, Kontrol sonuçları, Tespit akışı"
+    "Memnun olan söylenmezse yazmayı unutuyor",
+    "Beğenen kendiliğinden yazsın",
+    "Kızan müşteri ise kimse istemeden yazıyor"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Örnek Rapor",
-     "baslik": "İşletmenizin dijital karnesi böyle görünür",
-     "alt": "Marka Skoru ve eksikler tek raporda"
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/ornek-rapor",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "sure": 8.0,
-     "kaydir": true,
-     "kaydir_px": 3200,
-     "kaydir_oran": 0.8,
-     "ust_yazi": "Kanal skorları ve öncelikli adımlar"
+     "gorsel": "yerel:sablon/taraf/markakarnem/yorum-iste.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/kendiliginden.jpg",
+     "a_ad": "Doğal",
+     "b_ad": "Ayıp",
+     "baslik": "Müşteriden yorum istemek doğal mı, ayıp mı?",
+     "kanca_yeni": "Müşteriden yorum istemek doğal mı, ayıp mı?"
     },
     {
      "tur": "kart",
-     "tip": "liste",
-     "sure": 5.0,
-     "etiket": "Detaylı Analiz",
-     "baslik": "Tüm kanallar birlikte incelenir",
-     "maddeler": [
-      "Web sitesi performansı",
-      "Google İşletme Profili",
-      "Instagram etkileşimi"
-     ]
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/yorum-iste.jpg",
+     "yan": "a",
+     "etiket": "Doğal",
+     "baslik": "Memnun olan söylenmezse yazmayı unutuyor"
     },
     {
      "tur": "kart",
-     "tip": "cta",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/kendiliginden.jpg",
+     "yan": "b",
+     "etiket": "Ayıp",
+     "baslik": "Beğenen kendiliğinden yazsın"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "Kendi işletme karnenizi çıkarın",
-     "alt": "Bu rehberi kaydedin ve işletme ortağınıza gönderin."
+     "gorsel": "yerel:sablon/taraf/markakarnem/yorum-iste.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/kendiliginden.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Kızan müşteri ise kimse istemeden yazıyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/markakarnem/yorum-iste.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/kendiliginden.jpg",
+     "a_ad": "Doğal",
+     "b_ad": "Ayıp",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "gorsel": null,
-    "etiket": "Örnek Rapor",
-    "baslik": "İşletmenizin dijital karnesi böyle görünür",
-    "alt": "Rapor detaylarını profildeki linkten görün"
+    "gorsel": "yerel:sablon/taraf/markakarnem/yorum-iste.jpg",
+    "etiket": "Doğal / Ayıp",
+    "baslik": "Müşteriden yorum istemek doğal mı, ayıp mı?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "ornek_rapor",
-   "tam_maddeler": [
-    "Web sitesi",
-    "Google İşletme Profili",
-    "Instagram"
+   "sabit_anlatim": [
+    "Müşteriden yorum istemek doğal mı, ayıp mı?",
+    "Doğal diyene göre memnun müşteri söylenmezse yazmayı unutuyor.",
+    "Ayıp diyene göre beğenen zaten kendiliğinden yazar.",
+    "Yalnız kızan müşteri kimse istemeden yazıyor.",
+    "Siz istiyor musunuz? Doğal ya da ayıp yazın."
+   ],
+   "sabit_aciklama": "Google yorumu istemek kimine göre işin parçası, kimine göre dilenmek gibi. Siz hangi taraftasınız?",
+   "secenekler": [
+    "Doğal",
+    "Ayıp"
    ],
    "tohum": "markakarnem:2027-01-02",
    "denenen_formatlar": [
+    "taraf",
     "ornek_rapor",
     "soru_cevap",
     "yerel_karne",
     "sektor_ipucu",
     "arac_demo"
    ],
-   "editor": {
-    "puan": 9.9,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.8,
-     "kitle": 9.8,
-     "tek_mesaj": 9.9,
-     "deger": 9.8,
-     "cta": 9.9,
-     "hata": 10.0,
-     "ozgunluk": 9.8
-    },
-    "notlar": "Taslak öğrenme kurallarına ve marka kısıtlamalarına tam uyum gösteriyor; rakamsız durdurucu iddia kancası korunarak 7 kelime sınırına sadık kalındı. Kural 13 gereğince açıklamanın son satırı s3.alt çağrısı ile birebir hizalandı."
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "İşletmeniz için ücretsiz seo analizi raporunda neler var?\n\nWeb sitesi, Google İşletme Profili ve Instagram kanallarınız detaylıca incelenir.\nMarka Skoru, öncelikli bulgular ve kanal bazlı sonuçlar tek raporda sunulur.\nEksiklerinizi görüp öncelikli adımlarınızı netleştirebilirsiniz.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\nBu rehberi ileride kullanmak için kaydedin ve işletme ortağınıza gönderin.\n\n#ücretsizseoanalizi #markaskoru #dijitalpazarlama #googleişletmeprofili #esnaf",
+  "aciklama": "Müşteriden yorum istemek doğal mı, ayıp mı?\n\nGoogle yorumu istemek kimine göre işin parçası, kimine göre dilenmek gibi. Siz hangi taraftasınız?\n\n💬 Doğal / Ayıp: tarafınızı yoruma tek kelimeyle yazın.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #instagramipuçları #yerelseo #markaskoru",
   "anlatim": [
-   "İşletmenizin dijital karnesi böyle görünür.",
-   "Rapor, web sitenizden harita profilinize kadar öncelikli adımları sıralar.",
-   "Web sitesi performansı, Google İşletme Profili ve Instagram birlikte incelenir.",
-   "Rehberi kaydedip işletme ortağınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
+   "Müşteriden yorum istemek doğal mı, ayıp mı?",
+   "Doğal diyene göre memnun müşteri söylenmezse yazmayı unutuyor.",
+   "Ayıp diyene göre beğenen zaten kendiliğinden yazar.",
+   "Yalnız kızan müşteri kimse istemeden yazıyor.",
+   "Siz istiyor musunuz? Doğal ya da ayıp yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: ornek_rapor formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-markakarnem.jpg?v=3f1b27d5",
-  "olusturma": "2026-12-26T02:53:17+03:00",
-  "cesit_v1": true,
-  "ses": "49d4764e68",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-markakarnem.jpg?v=a5e02c36",
+  "olusturma": "2026-12-26T20:28:29+03:00",
+  "cesit_v1": true
  }
 }
