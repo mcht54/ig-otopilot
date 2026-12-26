@@ -234,123 +234,120 @@
   "id": "2026-12-28-sgb",
   "gun": "2026-12-28",
   "kod": "sgb",
-  "format": "basvuru_adimlari",
-  "konu": "Tesis başvurusu adım adım",
-  "anahtar": "basvuru:53",
+  "format": "taraf",
+  "konu": "Bungalovda kapora mı, girişte ödeme mi?",
+  "anahtar": "taraf:kapora",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "basvuru:53",
-   "konu": "Tesis başvurusu adım adım",
-   "anahtar_kelime": "bungalov işletme başvurusu",
+   "format": "taraf",
+   "anahtar": "taraf:kapora",
+   "konu": "Bungalovda kapora mı, girişte ödeme mi?",
+   "anahtar_kelime": "sapanca bungalov",
+   "sabit": "banka",
    "olgular": [
-    "Bakanlık belgeli Sapanca bungalov tesisinizi komisyonsuz listeleyin. Misafir sizi doğrudan arar. Kurucu tesisler ücretsiz.",
-    "Nasıl çalışır?: Komisyon yok, rezervasyon aracılığı yok. Misafir sizi telefon ya da WhatsApp ile doğrudan arar; anlaşma sizinle misafir arasındadır. Kurucu tesisler ücretsiz. İlk dönemde katılan tesisler ücretsiz listelenir ve sonraki dönem için indirimli fiyat garantisi alır. Panelinizde gerçek istatistik. İlanınızın görüntülenmesi, telefon ve WhatsApp tıklamaları günlük olarak görünür.",
-    "Kimler başvurabilir?: Kültür ve Turizm Bakanlığı'ndan alınmış Turizm İşletmesi Belgesi, Geçici Turizm İşletmesi Belgesi, Basit Konaklama Turizm İşletmesi Belgesi ya da Turizm Amaçlı Konut İzin Belgesi olan tesisler. Mevzuat gereği belgesiz tesislerin internette tanıtımı yapılamaz; bu nedenle belgesiz başvuruları kabul edemiyoruz.",
-    "Başvuru adımları: Başvuru formunu doldurun: tesis bilgileri, belge türü ve numarası, iletişim bilgileriniz. Belgenin fotoğrafını eklemeniz kontrolü hızlandırır. Ekibimiz belgeyi Kültür ve Turizm Bakanlığı kaydıyla eşleştirir ve sahiplik ya da yetkinizi teyit etmek için sizi arar. Onaylanınca e-postanıza parola belirleme bağlantısı gelir; panelinizden fotoğraflarınızı, birimlerinizi ve fiyatlarınızı eklersiniz. Tele",
-    "Neden bu kadar kontrol?: Sapanca'da gerçek işletmelerin fotoğraflarıyla açılan sahte hesaplar hem misafirlere hem işletmelere zarar veriyor. Sıkı doğrulama, sizin adınıza açılabilecek sahte ilanlara karşı da koruma sağlar: doğrulanmış numaranız ve belgeniz başka bir hesapta kullanılamaz.",
-    "Tesisinizi ekleyin: Başvuru 5 dakika sürer. Hesabınız varsa panelinize giriş yapın. Başvuru formunu doldurun İşletme girişi"
+    "Son anda gelmeyen misafirin odası boş kalıyor",
+    "Görmediği yere para göndermek istemiyor",
+    "Ödemeden önce belgeyi sormak iki tarafı da rahatlatır"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/sobali-tiny-house-ic-mekan.jpg",
-     "etiket": "Tesis Sahiplerine",
-     "baslik": "Bakanlık belgenizle doğrudan misafire nasıl ulaşırsınız?",
-     "alt": "Komisyonsuz listeleme adımları ve kabul edilen belgeler"
+     "gorsel": "yerel:sablon/taraf/sgb/sohbet-kapora.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/veranda.jpg",
+     "a_ad": "Kapora",
+     "b_ad": "Girişte ödeme",
+     "baslik": "Bungalovda kapora mı, girişte ödeme mi?",
+     "kanca_yeni": "Bungalovda kapora mı, girişte ödeme mi?"
     },
     {
      "tur": "kart",
-     "tip": "liste",
-     "sure": 6.0,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/somineli-bungalov-salon.jpg",
-     "etiket": "Başvuru Süreci",
-     "baslik": "Doğrulama ve onay nasıl işler?",
-     "maddeler": [
-      "Formu tesis ve belge bilgilerinizle doldurun",
-      "Belgeniz Bakanlık kaydıyla resmi olarak eşleşir",
-      "Yetki teyidi için ekibimiz sizi telefonla arar",
-      "Şifrenizi alıp fiyat ve görselleri eklersiniz"
-     ]
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sgb/sohbet-kapora.jpg",
+     "yan": "a",
+     "etiket": "Kapora",
+     "baslik": "Son anda gelmeyen misafirin odası boş kalıyor"
     },
     {
      "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
-     "etiket": "Uygun Belgeler",
-     "baslik": "Kimler başvuru yapabilir?",
-     "maddeler": [
-      "Turizm İşletmesi Belgesi olanlar",
-      "Basit Konaklama Turizm İşletmesi Belgesi",
-      "Turizm Amaçlı Konut İzin Belgesi olanlar"
-     ]
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sgb/veranda.jpg",
+     "yan": "b",
+     "etiket": "Girişte ödeme",
+     "baslik": "Görmediği yere para göndermek istemiyor"
     },
     {
      "tur": "kart",
-     "tip": "cta",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "Tesisinizi güvenle listeleyin",
-     "alt": "İş ortağınızla paylaşın, başvuru profildeki linkte"
+     "gorsel": "yerel:sablon/taraf/sgb/sohbet-kapora.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/veranda.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Ödemeden önce belgeyi sormak iki tarafı da rahatlatır",
+     "alt": "Belgeli işletme bu soruya alınmaz"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sgb/sohbet-kapora.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/veranda.jpg",
+     "a_ad": "Kapora",
+     "b_ad": "Girişte ödeme",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/gol-manzarali-jakuzili-bungalov.jpg",
-    "etiket": "Tesis Kaydı",
-    "baslik": "Bakanlık belgeli bungalovunuz var mı?",
-    "alt": "Komisyonsuz listeleme adımları profildeki linkte"
+    "gorsel": "yerel:sablon/taraf/sgb/sohbet-kapora.jpg",
+    "etiket": "Kapora / Girişte ödeme",
+    "baslik": "Bungalovda kapora mı, girişte ödeme mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "basvuru_adimlari",
-   "tam_maddeler": [
-    "Başvuru formunu doldurun: tesis bilgileri, belge…",
-    "Ekibimiz belgeyi Kültür ve Turizm Bakanlığı kaydıyla…",
-    "Onaylanınca e-postanıza parola belirleme bağlantısı…",
-    "Telefon doğrulaması tamamlanınca ilanınız yayına girer"
+   "sabit_anlatim": [
+    "Bungalovda kapora mı, girişte ödeme mi?",
+    "İşletme haklı: kapora almazsa, son anda gelmeyenin odası boş kalıyor.",
+    "Misafir de haklı: görmediği yere para göndermek istemiyor.",
+    "Kaporadan önce işletmenin belgesini sormak iki tarafı da rahatlatır.",
+    "Sizce doğrusu hangisi? Kapora ya da girişte yazın."
+   ],
+   "sabit_aciklama": "Sapanca bungalov ararken er geç kapora konuşuluyor. İşletme boş odadan korkuyor, misafir sahte ilandan.",
+   "secenekler": [
+    "Kapora",
+    "Girişte ödeme"
    ],
    "tohum": "sgb:2026-12-28",
    "denenen_formatlar": [
+    "taraf",
+    "kurucu_tesis",
     "basvuru_adimlari",
     "belgeli_ayirt",
-    "belge_sorgula",
     "isletme_davet",
     "sahte_ilan_isletme",
-    "kurucu_tesis",
+    "belge_sorgula",
     "guvenlik_ipucu"
    ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca 6 kelimelik soru cümlesiyle haftalık öğrenme kuralına tam uyuyor ve somut sayı içermiyor. İşletme davet formatı hedeflenen kitleye doğrudan sesleniyor. Açıklamadaki art arda iki nokta (:) pürüzü giderilerek akıcılık ve dil bilgisi kusursuz hale getirildi."
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "Bakanlık belgeli bungalov işletme başvurusu nasıl yapılır?\n\nKomisyon olmadan misafir doğrudan telefonunuza ulaşır.\nTesis belgeniz Bakanlık kaydıyla doğrulanır ve sahte ilanlara karşı korunur.\nKurucu tesisler ücretsiz yer alır ve günlük panel tıklamalarını takip eder.\n\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\nBu rehberi tesis sahibi ortağınıza gönderin veya kaydedin.\n\n#sapanca #sapancabungalov #bungalov #sakarya",
+  "aciklama": "Bungalovda kapora mı, girişte ödeme mi?\n\nSapanca bungalov ararken er geç kapora konuşuluyor. İşletme boş odadan korkuyor, misafir sahte ilandan.\n\n💬 Kapora / Girişte ödeme: tarafınızı yoruma tek kelimeyle yazın.\n👉 Kapora göndermeden önce sorulacaklar profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalov #jakuzilibungalov #sakarya",
   "anlatim": [
-   "\"Misafir bizi komisyonsuz doğrudan arayamaz mı?\"",
-   "Bakanlık belgenizi formla iletin, ekibimiz telefonla teyit edip panelinizi açsın.",
-   "Turizm işletmesi veya konut izin belgeniz varsa hemen kurucu üye olun.",
-   "Doğrulama adımlarını unutmamak için kaydedin; tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
+   "Bungalovda kapora mı, girişte ödeme mi?",
+   "İşletme haklı: kapora almazsa, son anda gelmeyenin odası boş kalıyor.",
+   "Misafir de haklı: görmediği yere para göndermek istemiyor.",
+   "Kaporadan önce işletmenin belgesini sormak iki tarafı da rahatlatır.",
+   "Sizce doğrusu hangisi? Kapora ya da girişte yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: basvuru_adimlari formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-sgb.jpg?v=8194573d",
-  "olusturma": "2026-12-21T02:23:50+03:00",
-  "cesit_v1": true,
-  "ses": "dba207f333",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-sgb.jpg?v=f334e410",
+  "olusturma": "2026-12-26T15:43:10+03:00",
+  "cesit_v1": true
  },
  "2026-12-29": {
   "id": "2026-12-29-sgb",
@@ -474,123 +471,119 @@
   "id": "2026-12-30-sgb",
   "gun": "2026-12-30",
   "kod": "sgb",
-  "format": "basvuru_adimlari",
-  "konu": "Tesis başvurusu adım adım",
-  "anahtar": "basvuru:53",
+  "format": "taraf",
+  "konu": "Bungalovda jakuzi mi, şömine mi?",
+  "anahtar": "taraf:jakuzi-somine",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "basvuru:53",
-   "konu": "Tesis başvurusu adım adım",
-   "anahtar_kelime": "bungalov işletme başvurusu",
+   "format": "taraf",
+   "anahtar": "taraf:jakuzi-somine",
+   "konu": "Bungalovda jakuzi mi, şömine mi?",
+   "anahtar_kelime": "sapanca jakuzili bungalov",
+   "sabit": "banka",
    "olgular": [
-    "Bakanlık belgeli Sapanca bungalov tesisinizi komisyonsuz listeleyin. Misafir sizi doğrudan arar. Kurucu tesisler ücretsiz.",
-    "Nasıl çalışır?: Komisyon yok, rezervasyon aracılığı yok. Misafir sizi telefon ya da WhatsApp ile doğrudan arar; anlaşma sizinle misafir arasındadır. Kurucu tesisler ücretsiz. İlk dönemde katılan tesisler ücretsiz listelenir ve sonraki dönem için indirimli fiyat garantisi alır. Panelinizde gerçek istatistik. İlanınızın görüntülenmesi, telefon ve WhatsApp tıklamaları günlük olarak görünür.",
-    "Kimler başvurabilir?: Kültür ve Turizm Bakanlığı'ndan alınmış Turizm İşletmesi Belgesi, Geçici Turizm İşletmesi Belgesi, Basit Konaklama Turizm İşletmesi Belgesi ya da Turizm Amaçlı Konut İzin Belgesi olan tesisler. Mevzuat gereği belgesiz tesislerin internette tanıtımı yapılamaz; bu nedenle belgesiz başvuruları kabul edemiyoruz.",
-    "Başvuru adımları: Başvuru formunu doldurun: tesis bilgileri, belge türü ve numarası, iletişim bilgileriniz. Belgenin fotoğrafını eklemeniz kontrolü hızlandırır. Ekibimiz belgeyi Kültür ve Turizm Bakanlığı kaydıyla eşleştirir ve sahiplik ya da yetkinizi teyit etmek için sizi arar. Onaylanınca e-postanıza parola belirleme bağlantısı gelir; panelinizden fotoğraflarınızı, birimlerinizi ve fiyatlarınızı eklersiniz. Tele",
-    "Neden bu kadar kontrol?: Sapanca'da gerçek işletmelerin fotoğraflarıyla açılan sahte hesaplar hem misafirlere hem işletmelere zarar veriyor. Sıkı doğrulama, sizin adınıza açılabilecek sahte ilanlara karşı da koruma sağlar: doğrulanmış numaranız ve belgeniz başka bir hesapta kullanılamaz.",
-    "Tesisinizi ekleyin: Başvuru 5 dakika sürer. Hesabınız varsa panelinize giriş yapın. Başvuru formunu doldurun İşletme girişi"
+    "Soğukta sıcak suya girip manzarayı izlemek",
+    "Odun çıtırtısı, uzayan sohbet",
+    "Su ısınana kadar beklenir, ateş de odun ister"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/somineli-bungalov-salon.jpg",
-     "etiket": "Tesis sahiplerine",
-     "baslik": "Bungalovunuzu platforma nasıl eklersiniz?",
-     "alt": "Süreç nasıl işler ve kimler başvurabilir?"
+     "gorsel": "yerel:sablon/taraf/sgb/gol-jakuzi.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/soba.jpg",
+     "a_ad": "Jakuzi",
+     "b_ad": "Şömine",
+     "baslik": "Bungalovda jakuzi mi, şömine mi?",
+     "kanca_yeni": "Bungalovda jakuzi mi, şömine mi?"
     },
     {
      "tur": "kart",
-     "tip": "liste",
-     "sure": 6.0,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/sobali-tiny-house-ic-mekan.jpg",
-     "etiket": "Doğrulama süreci",
-     "baslik": "Başvuru adımları nasıl işler?",
-     "maddeler": [
-      "Formu doldurup tesis belgenizi ekleyin",
-      "Belgeniz Bakanlık kaydıyla eşleştirilir",
-      "Yetki teyidi için telefonla aranırsınız",
-      "Panelden fiyat ve fotoğrafları girersiniz"
-     ]
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sgb/gol-jakuzi.jpg",
+     "yan": "a",
+     "etiket": "Jakuzi",
+     "baslik": "Soğukta sıcak suya girip manzarayı izlemek"
     },
     {
      "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/gol-manzarali-jakuzili-bungalov.jpg",
-     "etiket": "Başvuru şartı",
-     "baslik": "Kimler başvurabilir?",
-     "maddeler": [
-      "Turizm İşletmesi Belgesi olan tesisler",
-      "Basit Konaklama belgesi olan tesisler",
-      "Turizm Amaçlı Konut İzin Belgesi olanlar"
-     ]
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sgb/soba.jpg",
+     "yan": "b",
+     "etiket": "Şömine",
+     "baslik": "Odun çıtırtısı, uzayan sohbet"
     },
     {
      "tur": "kart",
-     "tip": "cta",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "Kurucu tesisler ücretsiz listeleniyor",
-     "alt": "Başvuru formunu doldurun, link profilde"
+     "gorsel": "yerel:sablon/taraf/sgb/gol-jakuzi.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/soba.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Su ısınana kadar beklenir, ateş de odun ister"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sgb/gol-jakuzi.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/soba.jpg",
+     "a_ad": "Jakuzi",
+     "b_ad": "Şömine",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
-    "etiket": "Tesis başvurusu",
-    "baslik": "Bungalovunuzu eklemek bu kadar kolay mı?",
-    "alt": "Adım adım başvuru rehberi Reels videomuzda"
+    "gorsel": "yerel:sablon/taraf/sgb/gol-jakuzi.jpg",
+    "etiket": "Jakuzi / Şömine",
+    "baslik": "Bungalovda jakuzi mi, şömine mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "basvuru_adimlari",
-   "tam_maddeler": [
-    "Başvuru formunu doldurun: tesis bilgileri, belge…",
-    "Ekibimiz belgeyi Kültür ve Turizm Bakanlığı kaydıyla…",
-    "Onaylanınca e-postanıza parola belirleme bağlantısı…",
-    "Telefon doğrulaması tamamlanınca ilanınız yayına girer"
+   "sabit_anlatim": [
+    "Bungalovda jakuzi mi, şömine mi?",
+    "Jakuzi diyen, soğuk havada sıcak suya girip manzarayı izlemek istiyor.",
+    "Şömine diyen odun çıtırtısını duyunca telefonu elinden bırakıyor.",
+    "İkisinin de derdi var: su ısınana kadar beklersiniz, ateş de odun ister.",
+    "Tek hakkınız var. Jakuzi mi, şömine mi, yoruma yazın."
+   ],
+   "sabit_aciklama": "Sapanca jakuzili bungalov mu, şömineli bungalov mu? Tek hakkınız olsa hangisini seçerdiniz?",
+   "secenekler": [
+    "Jakuzi",
+    "Şömine"
    ],
    "tohum": "sgb:2026-12-30",
    "denenen_formatlar": [
-    "basvuru_adimlari",
+    "taraf",
     "kurucu_tesis",
     "sahte_ilan_isletme",
+    "basvuru_adimlari",
     "belgeli_ayirt",
     "belge_sorgula",
     "isletme_davet",
     "guvenlik_ipucu"
    ],
-   "editor": {
-    "puan": 9.3,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 9,
-     "cta": 9,
-     "hata": 9,
-     "ozgunluk": 9
-    },
-    "notlar": "Taslak işletme hedef kitlesini doğru yakalamış ve haftalık soru kancası kuralına uymuş. Ancak s3.alt alanındaki CTA kuralına (kaydet/gönder uyumu) uyarlanması ve açıklamada geçmiş değerlendirmelerde dikkat çekilen art arda iki nokta (:) pürüzünün giderilmesi sağlandı."
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "Bungalov işletme başvurusu nasıl yapılır?\n\nKültür ve Turizm Bakanlığı belgeli tesisinizi komisyonsuz listeleyin.\nMisafir doğrudan sizi arasın, aracı komisyonu ödemeyin.\nKurucu tesis olarak ilk dönem ücretsiz yerinizi alın.\n\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\nSapanca'da işletmesi olan tanıdıklarınıza gönderin, süreci kaydedin.\n\n#sapancabungalov #bungalov #sapanca #sakarya",
+  "aciklama": "Bungalovda jakuzi mi, şömine mi?\n\nSapanca jakuzili bungalov mu, şömineli bungalov mu? Tek hakkınız olsa hangisini seçerdiniz?\n\n💬 Jakuzi / Şömine: tarafınızı yoruma tek kelimeyle yazın.\n👉 Kapora göndermeden önce sorulacaklar profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #sakarya #tinyhouse #bungalovtatili",
   "anlatim": [
-   "Komisyon ödemeden misafire doğrudan ulaşabilirsiniz.",
-   "Başvuru formunu doldurup belgenizi yükleyin, ekibimiz Bakanlık kaydıyla teyit etsin.",
-   "Bakanlık konaklama belgeniz varsa panelden fotoğraflarınızı hemen ekleyebilirsiniz.",
-   "Komisyonsuz kazanmak için bu bilgiyi kaydedin; tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
+   "Bungalovda jakuzi mi, şömine mi?",
+   "Jakuzi diyen, soğuk havada sıcak suya girip manzarayı izlemek istiyor.",
+   "Şömine diyen odun çıtırtısını duyunca telefonu elinden bırakıyor.",
+   "İkisinin de derdi var: su ısınana kadar beklersiniz, ateş de odun ister.",
+   "Tek hakkınız var. Jakuzi mi, şömine mi, yoruma yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: basvuru_adimlari formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-sgb.jpg?v=b33d3221",
-  "olusturma": "2026-12-23T03:39:54+03:00",
-  "cesit_v1": true,
-  "ses": "4245d4c21d",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-sgb.jpg?v=926780c4",
+  "olusturma": "2026-12-26T15:43:48+03:00",
+  "cesit_v1": true
  },
  "2026-12-31": {
   "id": "2026-12-31-sgb",

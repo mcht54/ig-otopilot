@@ -246,122 +246,117 @@
   "id": "2026-12-28-markakarnem",
   "gun": "2026-12-28",
   "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Web Sitesi Google'da Nasıl Yükselir? Sayfa Sayfa Kontrol",
-  "anahtar": "soru:web-sitesi-google-da-nasil-yukselir",
+  "format": "taraf",
+  "konu": "Çok yorum mu, yüksek puan mı?",
+  "anahtar": "taraf:yorum-puan",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "soru:web-sitesi-google-da-nasil-yukselir",
-   "konu": "Web Sitesi Google'da Nasıl Yükselir? Sayfa Sayfa Kontrol",
-   "anahtar_kelime": "web sitesi google'da nasıl yükselir",
+   "format": "taraf",
+   "anahtar": "taraf:yorum-puan",
+   "konu": "Çok yorum mu, yüksek puan mı?",
+   "anahtar_kelime": "google haritalar",
+   "sabit": "banka",
    "olgular": [
-    "Sayfa: Web Sitesi Google'da Nasıl Yükselir? Sayfa Sayfa Kontrol",
-    "Özet: Web sitenizin Google'da yükselmesi için sayfa yapısı, başlıklar, içerik, hız ve mobil deneyim nasıl düzenlenir? Pratik kontrol listesi.",
-    "Kısa cevap: Bir web sitesi Google'da, her sayfası belirli bir soruya ya da hizmete net cevap verdiğinde ve bu sayfalar teknik olarak sorunsuz olduğunda yükselir. Kurumsal sitelerde en büyük eksik genellikle hizmetlerin tek sayfada toplanması, sayfaların metinsiz olması ve başlık/açıklamaların boş bırakılmasıdır",
-    "Sitenizin haritasını çıkarın: Çoğu küçük işletme sitesi \"Ana sayfa, Hakkımızda, Hizmetler, İletişim\" yapısındadır. Tüm hizmetler tek sayfada, birkaç satırla anlatılır. Google'da \"şehir + hizmet\" araması yapan biri için bu sayfa zayıf bir cevaptır. Her önemli hizmet için ayrı bir sayfa, o hizmeti arayan kişinin sorularına çok dah",
-    "Sayfa başına kontrol listesi: Her hizmet sayfasını aşağıdaki tabloya göre kontrol edebilirsiniz.",
-    "Başlık ve açıklama nasıl yazılır?: Sayfa başlığı, sayfanın ne hakkında olduğunu ilk bakışta anlatmalıdır. Örnek bir yapı şöyle olabilir: \"Klima Bakımı – Kadıköy | Marka Adınız\". Burada hizmet, bölge ve marka birlikte yer alıyor. \"Ana Sayfa\" ya da yalnızca firma adı gibi başlıklar ise sayfanın konusunu söylemez. Meta açıklamada da ayn",
-    "Görseller ve iç bağlantılar: Görsel alt metnine \"resim1\" yazmak yerine görselde ne olduğunu anlatın. Örneğin \"Dış ünitesi balkona monte edilmiş split klima\" gibi. Bu hem ekran okuyucu kullananlara hem de Google'a yardımcı olur. İç bağlantılar için basit bir kural işe yarar: Bir hizmet sayfasında başka bir hizmetten söz ediyorsa",
-    "Teknik temel: İçerik ne kadar iyi olursa olsun, teknik sorunlar sayfanın görünmesini engelleyebilir. Şunlara bakın: Mobil uyum: Google, dizine eklerken sitenin mobil sürümünü esas alır. Mobilde metinler okunabilir, butonlar tıklanabilir olmalı. Siteyi kendi telefonunuzdan açıp telefon numarasına dokunmayı deneyin",
-    "İçerik: kim için, ne işe yarar?: İyi bir hizmet sayfası şu sorulara cevap verir: Bu hizmet nedir? Kimin işine yarar? Süreç nasıl işler?"
+    "Bu kadar yorum varsa giden gerçekten var",
+    "Beş yıldızı gören yola çıkıyor",
+    "Altı yorumla beş yıldız sizi ikna eder mi?"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Web Sitesi Kontrolü",
-     "baslik": "Tüm hizmetleri tek sayfaya toplamak Google'da kaybettiriyor",
-     "alt": "Google her hizmet için ayrı ve net cevap veren sayfalar arar."
+     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/yuksek-puan.jpg",
+     "a_ad": "Çok yorum",
+     "b_ad": "Yüksek puan",
+     "baslik": "Çok yorum mu, yüksek puan mı?",
+     "kanca_yeni": "Çok yorum mu, yüksek puan mı?"
     },
     {
      "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Temel Adımlar",
-     "baslik": "Sayfa sayfa yapılması gereken düzenlemeler",
-     "maddeler": [
-      "Her ana hizmet için ayrı bir sayfa açın",
-      "Başlığa hizmeti, bölgeyi ve marka adını yazın",
-      "Görsellere ne olduğunu anlatan alt metin ekleyin",
-      "Mobilde butonların ve telefonun çalıştığını deneyin"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/rehber/web-sitesi-google-da-nasil-yukselir",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Kontrol listesinin tamamı sitede"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+     "yan": "a",
+     "etiket": "Çok yorum",
+     "baslik": "Bu kadar yorum varsa giden gerçekten var"
     },
     {
      "tur": "kart",
-     "tip": "cta",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/yuksek-puan.jpg",
+     "yan": "b",
+     "etiket": "Yüksek puan",
+     "baslik": "Beş yıldızı gören yola çıkıyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "Web siteniz bu kurallara uyuyor mu?",
-     "alt": "Rehberi kaydedin, sitenizi bu adımlarla gözden geçirin."
+     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/yuksek-puan.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Altı yorumla beş yıldız sizi ikna eder mi?"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/yuksek-puan.jpg",
+     "a_ad": "Çok yorum",
+     "b_ad": "Yüksek puan",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "gorsel": null,
-    "etiket": "Web Sitesi SEO",
-    "baslik": "Hizmetleri tek sayfaya toplamak aramalarda geride bırakır",
-    "alt": "Sitenizi yükseltecek sayfa adımları profildeki videoda"
+    "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+    "etiket": "Çok yorum / Yüksek puan",
+    "baslik": "Çok yorum mu, yüksek puan mı?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Sitenizin haritasını çıkarın",
-    "Sayfa başına kontrol listesi",
-    "Başlık ve açıklama nasıl yazılır?",
-    "Görseller ve iç bağlantılar"
+   "sabit_anlatim": [
+    "Çok yorum mu, yüksek puan mı?",
+    "Çok yorum diyene göre bu kadar yazan varsa, oraya giden gerçekten var.",
+    "Yüksek puan diyene göre beş yıldızı gören düşünmeden yola çıkıyor.",
+    "Peki altı yorumla alınmış beş yıldız sizi ikna eder mi?",
+    "Hangisine giderdiniz? Yorum ya da puan yazın."
+   ],
+   "sabit_aciklama": "Google Haritalar'da iki lokanta: birinin yorumu çok, öbürünün puanı yüksek. Siz hangisine giderdiniz?",
+   "secenekler": [
+    "Çok yorum",
+    "Yüksek puan"
    ],
    "tohum": "markakarnem:2026-12-28",
    "denenen_formatlar": [
+    "taraf",
     "ornek_rapor",
     "yerel_karne",
     "arac_demo",
     "soru_cevap",
     "sektor_ipucu"
    ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Taslak öğrenme kurallarına ve kanca direktiflerine tam uyuyor. Kanca 7 kelimelik net bir iddia ile başlıyor, sayı veya soru içermiyor. Kapanış sahnesindeki (s3.baslik) soru kalıbı, öğrenme derslerindeki iddia/eylem kuralı doğrultusunda doğrudan yönlendirici bir ifadeye dönüştürüldü. CTA ve açıklama "
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "Web sitesi Google'da nasıl yükselir diyenler için sayfa rehberi 🔍\n\nÇoğu sitede tüm hizmetler tek sayfaya toplanıyor. Oysa arama yapanlar ve Google, her hizmet için ayrı ve doyurucu bir sayfa görmek ister.\nSayfa başlığına bölge ve hizmet adını eklemek, görselleri tanımlamak ve mobil uyumu sağlamak sitenizi aramalarda güçlendirir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nRehberi kaydedin, sitenizi bu adımlarla gözden geçirin. 📌\n\n#seo #yerelseo #küçükişletme #dijitalpazarlama",
+  "aciklama": "Çok yorum mu, yüksek puan mı?\n\nGoogle Haritalar'da iki lokanta: birinin yorumu çok, öbürünün puanı yüksek. Siz hangisine giderdiniz?\n\n💬 Çok yorum / Yüksek puan: tarafınızı yoruma tek kelimeyle yazın.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #googleharitalar #dijitalpazarlama #küçükişletme",
   "anlatim": [
-   "Sitenizdeki o gizli hatayı hemen bulun.",
-   "Bütün hizmetleri tek sayfaya doldurmak aramalarda görünmenizi engeller.",
-   "Her hizmete ayrı sayfa açıp başlığa bölgenizi ekleyin.",
-   "Bu rehberi sitenizi yöneten ortağınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
+   "Çok yorum mu, yüksek puan mı?",
+   "Çok yorum diyene göre bu kadar yazan varsa, oraya giden gerçekten var.",
+   "Yüksek puan diyene göre beş yıldızı gören düşünmeden yola çıkıyor.",
+   "Peki altı yorumla alınmış beş yıldız sizi ikna eder mi?",
+   "Hangisine giderdiniz? Yorum ya da puan yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-markakarnem.jpg?v=2c07d07d",
-  "olusturma": "2026-12-21T02:21:03+03:00",
-  "cesit_v1": true,
-  "ses": "257e223e8b",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-markakarnem.jpg?v=db914d44",
+  "olusturma": "2026-12-26T15:43:00+03:00",
+  "cesit_v1": true
  },
  "2026-12-29": {
   "id": "2026-12-29-markakarnem",
@@ -488,120 +483,117 @@
   "id": "2026-12-30-markakarnem",
   "gun": "2026-12-30",
   "kod": "markakarnem",
-  "format": "soru_cevap",
-  "konu": "Yapay Zeka SEO (GEO) Nedir?",
-  "anahtar": "soru:yapay-zeka-seo",
+  "format": "taraf",
+  "konu": "Kötü yoruma cevap mı, sessizlik mi?",
+  "anahtar": "taraf:kotu-yorum",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "soru:yapay-zeka-seo",
-   "konu": "Yapay Zeka SEO (GEO) Nedir?",
-   "anahtar_kelime": "yapay zeka seo (geo) nedir",
+   "format": "taraf",
+   "anahtar": "taraf:kotu-yorum",
+   "konu": "Kötü yoruma cevap mı, sessizlik mi?",
+   "anahtar_kelime": "google yorumları",
+   "sabit": "banka",
    "olgular": [
-    "Sayfa: Yapay Zeka SEO (GEO) Nedir?",
-    "Özet: Yapay zeka SEO, işletmenizin ChatGPT, Gemini ve Google yapay zeka özetlerinde kaynak gösterilmesi için yapılan çalışmadır. Resmi kaynaklara göre özet.",
-    "Kısa cevap: Yapay zeka SEO (GEO, üretken motor optimizasyonu), bir web sitesinin ChatGPT, Gemini, Perplexity ve Google'ın yapay zeka özetleri gibi sistemlerin yanıtlarında kaynak olarak gösterilmesi için yapılan çalışmadır. Google'a göre yapay zeka özetlerinde görünmek için ek bir şart ya da özel bir dosya yokt",
-    "Google ne diyor?: Google'ın resmi sayfasına göre Yapay Zeka Bakışı ve Yapay Zeka Modu'nda görünmek için ek şart yoktur. Özel bir yapay zeka dosyası ya da ayrı bir işaretleme oluşturmanız gerekmez. Sayfanın dizine eklenmiş ve arama sonucunda gösterilmeye uygun olması yeterlidir. Google'ın önerdiği temel uygulamalar şu",
-    "ChatGPT ve Perplexity için: Bu sistemler siteleri kendi tarayıcılarıyla okur. OpenAI'a göre ChatGPT aramasında görünmek için OAI-SearchBot adlı tarayıcıya robots.txt dosyasında izin verilmelidir. Perplexity için aynı şey PerplexityBot için geçerlidir. Bu tarayıcıları engelleyen bir site, ilgili asistanın yanıtlarında kaynak ol",
-    "Klasik SEO'dan farkı ne?: Temel aynıdır: taranabilir, anlaşılır ve güvenilir içerik. Yapay zeka SEO ayrı bir hile değil, iyi SEO'nun devamıdır. Hiçbir çalışma bir asistanın sizi önereceğini garanti etmez.",
-    "İlgili rehberler: SEO puanı sorgulama Küçük işletmeler için SEO Meta açıklama nasıl yazılır Title etiketi nasıl yazılır",
-    "Kendi durumunuzu görün: İşletmenizin durumunu tahmin etmeyin. Ücretsiz MarkaKarnenizi oluşturun. Web siteniz, Google İşletme Profiliniz ve Instagram'ınız 52 kontrolle ölçülür; ölçülemeyen bilgi tahmin edilmez.",
-    "Sık sorulan sorular: "
+    "Okuyan herkes sizin tavrınızı görüyor",
+    "Cevap verdikçe konu büyüyor",
+    "Cevabı o müşteri değil, sıradaki müşteri okuyor"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Soru-Cevap",
-     "baslik": "Yapay zeka için özel bir şart yok",
-     "alt": "ChatGPT ve Google özetlerinde görünmenin temelini keşfedin."
+     "gorsel": "yerel:sablon/taraf/markakarnem/kotu-cevapli.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/kotu-cevapsiz.jpg",
+     "a_ad": "Cevap",
+     "b_ad": "Sessizlik",
+     "baslik": "Kötü yoruma cevap mı, sessizlik mi?",
+     "kanca_yeni": "Kötü yoruma cevap mı, sessizlik mi?"
     },
     {
      "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Temel Gerçekler",
-     "baslik": "Yapay zeka SEO hakkında bilmeniz gerekenler",
-     "maddeler": [
-      "Google ek dosya ya da özel işaretleme istemez",
-      "ChatGPT ve Perplexity botlarına izin verilmelidir",
-      "Yapay zeka SEO iyi içerik kurallarının devamıdır"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sozluk/yapay-zeka-seo",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Detaylı rehber sitede"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/kotu-cevapli.jpg",
+     "yan": "a",
+     "etiket": "Cevap",
+     "baslik": "Okuyan herkes sizin tavrınızı görüyor"
     },
     {
      "tur": "kart",
-     "tip": "cta",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/kotu-cevapsiz.jpg",
+     "yan": "b",
+     "etiket": "Sessizlik",
+     "baslik": "Cevap verdikçe konu büyüyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "Dijital varlığınızı analiz edin",
-     "alt": "Bu rehberi kaydedin ve profilinizdeki eksikleri görün"
+     "gorsel": "yerel:sablon/taraf/markakarnem/kotu-cevapli.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/kotu-cevapsiz.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Cevabı o müşteri değil, sıradaki müşteri okuyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/markakarnem/kotu-cevapli.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/kotu-cevapsiz.jpg",
+     "a_ad": "Cevap",
+     "b_ad": "Sessizlik",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "gorsel": null,
-    "etiket": "Soru-Cevap",
-    "baslik": "Yapay zekada çıkmak için özel dosya gerekir mi?",
-    "alt": "Cevap ve yapay zeka SEO kuralları yeni videoda"
+    "gorsel": "yerel:sablon/taraf/markakarnem/kotu-cevapli.jpg",
+    "etiket": "Cevap / Sessizlik",
+    "baslik": "Kötü yoruma cevap mı, sessizlik mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "soru_cevap",
-   "tam_maddeler": [
-    "Google ne diyor?",
-    "ChatGPT ve Perplexity için",
-    "Klasik SEO'dan farkı ne?"
+   "sabit_anlatim": [
+    "Kötü yoruma cevap mı, sessizlik mi?",
+    "Okuyan herkes sizin tavrınıza bakıyor.",
+    "Sessizlik diyene göre cevap verdikçe konu büyüyor.",
+    "O cevabı yazan kişiden çok, sıradaki müşteriniz okuyacak.",
+    "Siz ne yapıyorsunuz? Cevap ya da sessizlik yazın."
+   ],
+   "sabit_aciklama": "Google yorumlarına cevap vermek şart mı? Tek yıldızı görünce susan da var, iki paragraf yazan da.",
+   "secenekler": [
+    "Cevap",
+    "Sessizlik"
    ],
    "tohum": "markakarnem:2026-12-30",
    "denenen_formatlar": [
-    "arac_demo",
-    "ornek_rapor",
+    "taraf",
     "yerel_karne",
+    "ornek_rapor",
     "soru_cevap",
+    "arac_demo",
     "sektor_ipucu"
    ],
-   "editor": {
-    "puan": 9.9,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.8,
-     "kitle": 9.9,
-     "tek_mesaj": 10.0,
-     "deger": 9.9,
-     "cta": 10.0,
-     "hata": 10.0,
-     "ozgunluk": 9.8
-    },
-    "notlar": "Taslak genel olarak çok başarılı; rakamsız, sade ve doğrudan olgulara dayalı. Öğrenme derslerinde belirtilen 'soru açılışı yerine net iddia açılışı' kuralına tam uyum sağlamak için h.baslik soru kalıbından net bir iddia cümlesine dönüştürüldü."
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "Yapay zeka SEO (GEO) nedir ve işletmenizi nasıl etkiler?\n\nChatGPT ve Google aramalarında çıkmak için gizli bir hileye gerek yok.\nGoogle özel bir dosya istemez; taranabilir ve güvenilir içerik arar.\nArama botlarına izin vermek ve sitenizi anlaşılır kılmak yeterlidir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nBu rehberi kaydedin ve profilinizdeki eksikleri görün. 📌\n\n#seo #dijitalpazarlama #esnaf #küçükişletme #markaskoru",
+  "aciklama": "Kötü yoruma cevap mı, sessizlik mi?\n\nGoogle yorumlarına cevap vermek şart mı? Tek yıldızı görünce susan da var, iki paragraf yazan da.\n\n💬 Cevap / Sessizlik: tarafınızı yoruma tek kelimeyle yazın.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #markaskoru #dijitalpazarlama #sakarya",
   "anlatim": [
-   "Sitenizi yapay zekaya kapatan ayrıntıyı bulun.",
-   "Google yapay zeka özetlerinde çıkmak için özel bir dosya gerekmez.",
-   "Fakat robots dosyanız ChatGPT ve Perplexity botlarını engelliyorsa görünemezsiniz.",
-   "Rehberi kaybetmemek için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
+   "Kötü yoruma cevap mı, sessizlik mi?",
+   "Okuyan herkes sizin tavrınıza bakıyor.",
+   "Sessizlik diyene göre cevap verdikçe konu büyüyor.",
+   "O cevabı yazan kişiden çok, sıradaki müşteriniz okuyacak.",
+   "Siz ne yapıyorsunuz? Cevap ya da sessizlik yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-markakarnem.jpg?v=0080861a",
-  "olusturma": "2026-12-23T03:24:17+03:00",
-  "cesit_v1": true,
-  "ses": "6f5c582180",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-markakarnem.jpg?v=5025c248",
+  "olusturma": "2026-12-26T15:43:39+03:00",
+  "cesit_v1": true
  },
  "2026-12-31": {
   "id": "2026-12-31-markakarnem",

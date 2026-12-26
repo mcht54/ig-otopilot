@@ -336,100 +336,116 @@
   "id": "2026-12-28-sitemucidi",
   "gun": "2026-12-28",
   "kod": "sitemucidi",
-  "format": "tema_paket",
-  "konu": "Isitme-Merkezi teması üç pakette",
-  "anahtar": "paket:isitme-merkezi",
+  "format": "taraf",
+  "konu": "Esnafa Instagram mı yeter, site mi lazım?",
+  "anahtar": "taraf:instagram-site",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "paket:isitme-merkezi",
-   "konu": "Isitme-Merkezi teması üç pakette",
-   "anahtar_kelime": "hazır web sitesi",
+   "format": "taraf",
+   "anahtar": "taraf:instagram-site",
+   "konu": "Esnafa Instagram mı yeter, site mi lazım?",
+   "anahtar_kelime": "esnaf web sitesi",
+   "sabit": "banka",
    "olgular": [
-    "Isitme-Merkezi temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
-    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+    "Müşteri zaten orada, her gün iş paylaşıyorsunuz",
+    "Google'da arayan, adresinizi orada görmek istiyor",
+    "Hesabınız yarın kapansa müşteri sizi nerede bulur?"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-isitme-merkezi-vizyon.png",
-     "etiket": "3 farklı paket",
-     "baslik": "İşitme merkeziniz için hangi paket doğru?",
-     "alt": "Isitme-Merkezi temasında Yalın, Vizyon ve Premium farkı"
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-usta.jpg",
+     "a_ad": "Instagram",
+     "b_ad": "Web sitesi",
+     "baslik": "Esnafa Instagram mı yeter, site mi lazım?",
+     "kanca_yeni": "Esnafa Instagram mı yeter, site mi lazım?"
     },
     {
      "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-isitme-merkezi-yalin.png",
-     "baslik": "Yalın: Sade ve net görünüm"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
+     "yan": "a",
+     "etiket": "Instagram",
+     "baslik": "Müşteri zaten orada, her gün iş paylaşıyorsunuz"
     },
     {
      "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-isitme-merkezi-vizyon.png",
-     "baslik": "Vizyon ve Premium: Daha çok bölüm ve hareket"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/site-usta.jpg",
+     "yan": "b",
+     "etiket": "Web sitesi",
+     "baslik": "Google'da arayan, adresinizi orada görmek istiyor"
     },
     {
      "tur": "kart",
-     "tip": "cta",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "Ücretsiz oluşturup 7 gün deneyin",
-     "alt": "Karşılaştırmak için kaydedin, ortağınıza gönderin."
+     "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-usta.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Hesabınız yarın kapansa müşteri sizi nerede bulur?"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-usta.jpg",
+     "a_ad": "Instagram",
+     "b_ad": "Web sitesi",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/paket-isitme-merkezi-yalin.png",
-    "etiket": "Paket karşılaştırma",
-    "baslik": "İşitme merkezinize hangi paket uyar?",
-    "alt": "Yalın, Vizyon ve Premium farkını görün"
+    "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
+    "etiket": "Instagram / Web sitesi",
+    "baslik": "Esnafa Instagram mı yeter, site mi lazım?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "tema_paket",
+   "sabit_anlatim": [
+    "Esnafa Instagram mı yeter, site mi lazım?",
+    "Instagram diyen haklı: müşteri orada, her gün yeni iş paylaşıyorsunuz.",
+    "Site diyen de haklı: Google'da usta arayan, sizi orada görmek istiyor.",
+    "Peki hesabınız yarın kapansa müşteri sizi nerede bulacak?",
+    "Sizce hangisi? Instagram ya da site yazın."
+   ],
+   "sabit_aciklama": "Esnaf web sitesi yaptırmalı mı, Instagram hesabı yeter mi? İki tarafın da eli boş değil.",
+   "secenekler": [
+    "Instagram",
+    "Web sitesi"
+   ],
    "tohum": "sitemucidi:2026-12-28",
    "denenen_formatlar": [
+    "taraf",
     "tema_paket",
     "ozellik",
     "yz_arama",
     "sektor_demo"
    ],
-   "editor": {
-    "puan": 9.3,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9,
-     "kitle": 9,
-     "tek_mesaj": 10,
-     "deger": 9,
-     "cta": 9,
-     "hata": 10,
-     "ozgunluk": 9
-    },
-    "notlar": "Kanca 6 kelimelik net bir soruyla açılıyor ve kuraldaki 7 kelime sınırına uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereğince video sonundaki somut çağrının açıklamada da tek ve net şekilde öne çıkması için açıklamanın son satırı s3.alt ile tam uyumlu hale getirildi."
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "İşitme merkeziniz için hazır web sitesi ararken hangi paket uygun?\n\nIsitme-Merkezi temasında Yalın, Vizyon ve Premium seçeneklerini tek ekranda görün.\nPaket yükseldikçe sitenizdeki hareket ve ek bölümler artar.\nOluşturmak ücretsizdir; kaydedip 7 gün boyunca rahatça deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKarşılaştırmak için kaydedin, ortağınıza gönderin.\n\n#hazırwebsitesi #esnaf #küçükişletme #sakarya #dijitalpazarlama",
+  "aciklama": "Esnafa Instagram mı yeter, site mi lazım?\n\nEsnaf web sitesi yaptırmalı mı, Instagram hesabı yeter mi? İki tarafın da eli boş değil.\n\n💬 Instagram / Web sitesi: tarafınızı yoruma tek kelimeyle yazın.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #sakarya #girişimcilik #dijitalpazarlama",
   "anlatim": [
-   "İşitme merkezinizin sitesi üç pakette hazır!",
-   "Yalın pakette sade ve net bir görünüm sizi karşılıyor.",
-   "Vizyon ve Premium seçtikçe ek bölümlerle hareket artıyor.",
-   "Paketinizi yoruma yazın, profildeki linkten ücretsiz deneyin!"
+   "Esnafa Instagram mı yeter, site mi lazım?",
+   "Instagram diyen haklı: müşteri orada, her gün yeni iş paylaşıyorsunuz.",
+   "Site diyen de haklı: Google'da usta arayan, sizi orada görmek istiyor.",
+   "Peki hesabınız yarın kapansa müşteri sizi nerede bulacak?",
+   "Sizce hangisi? Instagram ya da site yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-sitemucidi.jpg?v=068d0ae3",
-  "olusturma": "2026-12-21T02:25:30+03:00",
-  "cesit_v1": true,
-  "ses": "13f6ed6fe3",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-sitemucidi.jpg?v=eacd3b61",
+  "olusturma": "2026-12-26T15:43:20+03:00",
+  "cesit_v1": true
  },
  "2026-12-29": {
   "id": "2026-12-29-sitemucidi",
@@ -548,108 +564,116 @@
   "id": "2026-12-30-sitemucidi",
   "gun": "2026-12-30",
   "kod": "sitemucidi",
-  "format": "tema_paket",
-  "konu": "Transit teması üç pakette",
-  "anahtar": "paket:transit",
+  "format": "taraf",
+  "konu": "Sitede fiyat yazsın mı, sorulsun mu?",
+  "anahtar": "taraf:fiyat",
   "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "paket:transit",
-   "konu": "Transit teması üç pakette",
-   "anahtar_kelime": "hazır web sitesi",
+   "format": "taraf",
+   "anahtar": "taraf:fiyat",
+   "konu": "Sitede fiyat yazsın mı, sorulsun mu?",
+   "anahtar_kelime": "esnaf web sitesi",
+   "sabit": "banka",
    "olgular": [
-    "Transit temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
-    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+    "Bütçesi uymayan boşuna aramaz",
+    "Her iş farklı, rakip de görüyor",
+    "Fiyatı bulamayan, sormadan çıkıp gidebiliyor"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-transit.png",
-     "etiket": "Transit teması",
-     "baslik": "Paket yükseldikçe sitede neler değişiyor?",
-     "alt": "Üç farklı paketi yan yana koyduk."
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/fiyat-sorun.jpg",
+     "a_ad": "Yazsın",
+     "b_ad": "Sorulsun",
+     "baslik": "Sitede fiyat yazsın mı, sorulsun mu?",
+     "kanca_yeni": "Sitede fiyat yazsın mı, sorulsun mu?"
     },
     {
      "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-transit-yalin.png",
-     "baslik": "Yalın: Sade ve temel bölümler"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
+     "yan": "a",
+     "etiket": "Yazsın",
+     "baslik": "Bütçesi uymayan boşuna aramaz"
     },
     {
      "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-transit-vizyon.png",
-     "baslik": "Vizyon: Daha çok hareket ve içerik"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyat-sorun.jpg",
+     "yan": "b",
+     "etiket": "Sorulsun",
+     "baslik": "Her iş farklı, rakip de görüyor"
     },
     {
      "tur": "kart",
-     "tip": "telefon",
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/paket-transit.png",
-     "baslik": "Premium: Ek bölümler ve dinamik yapı"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "Oluşturması ücretsiz 7 gün deneyin",
-     "alt": "Kaydedin, web sitesi kuracak ortağınıza gönderin."
+     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/fiyat-sorun.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Fiyatı bulamayan, sormadan çıkıp gidebiliyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/fiyat-sorun.jpg",
+     "a_ad": "Yazsın",
+     "b_ad": "Sorulsun",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/paket-transit-yalin.png",
-    "etiket": "Paket Rehberi",
-    "baslik": "Transit temasında 3 paket farkı",
-    "alt": "Yalın, Vizyon ve Premium karşılaştırması"
+    "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
+    "etiket": "Yazsın / Sorulsun",
+    "baslik": "Sitede fiyat yazsın mı, sorulsun mu?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "tema_paket",
+   "sabit_anlatim": [
+    "Sitede fiyat yazsın mı, sorulsun mu?",
+    "Bütçesi uymayan aramaz, kimse yorulmaz.",
+    "Sorulsun diyene göre her iş farklı, üstelik fiyatı rakip de görüyor.",
+    "Fakat fiyatı bulamayan müşteri sormadan çıkıp gidebiliyor.",
+    "Siz yazar mısınız? Yazsın ya da sorulsun yazın."
+   ],
+   "sabit_aciklama": "Web sitesinde fiyat listesi olmalı mı? Bu soruda esnaf ikiye ayrılıyor, müşteri ise çoğu zaman fiyat arıyor.",
+   "secenekler": [
+    "Yazsın",
+    "Sorulsun"
+   ],
    "tohum": "sitemucidi:2026-12-30",
    "denenen_formatlar": [
+    "taraf",
     "tema_paket",
     "yz_arama",
     "sektor_demo",
     "ozellik"
    ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca 5 kelimelik net ve merak uyandıran bir soruyla açılıyor; 7 kelime sınırına uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereği son sahnedeki somut kaydet/gönder çağrısı ile açıklamanın son satırı birebir eşleşiyor. Tüm olgular doğru kullanılmış, teknik veya yazım hatası yok."
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "İşletmeniz için hazır web sitesi seçerken hangi paket yeterli?\n\nTransit temasında Yalın, Vizyon ve Premium paketlerini inceledik.\nPaket yükseldikçe hareket ve ek bölümler artıyor.\nSite oluşturmak ücretsiz, kaydedip 7 gün deneyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#hazırwebsitesi #küçükişletme #esnaf #sakarya #websitesikurma\nKaydedin, web sitesi kuracak ortağınıza gönderin.",
+  "aciklama": "Sitede fiyat yazsın mı, sorulsun mu?\n\nWeb sitesinde fiyat listesi olmalı mı? Bu soruda esnaf ikiye ayrılıyor, müşteri ise çoğu zaman fiyat arıyor.\n\n💬 Yazsın / Sorulsun: tarafınızı yoruma tek kelimeyle yazın.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #hazırsite #googledaçıkmak #girişimcilik",
   "anlatim": [
-   "Her işletmeye aynı web sitesi gerekmez.",
-   "Yalın pakette sadece en temel bölümler yer alıyor.",
-   "Vizyon ile siteniz daha hareketli ve zenginleşiyor.",
-   "Premium ise ek bölümlerle tam dinamik yapı sunuyor.",
-   "Tercihinizi yoruma yazıp ortağınıza gönderin; profildeki linkten yedi gün ücretsiz deneyin."
+   "Sitede fiyat yazsın mı, sorulsun mu?",
+   "Bütçesi uymayan aramaz, kimse yorulmaz.",
+   "Sorulsun diyene göre her iş farklı, üstelik fiyatı rakip de görüyor.",
+   "Fakat fiyatı bulamayan müşteri sormadan çıkıp gidebiliyor.",
+   "Siz yazar mısınız? Yazsın ya da sorulsun yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-sitemucidi.jpg?v=5565783e",
-  "olusturma": "2026-12-23T03:42:24+03:00",
-  "cesit_v1": true,
-  "ses": "ab0f549700",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-sitemucidi.jpg?v=ad6e75d7",
+  "olusturma": "2026-12-26T15:43:57+03:00",
+  "cesit_v1": true
  },
  "2026-12-31": {
   "id": "2026-12-31-sitemucidi",

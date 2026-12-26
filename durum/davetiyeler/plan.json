@@ -276,139 +276,116 @@
   "id": "2026-12-28-davetiyeler",
   "gun": "2026-12-28",
   "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Nişan davetiyesi modelleri",
-  "anahtar": "kategori:nisan-davetiyeleri:2026-12-28",
-  "ek_anahtarlar": [
-   "urun:29483",
-   "urun:29216",
-   "urun:29539",
-   "urun:28763"
-  ],
+  "format": "taraf",
+  "konu": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+  "anahtar": "taraf:cocuksuz",
+  "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "kategori:nisan-davetiyeleri:2026-12-28",
-   "ek_anahtarlar": [
-    "urun:29483",
-    "urun:29216",
-    "urun:29539",
-    "urun:28763"
-   ],
-   "konu": "Nişan davetiyesi modelleri",
-   "anahtar_kelime": "nişan davetiyesi modelleri",
+   "format": "taraf",
+   "anahtar": "taraf:cocuksuz",
+   "konu": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+   "anahtar_kelime": "düğün davetiyesi",
+   "sabit": "banka",
    "olgular": [
-    "Kategori: Nişan Davetiyeleri (777 model)",
-    "Model 1: Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 312 — Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 312 — dikdörtgen, krem zarf, gold yaldız, oval kesim. Düğün, nişan ve kına ",
-    "Model 2: Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 17 — Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 17 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye",
-    "Model 3: Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 327 — Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 327 — dikdörtgen, krem zarf, gold yaldız, oval kesim. Düğün, nişan ve kına ",
-    "Model 4: Yatay Dikdörtgen Lacivert Zarf İç Kart Şeffaf Gold Yaldız Baskılı Mühürlü Davetiye – 113 — Yatay Dikdörtgen Lacivert Zarf İç Kart Şeffaf Gold Yaldız Baskılı Mühürlü Davetiye – 113 — yatay dikdörtgen, lacivert zarf, şeffaf, gold yal",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir."
+    "Masa sayısı belli, misafir bunu kapıda öğrenmesin",
+    "Çocuğunu bırakacak kimsesi olmayan kırılır",
+    "Yazmazsanız bunu telefonda tek tek siz söyleyeceksiniz"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29483.jpg",
-     "foto_not": "No. 1 · Dikdörtgen Krem Zarf Oval Kesimli Gofreli…",
-     "etiket": "Nişan Davetiyesi",
-     "baslik": "Nişanınız için bu 4 modeli gördünüz mü?",
-     "alt": "Oval kesimden mühürlü tasarıma 4 seçenek",
-     "kanca_yeni": "Oval kesim mi, mühürlü zarf mı?"
+     "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+     "a_ad": "Yazılır",
+     "b_ad": "Ayıp",
+     "baslik": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+     "kanca_yeni": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?"
     },
     {
      "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 2,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29216.jpg",
-     "etiket": "Model 17",
-     "baslik": "Kampanyalı Oval Kesim Dikdörtgen Zarf"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
+     "yan": "a",
+     "etiket": "Yazılır",
+     "baslik": "Masa sayısı belli, misafir bunu kapıda öğrenmesin"
     },
     {
      "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 3,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29539.jpg",
-     "etiket": "Model 327",
-     "baslik": "Krem Zarf Oval Kesim Gold Yaldızlı Davetiye"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+     "yan": "b",
+     "etiket": "Ayıp",
+     "baslik": "Çocuğunu bırakacak kimsesi olmayan kırılır"
     },
     {
      "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/28763.jpg",
-     "etiket": "Model 113",
-     "baslik": "Lacivert Zarf Mühürlü Şeffaf Kart Davetiye"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "yerel:durum/davetiyeler-katalog/img/28763.jpg",
-     "gorseller": [
-      "yerel:durum/davetiyeler-katalog/img/29483.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29216.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29539.jpg",
-      "yerel:durum/davetiyeler-katalog/img/28763.jpg"
-     ],
-     "yazilar": [
-      "Dikdörtgen Krem Zarf Oval…",
-      "Kampanyalı Dikdörtgen Zarf…",
-      "Dikdörtgen Krem Zarf Oval…",
-      "Yatay Dikdörtgen Lacivert…"
-     ],
-     "baslik": "Hangi nişan modeli sizin tarzınız?",
-     "alt": "Fikir almak için kaydedin ve nişanlınıza gönderin"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "777 nişan modeli teklif usulüyle sizde",
-     "alt": ""
+     "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Yazmazsanız bunu telefonda tek tek siz söyleyeceksiniz"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+     "a_ad": "Yazılır",
+     "b_ad": "Ayıp",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/29483.jpg",
-    "etiket": "Nişan Modelleri",
-    "baslik": "Nişanınız için bu 4 model",
-    "alt": "Tarzınıza en uygun tasarımı seçin"
+    "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
+    "etiket": "Yazılır / Ayıp",
+    "baslik": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "model_vitrin",
+   "sabit_anlatim": [
+    "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+    "Yazılır diyen haklı: salonda yer sayılı, misafir bunu kapıda öğrenmesin.",
+    "Ayıp diyen de haklı: çocuğunu bırakacak kimsesi olmayan kırılır, belki hiç gelmez.",
+    "Yalnız yazmazsanız bunu herkese telefonda siz anlatacaksınız.",
+    "Siz olsanız? Yazılır mı, ayıp mı, yoruma bırakın."
+   ],
+   "sabit_aciklama": "Düğün davetiyesine \"çocuksuz\" notu düşmek kimi evde olağan, kimi evde küslük sebebi. Sizin ailede nasıl karşılanırdı?",
+   "secenekler": [
+    "Yazılır",
+    "Ayıp"
+   ],
    "tohum": "davetiyeler:2026-12-28",
    "denenen_formatlar": [
+    "taraf",
     "dijital_davetiye",
     "kampanya",
     "model_vitrin",
     "siparis_nasil"
    ],
-   "editor": {
-    "puan": null,
-    "uygulandi": false
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "Nişan davetiyesi modelleri arasından tarzınıza uygun olanı seçin.\n\n777 model seçeneği arasından oval kesim, gold yaldız ve mühürlü şeffaf detayları derledik.\n100 ile 1000 adet arası siparişlerde fiyat teklif usulüyle belirlenir.\nBaskı öncesi tasarım taslağı WhatsApp onayınıza gelir.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nFikir almak için kaydedin, birlikte karar vermek için nişanlınıza gönderin. 💍\n\n#nişandavetiyesi #davetiyemodelleri #düğünhazırlığı #davetiye",
+  "aciklama": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?\n\nDüğün davetiyesine \"çocuksuz\" notu düşmek kimi evde olağan, kimi evde küslük sebebi. Sizin ailede nasıl karşılanırdı?\n\n💬 Yazılır / Ayıp: tarafınızı yoruma tek kelimeyle yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nikahdavetiyesi #nişandavetiyesi #kınadavetiyesi",
   "anlatim": [
-   "Akşam kahvesinde nişan davetiyesi seçmek zorlaştı.",
-   "Oval kesimli bu model sade tasarımıyla dikkat çekiyor.",
-   "Krem zarf üzerindeki gold yaldız ışıltı katıyor.",
-   "Mühürlü lacivert zarfta şeffaf kart zarafeti birleşiyor.",
-   "Yüzden bine kadar dilediğiniz adette teklif alın.",
-   "Seçimi kolaylaştırmak için kaydedip nişanlınıza gönderin, tüm modeller profildeki linkte."
+   "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+   "Yazılır diyen haklı: salonda yer sayılı, misafir bunu kapıda öğrenmesin.",
+   "Ayıp diyen de haklı: çocuğunu bırakacak kimsesi olmayan kırılır, belki hiç gelmez.",
+   "Yalnız yazmazsanız bunu herkese telefonda siz anlatacaksınız.",
+   "Siz olsanız? Yazılır mı, ayıp mı, yoruma bırakın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-davetiyeler.jpg?v=c9439323",
-  "olusturma": "2026-12-21T07:37:23+03:00",
-  "cesit_v1": true,
-  "ses": "7b69460f57",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-davetiyeler.jpg?v=105a8254",
+  "olusturma": "2026-12-26T15:42:52+03:00",
+  "cesit_v1": true
  },
  "2026-12-29": {
   "id": "2026-12-29-davetiyeler",
@@ -537,149 +514,116 @@
   "id": "2026-12-30-davetiyeler",
   "gun": "2026-12-30",
   "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Nişan davetiyesi modelleri",
-  "anahtar": "kategori:nisan-davetiyeleri:2026-12-30",
-  "ek_anahtarlar": [
-   "urun:29516",
-   "urun:29288",
-   "urun:29155",
-   "urun:29531"
-  ],
+  "format": "taraf",
+  "konu": "Düğün davetiyesi bordo mu, siyah mı?",
+  "anahtar": "taraf:bordo-siyah",
+  "ek_anahtarlar": [],
   "senaryo": {
-   "anahtar": "kategori:nisan-davetiyeleri:2026-12-30",
-   "ek_anahtarlar": [
-    "urun:29516",
-    "urun:29288",
-    "urun:29155",
-    "urun:29531"
-   ],
-   "konu": "Nişan davetiyesi modelleri",
-   "anahtar_kelime": "nişan davetiyesi modelleri",
+   "format": "taraf",
+   "anahtar": "taraf:bordo-siyah",
+   "konu": "Düğün davetiyesi bordo mu, siyah mı?",
+   "anahtar_kelime": "davetiye modelleri",
+   "sabit": "banka",
    "olgular": [
-    "Kategori: Nişan Davetiyeleri (777 model)",
-    "Model 1: Dikdörtgen Kapaklı Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 320 — Dikdörtgen Kapaklı Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 320 — dikdörtgen, krem zarf, gold yaldız, oval kesim. Düğün, nişan ",
-    "Model 2: Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 2 — Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 2 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye;",
-    "Model 3: Kare Lacivert Zarf Gold Yaldızlı Davetiye 15 — Kare Lacivert Zarf Gold Yaldızlı Davetiye 15 — kare, lacivert zarf, gold yaldız. Düğün ve nişan için isim ve tarih baskılı davetiye; fiyat t",
-    "Model 4: Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 324 — Dikdörtgen Krem Zarf Oval Kesimli Gofreli Gold Yaldızlı Davetiye 324 — dikdörtgen, krem zarf, gold yaldız, oval kesim. Düğün, nişan ve kına ",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir."
+    "Altın yaldızla yan yana gelince düğün havası verir",
+    "Ağırbaşlı durur, gece düğününe yakışır",
+    "Büyükler siyah zarfı görünce \"yas rengi\" diyebiliyor"
    ],
    "sahneler": [
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29516.jpg",
-     "foto_not": "No. 1 · Dikdörtgen Kapaklı Krem Zarf Oval Kesimli…",
-     "etiket": "Nişan Davetiyeleri",
-     "baslik": "Nişanınız için bu 4 modelden hangisi?",
-     "alt": "Tarzınıza en uygun modeli seçin",
-     "kanca_yeni": "Yaldızlı oval mi, lacivert kare mi?"
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/siyah.jpg",
+     "a_ad": "Bordo",
+     "b_ad": "Siyah",
+     "baslik": "Düğün davetiyesi bordo mu, siyah mı?",
+     "kanca_yeni": "Düğün davetiyesi bordo mu, siyah mı?"
     },
     {
      "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 2,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29288.jpg",
-     "etiket": "Model 1",
-     "baslik": "Krem Zarf Oval Kesim Gold Yaldız"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+     "yan": "a",
+     "etiket": "Bordo",
+     "baslik": "Altın yaldızla yan yana gelince düğün havası verir"
     },
     {
      "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 3,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29155.jpg",
-     "etiket": "Model 2",
-     "baslik": "Kampanyalı Oval Kesim Model"
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/siyah.jpg",
+     "yan": "b",
+     "etiket": "Siyah",
+     "baslik": "Ağırbaşlı durur, gece düğününe yakışır"
     },
     {
      "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29531.jpg",
-     "etiket": "Model 3",
-     "baslik": "Kare Lacivert Zarf Gold Yaldız"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "yerel:durum/davetiyeler-katalog/img/29531.jpg",
-     "gorseller": [
-      "yerel:durum/davetiyeler-katalog/img/29516.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29288.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29155.jpg",
-      "yerel:durum/davetiyeler-katalog/img/29531.jpg"
-     ],
-     "yazilar": [
-      "Dikdörtgen Kapaklı Krem…",
-      "Kampanyalı Dikdörtgen Zarf…",
-      "Kare Lacivert Zarf Gold…",
-      "Dikdörtgen Krem Zarf Oval…"
-     ],
-     "baslik": "Nişanınız için bu 4 modelden hangisi?",
-     "alt": "Kaydedin, fikir alması için nişanlınıza gönderin"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
+     "tip": "dugum",
      "sure": 3.2,
-     "baslik": "777 nişan modeli profildeki linkte",
-     "alt": ""
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/siyah.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Büyükler siyah zarfı görünce \"yas rengi\" diyebiliyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/siyah.jpg",
+     "a_ad": "Bordo",
+     "b_ad": "Siyah",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
     }
    ],
    "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/29516.jpg",
-    "etiket": "Nişan Modelleri",
-    "baslik": "Nişanınız için bu 4 modelden hangisi?",
-    "alt": "Kaydedin, nişanlınıza gönderin"
+    "gorsel": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
+    "etiket": "Bordo / Siyah",
+    "baslik": "Düğün davetiyesi bordo mu, siyah mı?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
    },
-   "format": "model_vitrin",
+   "sabit_anlatim": [
+    "Düğün davetiyesi bordo mu, siyah mı?",
+    "Bordo sıcak durur; altın yaldızla yan yana gelince düğün olduğu uzaktan belli.",
+    "Siyah ağırbaşlıdır; gece düğününe, takım elbiseye yakışır.",
+    "Bir de şu var: büyükler siyah zarfı görünce \"yas rengi\" diyebiliyor.",
+    "Sizin düğününüz olsa hangisi? Bordo ya da siyah yazın."
+   ],
+   "sabit_aciklama": "Bordo ve siyah davetiye modelleri arasında kalan çiftin işi zor, çünkü annelerin de bir fikri var. Sizinki hangisi?",
+   "secenekler": [
+    "Bordo",
+    "Siyah"
+   ],
    "tohum": "davetiyeler:2026-12-30",
    "denenen_formatlar": [
+    "taraf",
     "model_vitrin",
     "dijital_davetiye",
     "kampanya",
     "siparis_nasil"
    ],
-   "editor": {
-    "puan": 7.6,
-    "uygulandi": true,
-    "puanlar": {
-     "kanca": 7,
-     "kitle": 8,
-     "tek_mesaj": 9,
-     "deger": 8,
-     "cta": 9,
-     "hata": 5,
-     "ozgunluk": 7
-    },
-    "notlar": "Sahnelerdeki model eşleşmelerinde bilgi hatası var (Model 1 başlığına Model 2'nin özelliği yazılmış). Kanca cümlesi hesabın en çok izlenen 'soru' formatına çevrilerek daha etkili hale getirildi."
-   },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "banka"
   },
-  "aciklama": "Nişan davetiyesinde kararsız kalanlar için 4 farklı model seçeneği!\n\nKrem zarflı gold yaldızlı tasarımlardan kare lacivert modellere kadar 777 nişan davetiyesi profilde.\nBaskı öncesi onay taslağı WhatsApp'tan ulaştırılır. Sipariş adedi 100-1000 arası seçilebilir.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nKaydedin, fikir alması için nişanlınıza gönderin.\n\n#nişandavetiyesi #davetiyemodelleri #düğünhazırlığı #davetiye",
+  "aciklama": "Düğün davetiyesi bordo mu, siyah mı?\n\nBordo ve siyah davetiye modelleri arasında kalan çiftin işi zor, çünkü annelerin de bir fikri var. Sizinki hangisi?\n\n💬 Bordo / Siyah: tarafınızı yoruma tek kelimeyle yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #davetiyemodelleri #nişandavetiyesi #nikahdavetiyesi",
   "anlatim": [
-   "Nişanınız için bu dört modelden hangisi?",
-   "Krem zarflı gold yaldızlı oval kesim zarafeti mi?",
-   "Yoksa bütçenize uygun kampanyalı oval model mi?",
-   "Ya da kare lacivert zarftaki o asil şıklık mı?",
-   "Kaydedin, karar vermek için nişanlınıza gönderin.",
-   "Tüm modeller profildeki linkte."
+   "Düğün davetiyesi bordo mu, siyah mı?",
+   "Bordo sıcak durur; altın yaldızla yan yana gelince düğün olduğu uzaktan belli.",
+   "Siyah ağırbaşlıdır; gece düğününe, takım elbiseye yakışır.",
+   "Bir de şu var: büyükler siyah zarfı görünce \"yas rengi\" diyebiliyor.",
+   "Sizin düğününüz olsa hangisi? Bordo ya da siyah yazın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "banka",
   "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-davetiyeler.jpg?v=5a2abebe",
-  "olusturma": "2026-12-23T04:09:34+03:00",
-  "cesit_v1": true,
-  "ses": "8ff316476a",
-  "ses_kaynagi": "gemini"
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-davetiyeler.jpg?v=1a9d647c",
+  "olusturma": "2026-12-26T15:43:30+03:00",
+  "cesit_v1": true
  },
  "2026-12-31": {
   "id": "2026-12-31-davetiyeler",
