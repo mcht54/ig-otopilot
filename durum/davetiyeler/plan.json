@@ -476,7 +476,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-davetiyeler.jpg?v=1a9d647c",
   "olusturma": "2026-12-26T15:43:30+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "ses": "d5fefb6c4f",
+  "ses_kaynagi": "gemini"
  },
  "2026-12-31": {
   "id": "2026-12-31-davetiyeler",
@@ -862,7 +864,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-davetiyeler.jpg?v=eddfa017",
   "olusturma": "2026-12-26T20:28:18+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "ses": "250bcdc94f",
+  "ses_kaynagi": "gemini"
  },
  "2027-01-03": {
   "id": "2027-01-03-davetiyeler",
