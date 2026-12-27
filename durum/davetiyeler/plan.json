@@ -903,10 +903,10 @@
      "sure": 2.8,
      "gorsel": "yerel:durum/davetiyeler-katalog/img/21208.jpg",
      "foto_not": "No. 1 · Lüks Kare Düğün – Model 5134",
-     "etiket": "Lüks Koleksiyon",
-     "baslik": "Düğününüz için hangi lüks kare davetiye?",
+     "etiket": "172 Lüks Model",
+     "baslik": "Anneniz hangi lüks davetiyeyi seçer?",
      "kanca_yeni": null,
-     "alt": "172 model arasından öne çıkan 4 seçeneği inceleyin"
+     "alt": "Seçimleriniz aynı mı? 172 lüks modelden 4'üne birlikte bakın."
     },
     {
      "tur": "kart",
@@ -914,8 +914,8 @@
      "sure": 2.4,
      "no": 2,
      "gorsel": "yerel:durum/davetiyeler-katalog/img/21496.jpg",
-     "etiket": "Model 5134",
-     "baslik": "Lüks Kare Düğün Davetiyesi – Model 5134"
+     "etiket": "1. Aday",
+     "baslik": "Model 5134: isim ve tarih baskılı lüks kare"
     },
     {
      "tur": "kart",
@@ -923,8 +923,8 @@
      "sure": 2.4,
      "no": 3,
      "gorsel": "yerel:durum/davetiyeler-katalog/img/21616.jpg",
-     "etiket": "Model 5159",
-     "baslik": "Lüks Kare Düğün Davetiyesi – Model 5159"
+     "etiket": "2. Aday",
+     "baslik": "Model 5159: düğün ve nikah için lüks kare"
     },
     {
      "tur": "kart",
@@ -932,8 +932,8 @@
      "sure": 2.4,
      "no": 4,
      "gorsel": "yerel:durum/davetiyeler-katalog/img/21304.jpg",
-     "etiket": "Model 5169",
-     "baslik": "Lüks Kare Düğün Davetiyesi – Model 5169"
+     "etiket": "3. Aday",
+     "baslik": "Model 5169: Annenizin gözü buna mı kaydı?"
     },
     {
      "tur": "kart",
@@ -952,22 +952,22 @@
       "Lüks Kare Düğün – Model 5169",
       "Lüks Kare Düğün – Model 5143"
      ],
-     "baslik": "Lüks Kare Düğün Davetiyesi – Model 5143",
-     "alt": "Tarzınıza en uygun modeli sevdiklerinize gönderin"
+     "baslik": "Model 5143: son aday, lüks kare düğün",
+     "alt": "Favori seçildi mi? Asıl soru şimdi: kaç adet?"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "172 lüks davetiye modelini profilde görün",
-     "alt": "Basılı siparişinize dijital davetiye hediye. Kaydedin."
+     "baslik": "100-1000 adet arası, fiyat teklif usulü",
+     "alt": "Basılıya ₺650+KDV'lik dijital davetiye hediye. Kaydedin, annenize gönderin."
     }
    ],
    "hikaye": {
     "gorsel": "yerel:durum/davetiyeler-katalog/img/21208.jpg",
     "etiket": "Lüks Davetiyeler",
-    "baslik": "Düğününüz için 4 lüks kare davetiye modeli",
-    "alt": "Favorinizi seçip gelin adayına gönderin"
+    "baslik": "Siz bunu seçtiniz, anneniz hangisini?",
+    "alt": "4 lüks kare model Reels'te. Annenizle birlikte izleyin."
    },
    "format": "model_vitrin",
    "tohum": "davetiyeler:2027-01-03",
@@ -978,36 +978,37 @@
     "siparis_nasil"
    ],
    "editor": {
-    "puan": 9.5,
+    "puan": 9.2,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 9.2,
-     "kitle": 9.5,
-     "tek_mesaj": 9.6,
-     "deger": 9.5,
-     "cta": 9.6,
-     "hata": 10.0,
-     "ozgunluk": 9.4
+     "kanca": 9.5,
+     "kitle": 9.6,
+     "tek_mesaj": 9.4,
+     "deger": 8.9,
+     "cta": 9.3,
+     "hata": 8.8,
+     "ozgunluk": 9.2
     },
-    "notlar": "Açıklamadaki '172 lüks davetiye modelleri' gramer hatası '172 lüks davetiye modeli' olarak düzeltildi. Kural 14 uyarınca kapak başlığı (h.baslik) 7 kelimeden 6 kelimeye indirilerek profil ızgarası sınırına getirildi. Son sahne ve açıklama CTA'sı Kural 13 ile uyumlu kılındı."
+    "notlar": "Anne ile gelin arasındaki seçim farkı iyi bir kanca. 'Lüks modeller' vitrinini ikiye bölen bir tepkiye çeviriyor, son lüks vitrin videolarından da farklı. Düzeltmeler: 'nikah' TDK yazımıyla 'nikâh' yapıldı. 'Basılıya' devrik ve eksik bir ifadeydi, 'Basılı alana' oldu. s3'te iki noktadan sonra gelen "
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Düğününüz için 172 lüks davetiye modelleri arasından 4 öneri ✨\n\n100 ile 1000 adet arası sipariş verebilir, baskı öncesi WhatsApp'tan tasarım taslağınızı onaylayabilirsiniz.\nBasılı davetiye siparişinizle birlikte ₺650+KDV değerindeki dijital davetiyeniz hediye tanımlanır.\nKaydedin, düğün hazırlığındaki gelin adayına gönderin!\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#lüksdavetiye #düğünhazırlığı #düğündavetiyesi #davetiyemodelleri #gelinadayı",
+  "aciklama": "Lüks davetiye modelleri: siz mi seçersiniz, anneniz mi? 💍\nDört lüks kare model, dört farklı zevk.\nHepsi isim ve tarih baskılı, düğüne de nikaha da uygun.\nAdet 100-1000 arası seçilir, fiyat teklif usulüdür.\nBasılı davetiyenize ₺650+KDV değerinde dijital davetiye hediye. 🎁\nSizin favoriniz hangisi: 5134, 5159, 5169, 5143?\nKaydedin, annenize gönderin, onun seçimini sorun. 💌\nTüm modeller profildeki linkte: davetiyeler.tr\n#davetiye #düğündavetiyesi #davetiyemodelleri #gelinadayı #düğünhazırlığı",
   "anlatim": [
-   "Düğün hazırlığında yüz yetmiş iki lüks modelden dört kare davetiye.",
-   "Model beş bin yüz otuz dört zarif kare tasarımıyla öne çıkıyor.",
-   "Model beş bin yüz elli dokuz modern ve şık dokusuyla hazırlanıyor.",
-   "Model beş bin yüz altmış dokuz baskı öncesi kontrolle onay alıyor.",
-   "Model beş bin yüz kırk üç ise sadelik arayanların tercihi oluyor.",
-   "Tüm modeller profildeki linkte, dijital davetiye hediyeniz için kaydedin."
+   "Akşam çayında anneniz lüks davetiyeyi seçiyor.",
+   "İlk aday beş bin yüz otuz dört: isimleriniz ve tarih baskılı lüks kare.",
+   "beş bin yüz elli dokuz geliyor; düğüne de nikâha da uyuyor.",
+   "beş bin yüz altmış dokuz'da annenizin gözü parlıyor mu?",
+   "Son aday beş bin yüz kırk üç. Favori çıktıysa sıra adette.",
+   "yüz ile bin adet arası, fiyat teklifle. Annenizin seçtiği hangisi? Kaydedin, ona gönderin; tüm modeller profildeki linkte."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-03-davetiyeler.jpg?v=a4dbeef3",
-  "olusturma": "2026-12-27T02:33:58+03:00"
+  "olusturma": "2026-12-27T02:33:58+03:00",
+  "claude_v1": "2026-12-27T03:24+03:00"
  }
 }

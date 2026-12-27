@@ -1052,21 +1052,21 @@
      "telefon": true,
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-     "etiket": "Yapay Zekâ ve Arama",
-     "baslik": "Yapay zekâ dükkânınızı nereden okuyor?",
-     "alt": "Müşteri ChatGPT'ye sorduğunda sizi nasıl bulur?"
+     "etiket": "Yapay Zekâda Görünmek",
+     "baslik": "Yalnız yoruma güvenen esnaf neyi kaçırıyor?",
+     "alt": "Müşteri yapay zekâya 'Yakınımda iyi bir kuaför hangisi?' diye soruyor."
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.2,
      "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-     "etiket": "Cevabın Kaynağı",
-     "baslik": "Yapay zekâ bu kaynaklara bakar",
+     "etiket": "Cevap Nereden Geliyor?",
+     "baslik": "ChatGPT ve Gemini cevabı buradan derler",
      "maddeler": [
       "İşletmenin kendi web sitesi",
-      "Google İşletme profili ve yorumlar",
-      "Net yazılmış hizmetler ve iletişim"
+      "Google İşletme profili",
+      "Müşteri yorumları"
      ]
     },
     {
@@ -1075,22 +1075,22 @@
      "kaydir": true,
      "sure": 6.5,
      "kaydir_px": 3000,
-     "ust_yazi": "Hizmet, adres ve SSS net olmalı"
+     "ust_yazi": "Yorum memnuniyeti anlatır; hizmetinizi kim?"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Siteniz yoksa öneride yer alamazsınız",
-     "alt": "Kaydedin, işletme sahibi bir arkadaşınıza gönderin."
+     "baslik": "Hizmet, adres, telefon ve SSS'yi siteniz anlatır",
+     "alt": "Kaydedin, yalnız yoruma güvenen bir esnaf tanıdığınıza gönderin."
     }
    ],
    "hikaye": {
     "telefon": true,
     "gorsel": "file://{{KLASOR}}/kapak-yerel-hizmet-prestij.png",
-    "etiket": "Yapay Zekâ Araması",
-    "baslik": "Yapay zekâ sizi nereden okuyor?",
-    "alt": "Siteniz yoksa cevabın içinde yoksunuz"
+    "etiket": "Yorum mu, Site mi?",
+    "baslik": "Yorumlar yapay zekâya neyi anlatmıyor?",
+    "alt": "Cevabı neyin tamamladığını yeni Reels'te gösterdik"
    },
    "format": "yz_arama",
    "tam_maddeler": [
@@ -1106,34 +1106,35 @@
     "ozellik"
    ],
    "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
+    "puan": 8.1,
+    "uygulandi": true,
     "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
+     "kanca": 9,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 8,
+     "cta": 7,
+     "hata": 7,
+     "ozgunluk": 8
     },
-    "notlar": "Kanca 5 kelimelik net ve merak uyandıran bir soruyla açılıyor (7 kelime kuralına tam uyuyor). Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereğince video sonundaki somut çağrı ile açıklamanın en son satırı birebir eşleşiyor. Olgulara sadık kalınmış, yazım veya dil hatası bulunmuyor."
+    "notlar": "Kanca 6 kelimelik bir merak sorusu ve 'yorum mu, site mi' gerilimi iyi kurulmuş. Ortalama 7'nin üstünde, ancak dil hataları olduğu için slotlar düzeltildi. (1) s3.alt ve açıklamadaki çağrıda 'yoruma güvenen esnaf bir tanıdığınıza' anlatımı bozuktu; 'bir esnaf tanıdığınıza' olarak düzeltildi. (2) s2."
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Yapay zekâda görünmek için siteniz hazır mı?\n\nİnsanlar işletme ararken artık doğrudan ChatGPT ve Gemini'ye soruyor.\nYapay zekâ asistanları cevabı web sitelerinden ve yorumlardan derler.\nHizmetleri ve adresi net yazılmayan işletmeler bu yanıtlarda yer alamaz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#yapayzeka #websitesi #küçükişletme #dijitalpazarlama\n\nKaydedin, işletme sahibi bir arkadaşınıza gönderin.",
+  "aciklama": "Yalnız yorumla yapay zekâda görünmek yeter mi? 🤔\nMüşteri artık \"Yakınımda iyi bir kuaför hangisi?\" diye ChatGPT'ye, Gemini'ye soruyor.\nAsistan cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derliyor.\nYorum memnuniyeti anlatır. Hizmetinizi, adresinizi, telefonunuzu ve sık sorulan soruları net yazan yer ise sitenizdir; yapay zekânın okuyabileceği kaynak budur.\nGelişmiş SEO paketi sitenize yerel işletme bilgisi ve SSS işaretlemesi ekler.\n\nSizce müşteri önce hangisine bakar: yorum mu, site mi? Tek kelimeyle yazın 👇\n\nSitenizi ücretsiz oluşturun: profildeki link, sitemucidi.com.tr\n\n#yapayzeka #websitesi #esnaf #küçükişletme #sakarya\n\nKaydedin, yalnız yoruma güvenen bir esnaf tanıdığınıza gönderin.",
   "anlatim": [
-   "Yapay zekâ dükkânınızı nereden okuyor? Müşteri ChatGPT'ye sorduğunda sizi nasıl bulur?",
-   "Yapay zekâ bu kaynaklara bakar: İşletmenin kendi web sitesi, Google İşletme profili ve yorumlar.",
-   "Şimdi gerçek ekranda bakalım: Hizmet, adres ve SSS net olmalı.",
-   "Siteniz yoksa öneride yer alamazsınız. Profildeki linkten ücretsiz dene!"
+   "\"Yorum yeter\" diyen esnaf bir şeyi kaçırıyor.",
+   "Müşteri ChatGPT'ye \"yakınımda iyi kuaför\" diye sorunca cevap üç yerden derlenir: siteniz, Google profiliniz, yorumlarınız.",
+   "Ama yorum yalnız memnuniyeti anlatır; ne iş yaptığınızı, nerede olduğunuzu söylemez.",
+   "Yani yorum tek başına yetmez; hizmeti, adresi, telefonu ve sık soruları siteniz anlatır. Kaydedin, \"yorum yeter\" diyen tanıdığınıza gönderin, profildeki linkten ücretsiz deneyin."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-03-sitemucidi.jpg?v=effe749c",
-  "olusturma": "2026-12-27T02:58:17+03:00"
+  "olusturma": "2026-12-27T02:58:17+03:00",
+  "claude_v1": "2026-12-27T03:30+03:00"
  }
 }

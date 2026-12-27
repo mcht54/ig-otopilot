@@ -847,46 +847,46 @@
      "tip": "rakam",
      "sure": 3.4,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/sobali-tiny-house-ic-mekan.jpg",
-     "etiket": "Bakanlık Kaydı",
+     "etiket": "Belgeli Tesis Sahiplerine",
      "rakam": "374",
-     "baslik": "374 belgeli tesis arasından sizi nasıl bulsun?",
-     "alt": "Kasım 2026 Bakanlık verisi"
+     "baslik": "Belgeniz duvarda; misafir bunu nerede görüyor?",
+     "alt": "Sapanca'da 374 belgeli tesis kaydı var (Kasım 2026)"
     },
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/somineli-bungalov-salon.jpg",
-     "etiket": "Tesis Sahiplerine",
-     "baslik": "Misafir tesisinizin gerçek olduğunu nasıl bilsin?",
-     "alt": "Belgeniz görünür olunca güven doğrudan kurulur"
+     "etiket": "Misafirin Gözünden",
+     "baslik": "Kapora öncesi misafirin sorusu: Gerçek mi, belgeli mi?",
+     "alt": "Belge yalnız duvardaysa, ilanınız sahte ilandan ayırt edilemez"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.0,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
-     "etiket": "Doğrulanmış Tesis",
-     "baslik": "Misafire güven veren 3 özellik",
+     "etiket": "Doğrulama Adımları",
+     "baslik": "Belgeniz duvardan ilana nasıl taşınır?",
      "maddeler": [
-      "Bakanlık belgesi doğrulanmış",
-      "Telefon numarası teyit edilmiş",
-      "Misafirin doğrudan iletişim kurabilmesi"
+      "Belge, Bakanlık kaydıyla eşleştirilir",
+      "Sahipliğiniz telefonla teyit edilir",
+      "Numaranız ve belgeniz başka hesapta kullanılamaz"
      ]
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Tesisinizi ücretsiz ekleyin",
-     "alt": "Bu rehberi belgeli tesisi olan arkadaşınıza gönderin"
+     "baslik": "Kurucu tesislere ücretsiz, komisyon yok",
+     "alt": "Belgesi duvarda kalan tesis sahibine gönderin"
     }
    ],
    "hikaye": {
     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/bungalov-ic-mekan-sicak-havuz.jpg",
-    "etiket": "Belgeli Tesis",
-    "baslik": "Misafirin sizi doğrudan bulmasını ister misiniz?",
-    "alt": "Başvuru profildeki linkte"
+    "etiket": "Tesis Sahiplerine",
+    "baslik": "Belgeniz kapora öncesi görünüyor mu?",
+    "alt": "Cevabı yeni Reels'te, başvuru profildeki linkte"
    },
    "format": "belgeli_ayirt",
    "tam_maddeler": [
@@ -905,34 +905,35 @@
     "isletme_davet"
    ],
    "editor": {
-    "puan": 10.0,
+    "puan": 9.1,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 10,
+     "kanca": 9,
      "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
+     "tek_mesaj": 9,
+     "deger": 9,
      "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
+     "hata": 8,
+     "ozgunluk": 9
     },
-    "notlar": "Soru kancası ve 374 rakamı kullanımı kurallara tam uymaktadır. s2 maddeleri dil bilgisi açısından uyumlu hale getirildi. Açıklama metnindeki çift iki nokta (:) kullanımı düzeltildi ve s3.alt ekran yazısı ile açıklama sonundaki yönlendirme mesajı (CTA) Kural 13'e göre birebir eşitlendi."
+    "notlar": "Kanca 6 kelimelik bir soru ve 'belge duvarda' açısı son içeriklerden farklı; 374 rakamı olgulardaki gibi kullanılmış. CTA belirli bir kişiyi hedefliyor ve açıklamanın son satırıyla aynı. Düzeltmeler: s1.alt'taki kesin iddia ('ayırt edilemez') olgulara uygun biçimde yumuşatıldı. s2.baslik, olgularda "
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Sapanca belgeli bungalov tesisiniz misafirle doğrudan buluşsun.\n\nBakanlık belgeli işletmenizi komisyonsuz listeleyin, misafir sizi telefon veya WhatsApp ile doğrudan arasın. Kurucu tesis olarak ücretsiz yerinizi hemen alın.\n\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #bungalov #sakarya",
+  "aciklama": "Sapanca belgeli bungalov sahibiyseniz belgeniz nerede görünüyor? 📄\n\nSapanca'da 374 belgeli konaklama tesisi kaydı var (Kasım 2026). Misafir kapora göndermeden önce \"gerçek mi, belgeli mi\" diye soruyor; belge yalnız duvardaysa bunu göremiyor.\nBelgeniz Bakanlık kaydıyla eşleştirilir, sahipliğiniz telefonla teyit edilir. Doğrulanmış numaranız ve belgeniz başka bir hesapta kullanılamaz.\nKomisyon ve rezervasyon aracılığı yok; misafir sizi telefon ya da WhatsApp ile doğrudan arar. Kurucu tesisler ilk dönem ücretsiz listelenir.\nSizce misafir en çok nereden yazıyor: telefon mu, WhatsApp mı?\n\nTesisinizi ücretsiz ekleyin, başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\nBelgesi duvarda kalan tesis sahibine gönderin. 📲\n\n#sapanca #sapancabungalov #bungalov #sakarya",
   "anlatim": [
-   "üç yüz yetmiş dört belgeli tesis arasından misafir sizi buldu.",
-   "Bakanlık belgeniz doğrulanınca misafir sahte hesap korkusu olmadan doğrudan size güvenir.",
-   "Teyitli telefonunuz ve resmi belgenizle aracı olmadan doğrudan aranır, komisyon ödemezsiniz.",
-   "Misafirin sizi hemen bulması için tesisinizi ücretsiz ekleyin, belgeli işletmesi olan arkadaşınıza gönderin."
+   "\"Belgemiz duvarda\" diyorsunuz; misafir onu görmüyor.",
+   "Sapanca'da üç yüz yetmiş dört belgeli tesis var ama misafir kaporadan önce yine soruyor: gerçek mi, belgeli mi?",
+   "Burada belgeniz Bakanlık kaydıyla eşleşiyor, sahipliğiniz telefonla teyit ediliyor; üstelik numaranız başka hesapta kullanılamıyor!",
+   "Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-03-sgb.jpg?v=1084c64b",
-  "olusturma": "2026-12-27T02:52:56+03:00"
+  "olusturma": "2026-12-27T02:52:56+03:00",
+  "claude_v1": "2026-12-27T03:28+03:00"
  }
 }

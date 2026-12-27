@@ -259,5 +259,14 @@
    "kanca 9.2"
   ],
   "not": "Haftalık öğrenme dersleri doğrultusunda 'somut sayı kullanmayın' ve 'soru kalıbı yerine net iddia kancası kullanın' ilkelerine tam uyum sağlandı. Kapak başlığı (h.baslik) soru formundan çıkarılıp net durdurucu iddiaya dö"
+ },
+ {
+  "zaman": "2026-12-27T03:25+03:00",
+  "puan": 8.6,
+  "zayif": [
+   "hata 8",
+   "kanca 8.5"
+  ],
+  "not": "Açı yeni: yeni sitede yapımdan kalan dizine ekleme engeli. Son 'SEO analizi nedir' içeriğinden farklı. Kanca 6 kelime ve merak sorusu, kural uyumlu. Düzeltilen sorunlar: (1) s1.baslik 'bu sırayla' diyordu ama olgulara gö"
  }
 ]

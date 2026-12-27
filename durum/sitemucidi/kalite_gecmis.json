@@ -205,5 +205,14 @@
    "deger 10"
   ],
   "not": "Kanca 5 kelimelik net ve merak uyandıran bir soruyla açılıyor (7 kelime kuralına tam uyuyor). Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereğince video sonundaki somut çağrı ile açıklamanın en son satırı bi"
+ },
+ {
+  "zaman": "2026-12-27T03:29+03:00",
+  "puan": 8.1,
+  "zayif": [
+   "cta 7",
+   "hata 7"
+  ],
+  "not": "Kanca 6 kelimelik bir merak sorusu ve 'yorum mu, site mi' gerilimi iyi kurulmuş. Ortalama 7'nin üstünde, ancak dil hataları olduğu için slotlar düzeltildi. (1) s3.alt ve açıklamadaki çağrıda 'yoruma güvenen esnaf bir tan"
  }
 ]

@@ -934,21 +934,21 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "SEO Kontrolü",
-     "baslik": "Güzel tasarım tek başına aramalarda çıkarmaz",
-     "alt": "SEO analizi sitenizin teknik ve içerik sağlığını ölçer."
+     "etiket": "Yeni Site Uyarısı",
+     "baslik": "Yeni siteniz Google'da neden çıkmıyor?",
+     "alt": "Sayfalar ne kadar güzel olsa da tek bir unutulan etiket onları aramadan gizler."
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Temel Adımlar",
-     "baslik": "Bir raporda nelere bakmalısınız?",
+     "etiket": "Raporda İlk Bakılacaklar",
+     "baslik": "Raporda önce bu sırayla bakın",
      "maddeler": [
-      "Taranabilirlik ve dizine eklenme engelleri",
-      "Başlık, açıklama ve içerik uyumu",
-      "Harita ve iletişim bilgilerinin tutarlılığı",
-      "Ölçülemeyen maddeleri sorunsuz saymamak"
+      "Yapımdan kalan dizine ekleme engeli",
+      "Başlık, açıklama ve ana başlık uyumu",
+      "Adres ve telefon sitede ve profilde aynı mı",
+      "“Ölçülemedi” yazan madde sorun yok demek değil"
      ]
     },
     {
@@ -961,21 +961,21 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Raporun tamamı sitede ve ücretsiz"
+     "ust_yazi": "Ölçülemeyen madde, bilinmeyen maddedir"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sitenizin arama karnesini inceleyin",
-     "alt": "52 kontrollü ücretsiz karnenizi siteden çıkarın"
+     "baslik": "Site yenilendiyse ilk iş bu listeyi kontrol edin",
+     "alt": "Kaydedin, sitesini yeni yaptıran tanıdığınıza gönderin"
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "Arama Karnesi",
-    "baslik": "Siteniz Google aramalarında neden çıkmıyor?",
-    "alt": "Cevabı ve temel adımları profilde inceleyin"
+    "etiket": "Yeni Site Sahiplerine",
+    "baslik": "Güzel site, unutulan tek ayarla aramada görünmez",
+    "alt": "Hangi ayar olduğunu profildeki videoda gösterdik"
    },
    "format": "soru_cevap",
    "tam_maddeler": [
@@ -993,34 +993,35 @@
     "ornek_rapor"
    ],
    "editor": {
-    "puan": 9.5,
+    "puan": 8.6,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 9.2,
-     "kitle": 9.8,
-     "tek_mesaj": 9.7,
-     "deger": 9.6,
-     "cta": 9.0,
-     "hata": 9.8,
-     "ozgunluk": 9.5
+     "kanca": 8.5,
+     "kitle": 8.5,
+     "tek_mesaj": 8.5,
+     "deger": 9,
+     "cta": 9,
+     "hata": 8,
+     "ozgunluk": 9
     },
-    "notlar": "Haftalık öğrenme dersleri doğrultusunda 'somut sayı kullanmayın' ve 'soru kalıbı yerine net iddia kancası kullanın' ilkelerine tam uyum sağlandı. Kapak başlığı (h.baslik) soru formundan çıkarılıp net durdurucu iddiaya dönüştürüldü. Kural 13 gereğince s3.alt çağrısı ile açıklamanın son satırı birebir"
+    "notlar": "Açı yeni: yeni sitede yapımdan kalan dizine ekleme engeli. Son 'SEO analizi nedir' içeriğinden farklı. Kanca 6 kelime ve merak sorusu, kural uyumlu. Düzeltilen sorunlar: (1) s1.baslik 'bu sırayla' diyordu ama olgulara göre rapor okumada önce 'ölçülemedi' maddelerine bakılıyor. Sıra iddiası kaldırıld"
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "SEO analizi nedir ve siteniz neden aramada çıkmaz?\n\nİyi bir web sitesi tasarımı aramalarda görünmek için tek başına yetmez.\nSEO analizi sitenizin taranabilirlik, teknik durum ve içerik sağlığını ölçer.\nRaporda yalnızca renklere değil, doğrulanamayan maddelere de bakılmalıdır.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n52 kontrollü ücretsiz karnenizi siteden çıkarın.\n\n#seo #küçükişletme #dijitalpazarlama #sakarya #markaskoru",
+  "aciklama": "Yeni siteniz Google'da yoksa SEO analizi önce bunu bulur 👇\n\nSite yapılırken sayfalara “dizine ekleme” engeli konabilir. Yayından sonra kaldırılmazsa Google o sayfaları dizine eklemez.\nRaporu okurken sıra şu: önce engeller, sonra başlık ve açıklama, sonra adres ve telefonun sitede ve profilde aynı olması.\n“Ölçülemedi” yazan madde “sorun yok” demek değil, bilinmeyen maddedir. MarkaKarnem'de bu maddeler “Doğrulanamadı” diye ayrı yazılır ve skoru düşürmez.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, sitesini yeni yaptıran tanıdığınıza gönderin 📌\n\n#seo #yerelseo #küçükişletme #esnaf #sakarya",
   "anlatim": [
-   "SEO kontrolü olmadan güzel tasarım aramalarda çıkarmaz.",
-   "Raporda taranabilirlik engellerine, başlık uyumuna ve ölçülemeyen maddelere mutlaka bakın.",
-   "Sitenizi gerçekten tarayan ayrıntılı analizin tamamını sitemizde görebilirsiniz.",
-   "Web sitesini yenileyen arkadaşınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
+   "Yeni siteniz yayında ama Google'da çıkmıyor.",
+   "Suçlu bazen yapımdan kalan tek bir engel etiketi; ardından başlık, adres ve telefon uyumuna bakın.",
+   "Ama asıl tuzak: raporda ölçülemedi yazıyorsa, bu sorun yok değil, bilinmiyor demek.",
+   "Sitenizi kim yaptı, ajans mı siz mi? Tek kelime yazın, ücretsiz karnenizi profildeki linkten çıkarın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-03-markakarnem.jpg?v=67c632ed",
-  "olusturma": "2026-12-27T02:41:39+03:00"
+  "olusturma": "2026-12-27T02:41:39+03:00",
+  "claude_v1": "2026-12-27T03:26+03:00"
  }
 }
