@@ -469,7 +469,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-sgb.jpg?v=926780c4",
   "olusturma": "2026-12-26T15:43:48+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "ses": "2a752b4868",
+  "ses_kaynagi": "gemini"
  },
  "2026-12-31": {
   "id": "2026-12-31-sgb",
@@ -818,7 +820,9 @@
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-02-sgb.jpg?v=2a6fb7f5",
   "olusturma": "2026-12-26T20:28:41+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "ses": "8fff98c140",
+  "ses_kaynagi": "gemini"
  },
  "2027-01-03": {
   "id": "2027-01-03-sgb",
