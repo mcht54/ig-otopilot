@@ -1,0 +1,63 @@
+name: Elle hazırlanmış videoyu paylaş
+
+# Yalnız elle tetiklenir. Video 'elle-<ad>' sürümünden, açıklama elle/<ad>.txt dosyasından gelir. Aynı ad ikinci kez paylaşılmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      ad:
+        description: "İçerik adı (elle/<ad>.txt)"
+        required: true
+
+concurrency:
+  group: otopilot-elle
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  paylas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Istanbul
+      PYTHONPATH: .
+      MARKA: sitemucidi
+      AD: ${{ inputs.ad }}
+      IG_API: ${{ vars.IG_API }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      IG_SITEMUCIDI_ID: ${{ secrets.IG_SITEMUCIDI_ID }}
+      IG_SITEMUCIDI_TOKEN: ${{ secrets.IG_SITEMUCIDI_TOKEN }}
+      META_SITEMUCIDI_IG_ID: ${{ secrets.META_SITEMUCIDI_IG_ID }}
+      META_SITEMUCIDI_PAGE_ID: ${{ secrets.META_SITEMUCIDI_PAGE_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_SITEMUCIDI_REFRESH_TOKEN: ${{ secrets.YT_SITEMUCIDI_REFRESH_TOKEN }}
+      TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+      TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+      TT_SITEMUCIDI_REFRESH_TOKEN: ${{ secrets.TT_SITEMUCIDI_REFRESH_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Araçlar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt
+      - name: Videoyu indir
+        run: gh release download "elle-$AD" -p '*.mp4' -O elle.mp4
+      - name: Paylaş
+        run: python -m otopilot.elle
+      - name: Sonucu kaydet
+        if: always()
+        run: |
+          [ -f "elle/$AD.json" ] || exit 0
+          git config user.name "otopilot"
+          git config user.email "otopilot@users.noreply.github.com"
+          git add "elle/$AD.json"
+          git commit -m "elle paylaşım: $AD"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
