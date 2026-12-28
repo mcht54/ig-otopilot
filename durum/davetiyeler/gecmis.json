@@ -62,7 +62,7 @@
    "ig_reels_avg_watch_time": 2950
   },
   "olcum_zamani": "2026-12-13T19:36:28.817770+03:00",
-  "skor": 2.48
+  "skor": 2.498
  },
  {
   "tarih": "2026-11-24",
@@ -113,7 +113,7 @@
    "ig_reels_avg_watch_time": 2542
   },
   "olcum_zamani": "2026-12-14T19:36:20.083246+03:00",
-  "skor": 1.491
+  "skor": 1.501
  },
  {
   "tarih": "2026-11-25",
@@ -159,7 +159,7 @@
    "ig_reels_avg_watch_time": 1499
   },
   "olcum_zamani": "2026-12-16T19:36:09.893849+03:00",
-  "skor": 2.242
+  "skor": 2.257
  },
  {
   "tarih": "2026-11-26",
@@ -211,7 +211,7 @@
    "ig_reels_avg_watch_time": 2088
   },
   "olcum_zamani": "2026-12-17T19:36:17.252353+03:00",
-  "skor": 1.463
+  "skor": 1.473
  },
  {
   "tarih": "2026-11-27",
@@ -258,7 +258,7 @@
    "ig_reels_avg_watch_time": 2774
   },
   "olcum_zamani": "2026-12-18T19:36:49.280309+03:00",
-  "skor": 0.43
+  "skor": 0.431
  },
  {
   "tarih": "2026-11-28",
@@ -303,7 +303,7 @@
    "ig_reels_avg_watch_time": 2321
   },
   "olcum_zamani": "2026-12-19T19:36:09.068290+03:00",
-  "skor": 0.968
+  "skor": 0.974
  },
  {
   "tarih": "2026-11-29",
@@ -348,7 +348,7 @@
    "ig_reels_avg_watch_time": 1593
   },
   "olcum_zamani": "2026-12-20T19:36:00.847968+03:00",
-  "skor": 1.549
+  "skor": 1.56
  },
  {
   "tarih": "2026-11-30",
@@ -464,7 +464,7 @@
    "ig_reels_avg_watch_time": 1387
   },
   "olcum_zamani": "2026-12-23T19:30:38.615475+03:00",
-  "skor": 2.533
+  "skor": 2.552
  },
  {
   "tarih": "2026-12-03",
@@ -518,7 +518,7 @@
    "ig_reels_avg_watch_time": 2613
   },
   "olcum_zamani": "2026-12-25T19:36:02.666289+03:00",
-  "skor": 2.431
+  "skor": 2.449
  },
  {
   "tarih": "2026-12-05",
@@ -563,7 +563,7 @@
    "ig_reels_avg_watch_time": 2443
   },
   "olcum_zamani": "2026-12-26T19:36:29.861885+03:00",
-  "skor": 0.967
+  "skor": 0.973
  },
  {
   "tarih": "2026-12-06",
@@ -608,7 +608,7 @@
    "ig_reels_avg_watch_time": 1453
   },
   "olcum_zamani": "2026-12-27T19:38:56.815482+03:00",
-  "skor": 0.49
+  "skor": 0.492
  },
  {
   "tarih": "2026-12-07",
@@ -652,8 +652,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2436
   },
-  "olcum_zamani": "2026-12-27T19:38:57.797378+03:00",
-  "skor": 4.157
+  "olcum_zamani": "2026-12-28T19:36:18.763592+03:00",
+  "skor": 4.191
  },
  {
   "tarih": "2026-12-08",
@@ -697,8 +697,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2618
   },
-  "olcum_zamani": "2026-12-27T19:38:58.587777+03:00",
-  "skor": 1.695
+  "olcum_zamani": "2026-12-28T19:36:20.307333+03:00",
+  "skor": 1.706
  },
  {
   "tarih": "2026-12-09",
@@ -742,8 +742,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 2054
   },
-  "olcum_zamani": "2026-12-27T19:38:59.165731+03:00",
-  "skor": 0.968
+  "olcum_zamani": "2026-12-28T19:36:20.905375+03:00",
+  "skor": 0.974
  },
  {
   "tarih": "2026-12-10",
@@ -793,8 +793,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1792
   },
-  "olcum_zamani": "2026-12-27T19:38:59.971926+03:00",
-  "skor": 0.967
+  "olcum_zamani": "2026-12-28T19:36:21.612862+03:00",
+  "skor": 0.973
  },
  {
   "tarih": "2026-12-11",
@@ -837,17 +837,17 @@
    "instagram_hikaye": "http-ig-hikaye:18108104630034223"
   },
   "olcum": {
-   "reach": 137,
-   "views": 144,
+   "reach": 138,
+   "views": 145,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1779
+   "ig_reels_avg_watch_time": 1767
   },
-  "olcum_zamani": "2026-12-27T19:39:00.400178+03:00",
-  "skor": 0.521
+  "olcum_zamani": "2026-12-28T19:36:22.110090+03:00",
+  "skor": 0.527
  },
  {
   "tarih": "2026-12-12",
@@ -899,8 +899,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 1773
   },
-  "olcum_zamani": "2026-12-27T19:39:01.073042+03:00",
-  "skor": 0.532
+  "olcum_zamani": "2026-12-28T19:36:22.678445+03:00",
+  "skor": 0.534
  },
  {
   "tarih": "2026-12-13",
@@ -952,8 +952,8 @@
    "total_interactions": 5,
    "ig_reels_avg_watch_time": 1710
   },
-  "olcum_zamani": "2026-12-27T19:39:02.074787+03:00",
-  "skor": 3.789
+  "olcum_zamani": "2026-12-28T19:36:23.692315+03:00",
+  "skor": 3.816
  },
  {
   "tarih": "2026-12-14",
@@ -1005,8 +1005,8 @@
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 3179
   },
-  "olcum_zamani": "2026-12-27T19:39:02.623028+03:00",
-  "skor": 0.972
+  "olcum_zamani": "2026-12-28T19:36:24.313553+03:00",
+  "skor": 0.978
  },
  {
   "tarih": "2026-12-15",
@@ -1042,17 +1042,17 @@
    "instagram_hikaye": "http-ig-hikaye:18103350470395133"
   },
   "olcum": {
-   "reach": 138,
-   "views": 151,
+   "reach": 139,
+   "views": 156,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 2236
+   "ig_reels_avg_watch_time": 2239
   },
-  "olcum_zamani": "2026-12-27T19:39:03.126030+03:00",
-  "skor": 0.97
+  "olcum_zamani": "2026-12-28T19:36:24.908298+03:00",
+  "skor": 0.977
  },
  {
   "tarih": "2026-12-16",
@@ -1095,17 +1095,17 @@
    "instagram_hikaye": "http-ig-hikaye:18111059786357593"
   },
   "olcum": {
-   "reach": 163,
-   "views": 173,
+   "reach": 164,
+   "views": 176,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 2741
+   "ig_reels_avg_watch_time": 3125
   },
-  "olcum_zamani": "2026-12-27T19:39:03.573925+03:00",
-  "skor": 0.997
+  "olcum_zamani": "2026-12-28T19:36:25.400462+03:00",
+  "skor": 1.004
  },
  {
   "tarih": "2026-12-17",
@@ -1157,8 +1157,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2231
   },
-  "olcum_zamani": "2026-12-27T19:39:04.101066+03:00",
-  "skor": 0.452
+  "olcum_zamani": "2026-12-28T19:36:26.048846+03:00",
+  "skor": 0.454
  },
  {
   "tarih": "2026-12-18",
@@ -1210,8 +1210,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2561
   },
-  "olcum_zamani": "2026-12-27T19:39:04.489232+03:00",
-  "skor": 0.578
+  "olcum_zamani": "2026-12-28T19:36:26.687435+03:00",
+  "skor": 0.58
  },
  {
   "tarih": "2026-12-19",
@@ -1257,8 +1257,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 2113
   },
-  "olcum_zamani": "2026-12-27T19:39:05.008087+03:00",
-  "skor": 0.487
+  "olcum_zamani": "2026-12-28T19:36:27.340591+03:00",
+  "skor": 0.489
  },
  {
   "tarih": "2026-12-20",
@@ -1303,8 +1303,8 @@
    "total_interactions": 3,
    "ig_reels_avg_watch_time": 2256
   },
-  "olcum_zamani": "2026-12-27T19:39:05.525432+03:00",
-  "skor": 2.498
+  "olcum_zamani": "2026-12-28T19:36:30.121367+03:00",
+  "skor": 2.516
  },
  {
   "tarih": "2026-12-21",
@@ -1356,8 +1356,8 @@
    "total_interactions": 2,
    "ig_reels_avg_watch_time": 2916
   },
-  "olcum_zamani": "2026-12-27T19:39:05.956513+03:00",
-  "skor": 2.958
+  "olcum_zamani": "2026-12-28T19:36:30.726879+03:00",
+  "skor": 2.98
  },
  {
   "tarih": "2026-12-22",
@@ -1394,17 +1394,17 @@
    "instagram_hikaye": "http-ig-hikaye:18236024323330781"
   },
   "olcum": {
-   "reach": 173,
+   "reach": 174,
    "views": 192,
    "likes": 0,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 2787
+   "ig_reels_avg_watch_time": 3121
   },
-  "olcum_zamani": "2026-12-27T19:39:06.694104+03:00",
-  "skor": 0.658
+  "olcum_zamani": "2026-12-28T19:36:32.131869+03:00",
+  "skor": 0.664
  },
  {
   "tarih": "2026-12-23",
@@ -1440,17 +1440,17 @@
    "instagram_hikaye": "http-ig-hikaye:17961809772321885"
   },
   "olcum": {
-   "reach": 129,
-   "views": 151,
+   "reach": 131,
+   "views": 153,
    "likes": 1,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 3413
+   "ig_reels_avg_watch_time": 3848
   },
-  "olcum_zamani": "2026-12-27T19:39:07.406843+03:00",
-  "skor": 2.874
+  "olcum_zamani": "2026-12-28T19:36:33.466024+03:00",
+  "skor": 2.866
  },
  {
   "tarih": "2026-12-24",
@@ -1499,17 +1499,17 @@
    "instagram_hikaye": "http-ig-hikaye:18141640891800841"
   },
   "olcum": {
-   "reach": 160,
-   "views": 168,
+   "reach": 161,
+   "views": 169,
    "likes": 1,
    "comments": 0,
    "saved": 2,
    "shares": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 2309
+   "ig_reels_avg_watch_time": 2306
   },
-  "olcum_zamani": "2026-12-27T19:39:07.810241+03:00",
-  "skor": 3.299
+  "olcum_zamani": "2026-12-28T19:36:34.512478+03:00",
+  "skor": 3.31
  },
  {
   "tarih": "2026-12-25",
@@ -1563,8 +1563,8 @@
    "total_interactions": 0,
    "ig_reels_avg_watch_time": 3737
   },
-  "olcum_zamani": "2026-12-27T19:39:08.290096+03:00",
-  "skor": 0.521
+  "olcum_zamani": "2026-12-28T19:36:35.081674+03:00",
+  "skor": 0.523
  },
  {
   "tarih": "2026-12-26",
@@ -1611,7 +1611,19 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/Dha0DkEMDlj/",
    "instagram_hikaye": "http-ig-hikaye:18030492602868683"
-  }
+  },
+  "olcum": {
+   "reach": 115,
+   "views": 119,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 3248
+  },
+  "olcum_zamani": "2026-12-28T19:36:35.687967+03:00",
+  "skor": 0.439
  },
  {
   "tarih": "2026-12-27",
@@ -1652,6 +1664,47 @@
    "tiktok": "atlandı: anahtar yok",
    "instagram": "https://www.instagram.com/reel/DhdY2m3hqFm/",
    "instagram_hikaye": "http-ig-hikaye:18121682704825221"
+  }
+ },
+ {
+  "tarih": "2026-12-28",
+  "tur": "reels",
+  "format": "taraf",
+  "anahtar": "taraf:cocuksuz",
+  "ek_anahtarlar": [],
+  "konu": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+  "baslik": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+  "metin_kaynagi": "banka",
+  "durum": "yayinlandi",
+  "klasor": "cikti/2026-12-28/davetiyeler",
+  "anlatim": [
+   "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
+   "Yazılır diyen haklı: salonda yer sayılı, misafir bunu kapıda öğrenmesin.",
+   "Ayıp diyen de haklı: çocuğunu bırakacak kimsesi olmayan kırılır, belki hiç gelmez.",
+   "Yalnız yazmazsanız bunu herkese telefonda siz anlatacaksınız.",
+   "Siz olsanız? Yazılır mı, ayıp mı, yoruma bırakın."
+  ],
+  "ses_kaynagi": "plan-hazir",
+  "aciklama": "Çocuksuz düğün, davetiyeye yazılır mı, ayıp mı?\n\nDüğün davetiyesine \"çocuksuz\" notu düşmek kimi evde olağan, kimi evde küslük sebebi. Sizin ailede nasıl karşılanırdı?\n\n💬 Yazılır / Ayıp: Tarafınızı yoruma tek kelimeyle yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nikahdavetiyesi #nişandavetiyesi #kınadavetiyesi",
+  "acilis_kalite": {
+   "puan": 100,
+   "gecti": true,
+   "sorunlar": [],
+   "yeniden": false
+  },
+  "video_yedek": "2026-12-28-davetiyeler-reel.mp4",
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-davetiyeler.jpg?v=y",
+  "medya_id": "18064880012657636",
+  "link": "https://www.instagram.com/reel/Dhf9U9kIEns/",
+  "yayin_zamani": "2026-12-28T19:43:37.689987+03:00",
+  "hikaye_id": "18512637274101944",
+  "platformlar": {
+   "facebook": "https://www.facebook.com/reel/4186174998185342",
+   "facebook_hikaye": "http-fb-hikaye:2721700211620364",
+   "youtube": "https://youtube.com/shorts/ZoAWw68QI9s",
+   "tiktok": "atlandı: anahtar yok",
+   "instagram": "https://www.instagram.com/reel/Dhf9U9kIEns/",
+   "instagram_hikaye": "http-ig-hikaye:18512637274101944"
   }
  }
 ]
