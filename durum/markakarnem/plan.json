@@ -1,125 +1,4 @@
 {
- "2026-12-27": {
-  "id": "2026-12-27-markakarnem",
-  "gun": "2026-12-27",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Emlak ofisleri internette nasıl görünüyor?",
-  "anahtar": "sektor:emlak",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:emlak",
-   "konu": "Emlak ofisleri internette nasıl görünüyor?",
-   "anahtar_kelime": "emlak ofisleri internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Emlak ofisleri internette nasıl görünüyor?",
-    "Özet: Emlak ofisinizin Google profili, web sitesi ve Instagram görünürlüğünü analiz edin; bölge aramalarında ve iletişim yollarındaki eksikleri görün.",
-    "Müşteri sizi nasıl buluyor?: Emlak için tipik dijital karar süreci. Emlak sektöründe müşteri iki farklı amaçla gelir: ev arayanlar ve mülkünü satmak ya da kiraya vermek isteyenler. İkisi de ofisin bölgeyi tanıyıp tanımadığını, güvenilir olup olmadığını ve kolay ulaşılabilir olduğunu anlamak ister. Google profili bölge aramaları",
-    "Üç kanal, tek görünüm: Emlak ofisleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Google İşletme Profili, ofisin konumunu, çalışma saatlerini ve telefonunu gösterir. Doğru kategori, bölgeyi yansıtan adres ve güncel fotoğraflar, semt aramalarında ofisi bulan kişiye güven verir. Satış ve kiralama için arayın",
-    "Instagram Sosyal vitrin: Instagram yeni portföyleri, bölge tanıtımlarını ve ekibi göstermek için kullanılabilir. Profilde telefon ya da WhatsApp gibi net bir iletişim yolu bulunması önemlidir.",
-    "Web sitesi Dijital merkez: Web sitesi; hizmet verilen bölgeleri, satış ve kiralama süreçlerini ve iletişim yollarını anlatmak için uygundur. Başlıklarda ve açıklamalarda bölge adlarının doğal biçimde geçmesi, arama motorlarının sitenin hangi bölgeye hizmet verdiğini anlamasına yardımcı olur. 5252kontrolle ölçülür Marka Skoru,",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Emlak ofisleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sektör incelemesi",
-     "baslik": "Emlak ofisleri internette nasıl görünüyor",
-     "alt": "Ev arayan ve satanların baktığı noktalar"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Kritik noktalar",
-     "baslik": "Müşterinin baktığı üç temel alan",
-     "maddeler": [
-      "Bölge aramalarında Google harita kaydı",
-      "Portföy ve güven veren Instagram vitrini",
-      "Bölge adlarını içeren net bir web sitesi",
-      "Kolay ulaşılabilir WhatsApp ve telefon hattı"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/emlak",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "52 kontrolden geçen gerçek karne"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Ofisinizin dijital görünümünü görün",
-     "alt": "Kaydedin, emlakçı ortağınıza hemen gönderin"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Sektör incelemesi",
-    "baslik": "Emlak ofisleri internette böyle görünüyor",
-    "alt": "Tüm detaylar profildeki yeni videoda"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-27",
-   "denenen_formatlar": [
-    "ornek_rapor",
-    "yerel_karne",
-    "arac_demo",
-    "sektor_ipucu",
-    "soru_cevap"
-   ],
-   "editor": {
-    "puan": 9.8,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9.8,
-     "kitle": 10.0,
-     "tek_mesaj": 10.0,
-     "deger": 10.0,
-     "cta": 10.0,
-     "hata": 9.3,
-     "ozgunluk": 9.8
-    },
-    "notlar": "s1.baslik içinde 4 madde listelenmesine rağmen 'üç temel alan' denilerek çelişki yaratılmıştı ve öğrenme kurallarındaki 'sayı içermeme' kuralı ihlal edilmişti. Ayrıca s3.baslik'taki 'görünümünü görün' kelime tekrarı düzeltildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Emlak ofisleri internette nasıl görünüyor inceledik.\n\nEv arayan veya mülkünü teslim edecek müşteriler, ofisin bölge uzmanlığına ve iletişim kolaylığına bakar.\nGoogle Haritalar, Instagram ve web sitenizin birbiriyle tutarlı olması güven kazandırır.\nDijitaldeki eksiklerinizi ve Marka Skorunuzu 52 kontrolle öğrenin.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, emlakçı ortağınıza hemen gönderin.\n\n#emlakofisi #googleharitalar #yerelseo #markaskoru #sakarya",
-  "anlatim": [
-   "Ev arayanlar ofisinizden önce haritanıza bakar.",
-   "Bölge aramalarında bulunamayan ve iletişim yolu eksik olan profiller güven vermez.",
-   "Net bir web sitesi ve güncel vitrin ofisinizi öne çıkarır.",
-   "Haritanızı güçlendirmek için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-27-markakarnem.jpg?v=e0d745fe",
-  "olusturma": "2026-12-20T01:56:26+03:00",
-  "cesit_v1": true,
-  "ses": "e6a2cff24a",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-28": {
   "id": "2026-12-28-markakarnem",
   "gun": "2026-12-28",
@@ -1029,6 +908,125 @@
   "claude_v1": "2026-12-27T03:26+03:00",
   "cesit_v1": true,
   "ses": "e1bd2de729",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-04": {
+  "id": "2027-01-04-markakarnem",
+  "gun": "2027-01-04",
+  "kod": "markakarnem",
+  "format": "taraf",
+  "konu": "Usta ararken Google mı, ChatGPT mi?",
+  "anahtar": "taraf:google-chatgpt",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:google-chatgpt",
+   "konu": "Usta ararken Google mı, ChatGPT mi?",
+   "anahtar_kelime": "Google'da çıkmak",
+   "sabit": "banka",
+   "olgular": [
+    "Haritayı, yorumu, telefonu kendisi görüyor",
+    "Liste değil, iki üç isim istiyor",
+    "Sizin işletmenizi sorsanız ne cevap verir?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/markakarnem/arama-motoru.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/yapay-zeka.jpg",
+     "a_ad": "Google",
+     "b_ad": "ChatGPT",
+     "baslik": "Usta ararken Google mı, ChatGPT mi?",
+     "kanca_yeni": "Usta ararken Google mı, ChatGPT mi?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/arama-motoru.jpg",
+     "yan": "a",
+     "etiket": "Google",
+     "baslik": "Haritayı, yorumu, telefonu kendisi görüyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/yapay-zeka.jpg",
+     "yan": "b",
+     "etiket": "ChatGPT",
+     "baslik": "Liste değil, iki üç isim istiyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/markakarnem/arama-motoru.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/yapay-zeka.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Sizin işletmenizi sorsanız ne cevap verir?",
+     "alt": "Bugün bir kez deneyin"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/markakarnem/arama-motoru.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/yapay-zeka.jpg",
+     "a_ad": "Google",
+     "b_ad": "ChatGPT",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/markakarnem/arama-motoru.jpg",
+    "etiket": "Google / ChatGPT",
+    "baslik": "Usta ararken Google mı, ChatGPT mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "Usta ararken Google mı, ChatGPT mi?",
+    "Google diyen haritayı, yorumu, telefonu kendi gözüyle görmek istiyor.",
+    "ChatGPT diyen uzun liste istemiyor, iki üç isim yetiyor.",
+    "Kendi işletmenizi sorsanız ne cevap verirler, hiç denediniz mi?",
+    "Siz nereye soruyorsunuz? Google ya da ChatGPT yazın."
+   ],
+   "sabit_aciklama": "Google'da çıkmak yetiyor mu, yapay zekâya soran müşteri de arttı mı? Siz ustayı nerede arıyorsunuz?",
+   "secenekler": [
+    "Google",
+    "ChatGPT"
+   ],
+   "tohum": "markakarnem:2027-01-04",
+   "denenen_formatlar": [
+    "taraf",
+    "sektor_ipucu",
+    "yerel_karne",
+    "ornek_rapor",
+    "arac_demo",
+    "soru_cevap"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "Usta ararken Google mı, ChatGPT mi?\n\nGoogle'da çıkmak yetiyor mu, yapay zekâya soran müşteri de arttı mı? Siz ustayı nerede arıyorsunuz?\n\n💬 Google / ChatGPT: tarafınızı yoruma tek kelimeyle yazın.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #küçükişletme #instagramipuçları #yerelseo",
+  "anlatim": [
+   "Usta ararken Google mı, ChatGPT mi?",
+   "Google diyen haritayı, yorumu, telefonu kendi gözüyle görmek istiyor.",
+   "ChatGPT diyen uzun liste istemiyor, iki üç isim yetiyor.",
+   "Kendi işletmenizi sorsanız ne cevap verirler, hiç denediniz mi?",
+   "Siz nereye soruyorsunuz? Google ya da ChatGPT yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-04-markakarnem.jpg?v=b8013562",
+  "olusturma": "2026-12-28T03:03:43+03:00",
+  "cesit_v1": true,
+  "ses": "b264f11e20",
   "ses_kaynagi": "gemini"
  }
 }

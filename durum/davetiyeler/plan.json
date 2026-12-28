@@ -1,128 +1,4 @@
 {
- "2026-12-27": {
-  "id": "2026-12-27-davetiyeler",
-  "gun": "2026-12-27",
-  "kod": "davetiyeler",
-  "format": "siparis_nasil",
-  "konu": "Basılı davetiye nasıl sipariş edilir",
-  "anahtar": "siparis:52",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "siparis:52",
-   "konu": "Basılı davetiye nasıl sipariş edilir",
-   "anahtar_kelime": "davetiye siparişi",
-   "olgular": [
-    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
-    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
-    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
-    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye; kod sipariş onayında e-postaya gelir.",
-    "Örnek model: Kapaklı Gri Zarflı Şeffaf Düğün Davetiyesi Modeli-236"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
-     "etiket": "Davetiye siparişi",
-     "baslik": "Adet ve fiyat nasıl netleşir?",
-     "alt": "Hane başına kaç davetiye gerekir?",
-     "kanca_yeni": "Davetiyede yedek şart mı, israf mı?"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 3.0,
-     "no": 1,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
-     "etiket": "1. adım",
-     "baslik": "Modeli seçin, adedi belirleyin"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
-     "etiket": "Süreç",
-     "baslik": "Sonrası çok kolay",
-     "maddeler": [
-      "İsim, tarih, saat ve mekânı yazın",
-      "Teklifinizi alın",
-      "WhatsApp'tan yazım kontrolü yapın"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "rakam",
-     "sure": 3.6,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
-     "etiket": "İpucu",
-     "rakam": "+%10",
-     "baslik": "Hane sayısına yedek ekleyin",
-     "alt": "Son dakika davetlileri için güvenlik payı"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Dijital davetiye de hediye",
-     "alt": "Siparişe ₺650+KDV değerinde"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/29373.jpg",
-    "etiket": "Sipariş ipucu",
-    "baslik": "Kaç davetiye bastırmalı?",
-    "alt": "Hane sayısı + birkaç yedek önerisi"
-   },
-   "format": "siparis_nasil",
-   "tam_maddeler": [
-    "İsim, tarih, saat ve mekânı yazın",
-    "Teklifinizi alın",
-    "Yazım kontrolü WhatsApp'tan, sonra baskı"
-   ],
-   "tohum": "davetiyeler:2026-12-27",
-   "denenen_formatlar": [
-    "dijital_davetiye",
-    "siparis_nasil",
-    "kampanya",
-    "model_vitrin"
-   ],
-   "editor": {
-    "puan": 8.6,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 8,
-     "kitle": 9,
-     "tek_mesaj": 9,
-     "deger": 9,
-     "cta": 6,
-     "hata": 10,
-     "ozgunluk": 9
-    },
-    "notlar": "Taslakta kanca izleyiciyi yakalayacak kadar net ve merak uyandırıcı değildi; kitle içgörüsündeki en büyük yanılgı olan adet hesabı öne çıkarıldı. s4 sahnesinde ve açıklamada Kural 13'ün zorunlu kıldığı somut kaydet/gönder çağrısı eksikti, tamamlandı."
-   },
-   "metin_kaynagi": "groq"
-  },
-  "aciklama": "",
-  "anlatim": [
-   "İşte kusursuz şeffaf düğün davetiyeniz!",
-   "Yüzden bine kadar adedi hane sayınıza göre belirleyin.",
-   "Bilgilerinizi girip teklif alın, WhatsApp'tan yazım kontrolünü tamamlayın.",
-   "Son dakika davetlileri için mutlaka birkaç yedek ekleyin.",
-   "Dijital hediyenizi kaçırmamak için kaydedin, tüm modeller profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-27-davetiyeler.jpg?v=12a92037",
-  "olusturma": "2026-12-20T01:55:36+03:00",
-  "cesit_v1": true,
-  "ses": "4e09206e5b",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-28": {
   "id": "2026-12-28-davetiyeler",
   "gun": "2026-12-28",
@@ -1016,6 +892,124 @@
   "claude_v1": "2026-12-27T03:24+03:00",
   "cesit_v1": true,
   "ses": "30d0e3f831",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-04": {
+  "id": "2027-01-04-davetiyeler",
+  "gun": "2027-01-04",
+  "kod": "davetiyeler",
+  "format": "taraf",
+  "konu": "Davetiyeyi kız tarafı mı öder, erkek mi?",
+  "anahtar": "taraf:kim-oder",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:kim-oder",
+   "konu": "Davetiyeyi kız tarafı mı öder, erkek mi?",
+   "anahtar_kelime": "düğün davetiyesi",
+   "sabit": "banka",
+   "olgular": [
+    "Bazı evlerde modeli seçen de ödeyen de kız evi",
+    "Bazı evlerde düğün masrafı erkek evinin",
+    "Peki bu konuyu ilk kim açacak?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/pudra.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/siyah-altin.jpg",
+     "a_ad": "Kız tarafı",
+     "b_ad": "Erkek tarafı",
+     "baslik": "Davetiyeyi kız tarafı mı öder, erkek mi?",
+     "kanca_yeni": "Davetiyeyi kız tarafı mı öder, erkek mi?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/pudra.jpg",
+     "yan": "a",
+     "etiket": "Kız tarafı",
+     "baslik": "Bazı evlerde modeli seçen de ödeyen de kız evi"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/siyah-altin.jpg",
+     "yan": "b",
+     "etiket": "Erkek tarafı",
+     "baslik": "Bazı evlerde düğün masrafı erkek evinin"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/pudra.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/siyah-altin.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Peki bu konuyu ilk kim açacak?",
+     "alt": "İki aile de karşı taraftan bekliyor olabilir"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/pudra.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/siyah-altin.jpg",
+     "a_ad": "Kız tarafı",
+     "b_ad": "Erkek tarafı",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/davetiyeler/pudra.jpg",
+    "etiket": "Kız tarafı / Erkek tarafı",
+    "baslik": "Davetiyeyi kız tarafı mı öder, erkek mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "Davetiyeyi kız tarafı mı öder, erkek mi?",
+    "Bazı evlerde âdet belli: modeli de kız evi seçer, parasını da o öder.",
+    "Bazı evlerde ise düğün masrafı erkek evinindir, davetiye de içinde.",
+    "İşin zor yanı şu: bu konuyu ilk kim açacak?",
+    "Sizin orada âdet ne? Kız tarafı ya da erkek tarafı yazın."
+   ],
+   "sabit_aciklama": "Davetiye parasını kimin ödediği şehirden şehre, evden eve değişiyor. Sizin orada âdet nasıl?",
+   "secenekler": [
+    "Kız tarafı",
+    "Erkek tarafı"
+   ],
+   "tohum": "davetiyeler:2027-01-04",
+   "denenen_formatlar": [
+    "taraf",
+    "dijital_davetiye",
+    "kampanya",
+    "siparis_nasil",
+    "model_vitrin"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "Davetiyeyi kız tarafı mı öder, erkek mi?\n\nDavetiye parasını kimin ödediği şehirden şehre, evden eve değişiyor. Sizin orada âdet nasıl?\n\n💬 Kız tarafı / Erkek tarafı: tarafınızı yoruma tek kelimeyle yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #kınadavetiyesi #nikahdavetiyesi #nişandavetiyesi",
+  "anlatim": [
+   "Davetiyeyi kız tarafı mı öder, erkek mi?",
+   "Bazı evlerde âdet belli: modeli de kız evi seçer, parasını da o öder.",
+   "Bazı evlerde ise düğün masrafı erkek evinindir, davetiye de içinde.",
+   "İşin zor yanı şu: bu konuyu ilk kim açacak?",
+   "Sizin orada âdet ne? Kız tarafı ya da erkek tarafı yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-04-davetiyeler.jpg?v=614e49d8",
+  "olusturma": "2026-12-28T03:03:33+03:00",
+  "cesit_v1": true,
+  "ses": "e7dd59ccce",
   "ses_kaynagi": "gemini"
  }
 }

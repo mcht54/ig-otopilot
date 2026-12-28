@@ -1,119 +1,4 @@
 {
- "2026-12-27": {
-  "id": "2026-12-27-sgb",
-  "gun": "2026-12-27",
-  "kod": "sgb",
-  "format": "guvenlik_ipucu",
-  "konu": "Sapanca'da bungalov kiralarken dikkat edilmesi gerekenler: 12 maddelik kontrol listesi",
-  "anahtar": "rehber:sapanca-bungalov-kiralarken-dikkat-edilmesi-gerekenler",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "rehber:sapanca-bungalov-kiralarken-dikkat-edilmesi-gerekenler",
-   "konu": "Sapanca'da bungalov kiralarken dikkat edilmesi gerekenler: 12 maddelik kontrol listesi",
-   "anahtar_kelime": "sapanca bungalov",
-   "olgular": [
-    "Makale: Sapanca'da bungalov kiralarken dikkat edilmesi gerekenler: 12 maddelik kontrol listesi",
-    "Özet: Sapanca'da bungalov kiralarken dikkat edilmesi gerekenler: belge numarası, kapora ve alıcı adı, fiyata dahil olanlar, havuz ısıtma, iptal koşulları, kamera beyanı.",
-    "Koşullar: Kapora ve iptal: Kapora oranı, iptalde iade edilip edilmediği ve kaç gün önceye kadar iptal edilebileceği yazılı olsun. Giriş ve çıkış saati: Geç giriş ya da erken çıkış mümkün mü? Kişi sayısı ve misafir: Fazladan kişi, ziyaretçi ve evcil hayvan kuralları.",
-    "Mahremiyet ve konum: Kamera beyanı: Konaklama alanında kamera olup olmadığını sorun. Bkz. Bungalovda gizli kamera kontrolü Konum ve yol: Açık adres, yolun durumu (özellikle kışın), markete ve göle uzaklık. Bkz. Sapanca'ya nasıl gidilir?",
-    "Sitemizde bu bilgiler hazır: Sapanca Güvenilir Bungalov'daki her tesis sayfasında belge numarası, işletmenin bildirdiği kapora alıcı adı, kapora ve iptal koşulları, kamera beyanı ve fiyatlar yazar. Yanıtını bulamadığınız soruyu ilan sayfasındaki soru-cevap bölümünden sorabilirsiniz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/gol-manzarali-jakuzili-bungalov.jpg",
-     "etiket": "Güvenli tatil rehberi",
-     "baslik": "Kapora göndermeden önce nelere bakmalısınız?",
-     "alt": "Ödeme yapmadan önce netleştirmeniz gereken adımlar"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.6,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/sobali-tiny-house-ic-mekan.jpg",
-     "etiket": "Kontrol adımları",
-     "baslik": "Ödeme öncesi netleştirin",
-     "maddeler": [
-      "Belge numarası ve alıcı adı teyidi",
-      "Isıtma, iptal ve kamera beyanı",
-      "Açık adres ve yol şartları"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://sapancaguvenilirbungalov.com.tr/rehber/sapanca-bungalov-kiralarken-dikkat-edilmesi-gerekenler/",
-     "sure": 6.0,
-     "kaydir": true,
-     "kaydir_px": 2200,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Detaylı kontrol rehberi sitede"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Birlikte gideceğiniz kişiye gönderin",
-     "alt": "Tatil öncesi lazım olacak, kaydetmeyi unutmayın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/ahsap-verandali-bungalov.jpg",
-    "etiket": "Güvenli konaklama",
-    "baslik": "Kapora öncesi kontrol listesi",
-    "alt": "Detaylı rehber ve tesis başvurusu profilde"
-   },
-   "format": "guvenlik_ipucu",
-   "tam_maddeler": [
-    "Koşullar",
-    "Mahremiyet ve konum",
-    "Sitemizde bu bilgiler hazır"
-   ],
-   "tohum": "sgb:2026-12-27",
-   "denenen_formatlar": [
-    "guvenlik_ipucu",
-    "belgeli_ayirt",
-    "belge_sorgula",
-    "basvuru_adimlari",
-    "kurucu_tesis",
-    "sahte_ilan_isletme",
-    "isletme_davet"
-   ],
-   "editor": {
-    "puan": 9.7,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 9,
-     "ozgunluk": 9
-    },
-    "notlar": "Kanca 5 kelimelik soru cümlesiyle haftalık öğrenme kuralına tam uyuyor ve somut sayı içermiyor. Kontrol listesi izleyicinin kaydetme ve paylaşma motivasyonunu doğrudan karşılıyor. Açıklamada yer alan art arda iki nokta (:) kullanımı temizlendi ve anlatım daha akıcı hale getirildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Sapanca bungalov tatilinde kapora öncesi nelere bakılmalı?\n\nBelge numarası, hesap sahibi adı ve iptal şartlarını sormadan ödeme göndermeyin.\nHavuz ısıtması ve yol durumunu teyit ederek sürprizlerin önüne geçin.\nBu listeyi tatile gidecek arkadaşınıza gönderin ve kaydetmeyi unutmayın.\n\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapancabungalov #sapanca #bungalovtatili #guvenlitatil",
-  "anlatim": [
-   "Kapora göndermeden önce nelere bakmalısınız?",
-   "Resmi belge numarasını, banka alıcı adını, ısıtma detayını ve iptal koşullarını mutlaka sorun.",
-   "Açık adresle yol durumunu önceden netleştirip tatsız sürprizlerin önüne geçin.",
-   "Huzurlu tatil için bu adımları kaydedin; tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: guvenlik_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-27-sgb.jpg?v=b5639a4f",
-  "olusturma": "2026-12-20T01:57:28+03:00",
-  "cesit_v1": true,
-  "ses": "ce2a37458b",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-28": {
   "id": "2026-12-28-sgb",
   "gun": "2026-12-28",
@@ -941,6 +826,126 @@
   "claude_v1": "2026-12-27T03:28+03:00",
   "cesit_v1": true,
   "ses": "2f358289de",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-04": {
+  "id": "2027-01-04-sgb",
+  "gun": "2027-01-04",
+  "kod": "sgb",
+  "format": "taraf",
+  "konu": "Bungalova köpek girsin mi, girmesin mi?",
+  "anahtar": "taraf:kopek",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:kopek",
+   "konu": "Bungalova köpek girsin mi, girmesin mi?",
+   "anahtar_kelime": "evcil hayvan kabul eden bungalov",
+   "sabit": "banka",
+   "olgular": [
+    "O da aileden, evde bırakılmaz",
+    "Alerjisi olan koltuktaki tüyden kaçıyor",
+    "Sizden önce kimin kaldığını sormadan bilemezsiniz"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/sgb/orman-ev.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/salon.jpg",
+     "a_ad": "Girsin",
+     "b_ad": "Girmesin",
+     "baslik": "Bungalova köpek girsin mi, girmesin mi?",
+     "kanca_yeni": "Bungalova köpek girsin mi, girmesin mi?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sgb/orman-ev.jpg",
+     "yan": "a",
+     "etiket": "Girsin",
+     "baslik": "O da aileden, evde bırakılmaz"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sgb/salon.jpg",
+     "yan": "b",
+     "etiket": "Girmesin",
+     "baslik": "Alerjisi olan koltuktaki tüyden kaçıyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/sgb/orman-ev.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/salon.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Sizden önce kimin kaldığını sormadan bilemezsiniz"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sgb/orman-ev.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/salon.jpg",
+     "a_ad": "Girsin",
+     "b_ad": "Girmesin",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/sgb/orman-ev.jpg",
+    "etiket": "Girsin / Girmesin",
+    "baslik": "Bungalova köpek girsin mi, girmesin mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "Bungalova köpek girsin mi, girmesin mi?",
+    "Girsin diyen için o da aileden; evde bırakıp tatile çıkamıyor.",
+    "Girmesin diyenin alerjisi var, koltukta tüy görünce gecesi zehir oluyor.",
+    "Sizden önce köpekle kalan oldu mu, sormadan bilemezsiniz.",
+    "Siz hangi taraftasınız? Girsin ya da girmesin yazın."
+   ],
+   "sabit_aciklama": "Evcil hayvan kabul eden bungalov arayan da çok, özellikle uzak duran da. Siz hangi taraftasınız?",
+   "secenekler": [
+    "Girsin",
+    "Girmesin"
+   ],
+   "tohum": "sgb:2027-01-04",
+   "denenen_formatlar": [
+    "taraf",
+    "belge_sorgula",
+    "guvenlik_ipucu",
+    "isletme_davet",
+    "kurucu_tesis",
+    "basvuru_adimlari",
+    "sahte_ilan_isletme",
+    "belgeli_ayirt"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "Bungalova köpek girsin mi, girmesin mi?\n\nEvcil hayvan kabul eden bungalov arayan da çok, özellikle uzak duran da. Siz hangi taraftasınız?\n\n💬 Girsin / Girmesin: tarafınızı yoruma tek kelimeyle yazın.\n👉 Kapora göndermeden önce sorulacaklar profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #haftasonu #jakuzilibungalov #balayı",
+  "anlatim": [
+   "Bungalova köpek girsin mi, girmesin mi?",
+   "Girsin diyen için o da aileden; evde bırakıp tatile çıkamıyor.",
+   "Girmesin diyenin alerjisi var, koltukta tüy görünce gecesi zehir oluyor.",
+   "Sizden önce köpekle kalan oldu mu, sormadan bilemezsiniz.",
+   "Siz hangi taraftasınız? Girsin ya da girmesin yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-04-sgb.jpg?v=3a7990ae",
+  "olusturma": "2026-12-28T03:03:56+03:00",
+  "cesit_v1": true,
+  "ses": "2c58d9a651",
   "ses_kaynagi": "gemini"
  }
 }
