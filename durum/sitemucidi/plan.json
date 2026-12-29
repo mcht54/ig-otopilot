@@ -949,38 +949,38 @@
      "telefon": true,
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/paket-emlak-gayrimenkul-vizyon.png",
-     "etiket": "Emlak Teması Paketleri",
-     "baslik": "Emlak ilanlarınız için hangi paket daha doğru?",
-     "alt": "Yalın, Vizyon ve Premium hazır web sitesi seçenekleri"
+     "etiket": "Emlak teması, 3 paket",
+     "baslik": "Emlak siteniz sade mi, hareketli mi?",
+     "alt": "Aynı hazır web sitesi; Yalın, Vizyon ve Premium pakette yan yana"
     },
     {
      "tur": "kart",
      "tip": "telefon",
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/paket-emlak-gayrimenkul-yalin.png",
-     "baslik": "Yalın paket sade bir görünüm sunar"
+     "baslik": "Yalın sade kalır. Peki üst pakette ne değişir?"
     },
     {
      "tur": "kart",
      "tip": "telefon",
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/paket-emlak-gayrimenkul-vizyon.png",
-     "baslik": "Vizyon ve Premium pakette hareket artar"
+     "baslik": "Vizyon ve Premium: hareket ve ek bölümler artar"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Emlak ofisiniz için hangisini seçerdiniz?",
-     "alt": "Kaydedip emlakçı ortağınıza gönderin."
+     "baslik": "Ofisiniz için hangisi: Yalın, Vizyon, Premium?",
+     "alt": "Kaydedin, site kararını birlikte vereceğiniz ortağınıza gönderin."
     }
    ],
    "hikaye": {
     "telefon": true,
     "gorsel": "file://{{KLASOR}}/paket-emlak-gayrimenkul-yalin.png",
-    "etiket": "Emlak Teması",
-    "baslik": "Sadelik mi yoksa hareketli tasarım mı?",
-    "alt": "3 paketin farkını videoda karşılaştırdık."
+    "etiket": "Emlak ofisleri",
+    "baslik": "Aynı emlak sitesi üç pakette nasıl değişiyor?",
+    "alt": "Gerçek tema önizlemelerini videoda yan yana koyduk."
    },
    "format": "tema_paket",
    "tohum": "sitemucidi:2027-01-05",
@@ -991,34 +991,35 @@
     "ozellik"
    ],
    "editor": {
-    "puan": 9.3,
+    "puan": 8.3,
     "uygulandi": false,
     "puanlar": {
      "kanca": 9,
      "kitle": 9,
-     "tek_mesaj": 10,
-     "deger": 9,
+     "tek_mesaj": 9,
+     "deger": 8,
      "cta": 10,
-     "hata": 10,
-     "ozgunluk": 8
+     "hata": 8,
+     "ozgunluk": 5
     },
-    "notlar": "Kanca 7 kelimelik soru formatıyla kurala tam uyuyor. Kapak başlığı 6 kelime sınırında ve güvenli alana uygun. Son sahnedeki somut kaydet/gönder çağrısı ile açıklamanın en son satırı birebir örtüşüyor (Kural 13). Olgular dışına çıkılmamış, karakter sınırlarına uyulmuş ve dil hatası bulunmuyor."
+    "notlar": "Kanca 'sade mi, hareketli mi?' 6 kelimelik, izleyiciyi ikiye bölen bir soru. Yorum sorusu tek kelimeyle cevaplanıyor. Son sahnedeki somut gönder çağrısı açıklamanın son satırıyla birebir aynı (Kural 13). Zayıf noktalar: (1) Konu, son içeriklerdeki 'Emlak-Gayrimenkul teması üç pakette' ile neredeyse "
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Emlak ilanlarınız için hazır web sitesi paketlerini karşılaştırdık.\n\nEmlak-Gayrimenkul temasında Yalın, Vizyon ve Premium seçenekleri var.\nPaket yükseldikçe sitedeki hareket ve ek bölümler artıyor.\nSitenizi ücretsiz oluşturup 7 gün boyunca deneyebilirsiniz. 🏢\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#hazırwebsitesi #emlak #gayrimenkul #sakarya #esnaf\nKaydedip emlakçı ortağınıza gönderin.",
+  "aciklama": "Emlak ofisine hazır web sitesi: sade mi, hareketli mi? 🏠\nEmlak-Gayrimenkul temasında Yalın, Vizyon ve Premium paketleri var.\nPaket yükseldikçe sitede hareket ve ek bölümler artıyor. Videodakiler sitedeki gerçek tema önizlemesi.\nSite oluşturmak ücretsiz, kaydedince 7 gün deniyorsunuz.\nSiz hangisini seçerdiniz? Yoruma tek kelime yazın: Yalın, Vizyon ya da Premium.\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n#hazırsite #websitesi #esnaf #sakarya\nKaydedin, site kararını birlikte vereceğiniz ortağınıza gönderin.",
   "anlatim": [
-   "Emlak ilanlarınız için her paket aynı olmuyor.",
-   "Yalın paket ilanlarınıza sade ve doğrudan bir vitrin sunar.",
-   "Vizyon ve Premium pakette hareket artar, portföyünüz hemen parlar.",
-   "Kaydedip emlakçı ortağınıza gönderin; profildeki linkten ücretsiz deneyin."
+   "Aynı emlak sitesi: sade de olur, hareketli de.",
+   "Yalın pakette her şey sade ve sakin. Ama asıl fark üst pakette başlıyor.",
+   "Vizyon ve Premium'da sayfa hareketlenir, ek bölümler artar; hepsi sitedeki gerçek önizleme.",
+   "Ofisiniz için hangisi? Yalın, Vizyon ya da Premium yazın; kaydedip ortağınıza gönderin, profildeki linkten ücretsiz deneyin."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-05-sitemucidi.jpg?v=9e1ac600",
-  "olusturma": "2026-12-29T04:08:03+03:00"
+  "olusturma": "2026-12-29T04:08:03+03:00",
+  "claude_v1": "2026-12-29T07:06+03:00"
  }
 }

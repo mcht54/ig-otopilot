@@ -232,5 +232,14 @@
    "cta 10"
   ],
   "not": "Soru kancası 6 kelimelik yapısıyla ve 374 somut verisiyle kurallara tam uyuyor. Slotlar kusursuz ve karakter sınırları içinde. Açıklama metnindeki çift iki nokta (:) kullanımı tekilleştirilerek akış pürüzsüzleştirildi."
+ },
+ {
+  "zaman": "2026-12-29T07:04+03:00",
+  "puan": 8.7,
+  "zayif": [
+   "hata 7",
+   "ozgunluk 8"
+  ],
+  "not": "Kanca 5 kelimelik bir soru ve işletmecinin her gün duyduğu bir derde dokunuyor. Tırnaklar Türkçe kullanıma göre çift tırnak yapıldı. 'İlanınızda belge numaranız görünür' cümlesi olgularda yok; bu nedenle s1.alt'tan ve aç"
  }
 ]

@@ -941,20 +941,20 @@
      "sure": 2.8,
      "gorsel": null,
      "etiket": "Teknik Servisler",
-     "baslik": "Kombisi bozulan müşteri ilk kime ulaşıyor?",
-     "alt": "Acil servis arayan müşterinin karar süreci"
+     "baslik": "Kombi bozulunca müşteri ilk kimi arar?",
+     "alt": "Arıza anında hızlı arama yapar, yakın ve güvenilir görünen servisi seçer"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Kritik Noktalar",
-     "baslik": "Arıza anında müşteri sizi nasıl seçer?",
+     "etiket": "Arıza Anında",
+     "baslik": "Peki müşteri servisi neye bakıp seçiyor?",
      "maddeler": [
-      "Acil aramada tıkla-ara butonu en kritik adım",
-      "Google profilinde saat ve hizmet bölgesi net olmalı",
-      "Instagram ekibi ve yapılan işleri göstermeli",
-      "52 dijital kontrolle eksiklerinizi görün"
+      "Mobilde tek dokunuşla arama ve WhatsApp",
+      "Google'da doğru kategori ve gerçek çalışma saati",
+      "Hangi marka ve bölgeye geldiğiniz açıkça yazılı",
+      "Instagram ikinci planda; yapılan işler güven verir"
      ]
     },
     {
@@ -967,21 +967,21 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Rapor sitede, tek tıkla inceleyin"
+     "ust_yazi": "Sizde hangisi eksik? Raporda görün"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Servisinizin dijital karnesi hazır mı?",
-     "alt": "Teknik servis sahiplerine gönderin, profilden ücretsiz ölçün."
+     "baslik": "Servisiniz arıza anında bulunuyor mu?",
+     "alt": "Kaydedin, teknik servisi olan bir tanıdığınıza gönderin."
     }
    ],
    "hikaye": {
     "gorsel": null,
     "etiket": "Teknik Servisler",
-    "baslik": "Kombisi bozulan müşteri ilk kime ulaşıyor?",
-    "alt": "Detaylar profildeki yeni videomuzda."
+    "baslik": "Su kaçıran makine, tek bir arama",
+    "alt": "Müşteri o aramada neye bakıyor? Yeni videoda."
    },
    "format": "sektor_ipucu",
    "tam_maddeler": [
@@ -999,35 +999,36 @@
     "arac_demo"
    ],
    "editor": {
-    "puan": 9.5,
+    "puan": 8.9,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 9.2,
-     "kitle": 9.6,
-     "tek_mesaj": 9.4,
-     "deger": 9.3,
-     "cta": 9.5,
-     "hata": 10.0,
-     "ozgunluk": 9.4
+     "kanca": 9,
+     "kitle": 9.5,
+     "tek_mesaj": 9,
+     "deger": 9,
+     "cta": 9,
+     "hata": 8.5,
+     "ozgunluk": 8
     },
-    "notlar": "Haftalık öğrenme dersleri doğrultusunda soru kalıbı yerine net durdurucu iddia kancasına geçildi ve 6 kelimelik kapak sınırına tam uyuldu. 'Somut sayı: yok' prensibi gereği s1.madde3 içindeki sayı ifadesi genel faydayla değiştirildi. Kural 13 gereğince s3.alt çağrısı açıklama metninin son satırına b"
+    "notlar": "Bu sektörün genel tanıtımı son içeriklerde zaten var, bu yüzden taslak arıza anı açısıyla ayrışıyor. Kanca 6 kelime; kombi arızası esnafın gerçek sahnesi ve sesle ekran aynı mesajı veriyor. Kapak 6 kelimeyle sınırda. Üç düzeltme yapıldı. (1) s1.madde2'deki 'hangi markaya geldiğiniz' anlamca bozuktu;"
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Teknik servis işletmeleri internette nasıl görünüyor merak ediyorsanız test edin.\n\nCihazı bozulan birinin vakti azdır; hızlıca Google'da arama yapar.\nProfilinizde tıkla-ara butonu, çalışma saatleri ve hizmet bölgeleri eksikse arayan kişi direkt rakibe ulaşır.\nWeb siteniz, Google İşletme Profiliniz ve Instagram 52 kontrolle incelenir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#teknikservis #googleişletmeprofili #yerelseo #sakarya #markakarnem",
+  "aciklama": "Teknik servis işletmeleri internette nasıl görünüyor? 🔧\nKombi durunca kimse uzun araştırma yapmaz.\nHızlı arar, yakın ve güvenilir görünen servisi seçer.\nTek dokunuşla arama, doğru saat ve hizmet bölgesi burada belirleyici.\nInstagram bu sektörde ikinci planda; asıl iş Google profili ve sitede.\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, teknik servisi olan bir tanıdığınıza gönderin.\n#yerelseo #googleişletmeprofili #esnaf #sakarya",
   "anlatim": [
-   "Kombi aniden bozulunca müşteri telefonuna sarılır.",
-   "Haritanızda tıkla-ara butonu ve hizmet bölgeleriniz net görünmüyorsa rakibe gider.",
-   "Web sitenizden Google profilinize kadar elli iki noktayı tek tıkla analiz ediyoruz.",
-   "O telefona ilk siz cevap verin; servis sahibi tanıdığınıza gönderip profilden ücretsiz ölçün."
+   "Sabah kombi bozuldu, müşteri ilk telefonda servis arıyor.",
+   "Peki neden yandaki servis seçiliyor? Tek dokunuşla arama, WhatsApp, gerçek çalışma saati; marka ve bölgesi açık olan servis öne çıkıyor.",
+   "Instagram ikinci planda; asıl mesele sizde hangisinin eksik olduğu, rapor bunu tek tek gösteriyor.",
+   "Teknik servisi olan bir tanıdığınıza gönderin, ücretsiz karnenizi profildeki linkten çıkarın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-05-markakarnem.jpg?v=8711321f",
   "olusturma": "2026-12-29T03:46:45+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "claude_v1": "2026-12-29T07:02+03:00"
  }
 }

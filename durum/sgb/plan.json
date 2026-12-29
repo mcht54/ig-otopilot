@@ -854,46 +854,46 @@
      "tip": "rakam",
      "sure": 3.4,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/bungalov-ic-mekan-sicak-havuz.jpg",
-     "etiket": "Kasım 2026 Verisi",
+     "etiket": "Sapanca: 374 belgeli tesis",
      "rakam": "374",
-     "baslik": "Sapanca'daki 374 belgeli tesisten biri misiniz?",
-     "alt": "Misafir sahte hesaplardan yoruldu, güven arıyor"
+     "baslik": "“Gerçek misiniz?” sorusundan yoruldunuz mu?",
+     "alt": "Sahte hesaplar yüzünden misafir belgeli tesisi de sorguluyor"
     },
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/sobali-tiny-house-ic-mekan.jpg",
-     "etiket": "Güven Doğrulaması",
-     "baslik": "Misafir sizi sahtelerden nasıl ayırt edecek?",
-     "alt": "Bakanlık belgeniz doğrudan ilanınızda görünür"
+     "etiket": "Görünen belge",
+     "baslik": "Belgeniz var; misafir onu nereden görsün?",
+     "alt": "Yalnız belgesi doğrulanan tesisler listelenir. Ama asıl soru başka:"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.0,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-a-frame-bungalov.jpg",
-     "etiket": "Resmî Kayıt",
-     "baslik": "Misafire güven veren sistem nasıl çalışır?",
+     "etiket": "Resmî kayıt eşleşmesi",
+     "baslik": "Belge gerçekten sizin mi, nasıl kanıtlanır?",
      "maddeler": [
-      "Belgeniz Bakanlık kaydıyla teyit edilir",
-      "Numaranız doğrulanır, sahte ilana kapatılır",
-      "Misafir doğrudan sizinle iletişime geçer"
+      "Belgeniz Bakanlık kaydıyla eşleştirilir",
+      "Sahiplik ya da yetkiniz telefonla teyit edilir",
+      "Numaranız ve belgeniz başka hesapta kullanılamaz"
      ]
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Kurucu tesis olarak ücretsiz katılın",
-     "alt": "Kaydedin, Sapanca'daki işletmeci dostunuza gönderin"
+     "baslik": "Kurucu tesisler ilk dönemde ücretsiz listelenir",
+     "alt": "“Gerçek misiniz?” sorusunu duyan işletmeci dostunuza gönderin"
     }
    ],
    "hikaye": {
     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
-    "etiket": "Tesis Sahiplerine",
-    "baslik": "Belgenizi gösterip sahte ilanları engelleyin",
-    "alt": "Ücretsiz başvuru linki profilde"
+    "etiket": "Tesis sahiplerine",
+    "baslik": "Belgeniz başka hesapta kullanılabilir mi?",
+    "alt": "Doğrulanmış belge başka hesapta kullanılamaz; link profilde"
    },
    "format": "belgeli_ayirt",
    "tam_maddeler": [
@@ -912,35 +912,36 @@
     "sahte_ilan_isletme"
    ],
    "editor": {
-    "puan": 9.9,
-    "uygulandi": false,
+    "puan": 8.7,
+    "uygulandi": true,
     "puanlar": {
-     "kanca": 10,
+     "kanca": 9,
      "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 9,
-     "ozgunluk": 10
+     "tek_mesaj": 9,
+     "deger": 9,
+     "cta": 9,
+     "hata": 7,
+     "ozgunluk": 8
     },
-    "notlar": "Soru kancası 6 kelimelik yapısıyla ve 374 somut verisiyle kurallara tam uyuyor. Slotlar kusursuz ve karakter sınırları içinde. Açıklama metnindeki çift iki nokta (:) kullanımı tekilleştirilerek akış pürüzsüzleştirildi."
+    "notlar": "Kanca 5 kelimelik bir soru ve işletmecinin her gün duyduğu bir derde dokunuyor. Tırnaklar Türkçe kullanıma göre çift tırnak yapıldı. 'İlanınızda belge numaranız görünür' cümlesi olgularda yok; bu nedenle s1.alt'tan ve açıklamadan çıkarıldı, yerine olgudaki 'yalnız belgesi doğrulanan tesisler listele"
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Sapanca belgeli bungalov tesisinizi güvenle tanıtın 🌿\n\nSapanca'da 374 belgeli konaklama tesisi kaydı bulunuyor.\nMisafirlerin sahte hesap endişesini Bakanlık belgenizle giderin.\nKomisyon ödemeden misafire doğrudan ulaşın, sahte ilanları önleyin.\n\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\nKaydedin, Sapanca'daki işletmeci dostunuza gönderin.\n\n#sapanca #sapancabungalov #bungalov #sapancagölü",
+  "aciklama": "Sapanca'da belgeli bungalov işletiyorsanız bu soruyu tanırsınız.\nMisafir arıyor ve soruyor: “Gerçek misiniz?”\nSahte hesaplar yüzünden belgeli tesisler de sorgulanıyor.\nBelgeniz Bakanlık kaydıyla eşleştirilir, sahiplik ya da yetkiniz telefonla teyit edilir.\nDoğrulanmış numaranız ve belgeniz başka hesapta kullanılamaz. Komisyon yok, misafir sizi doğrudan arar. 📞\nKurucu tesisler ilk dönemde ücretsiz listelenir. Başvuru linki profilde (sapancaguvenilirbungalov.com.tr).\nSizce misafire en çok ne güven verir, belge mi fotoğraf mı?\n“Gerçek misiniz?” sorusunu duyan işletmeci dostunuza gönderin.\n#sapanca #sapancabungalov #bungalov #sakarya",
   "anlatim": [
-   "Sapanca'daki üç yüz yetmiş dört belgeli tesis sahte hesaplarla boğuşuyor.",
-   "Fotoğraflarınız kopyalanırken misafir resmî belgenizi internette göremiyor.",
-   "Belgeniz Bakanlık kaydıyla teyit edilir, misafir doğrudan sizi arar.",
-   "Tesis türünüzü yorumlara yazın, Sapanca'daki işletmeci dostunuza gönderin."
+   "\"Gerçek misiniz?\" sorusundan yoruldunuz mu? Sorun belgede değil.",
+   "Sapanca'da üç yüz yetmiş dört belgeli tesis var ama sahte hesaplar yüzünden misafir hepsini sorguluyor. Peki belgenizi nereden görsün?",
+   "Burada belge Bakanlık kaydıyla eşleşir, sahiplik telefonla teyit edilir, numaranız başka hesapta kullanılamaz.",
+   "Bu soruyu en çok kimden duyuyorsunuz? Çift mi, aile mi, yazın. Tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-05-sgb.jpg?v=b6d905d9",
   "olusturma": "2026-12-29T04:00:31+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "claude_v1": "2026-12-29T07:04+03:00"
  }
 }
