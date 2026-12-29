@@ -223,5 +223,14 @@
    "deger 9"
   ],
   "not": "Kanca 6 kelimelik bir soru ve 'belge duvarda' açısı son içeriklerden farklı; 374 rakamı olgulardaki gibi kullanılmış. CTA belirli bir kişiyi hedefliyor ve açıklamanın son satırıyla aynı. Düzeltmeler: s1.alt'taki kesin id"
+ },
+ {
+  "zaman": "2026-12-29T03:56+03:00",
+  "puan": 9.9,
+  "zayif": [
+   "hata 9",
+   "cta 10"
+  ],
+  "not": "Soru kancası 6 kelimelik yapısıyla ve 374 somut verisiyle kurallara tam uyuyor. Slotlar kusursuz ve karakter sınırları içinde. Açıklama metnindeki çift iki nokta (:) kullanımı tekilleştirilerek akış pürüzsüzleştirildi."
  }
 ]

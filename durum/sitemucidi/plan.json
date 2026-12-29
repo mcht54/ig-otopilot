@@ -1,121 +1,4 @@
 {
- "2026-12-28": {
-  "id": "2026-12-28-sitemucidi",
-  "gun": "2026-12-28",
-  "kod": "sitemucidi",
-  "format": "taraf",
-  "konu": "Esnafa Instagram mı yeter, site mi lazım?",
-  "anahtar": "taraf:instagram-site",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "format": "taraf",
-   "anahtar": "taraf:instagram-site",
-   "konu": "Esnafa Instagram mı yeter, site mi lazım?",
-   "anahtar_kelime": "esnaf web sitesi",
-   "sabit": "banka",
-   "olgular": [
-    "Müşteri zaten orada, her gün iş paylaşıyorsunuz",
-    "Google'da arayan, adresinizi orada görmek istiyor",
-    "Hesabınız yarın kapansa müşteri sizi nerede bulur?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
-     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-usta.jpg",
-     "a_ad": "Instagram",
-     "b_ad": "Web sitesi",
-     "baslik": "Esnafa Instagram mı yeter, site mi lazım?",
-     "kanca_yeni": "Esnafa Instagram mı yeter, site mi lazım?"
-    },
-    {
-     "tur": "kart",
-     "tip": "savunma",
-     "sure": 3.4,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
-     "yan": "a",
-     "etiket": "Instagram",
-     "baslik": "Müşteri zaten orada, her gün iş paylaşıyorsunuz"
-    },
-    {
-     "tur": "kart",
-     "tip": "savunma",
-     "sure": 3.4,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/site-usta.jpg",
-     "yan": "b",
-     "etiket": "Web sitesi",
-     "baslik": "Google'da arayan, adresinizi orada görmek istiyor"
-    },
-    {
-     "tur": "kart",
-     "tip": "dugum",
-     "sure": 3.2,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
-     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-usta.jpg",
-     "etiket": "Bir de şu var",
-     "baslik": "Hesabınız yarın kapansa müşteri sizi nerede bulur?"
-    },
-    {
-     "tur": "kart",
-     "tip": "oy",
-     "sure": 3.6,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
-     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-usta.jpg",
-     "a_ad": "Instagram",
-     "b_ad": "Web sitesi",
-     "baslik": "Siz hangi taraftasınız?",
-     "alt": "Yoruma tek kelime yazın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:sablon/taraf/sitemucidi/instagram.jpg",
-    "etiket": "Instagram / Web sitesi",
-    "baslik": "Esnafa Instagram mı yeter, site mi lazım?",
-    "alt": "Tarafınızı videonun yorumlarına yazın"
-   },
-   "sabit_anlatim": [
-    "Esnafa Instagram mı yeter, site mi lazım?",
-    "Instagram diyen haklı: müşteri orada, her gün yeni iş paylaşıyorsunuz.",
-    "Site diyen de haklı: Google'da usta arayan, sizi orada görmek istiyor.",
-    "Peki hesabınız yarın kapansa müşteri sizi nerede bulacak?",
-    "Sizce hangisi? Instagram ya da site yazın."
-   ],
-   "sabit_aciklama": "Esnaf web sitesi yaptırmalı mı, Instagram hesabı yeter mi? İki tarafın da eli boş değil.",
-   "secenekler": [
-    "Instagram",
-    "Web sitesi"
-   ],
-   "tohum": "sitemucidi:2026-12-28",
-   "denenen_formatlar": [
-    "taraf",
-    "tema_paket",
-    "ozellik",
-    "yz_arama",
-    "sektor_demo"
-   ],
-   "metin_kaynagi": "banka"
-  },
-  "aciklama": "Esnafa Instagram mı yeter, site mi lazım?\n\nEsnaf web sitesi yaptırmalı mı, Instagram hesabı yeter mi? İki tarafın da eli boş değil.\n\n💬 Instagram / Web sitesi: tarafınızı yoruma tek kelimeyle yazın.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #sakarya #girişimcilik #dijitalpazarlama",
-  "anlatim": [
-   "Esnafa Instagram mı yeter, site mi lazım?",
-   "Instagram diyen haklı: müşteri orada, her gün yeni iş paylaşıyorsunuz.",
-   "Site diyen de haklı: Google'da usta arayan, sizi orada görmek istiyor.",
-   "Peki hesabınız yarın kapansa müşteri sizi nerede bulacak?",
-   "Sizce hangisi? Instagram ya da site yazın."
-  ],
-  "anlatim_kaynagi": "banka",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-sitemucidi.jpg?v=eacd3b61",
-  "olusturma": "2026-12-26T15:43:20+03:00",
-  "cesit_v1": true,
-  "ses": "9bfc7c12c4",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-29": {
   "id": "2026-12-29-sitemucidi",
   "gun": "2026-12-29",
@@ -1041,5 +924,101 @@
   "cesit_v1": true,
   "ses": "2a00300c74",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-05": {
+  "id": "2027-01-05-sitemucidi",
+  "gun": "2027-01-05",
+  "kod": "sitemucidi",
+  "format": "tema_paket",
+  "konu": "Emlak-Gayrimenkul teması üç pakette",
+  "anahtar": "paket:emlak-gayrimenkul",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "paket:emlak-gayrimenkul",
+   "konu": "Emlak-Gayrimenkul teması üç pakette",
+   "anahtar_kelime": "hazır web sitesi",
+   "olgular": [
+    "Emlak-Gayrimenkul temasının Yalın, Vizyon ve Premium paketleri var; paket yükseldikçe hareket ve ek bölümler artar.",
+    "Önizlemeler sitedeki gerçek tema önizlemesidir.",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-emlak-gayrimenkul-vizyon.png",
+     "etiket": "Emlak Teması Paketleri",
+     "baslik": "Emlak ilanlarınız için hangi paket daha doğru?",
+     "alt": "Yalın, Vizyon ve Premium hazır web sitesi seçenekleri"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-emlak-gayrimenkul-yalin.png",
+     "baslik": "Yalın paket sade bir görünüm sunar"
+    },
+    {
+     "tur": "kart",
+     "tip": "telefon",
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/paket-emlak-gayrimenkul-vizyon.png",
+     "baslik": "Vizyon ve Premium pakette hareket artar"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Emlak ofisiniz için hangisini seçerdiniz?",
+     "alt": "Kaydedip emlakçı ortağınıza gönderin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/paket-emlak-gayrimenkul-yalin.png",
+    "etiket": "Emlak Teması",
+    "baslik": "Sadelik mi yoksa hareketli tasarım mı?",
+    "alt": "3 paketin farkını videoda karşılaştırdık."
+   },
+   "format": "tema_paket",
+   "tohum": "sitemucidi:2027-01-05",
+   "denenen_formatlar": [
+    "tema_paket",
+    "sektor_demo",
+    "yz_arama",
+    "ozellik"
+   ],
+   "editor": {
+    "puan": 9.3,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9,
+     "kitle": 9,
+     "tek_mesaj": 10,
+     "deger": 9,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 8
+    },
+    "notlar": "Kanca 7 kelimelik soru formatıyla kurala tam uyuyor. Kapak başlığı 6 kelime sınırında ve güvenli alana uygun. Son sahnedeki somut kaydet/gönder çağrısı ile açıklamanın en son satırı birebir örtüşüyor (Kural 13). Olgular dışına çıkılmamış, karakter sınırlarına uyulmuş ve dil hatası bulunmuyor."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Emlak ilanlarınız için hazır web sitesi paketlerini karşılaştırdık.\n\nEmlak-Gayrimenkul temasında Yalın, Vizyon ve Premium seçenekleri var.\nPaket yükseldikçe sitedeki hareket ve ek bölümler artıyor.\nSitenizi ücretsiz oluşturup 7 gün boyunca deneyebilirsiniz. 🏢\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#hazırwebsitesi #emlak #gayrimenkul #sakarya #esnaf\nKaydedip emlakçı ortağınıza gönderin.",
+  "anlatim": [
+   "Emlak ilanlarınız için her paket aynı olmuyor.",
+   "Yalın paket ilanlarınıza sade ve doğrudan bir vitrin sunar.",
+   "Vizyon ve Premium pakette hareket artar, portföyünüz hemen parlar.",
+   "Kaydedip emlakçı ortağınıza gönderin; profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: tema_paket formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-05-sitemucidi.jpg?v=9e1ac600",
+  "olusturma": "2026-12-29T04:08:03+03:00"
  }
 }

@@ -15,7 +15,7 @@
 "cicekli-davetiye": {
 "id": 352,
 "name": "Çiçekli Davetiye",
-"count": 1,
+"count": 488,
 "slug": "cicekli-davetiye"
 },
 "cicekli-nisan-davetiyesi": {
@@ -69,13 +69,13 @@
 "ekonomik-davetiyeler": {
 "id": 340,
 "name": "Ekonomik Davetiyeler",
-"count": 52,
+"count": 53,
 "slug": "ekonomik-davetiyeler"
 },
 "fotografli-davetiye": {
 "id": 355,
 "name": "Fotoğraflı Davetiye",
-"count": 1,
+"count": 13,
 "slug": "fotografli-davetiye"
 },
 "genel": {
@@ -141,19 +141,19 @@
 "klasik-dugun-davetiyesi": {
 "id": 349,
 "name": "Klasik Düğün Davetiyesi",
-"count": 1,
+"count": 25,
 "slug": "klasik-dugun-davetiyesi"
 },
 "kraft-davetiye": {
 "id": 354,
 "name": "Kraft Davetiye",
-"count": 1,
+"count": 13,
 "slug": "kraft-davetiye"
 },
 "luks-davetiyeler": {
 "id": 341,
 "name": "Lüks Davetiyeler",
-"count": 172,
+"count": 557,
 "slug": "luks-davetiyeler"
 },
 "luks-dugun-davetiyesi": {
@@ -261,7 +261,7 @@
 "sade-dugun-davetiyesi": {
 "id": 350,
 "name": "Sade Düğün Davetiyesi",
-"count": 1,
+"count": 317,
 "slug": "sade-dugun-davetiyesi"
 },
 "sade-nisan-davetiyesi": {
@@ -291,13 +291,13 @@
 "sunnet-mevlidi-davetiyesi": {
 "id": 362,
 "name": "Sünnet Mevlidi Davetiyesi",
-"count": 1,
+"count": 33,
 "slug": "sunnet-mevlidi-davetiyesi"
 },
 "vintage-davetiye": {
 "id": 353,
 "name": "Vintage Davetiye",
-"count": 1,
+"count": 34,
 "slug": "vintage-davetiye"
 },
 "yeni-sezon-davetiyeler": {
@@ -307,7 +307,7 @@
 "slug": "yeni-sezon-davetiyeler"
 }
 },
-"guncelleme": "2026-12-28T19:36:44",
+"guncelleme": "2026-12-29T03:30:18",
 "urunler:318:60:1": [
 {
 "id": 29908,
@@ -8081,6 +8081,179 @@
 "kisa": "Şeffaf Kare Düğün Davetiyesi – Model 7063 — şeffaf. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
 "kod": "CK-7063-C53F",
 "fiyat": 3125.0
+}
+],
+"urunler:334:30:1": [
+{
+"id": 29908,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 9",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-9/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-9-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 9 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-9-C896",
+"fiyat": 0.0
+},
+{
+"id": 29882,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 8",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-8/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-8-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 8 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-8-F800",
+"fiyat": 0.0
+},
+{
+"id": 29853,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 7",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-7/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-7-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 7 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-7-E591",
+"fiyat": 0.0
+},
+{
+"id": 29798,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 6",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-6/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-6-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 6 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-6-D507",
+"fiyat": 0.0
+},
+{
+"id": 29748,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 5",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-5/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-5-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 5 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-5-84BD",
+"fiyat": 0.0
+},
+{
+"id": 29706,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 4",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-4/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-4-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 4 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-4-B42B",
+"fiyat": 0.0
+},
+{
+"id": 29521,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 3",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-3/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-3-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 3 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-3-2188",
+"fiyat": 0.0
+},
+{
+"id": 29288,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 2",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-2/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-2-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 2 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-2-111E",
+"fiyat": 0.0
+},
+{
+"id": 29230,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 19",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-19/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-19-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 19 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-19-0834",
+"fiyat": 0.0
+},
+{
+"id": 29217,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 18",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-18/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-18-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 18 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-18-38A2",
+"fiyat": 0.0
+},
+{
+"id": 29216,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 17",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-17/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-17-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 17 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-17-2533",
+"fiyat": 0.0
+},
+{
+"id": 29176,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 16",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-16/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-16-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 16 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-16-15A5",
+"fiyat": 0.0
+},
+{
+"id": 29136,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 15",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-15/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-15-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 15 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-15-441F",
+"fiyat": 0.0
+},
+{
+"id": 29103,
+"ad": "Ekonomik – Yatay Gold Yaldız Baskı Detaylı Davetiye – 1",
+"url": "https://www.davetiyeler.tr/urun/ekonomik-yatay-gold-yaldiz-baski-detayli-davetiye-1/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/dugun-davetiyesi-gold-yaldizli-model-1-900.webp",
+"kisa": "Ekonomik – Yatay Gold Yaldız Baskı Detaylı Davetiye – 1 — gold yaldız. Düğün ve nişan için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-1-4910",
+"fiyat": 0.0
+},
+{
+"id": 29090,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 14",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-14/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-14-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 14 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-14-7489",
+"fiyat": 0.0
+},
+{
+"id": 29054,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 13",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-13/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-13-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 13 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-13-E12A",
+"fiyat": 0.0
+},
+{
+"id": 28982,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 12",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-12/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-12-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 12 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-12-D1BC",
+"fiyat": 0.0
+},
+{
+"id": 28823,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 11",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-11/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-11-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 11 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-11-8006",
+"fiyat": 0.0
+},
+{
+"id": 28722,
+"ad": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 10",
+"url": "https://www.davetiyeler.tr/urun/kampanyali-dikdortgen-zarf-oval-kesim-model-10/",
+"gorsel": "https://www.davetiyeler.tr/wp-content/uploads/2026/11/oval-kesim-dikdortgen-dugun-davetiyesi-model-10-900.webp",
+"kisa": "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 10 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tarih baskılı davetiye; fiyat teklifi alın.",
+"kod": "LN-10-B090",
+"fiyat": 0.0
 }
 ]
 }

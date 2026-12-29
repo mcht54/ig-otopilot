@@ -1,122 +1,4 @@
 {
- "2026-12-28": {
-  "id": "2026-12-28-markakarnem",
-  "gun": "2026-12-28",
-  "kod": "markakarnem",
-  "format": "taraf",
-  "konu": "Çok yorum mu, yüksek puan mı?",
-  "anahtar": "taraf:yorum-puan",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "format": "taraf",
-   "anahtar": "taraf:yorum-puan",
-   "konu": "Çok yorum mu, yüksek puan mı?",
-   "anahtar_kelime": "google haritalar",
-   "sabit": "banka",
-   "olgular": [
-    "Bu kadar yorum varsa giden gerçekten var",
-    "Beş yıldızı gören yola çıkıyor",
-    "Altı yorumla beş yıldız sizi ikna eder mi?"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
-     "gorsel2": "yerel:sablon/taraf/markakarnem/yuksek-puan.jpg",
-     "a_ad": "Çok yorum",
-     "b_ad": "Yüksek puan",
-     "baslik": "Çok yorum mu, yüksek puan mı?",
-     "kanca_yeni": "Çok yorum mu, yüksek puan mı?"
-    },
-    {
-     "tur": "kart",
-     "tip": "savunma",
-     "sure": 3.4,
-     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
-     "yan": "a",
-     "etiket": "Çok yorum",
-     "baslik": "Bu kadar yorum varsa giden gerçekten var"
-    },
-    {
-     "tur": "kart",
-     "tip": "savunma",
-     "sure": 3.4,
-     "gorsel": "yerel:sablon/taraf/markakarnem/yuksek-puan.jpg",
-     "yan": "b",
-     "etiket": "Yüksek puan",
-     "baslik": "Beş yıldızı gören yola çıkıyor"
-    },
-    {
-     "tur": "kart",
-     "tip": "dugum",
-     "sure": 3.2,
-     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
-     "gorsel2": "yerel:sablon/taraf/markakarnem/yuksek-puan.jpg",
-     "etiket": "Bir de şu var",
-     "baslik": "Altı yorumla beş yıldız sizi ikna eder mi?"
-    },
-    {
-     "tur": "kart",
-     "tip": "oy",
-     "sure": 3.6,
-     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
-     "gorsel2": "yerel:sablon/taraf/markakarnem/yuksek-puan.jpg",
-     "a_ad": "Çok yorum",
-     "b_ad": "Yüksek puan",
-     "baslik": "Siz hangi taraftasınız?",
-     "alt": "Yoruma tek kelime yazın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
-    "etiket": "Çok yorum / Yüksek puan",
-    "baslik": "Çok yorum mu, yüksek puan mı?",
-    "alt": "Tarafınızı videonun yorumlarına yazın"
-   },
-   "sabit_anlatim": [
-    "Çok yorum mu, yüksek puan mı?",
-    "Çok yorum diyene göre bu kadar yazan varsa, oraya giden gerçekten var.",
-    "Yüksek puan diyene göre beş yıldızı gören düşünmeden yola çıkıyor.",
-    "Peki altı yorumla alınmış beş yıldız sizi ikna eder mi?",
-    "Hangisine giderdiniz? Yorum ya da puan yazın."
-   ],
-   "sabit_aciklama": "Google Haritalar'da iki lokanta: birinin yorumu çok, öbürünün puanı yüksek. Siz hangisine giderdiniz?",
-   "secenekler": [
-    "Çok yorum",
-    "Yüksek puan"
-   ],
-   "tohum": "markakarnem:2026-12-28",
-   "denenen_formatlar": [
-    "taraf",
-    "ornek_rapor",
-    "yerel_karne",
-    "arac_demo",
-    "soru_cevap",
-    "sektor_ipucu"
-   ],
-   "metin_kaynagi": "banka"
-  },
-  "aciklama": "Çok yorum mu, yüksek puan mı?\n\nGoogle Haritalar'da iki lokanta: birinin yorumu çok, öbürünün puanı yüksek. Siz hangisine giderdiniz?\n\n💬 Çok yorum / Yüksek puan: tarafınızı yoruma tek kelimeyle yazın.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #googleharitalar #dijitalpazarlama #küçükişletme",
-  "anlatim": [
-   "Çok yorum mu, yüksek puan mı?",
-   "Çok yorum diyene göre bu kadar yazan varsa, oraya giden gerçekten var.",
-   "Yüksek puan diyene göre beş yıldızı gören düşünmeden yola çıkıyor.",
-   "Peki altı yorumla alınmış beş yıldız sizi ikna eder mi?",
-   "Hangisine giderdiniz? Yorum ya da puan yazın."
-  ],
-  "anlatim_kaynagi": "banka",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-markakarnem.jpg?v=db914d44",
-  "olusturma": "2026-12-26T15:43:00+03:00",
-  "cesit_v1": true,
-  "ses": "ea21bdc5ef",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-29": {
   "id": "2026-12-29-markakarnem",
   "gun": "2026-12-29",
@@ -1028,5 +910,124 @@
   "cesit_v1": true,
   "ses": "b264f11e20",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-05": {
+  "id": "2027-01-05-markakarnem",
+  "gun": "2027-01-05",
+  "kod": "markakarnem",
+  "format": "sektor_ipucu",
+  "konu": "Teknik servis işletmeleri internette nasıl görünüyor?",
+  "anahtar": "sektor:teknik-servis",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "sektor:teknik-servis",
+   "konu": "Teknik servis işletmeleri internette nasıl görünüyor?",
+   "anahtar_kelime": "teknik servis işletmeleri internette nasıl görünüyor",
+   "olgular": [
+    "Sayfa: Teknik servis işletmeleri internette nasıl görünüyor?",
+    "Özet: Beyaz eşya, kombi ve cihaz teknik servisinizin Google profili, web sitesi ve iletişim yollarının nasıl göründüğünü ücretsiz analiz edin.",
+    "Müşteri sizi nasıl buluyor?: Teknik Servis için tipik dijital karar süreci. Teknik servis ihtiyacı genellikle beklenmedik bir arızayla başlar: kombi çalışmıyor, çamaşır makinesi su kaçırıyor. Bu anda kişi hızlı bir arama yapar, yakın ve güvenilir görünen bir servisi arar. Hangi markalara ve bölgelere hizmet verildiği, tek dokun",
+    "Üç kanal, tek görünüm: Teknik servis işletmeleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
+    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori, telefon, çalışma saatleri ve hizmet bölgesine uygun adres bilgisi, arıza anında yapılan aramalarda öne çıkar. Yorumların güncelliği güvenilirlik hakkında fikir verir. Servis kaydı için arayın · 7/24 değil, 08:00–20:00",
+    "Instagram Sosyal vitrin: Instagram bu sektörde ikincil bir kanaldır; kullanılıyorsa yapılan işler, ekip ve hizmet bölgesiyle ilgili paylaşımlar güven oluşturabilir.",
+    "Web sitesi Dijital merkez: Web sitesinde hizmet verilen cihazların, bölgelerin ve iletişim yollarının net anlatılması; mobilde tıkla-ara bağlantısı ve WhatsApp butonu bulunması arızayı yaşayan kişinin hızla ulaşmasını sağlar. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanamayan kontrolle",
+    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
+    "Nerelerde fırsat olabilir?: Teknik servis işletmeleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Teknik Servisler",
+     "baslik": "Kombisi bozulan müşteri ilk kime ulaşıyor?",
+     "alt": "Acil servis arayan müşterinin karar süreci"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.4,
+     "etiket": "Kritik Noktalar",
+     "baslik": "Arıza anında müşteri sizi nasıl seçer?",
+     "maddeler": [
+      "Acil aramada tıkla-ara butonu en kritik adım",
+      "Google profilinde saat ve hizmet bölgesi net olmalı",
+      "Instagram ekibi ve yapılan işleri göstermeli",
+      "52 dijital kontrolle eksiklerinizi görün"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/sektorler/teknik-servis",
+     "sure": 5.5,
+     "once_tikla": [
+      "Reddet"
+     ],
+     "kaydir": true,
+     "kaydir_px": 1800,
+     "kaydir_bas": 0.5,
+     "ust_yazi": "Rapor sitede, tek tıkla inceleyin"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Servisinizin dijital karnesi hazır mı?",
+     "alt": "Teknik servis sahiplerine gönderin, profilden ücretsiz ölçün."
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Teknik Servisler",
+    "baslik": "Kombisi bozulan müşteri ilk kime ulaşıyor?",
+    "alt": "Detaylar profildeki yeni videomuzda."
+   },
+   "format": "sektor_ipucu",
+   "tam_maddeler": [
+    "Müşteri sizi nasıl buluyor?",
+    "Üç kanal, tek görünüm",
+    "Google görünürlüğü Google İşletme Profili",
+    "Instagram Sosyal vitrin"
+   ],
+   "tohum": "markakarnem:2027-01-05",
+   "denenen_formatlar": [
+    "sektor_ipucu",
+    "yerel_karne",
+    "ornek_rapor",
+    "soru_cevap",
+    "arac_demo"
+   ],
+   "editor": {
+    "puan": 9.5,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.2,
+     "kitle": 9.6,
+     "tek_mesaj": 9.4,
+     "deger": 9.3,
+     "cta": 9.5,
+     "hata": 10.0,
+     "ozgunluk": 9.4
+    },
+    "notlar": "Haftalık öğrenme dersleri doğrultusunda soru kalıbı yerine net durdurucu iddia kancasına geçildi ve 6 kelimelik kapak sınırına tam uyuldu. 'Somut sayı: yok' prensibi gereği s1.madde3 içindeki sayı ifadesi genel faydayla değiştirildi. Kural 13 gereğince s3.alt çağrısı açıklama metninin son satırına b"
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Teknik servis işletmeleri internette nasıl görünüyor merak ediyorsanız test edin.\n\nCihazı bozulan birinin vakti azdır; hızlıca Google'da arama yapar.\nProfilinizde tıkla-ara butonu, çalışma saatleri ve hizmet bölgeleri eksikse arayan kişi direkt rakibe ulaşır.\nWeb siteniz, Google İşletme Profiliniz ve Instagram 52 kontrolle incelenir.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#teknikservis #googleişletmeprofili #yerelseo #sakarya #markakarnem",
+  "anlatim": [
+   "Kombi aniden bozulunca müşteri telefonuna sarılır.",
+   "Haritanızda tıkla-ara butonu ve hizmet bölgeleriniz net görünmüyorsa rakibe gider.",
+   "Web sitenizden Google profilinize kadar elli iki noktayı tek tıkla analiz ediyoruz.",
+   "O telefona ilk siz cevap verin; servis sahibi tanıdığınıza gönderip profilden ücretsiz ölçün."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-05-markakarnem.jpg?v=8711321f",
+  "olusturma": "2026-12-29T03:46:45+03:00",
+  "cesit_v1": true
  }
 }

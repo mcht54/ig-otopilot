@@ -1,121 +1,4 @@
 {
- "2026-12-28": {
-  "id": "2026-12-28-davetiyeler",
-  "gun": "2026-12-28",
-  "kod": "davetiyeler",
-  "format": "taraf",
-  "konu": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
-  "anahtar": "taraf:cocuksuz",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "format": "taraf",
-   "anahtar": "taraf:cocuksuz",
-   "konu": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
-   "anahtar_kelime": "düğün davetiyesi",
-   "sabit": "banka",
-   "olgular": [
-    "Masa sayısı belli, misafir bunu kapıda öğrenmesin",
-    "Çocuğunu bırakacak kimsesi olmayan kırılır",
-    "Yazmazsanız bunu telefonda tek tek siz söyleyeceksiniz"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
-     "gorsel2": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
-     "a_ad": "Yazılır",
-     "b_ad": "Ayıp",
-     "baslik": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
-     "kanca_yeni": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?"
-    },
-    {
-     "tur": "kart",
-     "tip": "savunma",
-     "sure": 3.4,
-     "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
-     "yan": "a",
-     "etiket": "Yazılır",
-     "baslik": "Masa sayısı belli, misafir bunu kapıda öğrenmesin"
-    },
-    {
-     "tur": "kart",
-     "tip": "savunma",
-     "sure": 3.4,
-     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
-     "yan": "b",
-     "etiket": "Ayıp",
-     "baslik": "Çocuğunu bırakacak kimsesi olmayan kırılır"
-    },
-    {
-     "tur": "kart",
-     "tip": "dugum",
-     "sure": 3.2,
-     "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
-     "gorsel2": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
-     "etiket": "Bir de şu var",
-     "baslik": "Yazmazsanız bunu telefonda tek tek siz söyleyeceksiniz"
-    },
-    {
-     "tur": "kart",
-     "tip": "oy",
-     "sure": 3.6,
-     "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
-     "gorsel2": "yerel:sablon/taraf/davetiyeler/bordo.jpg",
-     "a_ad": "Yazılır",
-     "b_ad": "Ayıp",
-     "baslik": "Siz hangi taraftasınız?",
-     "alt": "Yoruma tek kelime yazın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:sablon/taraf/davetiyeler/not-cocuksuz.jpg",
-    "etiket": "Yazılır / Ayıp",
-    "baslik": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
-    "alt": "Tarafınızı videonun yorumlarına yazın"
-   },
-   "sabit_anlatim": [
-    "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
-    "Yazılır diyen haklı: salonda yer sayılı, misafir bunu kapıda öğrenmesin.",
-    "Ayıp diyen de haklı: çocuğunu bırakacak kimsesi olmayan kırılır, belki hiç gelmez.",
-    "Yalnız yazmazsanız bunu herkese telefonda siz anlatacaksınız.",
-    "Siz olsanız? Yazılır mı, ayıp mı, yoruma bırakın."
-   ],
-   "sabit_aciklama": "Düğün davetiyesine \"çocuksuz\" notu düşmek kimi evde olağan, kimi evde küslük sebebi. Sizin ailede nasıl karşılanırdı?",
-   "secenekler": [
-    "Yazılır",
-    "Ayıp"
-   ],
-   "tohum": "davetiyeler:2026-12-28",
-   "denenen_formatlar": [
-    "taraf",
-    "dijital_davetiye",
-    "kampanya",
-    "model_vitrin",
-    "siparis_nasil"
-   ],
-   "metin_kaynagi": "banka"
-  },
-  "aciklama": "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?\n\nDüğün davetiyesine \"çocuksuz\" notu düşmek kimi evde olağan, kimi evde küslük sebebi. Sizin ailede nasıl karşılanırdı?\n\n💬 Yazılır / Ayıp: tarafınızı yoruma tek kelimeyle yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nikahdavetiyesi #nişandavetiyesi #kınadavetiyesi",
-  "anlatim": [
-   "Çocuksuz düğün davetiyeye yazılır mı, ayıp mı?",
-   "Yazılır diyen haklı: salonda yer sayılı, misafir bunu kapıda öğrenmesin.",
-   "Ayıp diyen de haklı: çocuğunu bırakacak kimsesi olmayan kırılır, belki hiç gelmez.",
-   "Yalnız yazmazsanız bunu herkese telefonda siz anlatacaksınız.",
-   "Siz olsanız? Yazılır mı, ayıp mı, yoruma bırakın."
-  ],
-  "anlatim_kaynagi": "banka",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-28-davetiyeler.jpg?v=105a8254",
-  "olusturma": "2026-12-26T15:42:52+03:00",
-  "cesit_v1": true,
-  "ses": "c592e55775",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-29": {
   "id": "2026-12-29-davetiyeler",
   "gun": "2026-12-29",
@@ -1010,6 +893,141 @@
   "olusturma": "2026-12-28T03:03:33+03:00",
   "cesit_v1": true,
   "ses": "e7dd59ccce",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-05": {
+  "id": "2027-01-05-davetiyeler",
+  "gun": "2027-01-05",
+  "kod": "davetiyeler",
+  "format": "kampanya",
+  "konu": "Kampanyalı davetiyeler + dijital davetiye hediye",
+  "anahtar": "kampanya:1",
+  "ek_anahtarlar": [
+   "urun:29288",
+   "urun:29521",
+   "urun:29217",
+   "urun:29908"
+  ],
+  "senaryo": {
+   "anahtar": "kampanya:1",
+   "ek_anahtarlar": [
+    "urun:29288",
+    "urun:29521",
+    "urun:29217",
+    "urun:29908"
+   ],
+   "konu": "Kampanyalı davetiyeler + dijital davetiye hediye",
+   "anahtar_kelime": "kampanyalı davetiye",
+   "olgular": [
+    "Kampanyalı davetiyeler kategorisinde 19 model var.",
+    "Basılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye; kod sipariş onayında e-postaya gelir.",
+    "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 2: Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 2 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tar",
+    "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 3: Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 3 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tar",
+    "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 18: Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 18 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve ta",
+    "Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 9: Kampanyalı Dikdörtgen Zarf – Oval Kesim Model – 9 — dikdörtgen, oval kesim. Düğün, nişan ve kına gecesi için isim ve tar"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29288.jpg",
+     "etiket": "Özel Fırsat",
+     "baslik": "Davetiyeniz hem basılı hem dijital olsun mu?",
+     "alt": "Basılı siparişinize ₺650+KDV değerinde dijital davetiye hediye."
+    },
+    {
+     "tur": "kart",
+     "tip": "izgara",
+     "sure": 4.2,
+     "zemin": "yerel:durum/davetiyeler-katalog/img/29521.jpg",
+     "gorseller": [
+      "yerel:durum/davetiyeler-katalog/img/29288.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29521.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29217.jpg",
+      "yerel:durum/davetiyeler-katalog/img/29908.jpg"
+     ],
+     "yazilar": [
+      "Kampanyalı Dikdörtgen Zarf…",
+      "Kampanyalı Dikdörtgen Zarf…",
+      "Kampanyalı Dikdörtgen Zarf…",
+      "Kampanyalı Dikdörtgen Zarf…"
+     ],
+     "baslik": "19 farklı kampanyalı model seçeneği",
+     "alt": "Oval kesim zarflı tasarımlar düğün ve nişana hazır."
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 4.6,
+     "gorsel": "yerel:durum/davetiyeler-katalog/img/29217.jpg",
+     "etiket": "Adım Adım",
+     "baslik": "Hediye dijital kod nasıl kullanılır?",
+     "maddeler": [
+      "Basılı davetiye siparişinizi verin",
+      "Kod onay sonrası e-postanıza gelsin",
+      "Dijital modelinizi seçip hemen paylaşın"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kaydedin, evlenecek arkadaşınıza gönderin",
+     "alt": "Tüm kampanyalı modelleri profildeki linkten inceleyin."
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:durum/davetiyeler-katalog/img/29288.jpg",
+    "etiket": "Fırsat",
+    "baslik": "Basılı alana hediye dijital davetiye",
+    "alt": "₺650+KDV değerindeki hediye kodunuz onayda e-postada."
+   },
+   "format": "kampanya",
+   "tam_maddeler": [
+    "Basılı davetiyenizi sipariş edin",
+    "Kodunuz e-postanıza gelsin",
+    "Dijital modelinizi seçip paylaşın"
+   ],
+   "tohum": "davetiyeler:2027-01-05",
+   "denenen_formatlar": [
+    "kampanya",
+    "dijital_davetiye",
+    "siparis_nasil",
+    "model_vitrin"
+   ],
+   "editor": {
+    "puan": 9.8,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9.7,
+     "kitle": 9.8,
+     "tek_mesaj": 9.8,
+     "deger": 9.7,
+     "cta": 9.8,
+     "hata": 10,
+     "ozgunluk": 9.7
+    },
+    "notlar": "Düz kampanya duyurusu yerine kitlenin en büyük ikilemi olan 'uzaktakilere nasıl ulaştıracağız / basılı mı dijital mi' çatışması öne çıkarıldı. Kanca hesaptaki en güçlü 'X mi Y mi' kalıbına uyarlandı, kapak Kural 14'e tam oturtuldu."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Hem basılı hem dijital kampanyalı davetiye seçeneği tek siparişte.\n\nDavetiyenizi hem elden vermek hem de uzaktaki misafirlere WhatsApp üzerinden tek linkle iletmek çok pratik.\n19 farklı kampanyalı model arasından seçiminizi yapın; sipariş onayınızla birlikte ₺650+KDV değerindeki dijital davetiye hediye kodunuz e-postanıza ulaşsın.\nBaskı öncesi tasarım taslağınız WhatsApp üzerinden onayınıza sunulur.\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nBu pratik bilgiyi unutmamak için kaydedin, evlilik hazırlığındaki çiftlere gönderin. ✨💍\n\n#kampanyalıdavetiye #düğündavetiyesi #dijitaldavetiye #davetiyemodelleri #düğünhazırlığı",
+  "anlatim": [
+   "Basılı davetiye siparişinize dijital davetiye hediye.",
+   "Oval kesim zarflı on dokuz modelden dilediğinizi seçiyorsunuz.",
+   "Onay kodunuz e-postanıza geliyor, dijital davetiyeniz hızla açılıyor.",
+   "İki davetiyeniz de hazır; kaydedin, evlenecek arkadaşınıza gönderin, tüm modeller profildeki linkte."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: kampanya formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-05-davetiyeler.jpg?v=bba9f35c",
+  "olusturma": "2026-12-29T03:32:22+03:00",
+  "cesit_v1": true,
+  "ses": "06697c9a98",
   "ses_kaynagi": "gemini"
  }
 }

@@ -214,5 +214,14 @@
    "hata 7"
   ],
   "not": "Kanca 6 kelimelik bir merak sorusu ve 'yorum mu, site mi' gerilimi iyi kurulmuş. Ortalama 7'nin üstünde, ancak dil hataları olduğu için slotlar düzeltildi. (1) s3.alt ve açıklamadaki çağrıda 'yoruma güvenen esnaf bir tan"
+ },
+ {
+  "zaman": "2026-12-29T04:06+03:00",
+  "puan": 9.3,
+  "zayif": [
+   "ozgunluk 8",
+   "deger 9"
+  ],
+  "not": "Kanca 7 kelimelik soru formatıyla kurala tam uyuyor. Kapak başlığı 6 kelime sınırında ve güvenli alana uygun. Son sahnedeki somut kaydet/gönder çağrısı ile açıklamanın en son satırı birebir örtüşüyor (Kural 13). Olgular "
  }
 ]
