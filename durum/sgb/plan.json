@@ -942,6 +942,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-05-sgb.jpg?v=b6d905d9",
   "olusturma": "2026-12-29T04:00:31+03:00",
   "cesit_v1": true,
-  "claude_v1": "2026-12-29T07:04+03:00"
+  "claude_v1": "2026-12-29T07:04+03:00",
+  "ses": "3be6d3618b",
+  "ses_kaynagi": "gemini"
  }
 }
