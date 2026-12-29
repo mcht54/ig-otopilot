@@ -1,125 +1,4 @@
 {
- "2026-12-29": {
-  "id": "2026-12-29-markakarnem",
-  "gun": "2026-12-29",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Spor salonları ve fitness stüdyoları internette nasıl görünüyor?",
-  "anahtar": "sektor:spor-fitness",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:spor-fitness",
-   "konu": "Spor salonları ve fitness stüdyoları internette nasıl görünüyor?",
-   "anahtar_kelime": "spor salonları ve fitness stüdyoları internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Spor salonları ve fitness stüdyoları internette nasıl görünüyor?",
-    "Özet: Spor salonu, pilates ve fitness stüdyonuzun Google Haritalar, Instagram ve web sitesi görünürlüğünü analiz edin; ders ve iletişim eksiklerini görün.",
-    "Müşteri sizi nasıl buluyor?: Spor & Fitness için tipik dijital karar süreci. Spor salonu ya da stüdyo seçiminde yakınlık, çalışma saatleri ve ders programı belirleyicidir. Kişi çoğu zaman eve ya da işe yakın seçenekleri haritada karşılaştırır, ardından Instagram'da salonun atmosferine, eğitmenlere ve derslere bakar. Deneme ders",
-    "Üç kanal, tek görünüm: Spor salonları ve fitness stüdyoları için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Haritada doğru kategori (spor salonu, pilates stüdyosu vb.), güncel çalışma saatleri, salonun ve ekipmanların fotoğrafları ile yorumlar karşılaştırma sırasında öne çıkar. Deneme dersi için DM · Her gün 07:00–23:00",
-    "Instagram Sosyal vitrin: Instagram; dersleri, eğitmenleri ve topluluk atmosferini göstermek için ana kanallardan biridir. Düzenli paylaşım, biyografide program ve iletişim bağlantısı, profilden salona geçişi kolaylaştırır.",
-    "Web sitesi Dijital merkez: Web sitesi ders programını, üyelik seçeneklerini ve deneme dersi yolunu tek yerde toplamak için uygundur. Mobilde hızlı açılması ve WhatsApp bağlantısı bulunması, bilgi almak isteyen kişinin işini kolaylaştırır. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanama",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Spor salonları ve fitness stüdyoları için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Sektör Analizi",
-     "baslik": "Spor salonları internette nasıl görünüyor?",
-     "alt": "Harita, Instagram ve web sitesi görünürlüğünü 15 saniyede öğrenin."
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "Dijital İnceleme",
-     "baslik": "Öne çıkan dijital görünürlük eksikleri",
-     "maddeler": [
-      "Müşteri yakınlık ve ders programına bakıyor",
-      "Haritada kategori, saatler ve yorumlar inceleniyor",
-      "Instagram'da eğitmenler ve salon atmosferi aranıyor",
-      "Web sitesinde mobil hız ve WhatsApp hattı aranıyor"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/spor-fitness",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "52 kontrollü analiz sitede yer alıyor"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Salonunuzun dijital skorunu hemen öğrenin",
-     "alt": "Bu rehberi kaydedin, profildeki linkten ücretsiz karne çıkarın."
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Spor Salonu Rehberi",
-    "baslik": "Fitness stüdyonuz haritada doğru görünüyor mu?",
-    "alt": "Görünürlük eksiklerinizi görmek için profildeki videoyu izleyin."
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-29",
-   "denenen_formatlar": [
-    "yerel_karne",
-    "ornek_rapor",
-    "sektor_ipucu",
-    "arac_demo",
-    "soru_cevap"
-   ],
-   "editor": {
-    "puan": 9.3,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 8.5,
-     "kitle": 9.5,
-     "tek_mesaj": 10.0,
-     "deger": 9.5,
-     "cta": 9.0,
-     "hata": 10.0,
-     "ozgunluk": 8.5
-    },
-    "notlar": "Öğrenme kuralları gereği zayıf performans gösteren soru kalıbı ve sayı kullanımı kaldırıldı; kanca net, durdurucu bir iddiaya dönüştürüldü. Kural 13 gereğince s3.alt çağrısı ile açıklamanın son satırı birebir hizalandı."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Spor salonları ve fitness stüdyoları internette nasıl görünüyor?\n\nPotansiyel üyeler salonunuzu seçerken önce Haritalar'da çalışma saatlerine ve yorumlara bakar. 📊\nArdından Instagram'da salon atmosferini ve eğitmen kadrosunu inceler.\nWeb sitenizdeki mobil hız ve WhatsApp hattı ise üyeliğe geçişi kolaylaştırır.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#sporsalonu #fitness #dijitalpazarlama #googleharitalar #markaskoru",
-  "anlatim": [
-   "Spor salonlarının dijital karnesini çıkardık.",
-   "Müşteri haritada saatlere ve yorumlara bakıp Instagram'da salon atmosferini inceliyor.",
-   "Tüm bu adımları detaylı kontrollerle tarayıp salonunuzun eksiklerini listeliyoruz.",
-   "Salonunuzu öne geçirmek için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-markakarnem.jpg?v=4ef9ac1b",
-  "olusturma": "2026-12-22T07:40:29+03:00",
-  "cesit_v1": true,
-  "ses": "9108e5d7c9",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-30": {
   "id": "2026-12-30-markakarnem",
   "gun": "2026-12-30",
@@ -1031,6 +910,124 @@
   "cesit_v1": true,
   "claude_v1": "2026-12-29T07:02+03:00",
   "ses": "9376ca9442",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-06": {
+  "id": "2027-01-06-markakarnem",
+  "gun": "2027-01-06",
+  "kod": "markakarnem",
+  "format": "taraf",
+  "konu": "Çok takipçi mi, çok yorum mu?",
+  "anahtar": "taraf:takipci-yorum",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:takipci-yorum",
+   "konu": "Çok takipçi mi, çok yorum mu?",
+   "anahtar_kelime": "dijital görünürlük",
+   "sabit": "banka",
+   "olgular": [
+    "Kalabalık hesap güven veriyor",
+    "Yazan kişi gerçekten gitmiş, yemiş",
+    "Takipçilerin kaçı sizin şehrinizde?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/markakarnem/takipci.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+     "a_ad": "Takipçi",
+     "b_ad": "Yorum",
+     "baslik": "Çok takipçi mi, çok yorum mu?",
+     "kanca_yeni": "Çok takipçi mi, çok yorum mu?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/takipci.jpg",
+     "yan": "a",
+     "etiket": "Takipçi",
+     "baslik": "Kalabalık hesap güven veriyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+     "yan": "b",
+     "etiket": "Yorum",
+     "baslik": "Yazan kişi gerçekten gitmiş, yemiş"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/markakarnem/takipci.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Takipçilerin kaçı sizin şehrinizde?"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/markakarnem/takipci.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/cok-yorum.jpg",
+     "a_ad": "Takipçi",
+     "b_ad": "Yorum",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/markakarnem/takipci.jpg",
+    "etiket": "Takipçi / Yorum",
+    "baslik": "Çok takipçi mi, çok yorum mu?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "Çok takipçi mi, çok yorum mu?",
+    "Takipçi diyene göre kalabalık hesap ilk bakışta güven veriyor.",
+    "Yorum diyene göre yazan kişi oraya gitmiş, parasını vermiş.",
+    "Peki o takipçilerin kaçı sizin şehrinizde yaşıyor?",
+    "İşletmeniz için hangisi? Takipçi ya da yorum yazın."
+   ],
+   "sabit_aciklama": "On binlerce takipçi mi isterdiniz, yüzlerce Google yorumu mu? İkisi de emek istiyor ama aynı işi görmüyor.",
+   "secenekler": [
+    "Takipçi",
+    "Yorum"
+   ],
+   "tohum": "markakarnem:2027-01-06",
+   "denenen_formatlar": [
+    "taraf",
+    "soru_cevap",
+    "yerel_karne",
+    "ornek_rapor",
+    "arac_demo",
+    "sektor_ipucu"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "Çok takipçi mi, çok yorum mu?\n\nOn binlerce takipçi mi isterdiniz, yüzlerce Google yorumu mu? İkisi de emek istiyor ama aynı işi görmüyor.\n\n💬 Takipçi / Yorum: tarafınızı yoruma tek kelimeyle yazın.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #googleharitalar #dijitalpazarlama #esnaf",
+  "anlatim": [
+   "Çok takipçi mi, çok yorum mu?",
+   "Takipçi diyene göre kalabalık hesap ilk bakışta güven veriyor.",
+   "Yorum diyene göre yazan kişi oraya gitmiş, parasını vermiş.",
+   "Peki o takipçilerin kaçı sizin şehrinizde yaşıyor?",
+   "İşletmeniz için hangisi? Takipçi ya da yorum yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-06-markakarnem.jpg?v=729a82f8",
+  "olusturma": "2026-12-30T01:03:15+03:00",
+  "cesit_v1": true,
+  "ses": "7a9d3dc40e",
   "ses_kaynagi": "gemini"
  }
 }

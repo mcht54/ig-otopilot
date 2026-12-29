@@ -1,122 +1,4 @@
 {
- "2026-12-29": {
-  "id": "2026-12-29-sgb",
-  "gun": "2026-12-29",
-  "kod": "sgb",
-  "format": "guvenlik_ipucu",
-  "konu": "Sapanca'da belgesiz (kaçak) bungalov nasıl anlaşılır?",
-  "anahtar": "rehber:sapanca-kacak-bungalov-nasil-anlasilir",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "rehber:sapanca-kacak-bungalov-nasil-anlasilir",
-   "konu": "Sapanca'da belgesiz (kaçak) bungalov nasıl anlaşılır?",
-   "anahtar_kelime": "sapanca bungalov",
-   "olgular": [
-    "Makale: Sapanca'da belgesiz (kaçak) bungalov nasıl anlaşılır?",
-    "Özet: Sapanca'da kaçak bungalov nasıl anlaşılır? Belge iptalleri, dere yatağı ve yıkım kararları, belgesiz tesisin riskleri ve kiralamadan önce yapılacak 5 kontrol.",
-    "Sapanca'da neler yaşandı?: Mart 2025: Sakarya Valisi, Sapanca'da 1.619 bungalovun turizm belgesinin Kültür ve Turizm Bakanlığı tarafından iptal edildiğini, 369 bungalovun dere yatağında yapıldığının tespit edildiğini açıkladı. Denetimlerin süreceği belirtildi. Nisan 2025: Basına yansıyan haberlere göre İçişleri Bakanlığı ince",
-    "Belgesiz tesisin size riski: Güvenlik: Belge denetimlerinde yangın önlemleri, elektrik tesisatı ve havuz güvenliği gibi konulara bakılır. Belgesiz tesiste bu denetim yapılmamış olabilir. Ani kapanma: Belgesi iptal edilen ya da mühürlenen tesiste rezervasyonunuz son anda iptal olabilir; kaporanın geri alınması zorlaşır. Muhatap ",
-    "Kiralamadan önce 5 kontrol: Belge numarasını isteyin. Belgeli tesis bunu rahatça paylaşır. Belge türleri: Turizm İşletmesi Belgesi, Basit Konaklama Turizm İşletmesi Belgesi, Geçici Turizm İşletmesi Belgesi ya da Turizm Amaçlı Konut İzin Belgesi. Bakanlık sorgusunda adı arayın. Belgeli tesis sorgusunda il olarak Sakarya'yı seçi",
-    "Sitemizde nasıl ele alıyoruz?: Sapanca Güvenilir Bungalov'da yalnız Bakanlık belgesi kayıtla eşleşen tesisler yayınlanır ve her ilanda belge numarası yazar. Belgesi iptal edilen tesis yayından kaldırılır. Bir tesisin belge bilgisinde hata görürseniz bize bildirin."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
-     "etiket": "Güvenlik Rehberi",
-     "baslik": "Kiralayacağınız bungalov belgesiz mi?",
-     "alt": "Kapora göndermeden önce bu adımları mutlaka izleyin"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.6,
-     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-a-frame-bungalov.jpg",
-     "etiket": "Dikkat Edin",
-     "baslik": "Belgesiz tesislerin başlıca riskleri",
-     "maddeler": [
-      "Yangın ve havuz güvenliği denetimsizdir",
-      "Tesis mühürlenebilir kaporanız yanabilir",
-      "Resmî işletme belge numarasını isteyin",
-      "Bakanlık sorgusunda Sakarya ilini arayın"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://sapancaguvenilirbungalov.com.tr/rehber/sapanca-kacak-bungalov-nasil-anlasilir/",
-     "sure": 6.0,
-     "kaydir": true,
-     "kaydir_px": 2200,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "Kontrol adımları rehberde"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kapora öncesi belgesini sorgulayın",
-     "alt": "Detaylı kontrol rehberi profildeki bağlantıda"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-ahsap-bungalov.jpg",
-    "etiket": "Güvenlik Rehberi",
-    "baslik": "Sapanca'da kaçak tesis nasıl anlaşılır?",
-    "alt": "Adım adım kontrol rehberi profilde"
-   },
-   "format": "guvenlik_ipucu",
-   "tam_maddeler": [
-    "Sapanca'da neler yaşandı?",
-    "Belgesiz tesisin size riski",
-    "Kiralamadan önce 5 kontrol",
-    "Sitemizde nasıl ele alıyoruz?"
-   ],
-   "tohum": "sgb:2026-12-29",
-   "denenen_formatlar": [
-    "guvenlik_ipucu",
-    "belge_sorgula",
-    "belgeli_ayirt",
-    "kurucu_tesis",
-    "isletme_davet",
-    "sahte_ilan_isletme",
-    "basvuru_adimlari"
-   ],
-   "editor": {
-    "puan": 7.4,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9,
-     "kitle": 8,
-     "tek_mesaj": 6,
-     "deger": 8,
-     "cta": 6,
-     "hata": 6,
-     "ozgunluk": 9
-    },
-    "notlar": "s1 başlığı 'riskler' demesine rağmen 2 maddede kontrol adımı yazılarak mantık ve odak kayması yaşanmış. Ayrıca s1.madde1'de noktalama eksik. Açıklamada misafir uyarısı yapılırken art arda iki nokta kullanılarak işletme kaydı istenmiş, tek mesaj kuralı ve kaydet/gönder çağrısı ihlal edilmiş."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Sapanca bungalov tatilinde kaçak tesislere denk gelmeyin.\n\nBakanlık denetimi olmayan yerlerde elektrik ve havuz güvenliği incelenmemiş olabilir.\nKapora göndermeden önce işletmeden belge numarasını isteyin ve resmi sorgudan kontrol edin.\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapancabungalov #sapanca #bungalovtatili #sakarya",
-  "anlatim": [
-   "Kiralayacağınız bungalov belgesiz mi?",
-   "Denetimsiz havuz güvenliği ve ani mühürleme kaporanızın yanmasına yol açabilir.",
-   "Önceden işletme belge numarasını isteyip resmi kayıtlardan mutlaka kontrol edin.",
-   "Yoruma 'belge' yazın; tesisinizi ücretsiz ekleyin: başvuru profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: guvenlik_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-sgb.jpg?v=befb78c2",
-  "olusturma": "2026-12-22T04:25:28+03:00",
-  "cesit_v1": true,
-  "ses": "fb8ded48c8",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-30": {
   "id": "2026-12-30-sgb",
   "gun": "2026-12-30",
@@ -944,6 +826,126 @@
   "cesit_v1": true,
   "claude_v1": "2026-12-29T07:04+03:00",
   "ses": "3be6d3618b",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-06": {
+  "id": "2027-01-06-sgb",
+  "gun": "2027-01-06",
+  "kod": "sgb",
+  "format": "taraf",
+  "konu": "İlanda fiyat yazsın mı, sorulsun mu?",
+  "anahtar": "taraf:fiyat",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:fiyat",
+   "konu": "İlanda fiyat yazsın mı, sorulsun mu?",
+   "anahtar_kelime": "sapanca bungalov fiyatları",
+   "sabit": "banka",
+   "olgular": [
+    "Mesaj atıp saatlerce cevap beklemek istemiyor",
+    "Fiyat güne ve kişi sayısına göre değişiyor",
+    "Fiyat yazmayan kaç ilanı hiç sormadan geçtiniz?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/sgb/ilan-fiyatli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/ilan-sorulsun.jpg",
+     "a_ad": "Yazsın",
+     "b_ad": "Sorulsun",
+     "baslik": "İlanda fiyat yazsın mı, sorulsun mu?",
+     "kanca_yeni": "İlanda fiyat yazsın mı, sorulsun mu?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sgb/ilan-fiyatli.jpg",
+     "yan": "a",
+     "etiket": "Yazsın",
+     "baslik": "Mesaj atıp saatlerce cevap beklemek istemiyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sgb/ilan-sorulsun.jpg",
+     "yan": "b",
+     "etiket": "Sorulsun",
+     "baslik": "Fiyat güne ve kişi sayısına göre değişiyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/sgb/ilan-fiyatli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/ilan-sorulsun.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Fiyat yazmayan kaç ilanı hiç sormadan geçtiniz?"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sgb/ilan-fiyatli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sgb/ilan-sorulsun.jpg",
+     "a_ad": "Yazsın",
+     "b_ad": "Sorulsun",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/sgb/ilan-fiyatli.jpg",
+    "etiket": "Yazsın / Sorulsun",
+    "baslik": "İlanda fiyat yazsın mı, sorulsun mu?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "İlanda fiyat yazsın mı, sorulsun mu?",
+    "Yazsın diyen, mesaj atıp saatlerce cevap beklemekten bıkmış.",
+    "Sorulsun diyen işletmeye göre fiyat güne ve kişi sayısına göre değişiyor.",
+    "Peki siz fiyat yazmayan kaç ilanı hiç sormadan geçtiniz?",
+    "Hangisi doğru? Yazsın ya da sorulsun yazın."
+   ],
+   "sabit_aciklama": "Sapanca bungalov fiyatları ilanda açık yazmalı mı? Fiyat için mesaj isteyen ilanı siz ne yapıyorsunuz?",
+   "secenekler": [
+    "Yazsın",
+    "Sorulsun"
+   ],
+   "tohum": "sgb:2027-01-06",
+   "denenen_formatlar": [
+    "taraf",
+    "kurucu_tesis",
+    "guvenlik_ipucu",
+    "belge_sorgula",
+    "sahte_ilan_isletme",
+    "isletme_davet",
+    "basvuru_adimlari",
+    "belgeli_ayirt"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "İlanda fiyat yazsın mı, sorulsun mu?\n\nSapanca bungalov fiyatları ilanda açık yazmalı mı? Fiyat için mesaj isteyen ilanı siz ne yapıyorsunuz?\n\n💬 Yazsın / Sorulsun: tarafınızı yoruma tek kelimeyle yazın.\n👉 Kapora göndermeden önce sorulacaklar profildeki linkte: sapancaguvenilirbungalov.com.tr\n\n#sapanca #sapancabungalov #jakuzilibungalov #bungalovtatili #haftasonu",
+  "anlatim": [
+   "İlanda fiyat yazsın mı, sorulsun mu?",
+   "Yazsın diyen, mesaj atıp saatlerce cevap beklemekten bıkmış.",
+   "Sorulsun diyen işletmeye göre fiyat güne ve kişi sayısına göre değişiyor.",
+   "Peki siz fiyat yazmayan kaç ilanı hiç sormadan geçtiniz?",
+   "Hangisi doğru? Yazsın ya da sorulsun yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-06-sgb.jpg?v=5a685873",
+  "olusturma": "2026-12-30T01:03:25+03:00",
+  "cesit_v1": true,
+  "ses": "130e908153",
   "ses_kaynagi": "gemini"
  }
 }

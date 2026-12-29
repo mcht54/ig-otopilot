@@ -1,117 +1,4 @@
 {
- "2026-12-29": {
-  "id": "2026-12-29-sitemucidi",
-  "gun": "2026-12-29",
-  "kod": "sitemucidi",
-  "format": "ozellik",
-  "konu": "Site Mucidi özelliği: İngilizce ikinci dil",
-  "anahtar": "ozellik:multilang",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "ozellik:multilang",
-   "konu": "Site Mucidi özelliği: İngilizce ikinci dil",
-   "anahtar_kelime": "web sitesi özellikleri",
-   "olgular": [
-    "Özellik: İngilizce ikinci dil — Sitenin İngilizce sürümü ve dil seçici",
-    "Esnafın derdi: Yabancı müşteriyi de kaçırmayın",
-    "Örnek tema: Zirve (Kurumsal firma, Danışmanlık)",
-    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
-     "etiket": "İki Dil Özelliği",
-     "baslik": "Yabancı müşteri sitenize girince ne görüyor?",
-     "alt": "Sitenize İngilizce dil seçici ekleyin, yabancı müşteriyi kaçırmayın."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/kurumsal-firma-prestij/onizleme",
-     "kaydir": true,
-     "sure": 7,
-     "kaydir_px": 3600,
-     "ust_yazi": "İngilizce ikinci dil tek tıkla açılır"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
-     "etiket": "Kolay Kurulum",
-     "baslik": "Zirve temasıyla 3 adımda hazırlayın",
-     "maddeler": [
-      "Zirve kurumsal temasını seçin",
-      "Özelliklerden İngilizce dili tek tıkla açın",
-      "Dil seçiciyi önizlemede hemen görün"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "7 gün boyunca ücretsiz deneyin",
-     "alt": "Bu özelliği kaydedin, yabancı müşterisi olan ortağınıza gönderin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
-    "etiket": "Site Mucidi",
-    "baslik": "Yabancı Müşteriyi Sitenizden Kaçırmayın",
-    "alt": "İngilizce ikinci dil seçeneği tek tıkla hazır."
-   },
-   "format": "ozellik",
-   "tam_maddeler": [
-    "Temanızı seçin",
-    "Özellikler sekmesinden açın",
-    "Önizlemede hemen görün"
-   ],
-   "tohum": "sitemucidi:2026-12-29",
-   "denenen_formatlar": [
-    "ozellik",
-    "sektor_demo",
-    "yz_arama",
-    "tema_paket"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Kanca 6 kelimelik net bir soruyla açılıyor ve 7 kelime sınırına uyuyor. Kapak başlığı 4 kelimeyle güvenli alanda. 13. kural gereğince video sonundaki 'kaydet/gönder' çağrısı açıklamanın en son satırına taşınarak tam uyum sağlandı. Olgulara harfiyen sadık kalındı."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "🌍 Yabancı müşteriyi yakalayan pratik web sitesi özellikleri:\n\nKurumsal firmanız veya danışmanlık hizmetiniz için Zirve temasını seçin.\nSihirbazdan İngilizce ikinci dil özelliğini tek tıkla açın, dil seçici sitenize gelsin.\nSite oluşturmak ücretsiz, kaydedince 7 gün boyunca deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr 📲\n\nBu özelliği kaydedin, yabancı müşterisi olan ortağınıza gönderin.\n\n#websitesi #küçükişletme #sakarya #dijitalpazarlama",
-  "anlatim": [
-   "İki dilli site için yazılımcı gerekmiyor.",
-   "Zirve kurumsal temasında İngilizce ikinci dil tek tıkla açılır.",
-   "Dil seçiciyi hemen ekleyip sitenizi yedi gün boyunca inceleyebilirsiniz.",
-   "Bu özelliği kaydedip ortağınıza gönderin, profildeki linkten ücretsiz deneyin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-sitemucidi.jpg?v=543ec3c7",
-  "olusturma": "2026-12-22T04:26:34+03:00",
-  "cesit_v1": true,
-  "ses": "b8e1fa4299",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-30": {
   "id": "2026-12-30-sitemucidi",
   "gun": "2026-12-30",
@@ -1023,6 +910,124 @@
   "claude_v1": "2026-12-29T07:06+03:00",
   "cesit_v1": true,
   "ses": "8e551e43e3",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-06": {
+  "id": "2027-01-06-sitemucidi",
+  "gun": "2027-01-06",
+  "kod": "sitemucidi",
+  "format": "taraf",
+  "konu": "İlk para tabelaya mı, siteye mi?",
+  "anahtar": "taraf:tabela-site",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:tabela-site",
+   "konu": "İlk para tabelaya mı, siteye mi?",
+   "anahtar_kelime": "esnaf web sitesi",
+   "sabit": "banka",
+   "olgular": [
+    "Sokaktan geçen önce onu görüyor",
+    "Sokağınızdan hiç geçmeyen de sizi buluyor",
+    "Son müşteriniz sizi nereden bulmuştu?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/tabela-isikli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-restoran.jpg",
+     "a_ad": "Tabela",
+     "b_ad": "Web sitesi",
+     "baslik": "İlk para tabelaya mı, siteye mi?",
+     "kanca_yeni": "İlk para tabelaya mı, siteye mi?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/tabela-isikli.jpg",
+     "yan": "a",
+     "etiket": "Tabela",
+     "baslik": "Sokaktan geçen önce onu görüyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/site-restoran.jpg",
+     "yan": "b",
+     "etiket": "Web sitesi",
+     "baslik": "Sokağınızdan hiç geçmeyen de sizi buluyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/tabela-isikli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-restoran.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Son müşteriniz sizi nereden bulmuştu?",
+     "alt": "Cevap sizin dükkânda saklı"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/tabela-isikli.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/site-restoran.jpg",
+     "a_ad": "Tabela",
+     "b_ad": "Web sitesi",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/sitemucidi/tabela-isikli.jpg",
+    "etiket": "Tabela / Web sitesi",
+    "baslik": "İlk para tabelaya mı, siteye mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "İlk para tabelaya mı, siteye mi?",
+    "Tabela diyene göre sokaktan geçen önce onu görüyor.",
+    "Site diyene göre sokağınızdan hiç geçmeyen de sizi buluyor.",
+    "Cevap aslında sizde: son müşteriniz sizi nereden bulmuştu?",
+    "Hangisi önce gelir? Tabela ya da site yazın."
+   ],
+   "sabit_aciklama": "Yeni dükkân açan esnafın bütçesi belli: önce ışıklı tabela mı, web sitesi mi?",
+   "secenekler": [
+    "Tabela",
+    "Web sitesi"
+   ],
+   "tohum": "sitemucidi:2027-01-06",
+   "denenen_formatlar": [
+    "taraf",
+    "sektor_demo",
+    "ozellik",
+    "yz_arama",
+    "tema_paket"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "İlk para tabelaya mı, siteye mi?\n\nYeni dükkân açan esnafın bütçesi belli: önce ışıklı tabela mı, web sitesi mi?\n\n💬 Tabela / Web sitesi: tarafınızı yoruma tek kelimeyle yazın.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #sakarya #küçükişletme #esnaf",
+  "anlatim": [
+   "İlk para tabelaya mı, siteye mi?",
+   "Tabela diyene göre sokaktan geçen önce onu görüyor.",
+   "Site diyene göre sokağınızdan hiç geçmeyen de sizi buluyor.",
+   "Cevap aslında sizde: son müşteriniz sizi nereden bulmuştu?",
+   "Hangisi önce gelir? Tabela ya da site yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-06-sitemucidi.jpg?v=97f7e95c",
+  "olusturma": "2026-12-30T01:03:35+03:00",
+  "cesit_v1": true,
+  "ses": "78dc87ceb5",
   "ses_kaynagi": "gemini"
  }
 }

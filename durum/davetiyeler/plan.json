@@ -1,127 +1,4 @@
 {
- "2026-12-29": {
-  "id": "2026-12-29-davetiyeler",
-  "gun": "2026-12-29",
-  "kod": "davetiyeler",
-  "format": "siparis_nasil",
-  "konu": "Basılı davetiye nasıl sipariş edilir",
-  "anahtar": "siparis:53",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "siparis:53",
-   "konu": "Basılı davetiye nasıl sipariş edilir",
-   "anahtar_kelime": "davetiye siparişi",
-   "olgular": [
-    "Adet seçilir: 100, 200, 300, 400, 500, 600, 700, 800 veya 1000. Hane başına bir adet + birkaç yedek önerilir.",
-    "Sipariş formuna isimler, tarih, saat ve mekân yazılır.",
-    "Fiyat için teklif istenir; baskı öncesi metin ve yazım kontrolü WhatsApp'tan yapılır.",
-    "Örnek model: Yatay Dikdörtgen Krem Zarf Gold İç Kart Yaldızlı Davetiye – 9"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
-     "etiket": "Sipariş ipucu",
-     "baslik": "Davetiye siparişi verirken kaç adet seçmeli?",
-     "alt": "Doğru adet ve baskı süreci videoda",
-     "kanca_yeni": "100 kişiye 100 davetiye mi lazım?"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 3.0,
-     "no": 1,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
-     "etiket": "Adet seçimi",
-     "baslik": "Hane başına 1 adet ve birkaç yedek"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
-     "etiket": "Kolay süreç",
-     "baslik": "Bilgilerinizi yazın ve teklif isteyin",
-     "maddeler": [
-      "İsim, tarih, saat ve mekânı forma girin",
-      "Fiyat için teklifinizi hemen talep edin",
-      "Metin kontrolünü WhatsApp'tan onaylayın"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "rakam",
-     "sure": 3.6,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
-     "etiket": "Örnek model",
-     "rakam": "+%10",
-     "baslik": "Yaldızlı kart ve krem zarflı şıklık",
-     "alt": "Yatay Dikdörtgen Krem Zarf Gold İç Kart Yaldızlı Davetiye 9"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Detaylar için kaydedin gelin adayına gönderin",
-     "alt": ""
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/29891.jpg",
-    "etiket": "Sipariş rehberi",
-    "baslik": "Davetiye siparişi kaç adet olmalı?",
-    "alt": "Hane sayısı ve yedek hesabı burada"
-   },
-   "format": "siparis_nasil",
-   "tam_maddeler": [
-    "İsim, tarih, saat ve mekânı yazın",
-    "Teklifinizi alın",
-    "Yazım kontrolü WhatsApp'tan, sonra baskı"
-   ],
-   "tohum": "davetiyeler:2026-12-29",
-   "denenen_formatlar": [
-    "kampanya",
-    "dijital_davetiye",
-    "model_vitrin",
-    "siparis_nasil"
-   ],
-   "editor": {
-    "puan": 9.9,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 9.5
-    },
-    "notlar": "Kanca ve kapak başlığı 'sen' diline çevrilerek doğrudan izleyiciye hitap eden 4 kelimelik net soru kalıbına getirildi. Kural 10, 13 ve 14 ile hesabın ölçüm derslerinde öne çıkan 'somut adet ve soru' stratejisine tam uyum sağlandı."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Davetiye siparişi verirken hatasız bir süreç izleyin. 📌\n\nAdedinizi hane sayısına göre belirleyip birkaç yedek ekleyin. 💌\nBilgilerinizi girip teklif alın, WhatsApp onayından sonra baskıya geçsin.\nUnutmamak için kaydedin, gelin adayına gönderin. ✨\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #davetiyesiparişi #düğünhazırlığı #gelinadayı #davetiyemodelleri",
-  "anlatim": [
-   "Kaç adet bastıracağını tek seferde doğru tahmin edebilecek misin, dikkatle izle!",
-   "Kişi sayısı değil, hane başına bir adet seçip birkaç yedek eklemeyi unutmayın.",
-   "İsim, tarih, saat ve mekânı forma girip fiyat teklifinizi kolayca isteyebilirsiniz.",
-   "Krem zarflı yaldızlı modelimiz gibi tasarımlar baskıdan önce WhatsApp'tan onayınıza sunulur.",
-   "Adet hesaplarken kafanız karışmasın diye bu rehberi kaydedin, tüm modeller profildeki linkte!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: siparis_nasil formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-29-davetiyeler.jpg?v=aca782b5",
-  "olusturma": "2026-12-23T04:05:46+03:00",
-  "cesit_v1": true,
-  "ses": "77085610df",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-30": {
   "id": "2026-12-30-davetiyeler",
   "gun": "2026-12-30",
@@ -1028,6 +905,123 @@
   "olusturma": "2026-12-29T03:32:22+03:00",
   "cesit_v1": true,
   "ses": "06697c9a98",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-06": {
+  "id": "2027-01-06-davetiyeler",
+  "gun": "2027-01-06",
+  "kod": "davetiyeler",
+  "format": "taraf",
+  "konu": "Büyüklere davetiye kâğıt mı, link mi?",
+  "anahtar": "taraf:kagit-link",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:kagit-link",
+   "konu": "Büyüklere davetiye kâğıt mı, link mi?",
+   "anahtar_kelime": "dijital davetiye",
+   "sabit": "banka",
+   "olgular": [
+    "Buzdolabına asılır, gün gün beklenir",
+    "Konuma dokununca salonun yolu açılır",
+    "Telefonu hâlâ tuşlu olan dedeye ne göndereceksiniz?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo2.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/dijital.jpg",
+     "a_ad": "Kâğıt",
+     "b_ad": "Link",
+     "baslik": "Büyüklere davetiye kâğıt mı, link mi?",
+     "kanca_yeni": "Büyüklere davetiye kâğıt mı, link mi?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo2.jpg",
+     "yan": "a",
+     "etiket": "Kâğıt",
+     "baslik": "Buzdolabına asılır, gün gün beklenir"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/dijital.jpg",
+     "yan": "b",
+     "etiket": "Link",
+     "baslik": "Konuma dokununca salonun yolu açılır"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo2.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/dijital.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Telefonu hâlâ tuşlu olan dedeye ne göndereceksiniz?"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/bordo2.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/dijital.jpg",
+     "a_ad": "Kâğıt",
+     "b_ad": "Link",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/davetiyeler/bordo2.jpg",
+    "etiket": "Kâğıt / Link",
+    "baslik": "Büyüklere davetiye kâğıt mı, link mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "Büyüklere davetiye kâğıt mı, link mi?",
+    "Kâğıt davetiye buzdolabına asılır; büyükler onu elinde tutmak ister.",
+    "Link hemen ulaşır; konuma dokununca salonun yolu açılır.",
+    "Peki telefonu hâlâ tuşlu olan dedeye ne göndereceksiniz?",
+    "Sizin büyükler hangisini ister? Kâğıt ya da link yazın."
+   ],
+   "sabit_aciklama": "Dijital davetiye tek linkle WhatsApp'tan gidiyor, basılı davetiye ise evde saklanıyor. Büyükler için hangisi doğru?",
+   "secenekler": [
+    "Kâğıt",
+    "Link"
+   ],
+   "tohum": "davetiyeler:2027-01-06",
+   "denenen_formatlar": [
+    "taraf",
+    "model_vitrin",
+    "dijital_davetiye",
+    "kampanya",
+    "siparis_nasil"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "Büyüklere davetiye kâğıt mı, link mi?\n\nDijital davetiye tek linkle WhatsApp'tan gidiyor, basılı davetiye ise evde saklanıyor. Büyükler için hangisi doğru?\n\n💬 Kâğıt / Link: tarafınızı yoruma tek kelimeyle yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #nişandavetiyesi #sünnetdavetiyesi #dijitaldavetiye",
+  "anlatim": [
+   "Büyüklere davetiye kâğıt mı, link mi?",
+   "Kâğıt davetiye buzdolabına asılır; büyükler onu elinde tutmak ister.",
+   "Link hemen ulaşır; konuma dokununca salonun yolu açılır.",
+   "Peki telefonu hâlâ tuşlu olan dedeye ne göndereceksiniz?",
+   "Sizin büyükler hangisini ister? Kâğıt ya da link yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-06-davetiyeler.jpg?v=136e72d5",
+  "olusturma": "2026-12-30T01:03:03+03:00",
+  "cesit_v1": true,
+  "ses": "e917e616a9",
   "ses_kaynagi": "gemini"
  }
 }
