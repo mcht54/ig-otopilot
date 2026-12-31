@@ -1,9 +1,4 @@
 {
- "dolu": {
-  "gemini-3.7-flash|76c082ce": "gunluk 2026-12-31T01:09:22Z",
-  "gemini-3.7-flash|d7b82828": "gunluk 2026-12-31T01:19:03Z",
-  "gemini-3.8-flash|76c082ce": "gunluk 2026-12-31T01:07:44Z",
-  "gemini-3.8-flash|d7b82828": "gunluk 2026-12-31T01:18:48Z"
- },
- "gun": "2026-12-30"
+ "dolu": {},
+ "gun": "2026-12-31"
 }
