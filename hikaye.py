@@ -11,7 +11,8 @@ SAYFA = {"site-mucidi": ("1375567352317461", "sitemucidi"), "markakarnem": ("141
          "dijital-cirak": ("1476239155572931", "dijitalciragim"), "muhit-sakarya": ("1395082450364223", "muhitsakarya"),
          "kartvizitci": ("1447799135087040", "kartvizitci.tr"), "siteci-abi": ("1529709613552826", "siteci.abi"),
          "cuzdan-hocasi": ("1443321028870812", "cuzdanhocasi")}
-ONAYLI = ["site-mucidi", "markakarnem", "davetiyeler", "sapanca-bungalov", "dijital-cirak"]
+ONAYLI = ["site-mucidi", "markakarnem", "davetiyeler", "sapanca-bungalov", "dijital-cirak",
+          "muhit-sakarya", "kartvizitci", "siteci-abi", "cuzdan-hocasi"]
 KAYIT = Path("sonuc.json")
 
 
