@@ -286,5 +286,14 @@
    "hata 8.5"
   ],
   "not": "Bu sektörün genel tanıtımı son içeriklerde zaten var, bu yüzden taslak arıza anı açısıyla ayrışıyor. Kanca 6 kelime; kombi arızası esnafın gerçek sahnesi ve sesle ekran aynı mesajı veriyor. Kapak 6 kelimeyle sınırda. Üç "
+ },
+ {
+  "zaman": "2026-12-31T04:16+03:00",
+  "puan": 8.6,
+  "zayif": [
+   "cta 7.5",
+   "hata 8.5"
+  ],
+  "not": "Haftalık öğrenme ve kural güncellemeleri doğrultusunda kapak başlığı (h.baslik) soru kalıbından çıkarılarak net durdurucu iddiaya dönüştürüldü ve 5 kelimelik sınıra uyarlandı. Kural 13 uyarınca s3.alt ekran yazısına somu"
  }
 ]

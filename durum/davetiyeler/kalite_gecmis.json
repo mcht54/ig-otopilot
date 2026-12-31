@@ -313,5 +313,14 @@
    "kanca 9.7"
   ],
   "not": "Düz kampanya duyurusu yerine kitlenin en büyük ikilemi olan 'uzaktakilere nasıl ulaştıracağız / basılı mı dijital mi' çatışması öne çıkarıldı. Kanca hesaptaki en güçlü 'X mi Y mi' kalıbına uyarlandı, kapak Kural 14'e tam"
+ },
+ {
+  "zaman": "2026-12-31T04:10+03:00",
+  "puan": 9.3,
+  "zayif": [
+   "deger 9",
+   "ozgunluk 9"
+  ],
+  "not": "Kanca kitlenin 'dijital davetiye basit durur mu' ikilemine ve çekincesine doğrudan yanıt veriyor. Ölçümlerde ilk 3 saniyede yüksek geçilme oranına sahip olan 'nasıl hazırlanır' ifadesini s2.baslik alanından kaldırarak '4"
  }
 ]

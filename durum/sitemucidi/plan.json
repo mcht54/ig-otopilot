@@ -1,121 +1,4 @@
 {
- "2026-12-30": {
-  "id": "2026-12-30-sitemucidi",
-  "gun": "2026-12-30",
-  "kod": "sitemucidi",
-  "format": "taraf",
-  "konu": "Sitede fiyat yazsın mı, sorulsun mu?",
-  "anahtar": "taraf:fiyat",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "format": "taraf",
-   "anahtar": "taraf:fiyat",
-   "konu": "Sitede fiyat yazsın mı, sorulsun mu?",
-   "anahtar_kelime": "esnaf web sitesi",
-   "sabit": "banka",
-   "olgular": [
-    "Bütçesi uymayan boşuna aramaz",
-    "Her iş farklı, rakip de görüyor",
-    "Fiyatı bulamayan, sormadan çıkıp gidebiliyor"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
-     "gorsel2": "yerel:sablon/taraf/sitemucidi/fiyat-sorun.jpg",
-     "a_ad": "Yazsın",
-     "b_ad": "Sorulsun",
-     "baslik": "Sitede fiyat yazsın mı, sorulsun mu?",
-     "kanca_yeni": "Sitede fiyat yazsın mı, sorulsun mu?"
-    },
-    {
-     "tur": "kart",
-     "tip": "savunma",
-     "sure": 3.4,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
-     "yan": "a",
-     "etiket": "Yazsın",
-     "baslik": "Bütçesi uymayan boşuna aramaz"
-    },
-    {
-     "tur": "kart",
-     "tip": "savunma",
-     "sure": 3.4,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyat-sorun.jpg",
-     "yan": "b",
-     "etiket": "Sorulsun",
-     "baslik": "Her iş farklı, rakip de görüyor"
-    },
-    {
-     "tur": "kart",
-     "tip": "dugum",
-     "sure": 3.2,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
-     "gorsel2": "yerel:sablon/taraf/sitemucidi/fiyat-sorun.jpg",
-     "etiket": "Bir de şu var",
-     "baslik": "Fiyatı bulamayan, sormadan çıkıp gidebiliyor"
-    },
-    {
-     "tur": "kart",
-     "tip": "oy",
-     "sure": 3.6,
-     "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
-     "gorsel2": "yerel:sablon/taraf/sitemucidi/fiyat-sorun.jpg",
-     "a_ad": "Yazsın",
-     "b_ad": "Sorulsun",
-     "baslik": "Siz hangi taraftasınız?",
-     "alt": "Yoruma tek kelime yazın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:sablon/taraf/sitemucidi/fiyatli.jpg",
-    "etiket": "Yazsın / Sorulsun",
-    "baslik": "Sitede fiyat yazsın mı, sorulsun mu?",
-    "alt": "Tarafınızı videonun yorumlarına yazın"
-   },
-   "sabit_anlatim": [
-    "Sitede fiyat yazsın mı, sorulsun mu?",
-    "Bütçesi uymayan aramaz, kimse yorulmaz.",
-    "Sorulsun diyene göre her iş farklı, üstelik fiyatı rakip de görüyor.",
-    "Fakat fiyatı bulamayan müşteri sormadan çıkıp gidebiliyor.",
-    "Siz yazar mısınız? Yazsın ya da sorulsun yazın."
-   ],
-   "sabit_aciklama": "Web sitesinde fiyat listesi olmalı mı? Bu soruda esnaf ikiye ayrılıyor, müşteri ise çoğu zaman fiyat arıyor.",
-   "secenekler": [
-    "Yazsın",
-    "Sorulsun"
-   ],
-   "tohum": "sitemucidi:2026-12-30",
-   "denenen_formatlar": [
-    "taraf",
-    "tema_paket",
-    "yz_arama",
-    "sektor_demo",
-    "ozellik"
-   ],
-   "metin_kaynagi": "banka"
-  },
-  "aciklama": "Sitede fiyat yazsın mı, sorulsun mu?\n\nWeb sitesinde fiyat listesi olmalı mı? Bu soruda esnaf ikiye ayrılıyor, müşteri ise çoğu zaman fiyat arıyor.\n\n💬 Yazsın / Sorulsun: tarafınızı yoruma tek kelimeyle yazın.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #hazırsite #googledaçıkmak #girişimcilik",
-  "anlatim": [
-   "Sitede fiyat yazsın mı, sorulsun mu?",
-   "Bütçesi uymayan aramaz, kimse yorulmaz.",
-   "Sorulsun diyene göre her iş farklı, üstelik fiyatı rakip de görüyor.",
-   "Fakat fiyatı bulamayan müşteri sormadan çıkıp gidebiliyor.",
-   "Siz yazar mısınız? Yazsın ya da sorulsun yazın."
-  ],
-  "anlatim_kaynagi": "banka",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-30-sitemucidi.jpg?v=ad6e75d7",
-  "olusturma": "2026-12-26T15:43:57+03:00",
-  "cesit_v1": true,
-  "ses": "aa04e2b227",
-  "ses_kaynagi": "gemini"
- },
  "2026-12-31": {
   "id": "2026-12-31-sitemucidi",
   "gun": "2026-12-31",
@@ -1029,5 +912,101 @@
   "cesit_v1": true,
   "ses": "78dc87ceb5",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-07": {
+  "id": "2027-01-07-sitemucidi",
+  "gun": "2027-01-07",
+  "kod": "sitemucidi",
+  "format": "yz_arama",
+  "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+  "anahtar": "yz:2",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "yz:2",
+   "konu": "Yapay zekâ aramaları ve web sitesinin önemi",
+   "anahtar_kelime": "yapay zekâda görünmek",
+   "olgular": [
+    "İnsanlar işletme önerisini giderek ChatGPT, Gemini gibi yapay zekâ asistanlarına soruyor.",
+    "Bu asistanlar cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.",
+    "Hizmetleri, adresi, telefonu ve SSS'si net yazılmış site yapay zekânın okuyabileceği kaynaktır.",
+    "Site Mucidi'nin Gelişmiş SEO paketi yerel işletme yapılandırılmış verisi ve SSS işaretlemesi ekler.",
+    "Örnek soru: Serdivan'da düğün salonu tavsiye eder misin?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-cicekci-prestij.png",
+     "etiket": "Yapay zekâ",
+     "baslik": "Siteniz yoksa yapay zekâ sizi önermez",
+     "alt": "“Serdivan'da düğün salonu tavsiye eder misin?”"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.2,
+     "gorsel": "file://{{KLASOR}}/kapak-cicekci-prestij.png",
+     "etiket": "Yapay zekâ neye bakar?",
+     "baslik": "Cevabı buralardan derler",
+     "maddeler": [
+      "İşletmenin web sitesi",
+      "Google İşletme profili ve yorumlar",
+      "Net yazılmış hizmet, adres ve telefon"
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/temalar/cicekci-prestij/onizleme",
+     "kaydir": true,
+     "sure": 6.5,
+     "kaydir_px": 3000,
+     "ust_yazi": "Hizmet, adres, SSS: düzenli ve okunur"
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sitesi olmayan önerilmez",
+     "alt": "3 dakikada ücretsiz oluşturun, 7 gün deneyin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-cicekci-prestij.png",
+    "etiket": "Biliyor muydunuz?",
+    "baslik": "Müşteriler artık yapay zekâya soruyor",
+    "alt": "Siteniz yoksa cevapta yoksunuz"
+   },
+   "format": "yz_arama",
+   "tam_maddeler": [
+    "İşletmenin web sitesi",
+    "Google İşletme profili ve yorumlar",
+    "Net yazılmış hizmet, adres ve telefon"
+   ],
+   "tohum": "sitemucidi:2027-01-07",
+   "denenen_formatlar": [
+    "yz_arama",
+    "tema_paket",
+    "sektor_demo",
+    "ozellik"
+   ],
+   "metin_kaynagi": "kural"
+  },
+  "aciklama": "Siteniz yoksa yapay zekâ sizi önermez\n“Serdivan'da düğün salonu tavsiye eder misin?”\n\nCevabı buralardan derler\n✔️ İşletmenin web sitesi\n✔️ Google İşletme profili ve yorumlar\n✔️ Net yazılmış hizmet, adres ve telefon\n\nYapay zekâda görünmek arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #girişimcilik #yapayzeka #hazırsite",
+  "anlatim": [
+   "Siteniz yoksa yapay zekâ sizi önermez! “Serdivan'da düğün salonu tavsiye eder misin?”!",
+   "Cevabı buralardan derler: İşletmenin web sitesi, Google İşletme profili ve yorumlar.",
+   "Şimdi gerçek ekranda bakalım: Hizmet, adres, SSS: düzenli ve okunur.",
+   "Sitesi olmayan önerilmez. Profildeki linkten ücretsiz dene!"
+  ],
+  "anlatim_kaynagi": "kural",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-07-sitemucidi.jpg?v=2de8a5bb",
+  "olusturma": "2026-12-31T04:27:04+03:00"
  }
 }

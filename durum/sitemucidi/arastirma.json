@@ -1,37 +1,37 @@
 {
  "trendler": [
-  "Çekiliş ve yarışma odaklı etkileşim içerikleri",
-  "Gerçek müşteri başarı hikayeleri ve vaka analizleri (Case Study)",
-  "Google Haritalar ve yerel işletme kayıtlarından müşteri kazanma rehberleri",
-  "Otomasyon ve 7/24 WhatsApp müşteri yakalama çözümleri"
+  "Esnafı hedef alan sahte Google aramaları ve harita dolandırıcılığı uyarı videoları",
+  "Google işletme/harita kaydını doğrudan para ödeyen müşteriye dönüştürme anlatımları",
+  "Yapay zeka ile site yaptırma deneyimleri ve kalitesiz ajans mağduriyeti hikayeleri",
+  "WhatsApp destekli ve yapay zeka ile 7/24 çalışan randevu/teklif otomasyonu gösterimleri"
  ],
  "kancalar": [
-  "Pahalı ajanslara servet ödemeden 48 saatte Google'da yerinizi alın",
-  "Müşterileriniz yapay zekaya sorduğunda dükkanınız çıkıyor mu?",
-  "Google Haritalar kaydınızı nasıl haftalık müşteri getiren bir makineye dönüştürürsünüz?",
-  "Teknikten anlamanıza gerek yok: İşletmeniz için 3 adımda dijital kurulum"
+  "Google sizi arayıp 'haritanız kapanacak' dediyse sakın inanmayın!",
+  "Google işletme kaydınız var ama müşteri gelmiyor mu?",
+  "Yazılımcıya para ödemeden önce yapay zekanın kurduğu bu sitelere dikkat edin",
+  "Müşterileriniz artık sadece Google'a değil, ChatGPT'ye de usta soruyor",
+  "Gelen müşteri mesajına yetişemiyorsanız dükkana bu sistemi kurun"
  ],
  "rakip_dersleri": [
-  "Mühendislik terimleri, ERP/CRM ve ağır teknik jargon içeren gönderiler düşük etkileşim alıyor (0.6x - 1.0x seviyesinde kalıyor).",
-  "Gerçek işletme sahiplerinin büyüme yolculuğunu gösteren samimi videolar ve başarı hikayeleri ortalamanın 7 katından fazla etkileşim getiriyor.",
-  "Doğrudan etkileşim odaklı kurgular (çekiliş, soru-cevap) yorum sayısını ve görünürlüğü devasa oranda artırıyor.",
-  "Google Haritalar ve yerel arama temalı içerikler izleyicinin ilgisini daha hızlı çekiyor."
+  "Dolandırıcılık uyarısı ve esnafın korkularına değinen içerikler (sahte arama uyarıları gibi) yüksek izlenme ve güven topluyor.",
+  "Yazılımcı ve ajans mağduriyetlerini işleyen gerçekçi 'deneyim/ifşa' formatları yoğun tartışma ve yorum getiriyor.",
+  "Sadece web sitesi kurmayı değil, haritaları ve profilleri gerçek müşteriye dönüştürmeyi somut anlatan videolar yüksek etkileşim alıyor.",
+  "Ağır kurumsal laflar yerine işletmenin mesaj kaçırmasını önleyen WhatsApp ve yapay zeka otomasyonu gibi pratik faydalar daha çok talep görüyor."
  ],
  "sorular": [],
  "mevsim": [],
  "kacinilacak": [
-  "AEO, GEO, altyapı mühendisliği gibi esnafın anlamadığı ağır teknik kelimeler kullanmak",
-  "Karmaşık ve uzun ajans süreçlerini öne çıkararak fiyat/zaman korkusu yaratmak",
-  "Soyut ve genel geçer kurumsal hizmet tanıtımları yapmak",
-  "Sadece kurumsal jargona dayalı jenerik ajans reklamı paylaşmak"
+  "Esnafın gözünü korkutan 'AEO', 'GEO', 'piksel kurulumu', 'ERP/CRM' gibi teknik ve yabancı terimler kullanmak",
+  "Pahalı ve ulaşılamaz hissettiren 'mühendislik disiplini', 'kurumsal marka stratejisi' gibi ajans kibri kokan jargondan bahsetmek",
+  "Sonuca (müşteri ve randevu) bağlanmayan, sadece görsel ve tasarım öven soyut içerikler üretmek"
  ],
  "farklilasma": [
-  "Esnafın dilinden konuşarak 'web sitesi + Google Haritalar + Yapay Zeka araması' paketini 48 saatte teslim anahtar teslim çözüm olarak sunmak",
-  "Her meslek grubuna özel (oto servis, kuaför, diş kliniği) mikro dönüşüm örnekleri ve canlı rehberler hazırlamak",
-  "Karmaşık paneller yerine esnafın cebindeki WhatsApp üzerinden müşteri yönlendiren sistemleri vurgulamak"
+  "Rakipler teknik terimlerle kafa karıştırırken, oto servis veya diş kliniğinin anlayacağı dille 'Yapay zekaya tamirci sorduklarında sizin dükkanınız nasıl çıkar?' şeklinde sade ve pratik anlatım yapmak",
+  "Pahalı ajans ve aylarca sürecek süreç korkusunu kırıp; hızlı kurulan, doğrudan WhatsApp'tan müşteri getiren ve maliyeti net olan şeffaf modeller sunmak",
+  "Yapay zekayla alelacele yapılmış kalitesiz sitelerin açıklarını göstererek esnafı koruyan güvenilir bir yol gösterici olarak öne çıkmak"
  ],
- "tarih": "2026-12-24",
- "son_deneme": "2026-12-24T03:07:40.010959+03:00",
+ "tarih": "2026-12-31",
+ "son_deneme": "2026-12-31T04:00:52.275400+03:00",
  "durum": "basarili",
  "kaynaklar": [
   "instagram.com/syncoretr",

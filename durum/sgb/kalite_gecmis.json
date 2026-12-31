@@ -241,5 +241,14 @@
    "ozgunluk 8"
   ],
   "not": "Kanca 5 kelimelik bir soru ve işletmecinin her gün duyduğu bir derde dokunuyor. Tırnaklar Türkçe kullanıma göre çift tırnak yapıldı. 'İlanınızda belge numaranız görünür' cümlesi olgularda yok; bu nedenle s1.alt'tan ve aç"
+ },
+ {
+  "zaman": "2026-12-31T04:23+03:00",
+  "puan": 9.9,
+  "zayif": [
+   "ozgunluk 9",
+   "cta 10"
+  ],
+  "not": "Kanca 7 kelimelik soru yapısıyla haftalık soru açılışı kuralına tam uyuyor. Açıklamadaki çift iki nokta (:) pürüzü giderildi, s3.alt ile açıklamanın son satırındaki çağrı birebir uyumlu hale getirildi. Slotlardaki imla v"
  }
 ]
