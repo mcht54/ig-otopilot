@@ -941,20 +941,20 @@
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": null,
-     "etiket": "SEO Puanı Gerçeği",
-     "baslik": "Yüksek SEO puanı üst sıraya çıkarmaz",
-     "alt": "Google'ın resmi bir puanı yoktur; araçlar sadece teknik durumu ölçer."
+     "etiket": "SEO puanı nedir?",
+     "baslik": "SEO puanınız araca göre neden değişiyor?",
+     "alt": "Aynı site, farklı araç, farklı sonuç. Hangisine inanmalı?"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.4,
-     "etiket": "Doğru Kullanım",
-     "baslik": "SEO puanını okurken bunlara dikkat edin",
+     "etiket": "Kısa cevap",
+     "baslik": "Google'ın sitelere verdiği resmi bir puan yok",
      "maddeler": [
-      "Google resmi olarak sitelere puan vermez",
-      "Puan sadece teknik koşulları özetler",
-      "Rakama değil sorunlu kontrollere bakın"
+      "Her araç kendi kontrol listesini kullanır",
+      "Kontrollerin ağırlığı da araçtan araca değişir",
+      "Kıyası aynı araçla, zaman içinde yapın"
      ]
     },
     {
@@ -967,21 +967,21 @@
      "kaydir": true,
      "kaydir_px": 1800,
      "kaydir_bas": 0.5,
-     "ust_yazi": "Sitenizi ücretsiz analiz edin"
+     "ust_yazi": "Sorunlu kontrolü düzeltin, yeniden ölçün"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sitenizin teknik durumu nasıl?",
-     "alt": "52 kontrollü ücretsiz karnenizi profildeki linkten çıkarın."
+     "baslik": "Sitenizde hangi kontrol sorunlu?",
+     "alt": "Kaydedin, sitenizi yapan kişiye gönderin. Karne linki profilde."
     }
    ],
    "hikaye": {
     "gorsel": null,
-    "etiket": "SEO Gerçeği",
-    "baslik": "Yüksek SEO puanı üst sıraya çıkarır mı?",
-    "alt": "Cevap ve detaylar videoda"
+    "etiket": "Hangisi doğru?",
+    "baslik": "Google sitenize kaç puan veriyor?",
+    "alt": "Cevap tek cümle. Reels'te."
    },
    "format": "soru_cevap",
    "tam_maddeler": [
@@ -998,35 +998,36 @@
     "yerel_karne"
    ],
    "editor": {
-    "puan": 8.6,
+    "puan": 7.7,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 8.5,
-     "kitle": 9.0,
-     "tek_mesaj": 9.2,
-     "deger": 8.8,
+     "kanca": 8,
+     "kitle": 7.5,
+     "tek_mesaj": 9,
+     "deger": 8,
      "cta": 7.5,
-     "hata": 8.5,
-     "ozgunluk": 8.8
+     "hata": 8,
+     "ozgunluk": 6
     },
-    "notlar": "Haftalık öğrenme ve kural güncellemeleri doğrultusunda kapak başlığı (h.baslik) soru kalıbından çıkarılarak net durdurucu iddiaya dönüştürüldü ve 5 kelimelik sınıra uyarlandı. Kural 13 uyarınca s3.alt ekran yazısına somut kaydetme çağrısı getirildi ve açıklama metninin son satırı s3.alt ile birebir "
+    "notlar": "Konu son içeriklerdeki 'SEO Puanı Nedir, Nasıl Hesaplanır?' sayfasıyla aynı. Ayrışma yalnızca 'araca göre neden değişir' açısında, bu yüzden özgünlük düşük. s0 kancası (6 kelime, dert sorusu) kurallara uygun ve korundu. Düzeltmeler: (1) h.alt 'Cevap tek cümle. Reels'te.' izleyiciyi bekleten bir kalı"
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "SEO puanı nedir, nasıl hesaplanır ve ne işe yarar? 📊\n\nGoogle'ın sitelere verdiği resmi bir puan olmadığını biliyor muydunuz? Yüksek bir puan, üst sırada çıkacağınız anlamına gelmez. Puanlar sadece sitenizin teknik altyapısını özetler. 🔍\n\nBaşarı için puana değil, tespit edilen sorunlu kontrollere odaklanmalısınız.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr 🔗\n\n#seo #yerelseo #dijitalpazarlama #esnaf #sakarya",
+  "aciklama": "SEO puanı nedir, nasıl hesaplanır? Araca göre neden değişir? 🔍\nGoogle'ın sitelere verdiği resmi bir puan yok. Her araç kendi kontrol listesini ve ağırlıklarını kullanır.\nBu yüzden iki farklı aracın puanını kıyaslamak yanıltır. Aynı araçla, zaman içindeki değişime bakın.\nSayıya değil, sorunlu kontrollere odaklanın: giderin ve yeniden ölçün.\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, sitenizi yapan kişiye gönderin. 📌\n#seo #yerelseo #küçükişletme #esnaf #sakarya",
   "anlatim": [
-   "Yüksek SEO puanı sizi üst sıraya çıkarmaz.",
-   "Çünkü Google puan vermez, sadece teknik eksikleri görürsünüz.",
-   "Sitenizin gerçek eksiklerini tek raporda hemen görün.",
-   "Ücretsiz karnenizi profildeki linkten çıkarın."
+   "SEO puanınız araca göre değişir, bu normal.",
+   "Çünkü Google'ın resmi bir SEO puanı yok; her araç kendi kontrol listesi ve ağırlığıyla ölçüyor.",
+   "Peki hangisine inanmalı? Sayıya değil, sorunlu kontrole bakın; düzeltin, aynı araçla yeniden ölçün.",
+   "Siz hangisine bakıyordunuz, puana mı soruna mı? Tek kelime yazın, ücretsiz karnenizi profildeki linkten çıkarın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: soru_cevap formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-07-markakarnem.jpg?v=2cdf9a7a",
   "olusturma": "2026-12-31T04:17:11+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "claude_v1": "2026-12-31T06:59+03:00"
  }
 }

@@ -939,21 +939,21 @@
      "telefon": true,
      "sure": 3.0,
      "gorsel": "file://{{KLASOR}}/kapak-cicekci-prestij.png",
-     "etiket": "Yapay zekâ",
-     "baslik": "Siteniz yoksa yapay zekâ sizi önermez",
-     "alt": "“Serdivan'da düğün salonu tavsiye eder misin?”"
+     "etiket": "Müşteri ChatGPT'ye sordu",
+     "baslik": "Serdivan'da düğün salonu sorulunca kim çıkıyor?",
+     "alt": "“Serdivan'da düğün salonu tavsiye eder misin?” Cevap nereden geliyor?"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.2,
      "gorsel": "file://{{KLASOR}}/kapak-cicekci-prestij.png",
-     "etiket": "Yapay zekâ neye bakar?",
-     "baslik": "Cevabı buralardan derler",
+     "etiket": "Cevap nereden geliyor?",
+     "baslik": "Yapay zekâ cevabı şuralardan toplar",
      "maddeler": [
-      "İşletmenin web sitesi",
-      "Google İşletme profili ve yorumlar",
-      "Net yazılmış hizmet, adres ve telefon"
+      "Salonun kendi web sitesi",
+      "Google İşletme profili",
+      "Müşteri yorumları"
      ]
     },
     {
@@ -962,22 +962,22 @@
      "kaydir": true,
      "sure": 6.5,
      "kaydir_px": 3000,
-     "ust_yazi": "Hizmet, adres, SSS: düzenli ve okunur"
+     "ust_yazi": "Sitede net olsun: hizmet, adres, telefon, SSS"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Sitesi olmayan önerilmez",
-     "alt": "3 dakikada ücretsiz oluşturun, 7 gün deneyin."
+     "baslik": "Bunu düğün salonu olan tanıdığınıza gönderin",
+     "alt": "Siteniz 3 dakikada hazır: ücretsiz oluşturun, kaydedince 7 gün deneyin."
     }
    ],
    "hikaye": {
     "telefon": true,
     "gorsel": "file://{{KLASOR}}/kapak-cicekci-prestij.png",
-    "etiket": "Biliyor muydunuz?",
-    "baslik": "Müşteriler artık yapay zekâya soruyor",
-    "alt": "Siteniz yoksa cevapta yoksunuz"
+    "etiket": "Serdivan'da bir soru",
+    "baslik": "Yapay zekâya düğün salonu soruldu",
+    "alt": "Cevabın nereden geldiğini Reels'te gösterdik"
    },
    "format": "yz_arama",
    "tam_maddeler": [
@@ -992,21 +992,36 @@
     "sektor_demo",
     "ozellik"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude",
+   "editor": {
+    "puan": 7.1,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 7,
+     "kitle": 8,
+     "tek_mesaj": 8,
+     "deger": 7,
+     "cta": 8,
+     "hata": 7,
+     "ozgunluk": 5
+    },
+    "notlar": "Kanca 6 kelimelik bir soru ve yerel bir sahne kuruyor. Ancak 'kim çıkıyor?' sorusu videoda cevaplanmıyor; videoda salon adı gösterilmiyor (Kural 20). Kanca, videonun gerçekten verdiği cevaba ('neye bakıyor') çevrildi. 'Müşteri ChatGPT'ye sordu' etiketi olgulardaki örnek soruyu gerçek bir olay gibi s"
+   }
   },
-  "aciklama": "Siteniz yoksa yapay zekâ sizi önermez\n“Serdivan'da düğün salonu tavsiye eder misin?”\n\nCevabı buralardan derler\n✔️ İşletmenin web sitesi\n✔️ Google İşletme profili ve yorumlar\n✔️ Net yazılmış hizmet, adres ve telefon\n\nYapay zekâda görünmek arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #girişimcilik #yapayzeka #hazırsite",
+  "aciklama": "Yapay zekâda görünmek için siteniz ne yazmalı?\nMüşteri ChatGPT'ye “Serdivan'da düğün salonu tavsiye eder misin?” diye soruyor. 💍\nYapay zekâ cevabı web sitelerinden, Google İşletme profillerinden ve yorumlardan derler.\nSitenizde hizmet, adres, telefon ve SSS (sık sorulan sorular) net yazılı olsun.\nSiz bir salonu nereden seçersiniz: tavsiyeyle mi, Google'dan mı?\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n#yapayzeka #sakarya #websitesi #esnaf #küçükişletme\nBunu düğün salonu olan tanıdığınıza gönderin.",
   "anlatim": [
-   "Siteniz yoksa yapay zekâ sizi önermez! “Serdivan'da düğün salonu tavsiye eder misin?”!",
-   "Cevabı buralardan derler: İşletmenin web sitesi, Google İşletme profili ve yorumlar.",
-   "Şimdi gerçek ekranda bakalım: Hizmet, adres, SSS: düzenli ve okunur.",
-   "Sitesi olmayan önerilmez. Profildeki linkten ücretsiz dene!"
+   "Müşteri düğün salonunu ChatGPT'ye sordu.",
+   "Peki cevap nereden? Salonun sitesinden, Google profilinden ve yorumlardan.",
+   "Hizmet, adres, telefon ve sık sorular net yazılırsa yapay zekâ sizi okuyabilir.",
+   "Profildeki linkten ücretsiz deneyin."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: yz_arama formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-07-sitemucidi.jpg?v=2de8a5bb",
-  "olusturma": "2026-12-31T04:27:04+03:00"
+  "olusturma": "2026-12-31T04:27:04+03:00",
+  "claude_v1": "2026-12-31T07:03+03:00"
  }
 }

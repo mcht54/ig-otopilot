@@ -932,7 +932,7 @@
      "tur": "sayfa",
      "url": "https://www.davetiyeler.tr/d/ornek-sonbahar/",
      "sure": 8.5,
-     "ust_yazi": "WhatsApp'tan davetiye atmak basit durur mu?",
+     "ust_yazi": "Kaç kişi geliyor, salona ne diyeceksiniz?",
      "eylemler": [
       {
        "t": 1.6,
@@ -940,7 +940,7 @@
       },
       {
        "t": 4.8,
-       "ust_yazi": "Animasyonlu açılış, müzik ve LCV bir arada"
+       "ust_yazi": "Gruptaki 'inşallah' cevabı sayı değildir"
       }
      ]
     },
@@ -957,35 +957,35 @@
      "kaydir": true,
      "kaydir_px": 2400,
      "kaydir_bas": 0.4,
-     "ust_yazi": "Geri sayım, harita ve LCV tek linkte"
+     "ust_yazi": "Misafir linki açar, katılımını bildirir"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.0,
-     "etiket": "4 adımda hazır",
-     "baslik": "Sonbahar dijital davetiye nasıl hazırlanır?",
+     "etiket": "Linki açınca",
+     "baslik": "Sonbahar dijital davetiyede misafiri ne karşılıyor?",
      "maddeler": [
-      "Modeli seçin",
-      "İsim, tarih ve konum bilgilerini girin",
-      "Müzik ve fotoğrafınızı ekleyin",
-      "Onaylayıp tek tıkla WhatsApp'tan paylaşın"
+      "Animasyonlu açılış ve müzik",
+      "Fotoğrafınız ve büyük güne geri sayım",
+      "Salonun konumu haritada",
+      "LCV ile katılım bildirimi, hepsi tek linkte"
      ]
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Kargo yok, baskı bekleme yok, stres yok",
-     "alt": "Sonbahar modeli dijital davetiye ₺650. Kaydedin, gelin adayına gönderin."
+     "baslik": "Tarih yanlış mı? Yayından önce tam halini görürsünüz",
+     "alt": "Sonbahar dijital davetiye ₺650. Kaydedin, kişi sayısını soran annenize gönderin."
     }
    ],
    "hikaye": {
     "gorsel": null,
     "kayit_url": "https://www.davetiyeler.tr/d/ornek-sonbahar/",
-    "etiket": "Dijital davetiye",
-    "baslik": "WhatsApp'tan davetiye atmak basit durur mu?",
-    "alt": "Sonbahar modelini incelemek için profildeki linke tıklayın."
+    "etiket": "Sonbahar modeli",
+    "baslik": "Salona kaç kişi diyeceksiniz?",
+    "alt": "'İnşallah gelirim' diyenleri sayıya çevirmenin yolu profildeki linkte."
    },
    "format": "dijital_davetiye",
    "tam_maddeler": [
@@ -1006,31 +1006,32 @@
     "uygulandi": false,
     "puanlar": {
      "kanca": 9.5,
-     "kitle": 9.5,
-     "tek_mesaj": 9.2,
-     "deger": 9.0,
-     "cta": 9.5,
-     "hata": 9.2,
-     "ozgunluk": 9.0
+     "kitle": 9.6,
+     "tek_mesaj": 9.3,
+     "deger": 9.2,
+     "cta": 9.6,
+     "hata": 9,
+     "ozgunluk": 8.8
     },
-    "notlar": "Kanca kitlenin 'dijital davetiye basit durur mu' ikilemine ve çekincesine doğrudan yanıt veriyor. Ölçümlerde ilk 3 saniyede yüksek geçilme oranına sahip olan 'nasıl hazırlanır' ifadesini s2.baslik alanından kaldırarak '4 adımda Sonbahar dijital davetiye' olarak güncelledim. Ayrıca s2.madde3 adımını "
+    "notlar": "Kanca 7 kelime ve kitlenin salona sayı verme derdini doğrudan soruyor. Uyarı kalıbı ya da 'nasıl hazırlanır' açılışı yok. İki döngü var: önce sayı sorunu LCV ile çözülüyor, sonra 'tarih yanlış mı' sorusu önizleme ile kapanıyor. Gönderme nedeni de somut: kişi sayısını soran anne. Düzeltmeler: 'tam ha"
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Şık ve pratik bir dijital davetiye arayanlara özel Sonbahar modeli! ✨\n\nAnimasyonlu açılış, müzik, geri sayım ve harita konumu tek linkte buluşuyor.\nMisafirleriniz LCV ile katılım durumunu anında bildirir, düğün planınız kolaylaşır.\n₺650 fiyatıyla oluşturup WhatsApp'tan tüm sevdiklerinize anında gönderebilirsiniz.\n\nTüm modeller profildeki linkte: davetiyeler.tr\nKaydedin, düğün hazırlığındaki arkadaşınıza gönderin!\n\n#dijitaldavetiye #düğünhazırlığı #gelinadayı #davetiyemodelleri #düğündavetiyesi",
+  "aciklama": "Kaç kişi geliyor? Sonbahar dijital davetiyede LCV ile görün 🍂\n\nGruptaki 'inşallah' cevabı salona sayı olmaz.\nSonbahar modelinde misafir linki açar, katılımını LCV ile bildirir.\nAnimasyonlu açılış, müzik, fotoğraf, geri sayım ve harita tek linkte, WhatsApp'tan paylaşılır.\n4 adımda hazırlanır, yayınlamadan önce tam halini önizlersiniz. Fiyatı ₺650.\n\nSizin grupta en çok hangisi geliyor: 'inşallah' mı, 'bakarız' mı?\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\nKaydedin, kişi sayısını soran annenize gönderin.\n\n#dijitaldavetiye #düğündavetiyesi #nişandavetiyesi #kınadavetiyesi #düğünhazırlığı",
   "anlatim": [
-   "\"WhatsApp'tan davetiye atmak basit durur mu?\"",
-   "Animasyonlu açılışı, müziği, haritası ve LCV sistemiyle Sonbahar modeli tüm detayları tek bağlantıda topluyor.",
-   "Modeli seçip bilgilerinizi girin, fotoğraf ve müziğinizi ekleyip dört adımda hemen oluşturun.",
-   "Baskı stresi yok, Sonbahar modeli altı yüz elli. lira Kaydedin, gelin adayına gönderin. Tüm modeller profildeki linkte."
+   "Salon kişi sayısı istiyor, grupta herkes 'inşallah' diyor.",
+   "O 'inşallah' artık sayıya dönüşüyor: misafir linkten katılımını bildiriyor.",
+   "Linki açan misafiri animasyonlu açılış, müzik, fotoğrafınız, geri sayım ve harita karşılıyor; ama tarih yanlışsa?",
+   "Yayından önce tam halini görürsünüz, Sonbahar altı yüz elli lira. Sizin grupta en çok kim 'inşallah' der? Tek kelimeyle yazın; tüm modeller profildeki linkte."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: dijital_davetiye formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-07-davetiyeler.jpg?v=93a74f36",
   "olusturma": "2026-12-31T04:11:37+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "claude_v1": "2026-12-31T06:58+03:00"
  }
 }

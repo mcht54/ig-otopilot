@@ -232,5 +232,14 @@
    "deger 8"
   ],
   "not": "Kanca 'sade mi, hareketli mi?' 6 kelimelik, izleyiciyi ikiye bölen bir soru. Yorum sorusu tek kelimeyle cevaplanıyor. Son sahnedeki somut gönder çağrısı açıklamanın son satırıyla birebir aynı (Kural 13). Zayıf noktalar: "
+ },
+ {
+  "zaman": "2026-12-31T07:03+03:00",
+  "puan": 7.1,
+  "zayif": [
+   "ozgunluk 5",
+   "deger 7"
+  ],
+  "not": "Kanca 6 kelimelik bir soru ve yerel bir sahne kuruyor. Ancak 'kim çıkıyor?' sorusu videoda cevaplanmıyor; videoda salon adı gösterilmiyor (Kural 20). Kanca, videonun gerçekten verdiği cevaba ('neye bakıyor') çevrildi. 'M"
  }
 ]

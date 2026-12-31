@@ -322,5 +322,14 @@
    "ozgunluk 9"
   ],
   "not": "Kanca kitlenin 'dijital davetiye basit durur mu' ikilemine ve çekincesine doğrudan yanıt veriyor. Ölçümlerde ilk 3 saniyede yüksek geçilme oranına sahip olan 'nasıl hazırlanır' ifadesini s2.baslik alanından kaldırarak '4"
+ },
+ {
+  "zaman": "2026-12-31T06:57+03:00",
+  "puan": 9.3,
+  "zayif": [
+   "ozgunluk 8.8",
+   "hata 9"
+  ],
+  "not": "Kanca 7 kelime ve kitlenin salona sayı verme derdini doğrudan soruyor. Uyarı kalıbı ya da 'nasıl hazırlanır' açılışı yok. İki döngü var: önce sayı sorunu LCV ile çözülüyor, sonra 'tarih yanlış mı' sorusu önizleme ile kap"
  }
 ]

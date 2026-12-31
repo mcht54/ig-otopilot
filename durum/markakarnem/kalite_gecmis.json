@@ -295,5 +295,14 @@
    "hata 8.5"
   ],
   "not": "Haftalık öğrenme ve kural güncellemeleri doğrultusunda kapak başlığı (h.baslik) soru kalıbından çıkarılarak net durdurucu iddiaya dönüştürüldü ve 5 kelimelik sınıra uyarlandı. Kural 13 uyarınca s3.alt ekran yazısına somu"
+ },
+ {
+  "zaman": "2026-12-31T06:59+03:00",
+  "puan": 7.7,
+  "zayif": [
+   "ozgunluk 6",
+   "cta 7.5"
+  ],
+  "not": "Konu son içeriklerdeki 'SEO Puanı Nedir, Nasıl Hesaplanır?' sayfasıyla aynı. Ayrışma yalnızca 'araca göre neden değişir' açısında, bu yüzden özgünlük düşük. s0 kancası (6 kelime, dert sorusu) kurallara uygun ve korundu. "
  }
 ]
