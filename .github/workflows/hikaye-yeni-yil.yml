@@ -1,0 +1,36 @@
+name: Yeni yıl hikâyeleri 2027 (tek seferlik)
+on:
+  push:
+    branches: [hikaye-yeni-yil-2027]
+concurrency:
+  group: hikaye-yeni-yil-2027
+  cancel-in-progress: true
+permissions:
+  contents: write
+env:
+  IG_TOKEN: ${{ secrets.IG_TOKEN }}
+  PYTHONPATH: .
+jobs:
+  kontrol:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - run: pip install -q requests==2.34.2 PyYAML==6.0.4
+      - run: python hikaye.py kontrol
+  paylas:
+    needs: kontrol
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - run: pip install -q requests==2.34.2 PyYAML==6.0.4
+      - run: python hikaye.py paylas
+      - name: Sonucu kaydet
+        if: always()
+        run: |
+          [ -f sonuc.json ] || exit 0
+          git config user.name "otopilot"; git config user.email "otopilot@users.noreply.github.com"
+          git add sonuc.json; git commit -q -m "hikâye sonuçları" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
