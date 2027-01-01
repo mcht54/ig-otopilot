@@ -268,5 +268,14 @@
    "cta 10"
   ],
   "not": "Kanca 6 kelimelik bir soru ve 374 resmi verisiyle haftalık soru kuralına tam uyuyor. s2 maddeleri ve başlığı olgulara birebir sadık kalınarak kurumsal ve net bir dille iyileştirildi ('imkanlar' yerine 'avantajlar', olgud"
+ },
+ {
+  "zaman": "2027-01-01T07:17+03:00",
+  "puan": 8.9,
+  "zayif": [
+   "hata 8",
+   "ozgunluk 8"
+  ],
+  "not": "Kanca 7 kelimelik bir soru. 374 rakamını olgudaki gibi öne çıkarıyor ve cevabı vermeden merak açıyor. Akış doğru kurulmuş: çekince, sahte hesap, doğrulama, ücretsiz listeleme, kaydet/gönder. Açıklamadaki belge mi yorum m"
  }
 ]

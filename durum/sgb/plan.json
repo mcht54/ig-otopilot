@@ -855,46 +855,46 @@
      "tip": "rakam",
      "sure": 3.4,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/ahsap-verandali-bungalov.jpg",
-     "etiket": "Sapanca konaklama",
+     "etiket": "Sapanca belgeli bungalov",
      "rakam": "374",
-     "baslik": "Sapanca'daki 374 belgeli tesisten biri misiniz?",
-     "alt": "Kasım 2026 Bakanlık verilerine göre kayıtlı tesisler"
+     "baslik": "374 belgeli tesis var, misafir neden çekiniyor?",
+     "alt": "Kasım 2026 Bakanlık kaydı. Çekincenin nedeni belgeniz değil."
     },
     {
      "tur": "kart",
      "tip": "kapak",
      "sure": 2.8,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/gol-manzarali-jakuzili-bungalov.jpg",
-     "etiket": "Güven ve doğrulama",
-     "baslik": "Misafir belgenizi görüp doğrudan arasın mı?",
-     "alt": "Doğrulanan telefonunuz sahte ilanlara karşı korunur"
+     "etiket": "Asıl mesele",
+     "baslik": "Gerçek tesis fotoğraflarıyla sahte hesap açılıyor",
+     "alt": "Misafir gerçeği sahtesinden ayıramayınca belgeli tesise de şüpheyle bakar."
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.0,
      "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/orman-icinde-a-frame-bungalov.jpg",
-     "etiket": "Tesis avantajları",
-     "baslik": "Platformda tesisinize sağlanan imkanlar",
+     "etiket": "Doğrulama nasıl işler",
+     "baslik": "Başvuran tesis 3 adımda doğrulanır",
      "maddeler": [
-      "Bakanlık belgesi kaydıyla teyit edilir",
-      "Misafir aracı olmadan doğrudan ulaşır",
-      "Görüntülenme ve aramalar günlük izlenir"
+      "Belge, Bakanlık kaydıyla eşleştirilir",
+      "Sahiplik ya da yetkiniz telefonla teyit edilir",
+      "Numaranız ve belgeniz başka hesapta kullanılamaz"
      ]
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Tesisinizi ücretsiz ekleyin",
-     "alt": "Kaydedin, Sapanca'daki işletmeci tanıdığınıza gönderin."
+     "baslik": "İlk dönemde katılan tesis ücretsiz listelenir",
+     "alt": "Kaydedin, sahte hesaptan dert yanan işletmeci tanıdığınıza gönderin."
     }
    ],
    "hikaye": {
     "gorsel": "https://sapancaguvenilirbungalov.com.tr/img/bungalov/sobali-tiny-house-ic-mekan.jpg",
-    "etiket": "Sapanca işletmeleri",
-    "baslik": "374 belgeli tesis arasına katılın",
-    "alt": "Kurucu tesis başvurusu profildeki linkte"
+    "etiket": "İşletmeciye soru",
+    "baslik": "Belgeniz var. Misafir bunu nereden bilsin?",
+    "alt": "Sahte hesaplara karşı 3 adım yeni videoda"
    },
    "format": "belgeli_ayirt",
    "tam_maddeler": [
@@ -913,34 +913,35 @@
     "belge_sorgula"
    ],
    "editor": {
-    "puan": 10.0,
+    "puan": 8.9,
     "uygulandi": false,
     "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
+     "kanca": 9,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 9,
      "cta": 10,
-     "hata": 10,
-     "ozgunluk": 9.8
+     "hata": 8,
+     "ozgunluk": 8
     },
-    "notlar": "Kanca 6 kelimelik bir soru ve 374 resmi verisiyle haftalık soru kuralına tam uyuyor. s2 maddeleri ve başlığı olgulara birebir sadık kalınarak kurumsal ve net bir dille iyileştirildi ('imkanlar' yerine 'avantajlar', olgudaki 'eşleştirilir' ve 'panelde günlük görünür' ifadeleri aktarıldı). Açıklama me"
+    "notlar": "Kanca 7 kelimelik bir soru. 374 rakamını olgudaki gibi öne çıkarıyor ve cevabı vermeden merak açıyor. Akış doğru kurulmuş: çekince, sahte hesap, doğrulama, ücretsiz listeleme, kaydet/gönder. Açıklamadaki belge mi yorum mu sorusu tek kelimeyle cevaplanabiliyor. 374 ve sahte hesap daha önce ayrı ayrı "
    },
-   "metin_kaynagi": "gemini"
+   "metin_kaynagi": "claude"
   },
-  "aciklama": "Sapanca belgeli bungalov tesisinizi doğrudan misafirle buluşturun.\n\nBakanlık kaydı kontrol edilen tesisler güvenle öne çıkıyor.\nKomisyon ve aracı olmadan misafir telefonla doğrudan sizi arasın.\nDoğrulanan numaranız sahte hesaplara karşı korunsun.\n\nTesisinizi ücretsiz ekleyin, başvuru profildeki linkte: sapancaguvenilirbungalov.com.tr\n\nKaydedin, Sapanca'daki işletmeci tanıdığınıza gönderin. 🌲📲\n\n#sapancabungalov #sapanca #bungalov #sapancagölü",
+  "aciklama": "Sapanca belgeli bungalov sahibiyseniz misafir neden çekiniyor?\nSapanca'da 374 belgeli konaklama tesisi kaydı var (Kasım 2026).\nGerçek işletmelerin fotoğraflarıyla açılan sahte hesaplar hem misafire hem işletmeye zarar veriyor.\nBizde belge Bakanlık kaydıyla eşleştirilir, yetkiniz telefonla teyit edilir. Doğrulanmış numaranız ve belgeniz başka bir hesapta kullanılamaz. 🔒\nKomisyon ve aracılık yok. Misafir sizi telefon ya da WhatsApp ile doğrudan arar.\nSizce misafir önce neye bakıyor, belgeye mi yoruma mı? 👇\nTesisinizi ücretsiz ekleyin: başvuru profildeki linkte, sapancaguvenilirbungalov.com.tr\nKaydedin, sahte hesaptan dert yanan işletmeci tanıdığınıza gönderin.\n#sapanca #sapancabungalov #bungalov #sakarya",
   "anlatim": [
-   "\"Sapanca'daki üç yüz yetmiş dört belgeli tesisten biriyiz\" diyorsunuz.",
-   "Belgeniz Bakanlık kaydıyla doğrulanınca, onaylı numaranız sahte hesaplara karşı korunuyor.",
-   "Araya komisyon girmeden misafir telefonla doğrudan sizi arıyor, aramalarınızı panelden izliyorsunuz.",
-   "Misafir doğrudan mı arasın aracıyla mı, yazın; tesisinizi ücretsiz ekleyin, başvuru profildeki linkte."
+   "Sapanca'da üç yüz yetmiş dört belgeli tesis var; misafir yine çekiniyor.",
+   "Çünkü gerçek tesislerin fotoğraflarıyla sahte hesaplar açılıyor; misafir hangisinin gerçek olduğunu bilemiyor.",
+   "Peki çözüm ne? Belgeniz Bakanlık kaydıyla eşleşiyor, yetkiniz telefonla teyit ediliyor; numaranız ve belgeniz başka hesapta kullanılamıyor.",
+   "Sahte hesaptan dert yanan işletmeci tanıdığınıza gönderin; tesisinizi ilk dönem ücretsiz ekleyin, başvuru profildeki linkte."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: belgeli_ayirt formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-08-sgb.jpg?v=e59ceabe",
-  "olusturma": "2027-01-01T04:09:58+03:00"
+  "olusturma": "2027-01-01T04:09:58+03:00",
+  "claude_v1": "2027-01-01T07:17+03:00"
  }
 }

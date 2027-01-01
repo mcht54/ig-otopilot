@@ -935,8 +935,8 @@
      "sure": 2.8,
      "gorsel": null,
      "etiket": "Örnek rapor",
-     "baslik": "İşletmenizin dijital karnesi böyle görünür",
-     "alt": "Örnek işletme üzerinden"
+     "baslik": "Dijitalde ilk neyi düzeltmelisiniz?",
+     "alt": "Örnek bir işletmenin karnesinde cevap tek satırda duruyor"
     },
     {
      "tur": "sayfa",
@@ -948,33 +948,33 @@
      "kaydir": true,
      "kaydir_px": 3200,
      "kaydir_oran": 0.8,
-     "ust_yazi": "Skor, öncelikli bulgular, kanal kanal kontrol"
+     "ust_yazi": "Önce Marka Skoru, sonra öncelikli alan"
     },
     {
      "tur": "kart",
      "tip": "liste",
      "sure": 5.0,
-     "etiket": "52 kontrol",
-     "baslik": "Üç kanal birden",
+     "etiket": "Kanal kanal kontrol",
+     "baslik": "Peki sizi hangi kanal geride bırakıyor?",
      "maddeler": [
-      "Web sitesi",
-      "Google İşletme Profili",
-      "Instagram"
+      "Web sitesi skoru",
+      "Google İşletme Profili skoru",
+      "Instagram skoru"
      ]
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "Kendi karnenizi çıkarın",
-     "alt": "Ücretsiz, birkaç dakika"
+     "baslik": "Kendi öncelikli alanınızı görün",
+     "alt": "Ücretsiz analiz. Kaydedin, dükkânı olan bir tanıdığınıza gönderin"
     }
    ],
    "hikaye": {
     "gorsel": null,
     "etiket": "Örnek rapor",
-    "baslik": "Dijital karneniz kaç puan?",
-    "alt": "Örneği profilde izleyin"
+    "baslik": "Raporun ilk satırı size ne söylüyor?",
+    "alt": "Cevap profildeki videoda"
    },
    "format": "ornek_rapor",
    "tam_maddeler": [
@@ -990,22 +990,37 @@
     "arac_demo",
     "soru_cevap"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude",
+   "editor": {
+    "puan": 7.7,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8,
+     "kitle": 8,
+     "tek_mesaj": 8.5,
+     "deger": 7.5,
+     "cta": 8,
+     "hata": 8,
+     "ozgunluk": 6
+    },
+    "notlar": "Kanca kısa bir dert sorusu ve kitlenin en çok sorduğu 'ilk ne yapmalıyım' sorusuna denk geliyor, korundu. Özgünlük düşük: örnek rapor formatı hem son içeriklerde ('MarkaKarnem raporunda neler var') var hem ölçümde zayıf çıkıyor. 'Öncelikli alan' açısı bu videoyu ayırıyor. Düzeltmeler: (1) Açıklamada"
+   }
   },
-  "aciklama": "İşletmenizin dijital karnesi böyle görünür\nÖrnek işletme üzerinden\n\nÜç kanal birden\n✔️ Web sitesi\n✔️ Google İşletme Profili\n✔️ Instagram\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #sakarya #küçükişletme #dijitalpazarlama",
+  "aciklama": "Ücretsiz SEO analizi: dijitalde ilk neyi düzeltmelisiniz?\nÖrnek raporda önce Marka Skoru, hemen altında öncelikli alan çıkıyor.\nKanal skorları web sitesini, Google İşletme Profili'ni ve Instagram'ı ayrı ayrı gösteriyor.\nHangi kanalın sizi geride bıraktığını tahmin etmek yerine raporda görürsünüz.\nRapordaki işletme ve değerler örnektir, gerçek bir işletmeye ait değildir.\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\nKaydedin, dükkânı olan bir tanıdığınıza gönderin.\n#yerelseo #googleişletmeprofili #esnaf #küçükişletme #sakarya",
   "anlatim": [
-   "İşletmenizin dijital karnesi tam olarak böyle görünür.",
-   "Marka skorunuzdan acil düzeltilmesi gereken bulgulara kadar her detayı tek bakışta görürsünüz.",
-   "Web siteniz, Google İşletme Profiliniz ve Instagram hesabınız tam elli iki kontrolden geçer.",
-   "İşletme sahibi bir tanıdığınıza gönderin; ücretsiz karnenizi profildeki linkten çıkarın."
+   "Dijitalde her şeyi değil, ilk birini düzeltin.",
+   "Bu örnek karnede önce Marka Skoru, ardından asıl cevap: öncelikli alan.",
+   "Web sitesi, Google profili, Instagram; elli iki kontrolle her kanal ayrı puanlanıyor.",
+   "Dükkânı olan bir dostunuza gönderin; ücretsiz karnenizi profildeki linkten çıkarın."
   ],
-  "anlatim_kaynagi": "gemini",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: ornek_rapor formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-08-markakarnem.jpg?v=feffff62",
   "olusturma": "2027-01-01T04:08:08+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "claude_v1": "2027-01-01T07:15+03:00"
  }
 }

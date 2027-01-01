@@ -952,10 +952,10 @@
      "sure": 2.8,
      "gorsel": "yerel:durum/davetiyeler-katalog/img/29256.jpg",
      "foto_not": "No. 1 · Şeffaf Düğün Gümüş Yaldızlı 203",
-     "etiket": "Nişan davetiyesi",
-     "baslik": "Nişan davetiyesi şeffaf mı, kare mi?",
+     "etiket": "Nişan davetiyesi modelleri",
+     "baslik": "Nişanla düğün davetiyesi aynı mı, farklı mı?",
      "kanca_yeni": "Nişan davetiyesi şeffaf mı, kare mi?",
-     "alt": "Favorinizin numarasını yoruma yazın"
+     "alt": "İki ayrı davetiye, iki kez model seçme telaşı demek"
     },
     {
      "tur": "kart",
@@ -963,8 +963,8 @@
      "sure": 2.4,
      "no": 2,
      "gorsel": "yerel:durum/davetiyeler-katalog/img/29472.jpg",
-     "etiket": "No. 2",
-     "baslik": "Yatay Dikdörtgen Beyaz Zarf Gümüş Yaldızlı Şeffaf"
+     "etiket": "No. 2 · Beyaz zarf",
+     "baslik": "Yatay şeffaf, gümüş yaldız: nişan, düğün, nikâh"
     },
     {
      "tur": "kart",
@@ -972,8 +972,8 @@
      "sure": 2.4,
      "no": 3,
      "gorsel": "yerel:durum/davetiyeler-katalog/img/29274.jpg",
-     "etiket": "No. 3",
-     "baslik": "Şeffaf Düğün Gold Yaldızlı 209"
+     "etiket": "No. 3 · Gold yaldız",
+     "baslik": "Şeffaf Gold Yaldızlı 209: nişandan nikâha aynı tarz"
     },
     {
      "tur": "kart",
@@ -981,8 +981,8 @@
      "sure": 2.4,
      "no": 4,
      "gorsel": "yerel:durum/davetiyeler-katalog/img/29188.jpg",
-     "etiket": "No. 4",
-     "baslik": "Kare Yeşil Zarf Gold Yaldızlı 16"
+     "etiket": "No. 4 · Yeşil zarf",
+     "baslik": "Kare, gold yaldız: kına gecesine de uyuyor"
     },
     {
      "tur": "kart",
@@ -1001,22 +1001,22 @@
       "Şeffaf Düğün Gold Yaldızlı…",
       "Kare Yeşil Zarf Gold…"
      ],
-     "baslik": "Hangisi sizin tarzınız?",
-     "alt": "Yoruma numarasını yazın"
+     "baslik": "Siz hangisindesiniz: aynı mı, farklı mı?",
+     "alt": "Tek kelimeyle yoruma yazın: aynı ya da farklı"
     },
     {
      "tur": "kart",
      "tip": "cta",
      "sure": 3.2,
-     "baslik": "777 nişan davetiyesi modeli",
-     "alt": "Basılı davetiyeye dijital davetiye hediye"
+     "baslik": "777 nişan modeli, fiyat adede göre teklifle",
+     "alt": "Nişanlınıza gönderin, düğün modelini birlikte seçin"
     }
    ],
    "hikaye": {
     "gorsel": "yerel:durum/davetiyeler-katalog/img/29256.jpg",
-    "etiket": "Yeni modeller",
-    "baslik": "Nişan davetiyesi arayanlara 4 öneri",
-    "alt": "Hangisini seçerdiniz?"
+    "etiket": "Nişan + düğün",
+    "baslik": "Bir model, iki davet olur mu?",
+    "alt": "Cevabı 4 gerçek modelle gösterdik"
    },
    "format": "model_vitrin",
    "tohum": "davetiyeler:2027-01-08",
@@ -1026,24 +1026,39 @@
     "siparis_nasil",
     "dijital_davetiye"
    ],
-   "metin_kaynagi": "kural"
+   "metin_kaynagi": "claude",
+   "editor": {
+    "puan": 8.8,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 8.8,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 8.4,
+     "cta": 8.5,
+     "hata": 9,
+     "ozgunluk": 8.8
+    },
+    "notlar": "Kanca 7 kelime ve izleyiciyi ikiye bölüyor: nişan ve düğün davetiyesi aynı mı olmalı, farklı mı? Açı, son nişan vitrinlerinden ve dünkü gümüş-gold videosundan farklı. Dört düzeltme yapıldı. (1) s0.alt 'iki kez model seçme telaşı' diyerek daha ilk sahnede 'aynı' tarafını tutuyordu. Bu hem açılan mera"
+   }
   },
-  "aciklama": "Nişan davetiyesi şeffaf mı, kare mi?\nFavorinizin numarasını yoruma yazın\n\nNişan davetiyesi modelleri arıyorsanız bu videoyu kaydedin, lazım olduğunda elinizin altında olsun.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #kınadavetiyesi #nişandavetiyesi #düğünhazırlığı",
+  "aciklama": "Nişan davetiyesi modelleri: düğünde de aynısı olur mu? 💍\nBu 4 model hem nişan hem düğün için hazırlanıyor.\nKare Yeşil Zarf Gold Yaldızlı 16 kına gecesine de uyuyor.\nFiyat teklif usulüyle veriliyor, adedi 100-1000 arası siz seçiyorsunuz.\nBasılı davetiye alana ₺650+KDV değerinde dijital davetiye hediye ✨\nTüm modeller profildeki linkte: davetiyeler.tr\nNişanlınıza gönderin, düğün modelini birlikte seçin.\n#nişandavetiyesi #davetiyemodelleri #düğündavetiyesi #gelinadayı #düğünhazırlığı",
   "anlatim": [
-   "Nişan davetiyesi şeffaf mı, kare mi? Favorinizin numarasını yoruma yazın!",
-   "Yatay Dikdörtgen Beyaz Zarf Gümüş Yaldızlı Şeffaf.",
-   "Şeffaf Düğün Gold Yaldızlı iki yüz dokuz.",
-   "Kare Yeşil Zarf Gold Yaldızlı on altı.",
-   "Hangisi sizin tarzınız? Yoruma numarasını yazın.",
-   "yedi yüz yetmiş yedi nişan davetiyesi modeli. Tüm modeller profildeki linkte!"
+   "“Nişanla düğün davetiyesi aynı mı olsun, farklı mı?”",
+   "Ayrı olursa iki kez seçim telaşı; bu beyaz zarflı model nişana, düğüne, nikâha uyuyor.",
+   "Gold sevenlere iki yüz dokuz: nişanda seçtiğiniz tarz nikâhta da sizinle.",
+   "Ama kına da varsa? Yeşil zarflı kare model ona da uyuyor.",
+   "Siz hangisindesiniz? Yoruma tek kelime yazın: aynı ya da farklı.",
+   "Nişanlınıza gönderin, tüm modeller profildeki linkte."
   ],
-  "anlatim_kaynagi": "kural",
+  "anlatim_kaynagi": "claude",
   "kaynak": "otomatik",
   "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
   "tanitim_id": null,
   "varlik": true,
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-08-davetiyeler.jpg?v=0f0fad25",
   "olusturma": "2027-01-01T04:05:14+03:00",
-  "cesit_v1": true
+  "cesit_v1": true,
+  "claude_v1": "2027-01-01T07:13+03:00"
  }
 }

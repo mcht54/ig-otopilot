@@ -250,5 +250,14 @@
    "deger 9"
   ],
   "not": "Kanca 6 kelimelik net bir soruyla açılıyor ve dernek/vakıfların en hassas noktası olan 'güven' konusunu hedefliyor (Kural 10). Kapak başlığı 6 kelime sınırında ve net. Kural 13 gereğince s4.alt ile açıklamanın son satırı"
+ },
+ {
+  "zaman": "2027-01-01T07:18+03:00",
+  "puan": 8.3,
+  "zayif": [
+   "ozgunluk 6",
+   "deger 8"
+  ],
+  "not": "Kanca 7 kelimelik bir soru ve dernek yöneticisinin gerçek anını yakalıyor: bağışçıya hesap vermek. Ortalama 8,3. Düzeltilen hatalar: (1) Açıklamada 'dene' sen diliyle yazılmıştı, metnin geri kalanı siz dilinde; 'deneyin'"
  }
 ]
