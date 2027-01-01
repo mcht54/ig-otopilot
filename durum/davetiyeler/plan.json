@@ -1,152 +1,4 @@
 {
- "2027-01-01": {
-  "id": "2027-01-01-davetiyeler",
-  "gun": "2027-01-01",
-  "kod": "davetiyeler",
-  "format": "model_vitrin",
-  "konu": "Lüks davetiye modelleri",
-  "anahtar": "kategori:luks-davetiyeler:2027-01-01",
-  "ek_anahtarlar": [
-   "urun:21160",
-   "urun:21015",
-   "urun:21472",
-   "urun:21544"
-  ],
-  "senaryo": {
-   "anahtar": "kategori:luks-davetiyeler:2027-01-01",
-   "ek_anahtarlar": [
-    "urun:21160",
-    "urun:21015",
-    "urun:21472",
-    "urun:21544"
-   ],
-   "konu": "Lüks davetiye modelleri",
-   "anahtar_kelime": "lüks davetiye modelleri",
-   "olgular": [
-    "Kategori: Lüks Davetiyeler (172 model)",
-    "Model 1: Lüks Kare Düğün Davetiyesi – Model 5131 — Lüks Kare Düğün Davetiyesi – Model 5131. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 2: Lüks Kare Düğün Davetiyesi – Model 5118 — Lüks Kare Düğün Davetiyesi – Model 5118. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 3: Lüks Kare Düğün Davetiyesi – Model 5156 — Lüks Kare Düğün Davetiyesi – Model 5156. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Model 4: Lüks Kare Düğün Davetiyesi – Model 5163 — Lüks Kare Düğün Davetiyesi – Model 5163. Düğün ve nikah için isim ve tarih baskılı davetiye; fiyatı görün, online sipariş verin.",
-    "Basılı davetiyede fiyat teklif usulüdür; adet 100-1000 arası seçilir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/21160.jpg",
-     "foto_not": "No. 1 · Lüks Kare Düğün – Model 5131",
-     "etiket": "Lüks Davetiyeler",
-     "baslik": "Lüks davetiyede bu 4 modeli gördünüz mü?",
-     "kanca_yeni": null,
-     "alt": "Düğün ve nikahınız için özel kare tasarımlar"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 2,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/21015.jpg",
-     "etiket": "Model 5131",
-     "baslik": "Model 5131 – Lüks Kare Tasarım"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 3,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/21472.jpg",
-     "etiket": "Model 5118",
-     "baslik": "Model 5118 – Lüks Kare Tasarım"
-    },
-    {
-     "tur": "kart",
-     "tip": "urun",
-     "sure": 2.4,
-     "no": 4,
-     "gorsel": "yerel:durum/davetiyeler-katalog/img/21544.jpg",
-     "etiket": "Model 5156",
-     "baslik": "Model 5156 – Lüks Kare Tasarım"
-    },
-    {
-     "tur": "kart",
-     "tip": "izgara",
-     "sure": 4.0,
-     "zemin": "yerel:durum/davetiyeler-katalog/img/21544.jpg",
-     "gorseller": [
-      "yerel:durum/davetiyeler-katalog/img/21160.jpg",
-      "yerel:durum/davetiyeler-katalog/img/21015.jpg",
-      "yerel:durum/davetiyeler-katalog/img/21472.jpg",
-      "yerel:durum/davetiyeler-katalog/img/21544.jpg"
-     ],
-     "yazilar": [
-      "Lüks Kare Düğün – Model 5131",
-      "Lüks Kare Düğün – Model 5118",
-      "Lüks Kare Düğün – Model 5156",
-      "Lüks Kare Düğün – Model 5163"
-     ],
-     "baslik": "Model 5163 – Lüks Kare Tasarım",
-     "alt": "100 ile 1000 adet arası sipariş imkânı"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Kararsız kalmamak için kaydedin ve gönderin!",
-     "alt": ""
-    }
-   ],
-   "hikaye": {
-    "gorsel": "yerel:durum/davetiyeler-katalog/img/21160.jpg",
-    "etiket": "Lüks Davetiyeler",
-    "baslik": "Lüks davetiyede öne çıkan 4 model",
-    "alt": "Düğününüz için zarif kare tasarımlar"
-   },
-   "format": "model_vitrin",
-   "tohum": "davetiyeler:2027-01-01",
-   "denenen_formatlar": [
-    "dijital_davetiye",
-    "kampanya",
-    "model_vitrin",
-    "siparis_nasil"
-   ],
-   "editor": {
-    "puan": 7.7,
-    "uygulandi": true,
-    "puanlar": {
-     "kanca": 7,
-     "kitle": 8,
-     "tek_mesaj": 9,
-     "deger": 8,
-     "cta": 7,
-     "hata": 7,
-     "ozgunluk": 8
-    },
-    "notlar": "Sahnelerde Model 4 (Model 5163) ile CTA sahnesinin (s4/s5) sırası karışmıştı; akış Model 1-2-3-4 ve en son CTA olacak şekilde düzeltildi. Kapak başlığı (h.baslik) Kural 14 gereği en fazla 6 kelime sınırına getirildi. Kanca sorusu izleyiciyi daha hızlı yakalayacak net bir formüle çevrildi."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Düğün ve nikahınız için öne çıkan 4 lüks kare davetiye modelini inceleyin! ✨\n\n100 ile 1000 adet arası sipariş verebilirsiniz.\nBaskı öncesinde yazım kontrolü ve onay süreci WhatsApp üzerinden yürütülür.\n172 lüks davetiye modelinin tamamı sitemizde sizi bekliyor.\n\nKararsız kalmamak için kaydedin, gelin adayına gönderin!\n\nTüm modeller profildeki linkte: davetiyeler.tr\n\n#lüksdavetiyemodelleri #düğünhazırlığı #davetiye #gelinadayı #davetiyemodelleri",
-  "anlatim": [
-   "Lüks davetiyede bu dört modeli görmeden geçmeyin.",
-   "Kare formuyla Model beş bin yüz otuz bir düğününüz için zarafeti öne çıkarıyor.",
-   "Model beş bin yüz on sekiz ise nikah hazırlığında şık bir dokunuş arayanlara özel.",
-   "Model beş bin yüz elli altı ile kare tasarımda aradığınız lüks detayları yakalayın.",
-   "Model beş bin yüz altmış üç dahil yüz ile bin adet arası sipariş verebilirsiniz.",
-   "Hazırlıktaki arkadaşınıza gönderin, tüm modeller profildeki linkte."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: model_vitrin formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-01-davetiyeler.jpg?v=3b587e4e",
-  "olusturma": "2026-12-25T03:02:43+03:00",
-  "cesit_v1": true,
-  "ses": "b0e1eb61f6",
-  "ses_kaynagi": "gemini"
- },
  "2027-01-02": {
   "id": "2027-01-02-davetiyeler",
   "gun": "2027-01-02",
@@ -1061,6 +913,123 @@
   "cesit_v1": true,
   "claude_v1": "2027-01-01T07:13+03:00",
   "ses": "5b72b6e75c",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-09": {
+  "id": "2027-01-09-davetiyeler",
+  "gun": "2027-01-09",
+  "kod": "davetiyeler",
+  "format": "taraf",
+  "konu": "Davetiye zarfı mühürlü mü, sade mi?",
+  "anahtar": "taraf:muhurlu-sade",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:muhurlu-sade",
+   "konu": "Davetiye zarfı mühürlü mü, sade mi?",
+   "anahtar_kelime": "davetiye modelleri",
+   "sabit": "banka",
+   "olgular": [
+    "Misafir daha açmadan önemli hissediyor",
+    "Uğraştırmaz, çantada mühür kırılmaz",
+    "Mühürleri kendiniz yapıştıracaksanız akşamlarınız gider"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/yesil-muhurlu.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/beyaz-kare.jpg",
+     "a_ad": "Mühürlü",
+     "b_ad": "Sade",
+     "baslik": "Davetiye zarfı mühürlü mü, sade mi?",
+     "kanca_yeni": "Davetiye zarfı mühürlü mü, sade mi?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/yesil-muhurlu.jpg",
+     "yan": "a",
+     "etiket": "Mühürlü",
+     "baslik": "Misafir daha açmadan önemli hissediyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/beyaz-kare.jpg",
+     "yan": "b",
+     "etiket": "Sade",
+     "baslik": "Uğraştırmaz, çantada mühür kırılmaz"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/yesil-muhurlu.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/beyaz-kare.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Mühürleri kendiniz yapıştıracaksanız akşamlarınız gider"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/davetiyeler/yesil-muhurlu.jpg",
+     "gorsel2": "yerel:sablon/taraf/davetiyeler/beyaz-kare.jpg",
+     "a_ad": "Mühürlü",
+     "b_ad": "Sade",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/davetiyeler/yesil-muhurlu.jpg",
+    "etiket": "Mühürlü / Sade",
+    "baslik": "Davetiye zarfı mühürlü mü, sade mi?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "Davetiye zarfı mühürlü mü, sade mi?",
+    "Mühürlü zarfı eline alan, daha açmadan önemli hisseder.",
+    "Sade zarf uğraştırmaz; çantada mührü kırıldı mı derdi olmaz.",
+    "Fakat mühürleri kendiniz yapıştıracaksanız birkaç akşamınız gider.",
+    "Siz hangisini seçerdiniz? Mühürlü ya da sade yazın."
+   ],
+   "sabit_aciklama": "Mühürlü davetiye ilk bakışta fark ediliyor, sade zarf ise işi kolaylaştırıyor. Siz hangi taraftasınız?",
+   "secenekler": [
+    "Mühürlü",
+    "Sade"
+   ],
+   "tohum": "davetiyeler:2027-01-09",
+   "denenen_formatlar": [
+    "taraf",
+    "dijital_davetiye",
+    "kampanya",
+    "siparis_nasil",
+    "model_vitrin"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "Davetiye zarfı mühürlü mü, sade mi?\n\nMühürlü davetiye ilk bakışta fark ediliyor, sade zarf ise işi kolaylaştırıyor. Siz hangi taraftasınız?\n\n💬 Mühürlü / Sade: tarafınızı yoruma tek kelimeyle yazın.\n👉 Tüm modeller profildeki linkte: davetiyeler.tr\n\n#davetiye #düğündavetiyesi #kınadavetiyesi #sünnetdavetiyesi #nikahdavetiyesi",
+  "anlatim": [
+   "Davetiye zarfı mühürlü mü, sade mi?",
+   "Mühürlü zarfı eline alan, daha açmadan önemli hisseder.",
+   "Sade zarf uğraştırmaz; çantada mührü kırıldı mı derdi olmaz.",
+   "Fakat mühürleri kendiniz yapıştıracaksanız birkaç akşamınız gider.",
+   "Siz hangisini seçerdiniz? Mühürlü ya da sade yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-09-davetiyeler.jpg?v=b673a9d3",
+  "olusturma": "2027-01-02T01:00:26+03:00",
+  "cesit_v1": true,
+  "ses": "57ee6fa556",
   "ses_kaynagi": "gemini"
  }
 }

@@ -1,197 +1,4 @@
 {
- "2027-01-01": {
-  "id": "2027-01-01-markakarnem",
-  "gun": "2027-01-01",
-  "kod": "markakarnem",
-  "format": "arac_demo",
-  "konu": "Instagram etkileşim oranı nasıl hesaplanır",
-  "anahtar": "arac:2027-01",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "arac:2027-01",
-   "konu": "Instagram etkileşim oranı nasıl hesaplanır",
-   "anahtar_kelime": "instagram etkileşim oranı",
-   "olgular": [
-    "Instagram etkileşim oranınızı ücretsiz hesaplayın: takipçi, beğeni ve yorum sayınızı girin, oranı anında görün. Giriş ya da şifre gerekmez; formül açıkça gösterilir.",
-    "Instagram etkileşim oranı nedir?: Etkileşim oranı, takipçilerinizin ne kadarının paylaşımlarınıza tepki verdiğini gösteren yüzdedir. Takipçi sayısı kitlenizin büyüklüğünü, etkileşim oranı ise o kitlenin ne kadar ilgili olduğunu anlatır. Bir işletme için yüksek takipçi sayısı tek başına müşteri getirmez. Paylaşımlarınıza yorum yazan,",
-    "Etkileşim oranı formülü: (Beğeni + Yorum + Kaydetme + Paylaşım) ÷ Takipçi × 100 Örnek: 2.000 takipçili bir hesabın gönderileri ortalama 70 beğeni, 6 yorum ve 4 kaydetme alıyorsa toplam etkileşim 80 olur. 80 ÷ 2.000 × 100 = %4.",
-    "Etkileşim oranı doğru nasıl ölçülür?: Tek gönderiye bakmayın. Son 10 gönderinin ortalamasını alın; tek bir gönderi yanıltır. Aynı yöntemi kullanın. Bir ay takipçiye, sonraki ay erişime göre hesaplarsanız sonuçlar karşılaştırılamaz. Gönderi türlerini ayırın. Reels, fotoğraf ve kaydırmalı gönderilerin oranını ayrı ayrı hesaplayın. Aydan a",
-    "Sık sorulan sorular: En yaygın yöntem takipçiye göre hesaptır: bir gönderinin aldığı beğeni, yorum, kaydetme ve paylaşım sayıları toplanır, takipçi sayısına bölünür ve 100 ile çarpılır. Tek gönderi yerine son 10 gönderinin ortalamasını kullanmak daha güvenilir sonuç verir. Herkes için geçerli tek bir sayı yoktur. Oran s"
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "Ücretsiz Araç",
-     "baslik": "Takipçileriniz paylaşımlarınızla ne kadar ilgili?",
-     "alt": "Takipçi sayısı tek başına müşteri getirmez"
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/araclar/instagram-etkilesim-orani-hesaplama",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "sure": 7.1,
-     "ust_yazi": "Beğeni yorum ve takipçiyi girin",
-     "once_js": [
-      "document.querySelector('input')?.scrollIntoView({block:'center'})"
-     ],
-     "eylemler": [
-      {
-       "t": 1.0,
-       "odak": "Takipçi sayısı"
-      },
-      {
-       "t": 1.02,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.1,
-       "tus": "2"
-      },
-      {
-       "t": 1.2200000000000002,
-       "tus": "0"
-      },
-      {
-       "t": 1.34,
-       "tus": "0"
-      },
-      {
-       "t": 1.46,
-       "tus": "0"
-      },
-      {
-       "t": 1.88,
-       "odak": "ortalama beğeni"
-      },
-      {
-       "t": 1.9,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.98,
-       "tus": "7"
-      },
-      {
-       "t": 2.1,
-       "tus": "0"
-      },
-      {
-       "t": 2.52,
-       "odak": "ortalama yorum"
-      },
-      {
-       "t": 2.54,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 2.62,
-       "tus": "6"
-      },
-      {
-       "t": 3.04,
-       "odak": "Ortalama kaydetme"
-      },
-      {
-       "t": 3.06,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 3.14,
-       "tus": "4"
-      },
-      {
-       "t": 3.7600000000000002,
-       "tikla": "Etkileşim oranını hesapla"
-      },
-      {
-       "t": 3.86,
-       "ust_yazi": "Şifresiz anında oranı görün"
-      },
-      {
-       "t": 4.16,
-       "js": "(() => { const b = [...document.querySelectorAll('button')].find(e => /hesapla/i.test(e.innerText)); const y = b ? b.getBoundingClientRect().top + scrollY - 140 : scrollY + 450; scrollTo(0, y); })()"
-      }
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.0,
-     "etiket": "Doğru Ölçüm",
-     "baslik": "Doğru analiz için bunlara dikkat edin",
-     "maddeler": [
-      "Son 10 gönderinin ortalamasını alın",
-      "Her zaman aynı yöntemle hesaplayın",
-      "Reels ve görselleri ayrı ölçün"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Oranınızı hesaplayın ve kaydedin",
-     "alt": "Ücretsiz oranınızı hesaplamak için profildeki linke tıklayın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "Ücretsiz Araç",
-    "baslik": "Takipçilerinizin ne kadarı gerçekten ilgili?",
-    "alt": "Profildeki linkten şifresiz hesaplayın"
-   },
-   "format": "arac_demo",
-   "tam_maddeler": [
-    "Son 10 gönderinin ortalamasını alın",
-    "Hep aynı yöntemle hesaplayın",
-    "Reels ve fotoğrafı ayrı ölçün"
-   ],
-   "tohum": "markakarnem:2027-01-01",
-   "denenen_formatlar": [
-    "arac_demo",
-    "yerel_karne",
-    "soru_cevap",
-    "ornek_rapor",
-    "sektor_ipucu"
-   ],
-   "editor": {
-    "puan": 9.1,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 8.5,
-     "kitle": 9.5,
-     "tek_mesaj": 9.5,
-     "deger": 9.5,
-     "cta": 8.5,
-     "hata": 9.0,
-     "ozgunluk": 9.5
-    },
-    "notlar": "Öğrenme dersleri doğrultusunda soru cümleli kanca yerine net durdurucu iddia kancası tercih edildi ('Yüksek takipçi sayısı tek başına müşteri getirmez'). Kural 13 gereğince s3.alt çağrısı ile açıklama metninin dönüşüm satırı birebir hizalandı."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Instagram etkileşim oranı takipçilerinizin ilgisini gösterir 📊\n\nYüksek takipçi sayısı tek başına müşteri getirmez.\nDoğru ölçüm için tek gönderiye değil, son 10 paylaşımın ortalamasına bakın.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr 🔗\n\n#dijitalpazarlama #küçükişletme #markaskoru #sakarya #instagramipuçları",
-  "anlatim": [
-   "\"Takipçileriniz paylaşımlarınızla ne kadar ilgili?\"",
-   "Şifre vermeden takipçi, beğeni ve yorum sayılarınızı girerek oranınızı anında görün.",
-   "Tek gönderiyle yetinmeyin; son paylaşımlarınızın ortalamasını alıp türlerine göre ayrı değerlendirin.",
-   "Sektörünüzü yoruma yazın, rehberi kaydedip profildeki linkten oranınızı ücretsiz hesaplayın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: arac_demo formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-01-markakarnem.jpg?v=89217634",
-  "olusturma": "2026-12-25T03:08:22+03:00",
-  "cesit_v1": true,
-  "ses": "f538f243e0",
-  "ses_kaynagi": "gemini"
- },
  "2027-01-02": {
   "id": "2027-01-02-markakarnem",
   "gun": "2027-01-02",
@@ -1023,6 +830,124 @@
   "cesit_v1": true,
   "claude_v1": "2027-01-01T07:15+03:00",
   "ses": "9e7ff73872",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-09": {
+  "id": "2027-01-09-markakarnem",
+  "gun": "2027-01-09",
+  "kod": "markakarnem",
+  "format": "taraf",
+  "konu": "Haritaya mı güvenirsiniz, önce arar mısınız?",
+  "anahtar": "taraf:harita-ara",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:harita-ara",
+   "konu": "Haritaya mı güvenirsiniz, önce arar mısınız?",
+   "anahtar_kelime": "google işletme profili",
+   "sabit": "banka",
+   "olgular": [
+    "Açık yazıyorsa açıktır",
+    "Kapalı kapıdan dönen bir daha arıyor",
+    "Kendi çalışma saatinize en son ne zaman baktınız?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/markakarnem/harita-acik.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/telefon-ara.jpg",
+     "a_ad": "Harita",
+     "b_ad": "Ararım",
+     "baslik": "Haritaya mı güvenirsiniz, önce arar mısınız?",
+     "kanca_yeni": "Haritaya mı güvenirsiniz, önce arar mısınız?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/harita-acik.jpg",
+     "yan": "a",
+     "etiket": "Harita",
+     "baslik": "Açık yazıyorsa açıktır"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/markakarnem/telefon-ara.jpg",
+     "yan": "b",
+     "etiket": "Ararım",
+     "baslik": "Kapalı kapıdan dönen bir daha arıyor"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/markakarnem/harita-acik.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/telefon-ara.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Kendi çalışma saatinize en son ne zaman baktınız?"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/markakarnem/harita-acik.jpg",
+     "gorsel2": "yerel:sablon/taraf/markakarnem/telefon-ara.jpg",
+     "a_ad": "Harita",
+     "b_ad": "Ararım",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/markakarnem/harita-acik.jpg",
+    "etiket": "Harita / Ararım",
+    "baslik": "Haritaya mı güvenirsiniz, önce arar mısınız?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "Haritaya mı güvenirsiniz, önce arar mısınız?",
+    "Açık yazıyorsa açıktır, yola çıkılır.",
+    "Ararım diyen, bir bayram günü kapalı kapıdan dönmüş.",
+    "Peki kendi çalışma saatinize en son ne zaman baktınız?",
+    "Siz nasıl yapıyorsunuz? Harita ya da ararım yazın."
+   ],
+   "sabit_aciklama": "Google İşletme Profili'nde yanlış saat, kapıdan dönen müşteri demek. Siz haritaya güvenir misiniz?",
+   "secenekler": [
+    "Harita",
+    "Ararım"
+   ],
+   "tohum": "markakarnem:2027-01-09",
+   "denenen_formatlar": [
+    "taraf",
+    "arac_demo",
+    "yerel_karne",
+    "sektor_ipucu",
+    "soru_cevap",
+    "ornek_rapor"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "Haritaya mı güvenirsiniz, önce arar mısınız?\n\nGoogle İşletme Profili'nde yanlış saat, kapıdan dönen müşteri demek. Siz haritaya güvenir misiniz?\n\n💬 Harita / Ararım: tarafınızı yoruma tek kelimeyle yazın.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #dijitalpazarlama #instagramipuçları #sakarya",
+  "anlatim": [
+   "Haritaya mı güvenirsiniz, önce arar mısınız?",
+   "Açık yazıyorsa açıktır, yola çıkılır.",
+   "Ararım diyen, bir bayram günü kapalı kapıdan dönmüş.",
+   "Peki kendi çalışma saatinize en son ne zaman baktınız?",
+   "Siz nasıl yapıyorsunuz? Harita ya da ararım yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-09-markakarnem.jpg?v=1ba9e62c",
+  "olusturma": "2027-01-02T01:00:36+03:00",
+  "cesit_v1": true,
+  "ses": "9a0eb0bbb9",
   "ses_kaynagi": "gemini"
  }
 }

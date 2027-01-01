@@ -1,239 +1,4 @@
 {
- "2027-01-01": {
-  "id": "2027-01-01-sitemucidi",
-  "gun": "2027-01-01",
-  "kod": "sitemucidi",
-  "format": "sektor_demo",
-  "konu": "Su tesisatı için Su Ustası teması ile 3 dakikada site",
-  "anahtar": "tema:tesisat-prestij",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "tema:tesisat-prestij",
-   "konu": "Su tesisatı için Su Ustası teması ile 3 dakikada site",
-   "anahtar_kelime": "su tesisatı web sitesi",
-   "olgular": [
-    "Tema: Su Ustası — Su tesisatı için premium ve hareketli tasarım",
-    "Uygun sektörler: Su tesisatı, Kombi ve doğalgaz, Su kaçağı tespiti",
-    "Tema açıklaması: Tesisat sektörüne özel. Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
-    "Öne çıkanlar: Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.; Tek dokunuşla arama; Hizmet bölgesi ve harita; Hizmet kartları",
-    "Videoda örnek işletme adı: Su Ustası Su tesisatı (gerçek işletme değil)",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
-     "etiket": "Su tesisatı",
-     "baslik": "Su kaçağı arayan müşteri sizi bulabiliyor mu?",
-     "alt": "Su Ustası temasıyla 3 dakikada sitenizi kurun."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/olustur?tema=tesisat-prestij",
-     "once_tikla": [
-      "Reddet"
-     ],
-     "bekle": 0.8,
-     "ust_yazi": "1. Su Ustası temasını seçin",
-     "sure": 6.37,
-     "eylemler": [
-      {
-       "t": 1.1,
-       "tikla": "Bilgiler"
-      },
-      {
-       "t": 1.2,
-       "ust_yazi": "2. İşletme adınızı yazın"
-      },
-      {
-       "t": 1.6,
-       "odak": "İşletme adı"
-      },
-      {
-       "t": 1.62,
-       "js": "document.execCommand && document.execCommand('delete')"
-      },
-      {
-       "t": 1.7000000000000002,
-       "tus": "S"
-      },
-      {
-       "t": 1.7700000000000002,
-       "tus": "u"
-      },
-      {
-       "t": 1.8400000000000003,
-       "tus": " "
-      },
-      {
-       "t": 1.9100000000000001,
-       "tus": "U"
-      },
-      {
-       "t": 1.9800000000000002,
-       "tus": "s"
-      },
-      {
-       "t": 2.0500000000000003,
-       "tus": "t"
-      },
-      {
-       "t": 2.12,
-       "tus": "a"
-      },
-      {
-       "t": 2.1900000000000004,
-       "tus": "s"
-      },
-      {
-       "t": 2.2600000000000002,
-       "tus": "ı"
-      },
-      {
-       "t": 2.33,
-       "tus": " "
-      },
-      {
-       "t": 2.4000000000000004,
-       "tus": "S"
-      },
-      {
-       "t": 2.47,
-       "tus": "u"
-      },
-      {
-       "t": 2.54,
-       "tus": " "
-      },
-      {
-       "t": 2.6100000000000003,
-       "tus": "t"
-      },
-      {
-       "t": 2.68,
-       "tus": "e"
-      },
-      {
-       "t": 2.75,
-       "tus": "s"
-      },
-      {
-       "t": 2.8200000000000003,
-       "tus": "i"
-      },
-      {
-       "t": 2.8900000000000006,
-       "tus": "s"
-      },
-      {
-       "t": 2.9600000000000004,
-       "tus": "a"
-      },
-      {
-       "t": 3.0300000000000002,
-       "tus": "t"
-      },
-      {
-       "t": 3.1000000000000005,
-       "tus": "ı"
-      },
-      {
-       "t": 3.6700000000000004,
-       "tikla": "Önizleme"
-      },
-      {
-       "t": 3.7700000000000005,
-       "ust_yazi": "3. Siteniz 3 dakikada hazır"
-      }
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "html_yol": "{{KLASOR}}/onizleme-tesisat-prestij.html",
-     "kaydir": true,
-     "sure": 7.5,
-     "kaydir_px": 3200,
-     "ust_yazi": "Tesisata özel hazır önizleme"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
-     "etiket": "Hazır özellikler",
-     "baslik": "Bu temada hangi özellikler var?",
-     "maddeler": [
-      "Tek dokunuşla hemen arama butonu",
-      "Hizmet bölgesi haritası ve kartları",
-      "Müşteri yorumları ve hareketli düzen"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Sitenizi hemen ücretsiz oluşturun",
-     "alt": "Kaydedin, tesisatçı ustanıza gönderin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-tesisat-prestij.png",
-    "etiket": "Su Ustası",
-    "baslik": "Tesisat siteniz 3 dakikada hazır",
-    "alt": "Ücretsiz oluşturup 7 gün deneyin"
-   },
-   "format": "sektor_demo",
-   "tam_maddeler": [
-    "Tam ekran fotoğraflı, hareketli premium düzen; müşteri yorumları ve gelişmiş animasyonlar.",
-    "Tek dokunuşla arama",
-    "Hizmet bölgesi ve harita"
-   ],
-   "tohum": "sitemucidi:2027-01-01",
-   "denenen_formatlar": [
-    "sektor_demo",
-    "yz_arama",
-    "tema_paket",
-    "ozellik"
-   ],
-   "editor": {
-    "puan": 9.4,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 9,
-     "kitle": 9,
-     "tek_mesaj": 10,
-     "deger": 9,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 9
-    },
-    "notlar": "Kanca 7 kelimelik net ve acil dert odaklı bir soruyla açılıyor; izlenme derslerindeki soru mekanizmasına ve 7 kelime kuralına tam uyuyor. Kapak başlığı 5 kelimeyle 6 kelime sınırında. 13. kural gereğince son sahnedeki net yönlendirme (s4.alt) ile açıklamanın en son satırı birebir örtüşüyor. Rakamlar"
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Su tesisatı web sitesi ile acil arayan müşteriyi kaçırmayın.\n\nSu borusu patlayan ya da kaçağı olan müşteri doğrudan internete bakar.\nSu Ustası temasıyla tek dokunuşla arama ve hizmet bölgesi haritanız hazır gelir.\nKod bilmeden 3 dakikada sitenizi kurabilir, 7 gün boyunca deneyebilirsiniz.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#sutesisatıwebsitesi #websitesi #küçükişletme #esnaf #sakarya\nKaydedin, tesisatçı ustanıza gönderin.",
-  "anlatim": [
-   "Acil tesisatçı arayan müşteri rakibinize mi gidiyor?",
-   "Su Ustası temasıyla üç dakikada profesyonel sitenizi kurun.",
-   "Tesisat sektörüne özel hazırlanan önizlemeyle işinizi anında sergileyin.",
-   "Tek tıkla arama butonu, hizmet haritası ve yorumlar hazır.",
-   "Kaydedin, tesisatçı ustanıza gönderin. Profildeki linkten ücretsiz dene!"
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-01-sitemucidi.jpg?v=796ea562",
-  "olusturma": "2026-12-25T03:22:42+03:00",
-  "cesit_v1": true,
-  "ses": "c56655b98d",
-  "ses_kaynagi": "gemini"
- },
  "2027-01-02": {
   "id": "2027-01-02-sitemucidi",
   "gun": "2027-01-02",
@@ -1152,6 +917,123 @@
   "claude_v1": "2027-01-01T07:19+03:00",
   "cesit_v1": true,
   "ses": "3c9e794ea2",
+  "ses_kaynagi": "gemini"
+ },
+ "2027-01-09": {
+  "id": "2027-01-09-sitemucidi",
+  "gun": "2027-01-09",
+  "kod": "sitemucidi",
+  "format": "taraf",
+  "konu": "Randevu telefonla mı, siteden mi alınsın?",
+  "anahtar": "taraf:randevu",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "format": "taraf",
+   "anahtar": "taraf:randevu",
+   "konu": "Randevu telefonla mı, siteden mi alınsın?",
+   "anahtar_kelime": "online randevu",
+   "sabit": "banka",
+   "olgular": [
+    "Hangi güne ne sığar, siz bilirsiniz",
+    "Müşteri gece de saatini seçer",
+    "Eliniz doluyken o telefonu kim açacak?"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/arama-gelen.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/randevu.jpg",
+     "a_ad": "Telefon",
+     "b_ad": "Siteden",
+     "baslik": "Randevu telefonla mı, siteden mi alınsın?",
+     "kanca_yeni": "Randevu telefonla mı, siteden mi alınsın?"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/arama-gelen.jpg",
+     "yan": "a",
+     "etiket": "Telefon",
+     "baslik": "Hangi güne ne sığar, siz bilirsiniz"
+    },
+    {
+     "tur": "kart",
+     "tip": "savunma",
+     "sure": 3.4,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/randevu.jpg",
+     "yan": "b",
+     "etiket": "Siteden",
+     "baslik": "Müşteri gece de saatini seçer"
+    },
+    {
+     "tur": "kart",
+     "tip": "dugum",
+     "sure": 3.2,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/arama-gelen.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/randevu.jpg",
+     "etiket": "Bir de şu var",
+     "baslik": "Eliniz doluyken o telefonu kim açacak?"
+    },
+    {
+     "tur": "kart",
+     "tip": "oy",
+     "sure": 3.6,
+     "gorsel": "yerel:sablon/taraf/sitemucidi/arama-gelen.jpg",
+     "gorsel2": "yerel:sablon/taraf/sitemucidi/randevu.jpg",
+     "a_ad": "Telefon",
+     "b_ad": "Siteden",
+     "baslik": "Siz hangi taraftasınız?",
+     "alt": "Yoruma tek kelime yazın"
+    }
+   ],
+   "hikaye": {
+    "gorsel": "yerel:sablon/taraf/sitemucidi/arama-gelen.jpg",
+    "etiket": "Telefon / Siteden",
+    "baslik": "Randevu telefonla mı, siteden mi alınsın?",
+    "alt": "Tarafınızı videonun yorumlarına yazın"
+   },
+   "sabit_anlatim": [
+    "Randevu telefonla mı, siteden mi alınsın?",
+    "Hangi güne ne sığar, bunu yalnız siz bilirsiniz.",
+    "Siteden diyene göre müşteri gece yarısı bile saatini seçer.",
+    "İyi de eliniz doluyken o çalan telefonu kim açacak?",
+    "Siz nasıl alıyorsunuz? Telefon ya da site yazın."
+   ],
+   "sabit_aciklama": "Online randevu mu, telefonla randevu mu? Kuaförden diş hekimine herkesin bir alışkanlığı var.",
+   "secenekler": [
+    "Telefon",
+    "Siteden"
+   ],
+   "tohum": "sitemucidi:2027-01-09",
+   "denenen_formatlar": [
+    "taraf",
+    "ozellik",
+    "tema_paket",
+    "yz_arama",
+    "sektor_demo"
+   ],
+   "metin_kaynagi": "banka"
+  },
+  "aciklama": "Randevu telefonla mı, siteden mi alınsın?\n\nOnline randevu mu, telefonla randevu mu? Kuaförden diş hekimine herkesin bir alışkanlığı var.\n\n💬 Telefon / Siteden: tarafınızı yoruma tek kelimeyle yazın.\n👉 Profildeki linkten ücretsiz dene: sitemucidi.com.tr\n\n#websitesi #websitesikurma #sakarya #girişimcilik #hazırsite",
+  "anlatim": [
+   "Randevu telefonla mı, siteden mi alınsın?",
+   "Hangi güne ne sığar, bunu yalnız siz bilirsiniz.",
+   "Siteden diyene göre müşteri gece yarısı bile saatini seçer.",
+   "İyi de eliniz doluyken o çalan telefonu kim açacak?",
+   "Siz nasıl alıyorsunuz? Telefon ya da site yazın."
+  ],
+  "anlatim_kaynagi": "banka",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: taraf formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-09-sitemucidi.jpg?v=e712f593",
+  "olusturma": "2027-01-02T01:00:57+03:00",
+  "cesit_v1": true,
+  "ses": "4cac654d6e",
   "ses_kaynagi": "gemini"
  }
 }
