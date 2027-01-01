@@ -259,5 +259,14 @@
    "deger 8"
   ],
   "not": "Kanca 7 kelimelik bir soru ve dernek yöneticisinin gerçek anını yakalıyor: bağışçıya hesap vermek. Ortalama 8,3. Düzeltilen hatalar: (1) Açıklamada 'dene' sen diliyle yazılmıştı, metnin geri kalanı siz dilinde; 'deneyin'"
+ },
+ {
+  "zaman": "2027-01-01T17:51+03:00",
+  "puan": 7.7,
+  "zayif": [
+   "cta 6",
+   "hata 7"
+  ],
+  "not": "Kanca 7 kelimelik soru formatıyla 'Ne tutuyor' kurallarına uygun. Ancak son sahnedeki (s4.alt) ve açıklamadaki CTA'da 'velilere gönderin' ifadesi hedef kitle mantığına aykırıdır; okul sahibi hazırlık Reels'ini müşterisi "
  }
 ]
