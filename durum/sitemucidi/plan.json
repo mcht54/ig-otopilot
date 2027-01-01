@@ -1,117 +1,4 @@
 {
- "2026-12-31": {
-  "id": "2026-12-31-sitemucidi",
-  "gun": "2026-12-31",
-  "kod": "sitemucidi",
-  "format": "ozellik",
-  "konu": "Site Mucidi özelliği: Instagram vitrini",
-  "anahtar": "ozellik:instagram_showcase",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "ozellik:instagram_showcase",
-   "konu": "Site Mucidi özelliği: Instagram vitrini",
-   "anahtar_kelime": "web sitesi özellikleri",
-   "olgular": [
-    "Özellik: Instagram vitrini — Fotoğraflarınızla Instagram tarzı ızgara ve 'Takip edin' çağrısı",
-    "Esnafın derdi: Siteye gelen Instagram'ınızı da takip etsin",
-    "Örnek tema: Zirve (Kurumsal firma, Danışmanlık)",
-    "Özellikler sihirbazda tek tıkla açılır/kapanır.",
-    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "telefon": true,
-     "sure": 3.0,
-     "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
-     "etiket": "Instagram Vitrini",
-     "baslik": "Siteye gelenler Instagram hesabınızı takip ediyor mu?",
-     "alt": "Sitenize Instagram tarzı fotoğraf ızgarası ekleyin."
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://www.sitemucidi.com.tr/temalar/kurumsal-firma-prestij/onizleme",
-     "kaydir": true,
-     "sure": 7,
-     "kaydir_px": 3600,
-     "ust_yazi": "Sihirbazda tek tıkla açabilirsiniz"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 4.6,
-     "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
-     "etiket": "Nasıl Açılır?",
-     "baslik": "Vitrini eklemek sadece 3 adım",
-     "maddeler": [
-      "Zirve veya sektörel temanızı seçin",
-      "Özellikler sekmesinden vitrini açın",
-      "Instagram ızgaranızı anında görün"
-     ]
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Ücretsiz Deneyin",
-     "alt": "Dijitalde büyümek isteyen esnaf arkadaşınıza gönderin."
-    }
-   ],
-   "hikaye": {
-    "telefon": true,
-    "gorsel": "file://{{KLASOR}}/kapak-kurumsal-firma-prestij.png",
-    "etiket": "İpucu",
-    "baslik": "Siteye gelenler Instagram'ı takip etsin",
-    "alt": "Tek tıkla Instagram vitrinini açın."
-   },
-   "format": "ozellik",
-   "tam_maddeler": [
-    "Temanızı seçin",
-    "Özellikler sekmesinden açın",
-    "Önizlemede hemen görün"
-   ],
-   "tohum": "sitemucidi:2026-12-31",
-   "denenen_formatlar": [
-    "ozellik",
-    "sektor_demo",
-    "yz_arama",
-    "tema_paket"
-   ],
-   "metin_kaynagi": "gemini",
-   "editor": {
-    "puan": 8.3,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 8,
-     "kitle": 9,
-     "tek_mesaj": 9,
-     "deger": 8,
-     "cta": 7,
-     "hata": 8,
-     "ozgunluk": 9
-    },
-    "notlar": "Kanca soru formatında ve hedef kitlenin derdine dokunuyor (8/10). Ancak 13. kural gereğince son sahnede yer alan somut gönder çağrısı, açıklama metninin en son satırında yer almıyordu (hashtagler sona koyulmuştu). Açıklama sonu 13. kurala uygun şekilde düzeltildi."
-   }
-  },
-  "aciklama": "Web sitesi özellikleri arasında Instagram vitrini var mı?\n\nSiteye gelen ziyaretçilerinizin Instagram hesabınızı takip etmesini sağlayabilirsiniz.\nZirve veya kurumsal temanızı seçin, sihirbazdan tek tıkla Instagram ızgaranızı açın.\nOluşturması ücretsiz, kaydettikten sonra 7 gün boyunca deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nDijitalde büyümek isteyen esnaf arkadaşınıza gönderin.\n#websitesi #websitesikurma #esnaf #hazırsite #küçükişletme",
-  "anlatim": [
-   "Siteye gelenler Instagram hesabınızı takip ediyor mu?",
-   "Web sitenizdeki ziyaretçileri doğrudan Instagram hesabınıza çekmek aslında tek tıkla mümkün.",
-   "Temanızı seçip özellikler sekmesinden vitrini açın, Instagram ızgaranız sitede anında görünsün.",
-   "Dijitalde büyümek isteyen esnaf arkadaşınıza gönderin."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: ozellik formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-31-sitemucidi.jpg?v=8c1ca251",
-  "olusturma": "2026-12-24T03:29:05+03:00",
-  "cesit_v1": true,
-  "ses": "e5dddab135",
-  "ses_kaynagi": "gemini"
- },
  "2027-01-01": {
   "id": "2027-01-01-sitemucidi",
   "gun": "2027-01-01",
@@ -1026,5 +913,241 @@
   "cesit_v1": true,
   "ses": "1d203c95f1",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-08": {
+  "id": "2027-01-08-sitemucidi",
+  "gun": "2027-01-08",
+  "kod": "sitemucidi",
+  "format": "sektor_demo",
+  "konu": "Dernek ve vakıf için El Ele teması ile 3 dakikada site",
+  "anahtar": "tema:elele",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "tema:elele",
+   "konu": "Dernek ve vakıf için El Ele teması ile 3 dakikada site",
+   "anahtar_kelime": "dernek ve vakıf web sitesi",
+   "olgular": [
+    "Tema: El Ele — Dernek, vakıf ve sosyal projeler için sıcak tasarım",
+    "Uygun sektörler: Dernek ve vakıf, Sosyal sorumluluk, Kurumsal firma",
+    "Tema açıklaması: Profesyonel tasarım. Damla biçimli fotoğraf maskesi, eğik yazılı küçük başlıklar, yumuşak gölgeli kartlar ve sıcak renkler.",
+    "Öne çıkanlar: Damla biçimli fotoğraf maskesi, eğik yazılı küçük başlıklar, yumuşak gölgeli kartlar ve sıcak renkler.; Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar; Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu; Koyu kurumsal üst bant",
+    "Videoda örnek işletme adı: El Ele Dernek ve vakıf (gerçek işletme değil)",
+    "Site oluşturmak ücretsiz; kaydedince 7 gün denenir, yayına almak ücretlidir."
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "telefon": true,
+     "sure": 3.0,
+     "gorsel": "file://{{KLASOR}}/kapak-elele.png",
+     "etiket": "Dernek ve Vakıf",
+     "baslik": "Dernek ve vakfınız internette güven veriyor mu?",
+     "alt": "3 dakikada hazır tasarımla sitenizi kendiniz kurun."
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://www.sitemucidi.com.tr/olustur?tema=elele",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "bekle": 0.8,
+     "ust_yazi": "1. El Ele temasını seçin",
+     "sure": 6.44,
+     "eylemler": [
+      {
+       "t": 1.1,
+       "tikla": "Bilgiler"
+      },
+      {
+       "t": 1.2,
+       "ust_yazi": "2. Kurum adınızı yazın"
+      },
+      {
+       "t": 1.6,
+       "odak": "İşletme adı"
+      },
+      {
+       "t": 1.62,
+       "js": "document.execCommand && document.execCommand('delete')"
+      },
+      {
+       "t": 1.7000000000000002,
+       "tus": "E"
+      },
+      {
+       "t": 1.7700000000000002,
+       "tus": "l"
+      },
+      {
+       "t": 1.8400000000000003,
+       "tus": " "
+      },
+      {
+       "t": 1.9100000000000001,
+       "tus": "E"
+      },
+      {
+       "t": 1.9800000000000002,
+       "tus": "l"
+      },
+      {
+       "t": 2.0500000000000003,
+       "tus": "e"
+      },
+      {
+       "t": 2.12,
+       "tus": " "
+      },
+      {
+       "t": 2.1900000000000004,
+       "tus": "D"
+      },
+      {
+       "t": 2.2600000000000002,
+       "tus": "e"
+      },
+      {
+       "t": 2.33,
+       "tus": "r"
+      },
+      {
+       "t": 2.4000000000000004,
+       "tus": "n"
+      },
+      {
+       "t": 2.47,
+       "tus": "e"
+      },
+      {
+       "t": 2.54,
+       "tus": "k"
+      },
+      {
+       "t": 2.6100000000000003,
+       "tus": " "
+      },
+      {
+       "t": 2.68,
+       "tus": "v"
+      },
+      {
+       "t": 2.75,
+       "tus": "e"
+      },
+      {
+       "t": 2.8200000000000003,
+       "tus": " "
+      },
+      {
+       "t": 2.8900000000000006,
+       "tus": "v"
+      },
+      {
+       "t": 2.9600000000000004,
+       "tus": "a"
+      },
+      {
+       "t": 3.0300000000000002,
+       "tus": "k"
+      },
+      {
+       "t": 3.1000000000000005,
+       "tus": "ı"
+      },
+      {
+       "t": 3.1700000000000004,
+       "tus": "f"
+      },
+      {
+       "t": 3.74,
+       "tikla": "Önizleme"
+      },
+      {
+       "t": 3.8400000000000003,
+       "ust_yazi": "3. Siteniz anında hazır"
+      }
+     ]
+    },
+    {
+     "tur": "sayfa",
+     "html_yol": "{{KLASOR}}/onizleme-elele.html",
+     "kaydir": true,
+     "sure": 7.5,
+     "kaydir_px": 3200,
+     "ust_yazi": "El Ele teması canlı önizleme"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 4.6,
+     "gorsel": "file://{{KLASOR}}/kapak-elele.png",
+     "etiket": "Neler Var?",
+     "baslik": "Sosyal projeler için sıcak tasarım",
+     "maddeler": [
+      "Damla biçimli fotoğraf maskesi ve sıcak renkler",
+      "Animasyonlu geçişler ve açılan sayaçlar",
+      "Kapak fotoğraf slaytı ve ilerleme çubuğu"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Sitenizi hemen ücretsiz oluşturun",
+     "alt": "Kaydedin, dernek ve vakıf yöneticinize gönderin."
+    }
+   ],
+   "hikaye": {
+    "telefon": true,
+    "gorsel": "file://{{KLASOR}}/kapak-elele.png",
+    "etiket": "Sosyal Projeler",
+    "baslik": "Vakfınız için 3 dakikada site kurun",
+    "alt": "El Ele temasını profildeki linkten deneyin."
+   },
+   "format": "sektor_demo",
+   "tam_maddeler": [
+    "Damla biçimli fotoğraf maskesi, eğik yazılı küçük başlıklar, yumuşak gölgeli kartlar ve sıcak renkler.",
+    "Sayfalar arası animasyonlu geçiş, kelime kelime açılan başlıklar ve sayaçlar",
+    "Kapak fotoğraf slaytı ve kaydırma ilerleme çubuğu"
+   ],
+   "tohum": "sitemucidi:2027-01-08",
+   "denenen_formatlar": [
+    "sektor_demo",
+    "tema_paket",
+    "ozellik",
+    "yz_arama"
+   ],
+   "editor": {
+    "puan": 9.1,
+    "uygulandi": false,
+    "puanlar": {
+     "kanca": 9,
+     "kitle": 9,
+     "tek_mesaj": 9,
+     "deger": 9,
+     "cta": 10,
+     "hata": 10,
+     "ozgunluk": 8
+    },
+    "notlar": "Kanca 6 kelimelik net bir soruyla açılıyor ve dernek/vakıfların en hassas noktası olan 'güven' konusunu hedefliyor (Kural 10). Kapak başlığı 6 kelime sınırında ve net. Kural 13 gereğince s4.alt ile açıklamanın son satırındaki 'Kaydedin, dernek ve vakıf yöneticinize gönderin.' çağrısı birebir uyumlu."
+   },
+   "metin_kaynagi": "gemini"
+  },
+  "aciklama": "Güven veren dernek ve vakıf web sitesi nasıl kurulur?\n\nEl Ele temasıyla sosyal projeleriniz için sıcak ve kurumsal bir görünüm oluşturun.\nKodlama gerekmeden 3 dakikada kurun, kurum adınızla anında önizleyin.\nSiteyi oluşturup 7 gün boyunca ücretsiz deneyin.\n\nProfildeki linkten ücretsiz dene: sitemucidi.com.tr\nKaydedin, dernek ve vakıf yöneticinize gönderin.\n\n#websitesi #websitesikurma #hazırsite #sakarya #küçükişletme",
+  "anlatim": [
+   "Dernek ve vakıflarda internette güven her şeydir.",
+   "El Ele temasını seçip kurum adınızı yazıyorsunuz.",
+   "Sıcak renkler ve sayaçlarla siteniz anında kuruluyor.",
+   "Fotoğraf slaytından açılan başlıklara kadar her şey hazır.",
+   "Dernek yöneticinize gönderin, profildeki linkten ücretsiz deneyin."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: sektor_demo formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-08-sitemucidi.jpg?v=d5025fa8",
+  "olusturma": "2027-01-01T04:15:23+03:00"
  }
 }

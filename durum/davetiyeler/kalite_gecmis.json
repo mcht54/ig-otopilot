@@ -331,5 +331,14 @@
    "hata 9"
   ],
   "not": "Kanca 7 kelime ve kitlenin salona sayı verme derdini doğrudan soruyor. Uyarı kalıbı ya da 'nasıl hazırlanır' açılışı yok. İki döngü var: önce sayı sorunu LCV ile çözülüyor, sonra 'tarih yanlış mı' sorusu önizleme ile kap"
+ },
+ {
+  "zaman": "2027-01-01T04:21+03:00",
+  "puan": 8.1,
+  "zayif": [
+   "cta 7",
+   "deger 8"
+  ],
+  "not": "Kanca gümüş-gold ikiliğiyle iyi bir A/B kurgusu sunuyor. Ancak s4.alt alt yazısında aynı anda iki farklı çağrı (hem yorum hem gönderme) kullanılarak Kural 13 ihlal edilmiş. Çağrı tek ve net bir hedef (nişanlıya gönderme)"
  }
 ]

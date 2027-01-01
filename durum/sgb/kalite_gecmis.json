@@ -259,5 +259,14 @@
    "hata 8"
   ],
   "not": "Kanca 6 kelimelik bir soru. İşletmecinin \"ücretli olur\" itirazına doğrudan dokunuyor ve dürüst bir cevapla kapanıyor. Taslakta dört düzeltme gerekti. s0.alt'taki \"işletmesi sahiplerinin\" çift iyelikliydi, \"işletmecilerin"
+ },
+ {
+  "zaman": "2027-01-01T04:09+03:00",
+  "puan": 10.0,
+  "zayif": [
+   "ozgunluk 9.8",
+   "cta 10"
+  ],
+  "not": "Kanca 6 kelimelik bir soru ve 374 resmi verisiyle haftalık soru kuralına tam uyuyor. s2 maddeleri ve başlığı olgulara birebir sadık kalınarak kurumsal ve net bir dille iyileştirildi ('imkanlar' yerine 'avantajlar', olgud"
  }
 ]

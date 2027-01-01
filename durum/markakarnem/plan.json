@@ -1,125 +1,4 @@
 {
- "2026-12-31": {
-  "id": "2026-12-31-markakarnem",
-  "gun": "2026-12-31",
-  "kod": "markakarnem",
-  "format": "sektor_ipucu",
-  "konu": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
-  "anahtar": "sektor:elektrik-elektronik",
-  "ek_anahtarlar": [],
-  "senaryo": {
-   "anahtar": "sektor:elektrik-elektronik",
-   "konu": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
-   "anahtar_kelime": "elektrik ve elektronik işletmeleri internette nasıl görünüyor",
-   "olgular": [
-    "Sayfa: Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
-    "Özet: Elektrikçi, elektronik tamir ve satış işletmenizin Google profili, web sitesi ve iletişim yollarının nasıl göründüğünü ücretsiz analiz edin.",
-    "Müşteri sizi nasıl buluyor?: Elektrik & Elektronik için tipik dijital karar süreci. Elektrik arızası ya da bozulan bir cihaz genellikle beklenmedik bir anda ortaya çıkar; kişi yakın, güvenilir ve hemen ulaşılabilir bir usta ya da servis arar. Elektronik satış noktalarında ise ürün ve mağaza bilgisi öne çıkar. Her iki durumda da",
-    "Üç kanal, tek görünüm: Elektrik ve elektronik işletmeleri için her kanalın rolü farklıdır. Analiz üçünü birlikte ve birbiriyle tutarlılığıyla inceler. Profil bilgileri Yorumlar Kategori",
-    "Google görünürlüğü Google İşletme Profili: Google profilinde doğru kategori, telefon, çalışma saatleri ve konum; yapılan işlerin fotoğrafları ve yorumlar güven oluşturur. Arıza için arayın · Hafta içi 08:00–19:00",
-    "Instagram Sosyal vitrin: Instagram ikincil bir kanaldır; yapılan uygulamalar ya da mağaza ürünleri paylaşılabilir. Profilde iletişim yönlendirmesi bulunması yeterlidir.",
-    "Web sitesi Dijital merkez: Web sitesi hizmet kapsamını, hizmet bölgesini, işletme bilgilerini ve iletişim yollarını anlatmak için uygundur. Başlık ve açıklamaların verilen hizmetleri yansıtması, doğru aramalarda anlaşılmayı kolaylaştırır. 5252kontrolle ölçülür Marka Skoru, bu kontrollerin sonuçlarından hesaplanır. Doğrulanama",
-    "Analiz kapsamı: Web sitesi16 SEO15 Google İşletme Profili12 Instagram9",
-    "Nerelerde fırsat olabilir?: Elektrik ve elektronik işletmeleri için sık karşılaşılan dijital görünürlük eksikleri. Kendi raporunuzda yalnızca işletmeniz için ölçülen sonuçları görürsünüz."
-   ],
-   "sahneler": [
-    {
-     "tur": "kart",
-     "tip": "kapak",
-     "sure": 2.8,
-     "gorsel": null,
-     "etiket": "DİJİTAL KARNENİZ",
-     "baslik": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
-     "alt": "Acil arızada müşterinin karşısına nasıl çıkıyorsunuz?"
-    },
-    {
-     "tur": "kart",
-     "tip": "liste",
-     "sure": 5.4,
-     "etiket": "MÜŞTERİ YOLCULUĞU",
-     "baslik": "Acil aramada öne çıkmanın yolları",
-     "maddeler": [
-      "Arızada müşteri yakın ve ulaşılabilir usta arar",
-      "Google profilinde doğru telefon ve kategori şarttır",
-      "Güncel çalışma saatleri ve fotoğraflar güven verir",
-      "Web sitesi hizmet bölgesini net şekilde anlatmalıdır"
-     ]
-    },
-    {
-     "tur": "sayfa",
-     "url": "https://markakarnem.com.tr/sektorler/elektrik-elektronik",
-     "sure": 5.5,
-     "once_tikla": [
-      "Reddet"
-     ],
-     "kaydir": true,
-     "kaydir_px": 1800,
-     "kaydir_bas": 0.5,
-     "ust_yazi": "52 kontrolle Marka Skorunuzu öğrenin"
-    },
-    {
-     "tur": "kart",
-     "tip": "cta",
-     "sure": 3.2,
-     "baslik": "Dükkanınızın dijitaldeki eksikleri neler?",
-     "alt": "Ücretsiz karnenizi profildeki linkten çıkarın"
-    }
-   ],
-   "hikaye": {
-    "gorsel": null,
-    "etiket": "İŞLETME ANALİZİ",
-    "baslik": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?",
-    "alt": "Dükkanınızın dijital durumunu görmek için videoyu izleyin"
-   },
-   "format": "sektor_ipucu",
-   "tam_maddeler": [
-    "Müşteri sizi nasıl buluyor?",
-    "Üç kanal, tek görünüm",
-    "Google görünürlüğü Google İşletme Profili",
-    "Instagram Sosyal vitrin"
-   ],
-   "tohum": "markakarnem:2026-12-31",
-   "denenen_formatlar": [
-    "ornek_rapor",
-    "arac_demo",
-    "yerel_karne",
-    "sektor_ipucu",
-    "soru_cevap"
-   ],
-   "editor": {
-    "puan": 10.0,
-    "uygulandi": false,
-    "puanlar": {
-     "kanca": 10,
-     "kitle": 10,
-     "tek_mesaj": 10,
-     "deger": 10,
-     "cta": 10,
-     "hata": 10,
-     "ozgunluk": 10
-    },
-    "notlar": "Taslak tüm stratejik kurallara ve kısıtlamalara eksiksiz uyuyor. Elektrik ve elektronik işletmelerinin acil arama ve dijital görünürlük dinamiklerini net bir kurguyla ele alıyor. Kanca 7 kelime sınırında, metinler karakter limitlerine tamamen uygun ve OLGULAR bilgileriyle birebir örtüşüyor."
-   },
-   "metin_kaynagi": "gemini"
-  },
-  "aciklama": "Elektrik ve elektronik işletmeleri internette nasıl görünüyor?\n\nElektrik arızasında müşteri hemen yakınındaki güvenilir ustayı arar.\nGoogle profilinizdeki telefon, saat ve fotoğraflar ilk kararı belirler.\nİşletmenizin dijital görünürlüğünü 52 kontrolle analiz ediyoruz.\n\nÜcretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#elektrikçi #googleişletmeprofili #yerelseo #esnaf #markakarnem",
-  "anlatim": [
-   "Elektrik ve elektronik işletmeleri internette yanlış görünüyor.",
-   "Müşteri arızada tabelaya değil haritadaki telefona bakıyor, eksik bilgide usta bulunamıyor.",
-   "Web siteniz, haritanız ve sosyal medyanız tek merkezden yönetilmeli.",
-   "Doğru görünmek için kaydedin, ücretsiz karnenizi profildeki linkten çıkarın."
-  ],
-  "anlatim_kaynagi": "gemini",
-  "kaynak": "otomatik",
-  "neden": "Otomatik plan: sektor_ipucu formatı (performansa göre ağırlıklı seçim)",
-  "tanitim_id": null,
-  "varlik": true,
-  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2026-12-31-markakarnem.jpg?v=7b348092",
-  "olusturma": "2026-12-24T04:03:43+03:00",
-  "cesit_v1": true,
-  "ses": "12ef333688",
-  "ses_kaynagi": "gemini"
- },
  "2027-01-01": {
   "id": "2027-01-01-markakarnem",
   "gun": "2027-01-01",
@@ -1031,5 +910,102 @@
   "claude_v1": "2026-12-31T06:59+03:00",
   "ses": "78b58134a7",
   "ses_kaynagi": "gemini"
+ },
+ "2027-01-08": {
+  "id": "2027-01-08-markakarnem",
+  "gun": "2027-01-08",
+  "kod": "markakarnem",
+  "format": "ornek_rapor",
+  "konu": "MarkaKarnem raporunda neler var",
+  "anahtar": "ornek:2027-01",
+  "ek_anahtarlar": [],
+  "senaryo": {
+   "anahtar": "ornek:2027-01",
+   "konu": "MarkaKarnem raporunda neler var",
+   "anahtar_kelime": "ücretsiz seo analizi",
+   "olgular": [
+    "Tam MarkaKarnenin neler içerdiğini gösteren örnek rapor. İşletme ve değerler örnektir; gerçek bir işletmeye ait değildir.",
+    "Web sitesi, Google İşletme Profili ve Instagram 52 kontrolle analiz edilir.",
+    "Rapor bölümleri: Marka Skoru, Analiz kapsamı, Toplam tespit, Öncelikli alan, Öncelikli bulgular, Kanal skorları, Kontrol sonuçları, Tespit akışı"
+   ],
+   "sahneler": [
+    {
+     "tur": "kart",
+     "tip": "kapak",
+     "sure": 2.8,
+     "gorsel": null,
+     "etiket": "Örnek rapor",
+     "baslik": "İşletmenizin dijital karnesi böyle görünür",
+     "alt": "Örnek işletme üzerinden"
+    },
+    {
+     "tur": "sayfa",
+     "url": "https://markakarnem.com.tr/ornek-rapor",
+     "once_tikla": [
+      "Reddet"
+     ],
+     "sure": 8.0,
+     "kaydir": true,
+     "kaydir_px": 3200,
+     "kaydir_oran": 0.8,
+     "ust_yazi": "Skor, öncelikli bulgular, kanal kanal kontrol"
+    },
+    {
+     "tur": "kart",
+     "tip": "liste",
+     "sure": 5.0,
+     "etiket": "52 kontrol",
+     "baslik": "Üç kanal birden",
+     "maddeler": [
+      "Web sitesi",
+      "Google İşletme Profili",
+      "Instagram"
+     ]
+    },
+    {
+     "tur": "kart",
+     "tip": "cta",
+     "sure": 3.2,
+     "baslik": "Kendi karnenizi çıkarın",
+     "alt": "Ücretsiz, birkaç dakika"
+    }
+   ],
+   "hikaye": {
+    "gorsel": null,
+    "etiket": "Örnek rapor",
+    "baslik": "Dijital karneniz kaç puan?",
+    "alt": "Örneği profilde izleyin"
+   },
+   "format": "ornek_rapor",
+   "tam_maddeler": [
+    "Web sitesi",
+    "Google İşletme Profili",
+    "Instagram"
+   ],
+   "tohum": "markakarnem:2027-01-08",
+   "denenen_formatlar": [
+    "ornek_rapor",
+    "yerel_karne",
+    "sektor_ipucu",
+    "arac_demo",
+    "soru_cevap"
+   ],
+   "metin_kaynagi": "kural"
+  },
+  "aciklama": "İşletmenizin dijital karnesi böyle görünür\nÖrnek işletme üzerinden\n\nÜç kanal birden\n✔️ Web sitesi\n✔️ Google İşletme Profili\n✔️ Instagram\n\nİşletmenizin Google'da nasıl göründüğünü merak ediyorsanız bu videoyu kaydedin.\n👉 Ücretsiz karnenizi profildeki linkten çıkarın: markakarnem.com.tr\n\n#seo #googleişletmeprofili #sakarya #küçükişletme #dijitalpazarlama",
+  "anlatim": [
+   "İşletmenizin dijital karnesi tam olarak böyle görünür.",
+   "Marka skorunuzdan acil düzeltilmesi gereken bulgulara kadar her detayı tek bakışta görürsünüz.",
+   "Web siteniz, Google İşletme Profiliniz ve Instagram hesabınız tam elli iki kontrolden geçer.",
+   "İşletme sahibi bir tanıdığınıza gönderin; ücretsiz karnenizi profildeki linkten çıkarın."
+  ],
+  "anlatim_kaynagi": "gemini",
+  "kaynak": "otomatik",
+  "neden": "Otomatik plan: ornek_rapor formatı (performansa göre ağırlıklı seçim)",
+  "tanitim_id": null,
+  "varlik": true,
+  "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-08-markakarnem.jpg?v=feffff62",
+  "olusturma": "2027-01-01T04:08:08+03:00",
+  "cesit_v1": true
  }
 }

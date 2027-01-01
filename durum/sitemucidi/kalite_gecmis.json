@@ -241,5 +241,14 @@
    "deger 7"
   ],
   "not": "Kanca 6 kelimelik bir soru ve yerel bir sahne kuruyor. Ancak 'kim çıkıyor?' sorusu videoda cevaplanmıyor; videoda salon adı gösterilmiyor (Kural 20). Kanca, videonun gerçekten verdiği cevaba ('neye bakıyor') çevrildi. 'M"
+ },
+ {
+  "zaman": "2027-01-01T04:10+03:00",
+  "puan": 9.1,
+  "zayif": [
+   "ozgunluk 8",
+   "deger 9"
+  ],
+  "not": "Kanca 6 kelimelik net bir soruyla açılıyor ve dernek/vakıfların en hassas noktası olan 'güven' konusunu hedefliyor (Kural 10). Kapak başlığı 6 kelime sınırında ve net. Kural 13 gereğince s4.alt ile açıklamanın son satırı"
  }
 ]
