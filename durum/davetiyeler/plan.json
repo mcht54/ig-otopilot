@@ -1059,6 +1059,8 @@
   "gorsel": "https://github.com/mcht54/ig-otopilot/releases/download/plan/2027-01-08-davetiyeler.jpg?v=0f0fad25",
   "olusturma": "2027-01-01T04:05:14+03:00",
   "cesit_v1": true,
-  "claude_v1": "2027-01-01T07:13+03:00"
+  "claude_v1": "2027-01-01T07:13+03:00",
+  "ses": "5b72b6e75c",
+  "ses_kaynagi": "gemini"
  }
 }
